@@ -747,7 +747,7 @@
     "file-converters"
    ],
    "description": "Online calculators and unit converters.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "browser-utilities",
@@ -1149,7 +1149,7 @@
     "public-apis"
    ],
    "description": "Servers exposing tools and data to MCP clients.",
-   "count": 7
+   "count": 8
   },
   {
    "id": "agent-frameworks",
@@ -1179,7 +1179,7 @@
     "agent-frameworks"
    ],
    "description": "Reusable skill packs and tool definitions for agents.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "agent-memory",
@@ -1359,7 +1359,7 @@
     "mobile-apps"
    ],
    "description": "Learning platforms, flashcards and study tools.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "design-tools",

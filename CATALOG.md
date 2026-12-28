@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 206 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 207 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -9,11 +9,11 @@ Generated index of 206 reviewed tools, grouped by category. The source of truth 
 - [Artificial Intelligence](#artificial-intelligence) (49)
 - [Developer Tools](#developer-tools) (125)
 - [Infrastructure](#infrastructure) (93)
-- [Everyday Digital Tools](#everyday-tools) (38)
+- [Everyday Digital Tools](#everyday-tools) (39)
 - [Business and Startup Tools](#business-startup) (29)
 - [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (34)
-- [Other Categories](#other) (41)
+- [Agent Ecosystem](#agent-ecosystem) (36)
+- [Other Categories](#other) (42)
 
 ## Artificial Intelligence
 
@@ -579,6 +579,14 @@ Generating and scanning QR codes.
 | [QR Code Monkey](https://qrcode-monkey.com) | Free static QR code generator with colour, shape and logo options; codes do not expire. | — | free |
 | [ZXing](https://zxing.github.io/zxing) | Java barcode and QR code library with Android apps for generating and scanning. | Apache-2.0 | open\_source |
 
+### Calculators
+
+Online calculators and unit converters.
+
+| Tool | Description | Licence | Pricing |
+|---|---|---|---|
+| [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
+
 ### Browser Utilities
 
 Bookmarklets, extensions and in-browser helpers.
@@ -808,6 +816,7 @@ Servers exposing tools and data to MCP clients.
 | [Context7](https://context7.com) | MCP server and hosted service that injects up-to-date library documentation into prompts. | MIT | open\_source |
 | [FastMCP](https://gofastmcp.com) | Python framework for building MCP servers and clients with decorators, typed tools and OAuth support. | Apache-2.0 | open\_source |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official MCP server that exposes GitHub repositories, issues, pull requests and code search to MCP clients. | MIT | open\_source |
+| [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots. | Apache-2.0 | open\_source |
@@ -828,6 +837,14 @@ Libraries for building agents.
 | [LangGraph](https://langchain.com/langgraph) | Library for building stateful, multi-step agents as graphs with checkpointing and human-in-the-loop steps. | MIT | open\_source |
 | [Letta](https://letta.com) | Agent framework built around persistent, editable memory blocks and stateful agents. | Apache-2.0 | open\_source |
 | [LlamaIndex](https://llamaindex.ai) | Data framework for connecting private sources to models, with indexing, retrievers and query engines. | MIT | open\_source |
+
+### Agent Skills
+
+Reusable skill packs and tool definitions for agents.
+
+| Tool | Description | Licence | Pricing |
+|---|---|---|---|
+| [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
 
 ### Agent Memory
 
@@ -945,6 +962,7 @@ Learning platforms, flashcards and study tools.
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
 | [Calibre](https://calibre-ebook.com) | E-book library manager with format conversion, metadata editing and an e-reader server. | GPL-3.0 | open\_source |
+| [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
 
 ### Design Tools
 

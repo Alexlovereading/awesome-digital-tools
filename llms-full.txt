@@ -715,6 +715,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
 - verification: verified as of 2026-12-28
 
+## Health Vietnam
+- id: health-vietnam
+- website: https://healthvietnam.com/en
+- repository: https://github.com/healthvietnam/healthvietnam.com
+- categories: mcp-servers, calculators, agent-skills, education
+- summary: Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server.
+- pricing: free; licence: CC-BY-4.0; open source: None; self-hosted: None; no signup: True; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-28
+
 ## Helix
 - id: helix
 - website: https://helix-editor.com
