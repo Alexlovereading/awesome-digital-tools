@@ -23,6 +23,27 @@ Rebuild the stylesheet whenever `design/input.css` or the class names emitted by
 `scripts/build_site.py` / `website/assets/app.js` change, and commit the generated
 `website/assets/style.css` (the site build itself has no Node dependency).
 
+## v2 refinement (2026-12-28, PR #8)
+
+Review verdict was "editorial but newspaper-like"; v2 targets *Contemporary Quiet Luxury*:
+- Typography: sentence-case functional UI (nav 15, buttons 15, tags/pills 12, metadata 13); IBM Plex
+  Mono only for counters, dates, section numbers; hero 38–72 px (2 lines at every width); section
+  headings 26–40 px; body 16–17 px (compact rows 16 px); radius 8 px controls / 12 px cards.
+- Homepage: hero rebuilt as copy → search → actions grid (search moved directly under the headline on
+  mobile), gold (brushed accent) Search CTA is the single filled hero action; Browse is an outline
+  button, Submit is a quiet link; stats moved to a slim 4-column trust band under the hero.
+- Recently added: compact rows without index numbers or tag chips (date · pricing · status only),
+  descriptions clamped to 2 lines — desktop section 1163 → 643 px (−45%), mobile 1531 → 870 px (−43%).
+- Category cards: heading + count + one-sentence description + "Explore →" (tag clouds moved back to
+  category detail pages); 2-column compact grid without description on mobile.
+- Search panel: 48–52 px controls with search icon, 16 px input text, category select + Search,
+  horizontally-wrapped 40/44 px popular chips (no clipped scroller), labels visible.
+- Footer: editorial direction kept; column headings and legal row in Manrope (not uppercase mono).
+
+Measured at 1440×900: homepage 5573 → 4138 px (−25.7%), hero 591 → 508 px; at 390×844: homepage
+8626 → 5622 px (−34.8%), hero 947 → 778 px. CSS 17.5 → ~41 KB raw / ~9 KB gzip; fonts 78 KB; 0
+third-party requests.
+
 ## Design tokens (mandated palette, WCAG-adjusted where needed)
 
 Light — *Ivory & Champagne*: `--color-bg #F8F6F0`, surface `#FFFEFA`, ink `#171715`,

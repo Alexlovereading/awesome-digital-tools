@@ -209,3 +209,20 @@ without re-doing work: each entry says what was done, what was verified, and wha
   18.9 → 21.7 KB, whole site 4.47 → 4.85 MB (+8.4%).
 - Preview: screenshots in `/home/ubuntu/adt-audit/design-preview/`; local preview server on :8130.
   PR opened for review; **not merged, not deployed**.
+
+
+## Entry 025 — 2026-12-28 — v2 refinement of luxury editorial redesign (PR #8, NOT merged)
+
+- Hero: copy → search → actions grid; gold Search CTA; outline Browse + quiet Submit link; stats band
+  under hero; lede shortened; 2-line hero at all widths (38–72 px).
+- Type: sentence-case Manrope UI (nav/buttons/tags/pills/breadcrumbs/footer headings); mono only for
+  dates/counters/section numbers; body 16–17 px; tool titles 18–22 px; headings 26–40 px.
+- Rows: compact recent rows without indices/tags, 2-line clamp; directory rows keep full metadata.
+- Category cards: heading + count + one-liner + Explore; tag clouds on detail pages only; mobile
+  2-column compact grid.
+- QA: 128 tests OK, html_check 0, seo_audit 0, axe 0/34, overflow 0 (15 widths × 7 pages), touch 0,
+  0 console errors, 0 third-party requests, fonts loaded, CLS 0.013, Firefox smoke pass.
+- Measured: homepage 1440 5573→4138 px (−25.7%); 390 8626→5622 px (−34.8%); recently-added section
+  1440 1163→643 px (−45%), 390 1531→870 px (−43%); hero 591→508 / 947→778 px.
+- Deliverables: screenshots in /home/ubuntu/adt-audit/design-preview/final (1440×900, 1920×1080,
+  390×844; light+dark; above-fold + full-page for home/directory/tool/category/comparison + mobile search).

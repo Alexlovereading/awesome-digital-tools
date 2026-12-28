@@ -1,6 +1,6 @@
 # Accessibility and design QA — luxury editorial redesign
 
-**Last QA run:** 2026-12-28 on the `design/luxury-editorial` feature branch (not yet deployed).
+**Last QA run:** 2026-12-28 (v2 refinement) on the `design/luxury-editorial` feature branch (not yet deployed).
 
 ## Automated results
 
@@ -13,7 +13,7 @@
 | Fonts loaded: Bodoni Moda, Manrope, IBM Plex Mono; external requests | loaded · **0 third-party requests** |
 | `html_check.py` (295 pages) | **0 problems** |
 | `seo_audit.py` (294 pages) | **0 errors, 0 warnings, 0 notes** |
-| CLS (Chromium, homepage load) | **0.020** (good) · LCP 256 ms local |
+| CLS (Chromium, homepage load) | **0.010** (good) |
 | Keyboard: theme toggle (buttons), `<details>` menu (Escape / click-outside), visible `:focus-visible` double brass ring, skip link | manual + Playwright checks |
 
 ## Browser matrix
@@ -29,10 +29,15 @@
 - Palette: light Ivory & Champagne (`#F8F6F0` bg, `#FFFEFA` surface, `#171715` ink, `#A68A56` accent,
   `#80663E` strong gold, `#DED9CF` border; muted darkened to `#6B6358` for AA); dark Obsidian &
   Brushed Gold (`#101110`, `#1B1C1A`, `#F0EDE5`, `#C5AA78`, `#AAA79F`, `#35332D`).
-- Type: Bodoni Moda (display), Manrope (body/interface), IBM Plex Mono (technical/metadata);
+- Type: Bodoni Moda (display), Manrope (body/interface), IBM Plex Mono (technical metadata only);
   self-hosted WOFF2 (78 KB total, OFL-1.1, `website/assets/fonts/LICENSES.md`), `font-display: swap`.
+  Fluid scale: hero 38–72 px, section headings 26–40 px, tool titles 18–22 px, body 16–17 px,
+  navigation/buttons 15 px, metadata 12–13 px, eyebrow 12 px; sentence-case navigation, buttons,
+  tags, pills, breadcrumbs and table headers (uppercase reserved for the eyebrow and footer brand).
 - Layout: 12/8/4 column editorial grid (`.ed-grid`), 4→128 px spacing scale, 2 px radii,
   hairline rules instead of shadows, numbered sections via CSS counters, numbered tool rows.
+- Homepage hero: asymmetric 7.5/4.5 grid — editorial headline left, search module right (search
+  field + category + gold Search CTA + popular chips + stats band beneath the hero).
 - Components: masthead, nav + `<details>` mobile menu, theme toggle, kicker, hero, buttons,
   filters/fields, tool rows, tags, verification pills, panels, ledger/facts dotted leaders,
   breadcrumbs, pagination, callouts, tables (`.table-scroll`), prose, invitation band, editorial

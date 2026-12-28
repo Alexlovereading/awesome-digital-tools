@@ -207,7 +207,7 @@ def layout(
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="{rel}"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">{len(ctx.tools)} tools</span></a>
+    <a class="brand" href="{rel}"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">Independent · Sourced</span></a>
     <nav class="nav nav-desktop" aria-label="Primary">{nav_links}<button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
     <details class="mobile-menu" id="mobile-menu">
       <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
@@ -399,16 +399,23 @@ def search_text(t: dict[str, Any]) -> str:
     ]).lower()
 
 
-def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True, show_date: bool = False) -> str:
-    cats = " ".join(f'<span class="tag">{e(cat_name(c))}</span>' for c in t["categories"][:2]) if show_cats else ""
+def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True, show_date: bool = False,
+             compact: bool = False) -> str:
     date_bit = f'<span class="row-date">{e(t.get("added_at") or "")}</span>' if show_date and t.get("added_at") else ""
+    if compact:
+        cat = f'<span class="tag">{e(cat_name(t["categories"][0]))}</span>' if show_cats and t.get("categories") else ""
+        tags_html = cat
+        flags_html = e(human(t["pricing"]["model"]))
+    else:
+        tags_html = " ".join(f'<span class="tag">{e(cat_name(c))}</span>' for c in t["categories"][:2]) if show_cats else ""
+        flags_html = e(flags_line(t))
     return (
         '<li class="row" data-tool>'
         f'<a class="row-link" href="{rel}tools/{e(t["id"])}.html">'
         f'<span class="row-name">{e(t["name"])}</span>'
         f'<span class="row-desc">{e(t["description"])}</span>'
-        f'<span class="row-meta"><span class="row-tags">{cats}</span>'
-        f'<span class="row-status">{date_bit}<span>{e(flags_line(t))}</span>{status_pill(t)}</span></span>'
+        f'<span class="row-meta"><span class="row-tags">{tags_html}</span>'
+        f'<span class="row-status">{date_bit}<span>{flags_html}</span>{status_pill(t)}</span></span>'
         f'</a></li>'
     )
 
@@ -421,16 +428,23 @@ def search_text(t: dict[str, Any]) -> str:
     ]).lower()
 
 
-def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True, show_date: bool = False) -> str:
-    cats = " ".join(f'<span class="tag">{e(cat_name(c))}</span>' for c in t["categories"][:2]) if show_cats else ""
+def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True, show_date: bool = False,
+             compact: bool = False) -> str:
     date_bit = f'<span class="row-date">{e(t.get("added_at") or "")}</span>' if show_date and t.get("added_at") else ""
+    if compact:
+        cat = f'<span class="tag">{e(cat_name(t["categories"][0]))}</span>' if show_cats and t.get("categories") else ""
+        tags_html = cat
+        flags_html = e(human(t["pricing"]["model"]))
+    else:
+        tags_html = " ".join(f'<span class="tag">{e(cat_name(c))}</span>' for c in t["categories"][:2]) if show_cats else ""
+        flags_html = e(flags_line(t))
     return (
-        f'<li class="row" data-tool>'
-f'<a class="row-link" href="{rel}tools/{e(t["id"])}.html">'
+        '<li class="row" data-tool>'
+        f'<a class="row-link" href="{rel}tools/{e(t["id"])}.html">'
         f'<span class="row-name">{e(t["name"])}</span>'
         f'<span class="row-desc">{e(t["description"])}</span>'
-        f'<span class="row-meta"><span class="row-tags">{cats}</span>'
-        f'<span class="row-status">{date_bit}<span>{e(flags_line(t))}</span>{status_pill(t)}</span></span>'
+        f'<span class="row-meta"><span class="row-tags">{tags_html}</span>'
+        f'<span class="row-status">{date_bit}<span>{flags_html}</span>{status_pill(t)}</span></span>'
         f'</a></li>'
     )
 
@@ -447,26 +461,28 @@ def build_home(c: Ctx) -> str:
     free = sum(1 for t in c.tools if t["pricing"]["model"] in ("free", "open_source"))
     recent = sorted(c.tools, key=lambda t: (t.get("added_at") or "", t["name"]), reverse=True)[:6]
 
-    stats = ledger([
-        ("Reviewed listings", str(len(c.tools))),
-        ("Verified listings", str(verified)),
-        ("Open source", str(oss)),
-        ("Self-hostable", str(selfh)),
-        ("Free to use", str(free)),
-    ], rel)
+    stats = "".join(
+        f'<div class="stat"><dt>{label}</dt><dd>{value}</dd></div>' for label, value in [
+            ("Tools reviewed", len(c.tools)),
+            ("Verified", verified),
+            ("Open source", oss),
+            ("Self-hostable", selfh),
+        ]
+    )
 
     groups = []
     for cat, kids in c.groups():
         n = c.group_count(cat["id"])
         if not n:
             continue
-        kid_links = " ".join(
-            f'<a class="tag" href="{rel}categories/{k["id"]}.html">{e(k["name"])}</a>'
-            for k in kids if len(c.index.get(k["id"], [])) >= CATEGORY_PAGE_MIN
-        )
+        desc = (cat.get("description") or "").split(". ")[0].rstrip(".")
         groups.append(
-            f'<div class="panel"><h3><a href="{rel}categories/{cat["id"]}.html">{e(cat["name"])}</a></h3>'
-            f'<p>{e(cat.get("description", ""))}</p><p class="row-meta">{kid_links}<span style="margin-left:auto">{n} tools</span></p></div>'
+            f'<article class="panel cat-card">'
+            f'<div class="cat-card-top"><h3><a href="{rel}categories/{cat["id"]}.html">{e(cat["name"])}</a></h3>'
+            f'<span class="cat-count">{n}<small>tools</small></span></div>'
+            f'<p>{e(desc)}.</p>'
+            f'<a class="card-link" href="{rel}categories/{cat["id"]}.html">Explore {e(cat["name"])} <span aria-hidden="true">&rarr;</span></a>'
+            f'</article>'
         )
 
     lists = "".join(
@@ -483,49 +499,55 @@ def build_home(c: Ctx) -> str:
   <div class="hero-copy">
     <p class="kicker">Independent · Sourced · Dated</p>
     <h1><span class="line">Exceptional tools.</span> <span class="line"><em>Considered choices.</em></span></h1>
-    <p class="lede">An independent, open directory of digital tools for curious minds, developers and modern
-    creators — open-source software, developer utilities, AI agents, MCP servers, public APIs and self-hosted
-    apps.</p>
-    <p class="small muted">Every listing carries its sources and the date it was checked. If a value has not been
-    verified it reads &ldquo;unknown&rdquo; — never &ldquo;no&rdquo;.</p>
-    <p class="actions">
-      <a class="btn" href="{rel}tools/">Browse the directory</a>
-      <a class="btn btn-ghost" href="{rel}contribute.html">Submit a tool</a>
-    </p>
+    <p class="lede">An independent, sourced directory of digital tools for curious minds, developers and
+    modern creators.</p>
   </div>
-  <div class="hero-stats">{stats}
-    <p class="tiny muted" style="margin-top:.9rem">One JSON file per listing. Checked values carry a date and a source.</p>
+  <aside class="hero-search" aria-label="Search the directory">
+    <form class="hero-form" action="{rel}tools/" method="get" role="search">
+      <label class="field field-search">Search the directory
+        <input type="search" name="q" placeholder="pdf, mcp, notes…" autocomplete="off">
+      </label>
+      <div class="hero-form-row">
+        <label class="field">Category
+          <select name="category"><option value="">All categories</option>
+          {"".join(f'<option value="{e(cat["id"])}">{e(cat["name"])}</option>' for cat, _ in c.groups() if c.group_count(cat["id"]))}
+          </select>
+        </label>
+        <button class="btn" type="submit">Search</button>
+      </div>
+    </form>
+    <div class="quick-links" aria-label="Popular searches"><span class="ql-label">Popular</span>
+      <span class="ql-links">
+        <a href="{rel}tools/?q=pdf">PDF</a>
+        <a href="{rel}tools/?q=mcp">MCP</a>
+        <a href="{rel}tools/?q=self-hosted">Self-hostable</a>
+        <a href="{rel}tools/?q=privacy">Privacy</a>
+      </span>
+    </div>
+  </aside>
+  <div class="hero-actions">
+    <p class="actions">
+      <a class="btn btn-ghost" href="{rel}tools/">Browse the directory</a>
+      <a class="quiet-link" href="{rel}contribute.html">Submit a tool <span aria-hidden="true">&rarr;</span></a>
+    </p>
+    <p class="hero-note small muted">Every listing is a JSON file with evidence. If a value is unverified it reads
+    &ldquo;unknown&rdquo; — never &ldquo;no&rdquo;.</p>
   </div>
 </section>
 
-<section class="block">
-  <div class="block-head"><h2>Find a tool</h2><a class="more" href="{rel}tools/">Open the full list</a></div>
-  <form class="filters" action="{rel}tools/" method="get" role="search">
-    <label class="field field-search">Search name, task or technology
-      <input type="search" name="q" placeholder="pdf, mcp, self-hosted notes">
-    </label>
-    <label class="field">Category
-      <select name="category"><option value="">All categories</option>
-      {"".join(f'<option value="{e(cat["id"])}">{e(cat["name"])}</option>' for cat, _ in c.groups() if c.group_count(cat["id"]))}
-      </select>
-    </label>
-    <label class="field">Pricing
-      <select name="pricing"><option value="">Any</option><option value="open_source">open source</option><option value="free">free</option><option value="freemium">freemium</option></select>
-    </label>
-    <button class="btn" type="submit">Search</button>
-  </form>
-  <p class="small muted">No JavaScript needed for the form. With JavaScript, filters apply as you type on the tools page.</p>
-</section>
+<div class="stat-band">
+  <dl class="stat-grid">{stats}</dl>
+</div>
 
 <section class="block">
   <div class="block-head"><h2>Recently added</h2><a class="more" href="{rel}recent.html">All recent</a></div>
-  <ul class="rows">{"".join(row_html(t, rel, show_date=True) for t in recent)}</ul>
+  <ul class="rows compact">{"".join(row_html(t, rel, show_date=True, compact=True) for t in recent)}</ul>
 </section>
 
 <section class="block">
   <div class="block-head"><h2>Categories</h2><a class="more" href="{rel}categories/">All categories</a></div>
-  <div class="grid-3">{"".join(groups)}</div>
-  <p class="small muted" style="margin-top:1.1rem">A tool can sit in more than one category, so these counts add up to more than {len(c.tools)}.</p>
+  <div class="grid-3 cat-grid">{"".join(groups)}</div>
+  <p class="small muted" style="margin-top:1rem">A tool can sit in more than one category, so these counts add up to more than {len(c.tools)}.</p>
 </section>
 
 <section class="block">
@@ -950,7 +972,7 @@ def build_recent_page(c: Ctx) -> str:
 <h1>Recently added</h1>
 <p class="lede">Newest listings first, with the date each was added. The same list is available as an Atom feed at
 <a href="feed.xml">feed.xml</a>.</p>
-<ul class="rows">{"".join(row_html(t, rel, show_date=True) for t in ordered[:60])}</ul>
+<ul class="rows compact">{"".join(row_html(t, rel, show_date=True, compact=True) for t in ordered[:60])}</ul>
 """
     return layout(c, depth=0, title=f"Recently added — {SITE_NAME}",
                   description="The newest tools added to the Awesome Digital Tools directory, with the date each listing was added.",

@@ -204,3 +204,23 @@ fails CI.
   footer with a serif mega-link.
 - **No deploy before approval:** all work sits on `design/luxury-editorial`; `gh-pages` and `main`
   are untouched. Preview via local server + screenshots; merge only after the owner approves.
+
+
+## 2026-12-28 — v2 refinement of the luxury editorial redesign (PR #8)
+
+- **Search is the hero's primary action.** Hero DOM is copy → search → actions; on mobile the search
+  card follows the headline before the CTAs. Search button uses the brushed-gold accent with dark
+  text (AA contrast) so Browse/Submit can stay secondary (outline button + quiet link) without two
+  competing black primaries.
+- **Stats moved out of the search card** into a four-column trust band under the hero — slimmer card,
+  less duplicated "204", better above-fold density (first "Recently added" row fully visible at 1440×900).
+- **Sentence-case functional type:** navigation, buttons, tags, pills, breadcrumbs, table headers and
+  footer headings switched from uppercase mono to Manrope; IBM Plex Mono limited to counters, dates
+  and section numbers. Hero is 38–72 px over exactly two lines at every breakpoint (nowrap ≥64rem).
+- **Compact "Recently added":** no row index (avoids 01/01 collision), no tag chips, date · pricing ·
+  status only, 2-line description clamp; section height −45% desktop / −43% mobile.
+- **Category cards simplified:** tag clouds removed from homepage cards (kept on category pages),
+  2-column compact layout on mobile without description; "Explore →" cue.
+- **Quick links:** wrap (never a clipped horizontal scroller); 44 px targets on mobile; labels hidden
+  below 48rem but the group carries `aria-label="Popular searches"`.
+- All changes remain on `design/luxury-editorial`; not merged, not deployed.
