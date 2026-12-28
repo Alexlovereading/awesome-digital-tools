@@ -33,11 +33,19 @@ jobs:
           python3 scripts/generate.py
           python3 scripts/build_site.py
       - name: Fail if generated files were not committed (drift check)
+        if: github.event_name != 'pull_request'
         run: |
           if [ -n "$(git status --porcelain)" ]; then
-            echo "::error::Generated files are out of date. Run scripts/export.py, scripts/generate.py and scripts/build_site.py, then commit the result."
+            echo "::error::Generated files are out of date on main. Run scripts/export.py, scripts/generate.py and scripts/build_site.py, then commit the result."
             git status --porcelain
             exit 1
+          fi
+      - name: Report generated-output drift on pull requests (informational)
+        if: github.event_name == 'pull_request'
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::notice::Generated files are rebuilt after merge (CONTRIBUTING.md); a listing pull request only needs data/ files."
+            git status --porcelain
           fi
       - name: SEO and structured-data audit
         run: python3 scripts/seo_audit.py
