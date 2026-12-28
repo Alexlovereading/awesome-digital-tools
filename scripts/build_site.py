@@ -172,6 +172,12 @@ def layout(
     ld = "".join(f'<script type="application/ld+json">{s}</script>\n' for s in scripts)
     crumb = breadcrumbs_html(rel, crumbs) if crumbs else ""
     robots = '<meta name="robots" content="noindex">' if noindex else ""
+    ICON_MENU = '<svg class="icon icon-menu" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
+    ICON_CLOSE = '<svg class="icon icon-close" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
+    ICON_MOON = '<svg class="icon icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>'
+    ICON_SUN = '<svg class="icon icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M18.7 5.3l-1.5 1.5M6.8 17.2l-1.5 1.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>'
+    THEME_INNER = ICON_MOON + ICON_SUN + '<span class="theme-toggle-text">Dark</span>'
+    MENU_INNER = ICON_MENU + ICON_CLOSE + '<span class="menu-label">Menu</span>'
     verify = ""
     if adt.GOOGLE_SITE_VERIFICATION:
         verify += f'<meta name="google-site-verification" content="{e(adt.GOOGLE_SITE_VERIFICATION)}">\n'
@@ -208,12 +214,12 @@ def layout(
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="{rel}"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">Independent · Sourced</span></a>
-    <nav class="nav nav-desktop" aria-label="Primary">{nav_links}<button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
+    <nav class="nav nav-desktop" aria-label="Primary">{nav_links}<button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">{THEME_INNER}</button></nav>
     <div class="bar-actions">
-      <button class="theme-toggle theme-toggle-mobile js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button>
+      <button class="theme-toggle theme-toggle-mobile js-theme-toggle" type="button" hidden aria-label="Switch colour theme">{THEME_INNER}</button>
       <details class="mobile-menu" id="mobile-menu">
-        <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
-        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul>{mobile_links}<li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
+        <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">{MENU_INNER}</summary>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul>{mobile_links}<li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">{THEME_INNER}</button></li></ul></nav>
       </details>
     </div>
   </div>

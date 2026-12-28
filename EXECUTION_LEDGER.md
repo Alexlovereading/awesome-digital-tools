@@ -255,3 +255,14 @@ without re-doing work: each entry says what was done, what was verified, and wha
 - Final gate: tests 128 OK (1 skip), html 295/0, seo 0/0/0, axe 0/34, design_qa overflow 0 / touch 0
   / console [], Firefox smoke pass, validate 0 errors. 123 final screenshots.
 - Merged PR #8 and deployed to gh-pages; verified production.
+
+
+## Entry 028 — 2026-12-28 — v5 mobile hamburger, theme icons and wipe effect
+
+- Inline SVG icons: hamburger/close and moon/sun visible 320–895 px; label hidden ≤480 px; desktop
+  toggle ≥896 px. 320/390/480/640/900 measured: no header overflow, no document overflow.
+- Wipe: overlay clip-path circle animates full → 0 from button centre in 600 ms; verified mid-state
+  (`theme-wipe`, old bg, clip circle), removal after finish, dark→light and light→dark both.
+- Labels: after switch, text "Light", aria-label "Switch to light theme", sun shown.
+- Gate: 128 tests OK (1 skip), html 295/0, seo 0/0/0, axe 0/34, design_qa overflow 0 / touch 0 /
+  console [], validate 0 errors.

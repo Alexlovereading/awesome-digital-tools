@@ -68,6 +68,18 @@ third-party requests.
 - Embed widget restyled with design tokens (min 48 px input, focus ring, editorial rows).
 - Comparison pricing column uses "open source licence"; data page explains pricing.model semantics.
 
+## v5 header controls + theme wipe (2026-12-28)
+
+- Header controls use real inline SVG icons (lucide-style strokes): hamburger → close (X) on menu open,
+  moon in light theme, sun in dark theme. Icon-only 44 px buttons ≤480 px (label visually hidden,
+  accessible name kept); icon + label ("Menu", "Dark"/"Light") from 481 px to 895 px; desktop nav
+  toggle ≥896 px.
+- Theme switch runs a circular `clip-path` wipe from the clicked button: an overlay in the outgoing
+  background shrinks over 600 ms revealing the incoming theme. Works in both directions; skipped when
+  `prefers-reduced-motion: reduce`; overlay removed on finish (no stale layer).
+- `app.js` updates the inner `.theme-toggle-text` span instead of replacing button children, and
+  repaints labels after the state change (Dark → Light / aria-label follows the current theme).
+
 ## Design tokens (mandated palette, WCAG-adjusted where needed)
 
 Light — *Ivory & Champagne*: `--color-bg #F8F6F0`, surface `#FFFEFA`, ink `#171715`,

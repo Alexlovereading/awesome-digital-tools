@@ -16,11 +16,47 @@
     return window.matchMedia("(prefers-color-scheme: dark)").matches;
   }
   function paintToggle() {
+    var dark = isDark();
     btns.forEach(function (b) {
-      b.textContent = isDark() ? "Light" : "Dark";
-      b.setAttribute("aria-pressed", String(isDark()));
-      b.setAttribute("aria-label", isDark() ? "Switch to light theme" : "Switch to dark theme");
+      var txt = b.querySelector(".theme-toggle-text");
+      if (txt) txt.textContent = dark ? "Light" : "Dark";
+      else b.textContent = dark ? "Light" : "Dark";
+      b.setAttribute("aria-pressed", String(dark));
+      b.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
     });
+  }
+  function prefersReduced() {
+    return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }
+  /* Circular wipe from the button: an overlay in the outgoing background colour shrinks
+     (clip-path) to reveal the incoming theme — works both directions and every browser. */
+  function applyThemeWithWipe(next, source) {
+    if (prefersReduced() || !document.body || !window.requestAnimationFrame) {
+      root.setAttribute("data-theme", next);
+      return;
+    }
+    var r = source && source.getBoundingClientRect ? source.getBoundingClientRect() : null;
+    var cx = r && r.width ? r.left + r.width / 2 : window.innerWidth - 32;
+    var cy = r && r.height ? r.top + r.height / 2 : 32;
+    var far = Math.hypot(Math.max(cx, window.innerWidth - cx), Math.max(cy, window.innerHeight - cy));
+    var oldBg = getComputedStyle(document.body).backgroundColor;
+    var overlay = document.createElement("div");
+    overlay.className = "theme-wipe";
+    overlay.setAttribute("aria-hidden", "true");
+    overlay.style.background = oldBg;
+    overlay.style.clipPath = "circle(" + far + "px at " + cx + "px " + cy + "px)";
+    document.body.appendChild(overlay);
+    root.setAttribute("data-theme", next);
+    var done = function () { if (overlay.parentNode) overlay.parentNode.removeChild(overlay); };
+    try {
+      var anim = overlay.animate([
+        { clipPath: "circle(" + far + "px at " + cx + "px " + cy + "px)" },
+        { clipPath: "circle(0px at " + cx + "px " + cy + "px)" }
+      ], { duration: 600, easing: "cubic-bezier(0.4, 0, 0.2, 1)" });
+      anim.onfinish = done;
+      anim.oncancel = done;
+    } catch (e) { done(); }
+    setTimeout(done, 1000);
   }
   try {
     var saved = localStorage.getItem("adt-theme");
@@ -31,8 +67,8 @@
       b.hidden = false;
       b.addEventListener("click", function () {
         var next = isDark() ? "light" : "dark";
-        root.setAttribute("data-theme", next);
         try { localStorage.setItem("adt-theme", next); } catch (e) { /* ignore */ }
+        applyThemeWithWipe(next, b);
         paintToggle();
       });
     });
