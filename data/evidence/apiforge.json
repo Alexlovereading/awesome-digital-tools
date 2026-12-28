@@ -1,0 +1,53 @@
+{
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "p gui ./target/release/apiforge --help # headless cli runner (collections, runner, reports) linux build deps (debian/ubuntu",
+    "source": "https://github.com/Zer-0ne/apiforge",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "unts / team admin / public api network \u2014 replaced locally by unlimited workspaces + portable/nostr bundles, plus nostr sharing",
+    "source": "https://github.com/Zer-0ne/apiforge",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/Zer-0ne/apiforge",
+    "source": "https://github.com/Zer-0ne/apiforge",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/Zer-0ne/apiforge",
+    "source": "https://github.com/Zer-0ne/apiforge",
+    "kind": "metadata"
+   }
+  ],
+  "unsupported": [
+   "no_signup",
+   "offline_support"
+  ]
+ }
+}

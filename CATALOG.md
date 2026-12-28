@@ -1,17 +1,17 @@
 # Catalog
 
-Generated index of 204 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 206 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
 ## Contents
 
 - [Artificial Intelligence](#artificial-intelligence) (49)
-- [Developer Tools](#developer-tools) (123)
+- [Developer Tools](#developer-tools) (125)
 - [Infrastructure](#infrastructure) (93)
 - [Everyday Digital Tools](#everyday-tools) (38)
 - [Business and Startup Tools](#business-startup) (29)
-- [Privacy and Security](#privacy-security) (21)
+- [Privacy and Security](#privacy-security) (23)
 - [Agent Ecosystem](#agent-ecosystem) (34)
 - [Other Categories](#other) (41)
 
@@ -159,6 +159,7 @@ Clients and suites for exercising HTTP APIs.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [ApiForge](https://github.com/Zer-0ne/apiforge) | Native desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP, with collections, a headless CLI runner and mocks; local-first, no account. | MIT | open\_source |
 | [Bruno](https://usebruno.com) | API client that keeps collections as plain files on disk instead of syncing them to a cloud account. | MIT | open\_source |
 | [Hoppscotch](https://hoppscotch.io) | Browser-based client for HTTP, GraphQL and WebSocket that can be installed as a PWA or self-hosted. | MIT | open\_source |
 | [HTTPie](https://httpie.io) | Terminal client for HTTP requests with JSON-first output, syntax highlighting and a friendlier request syntax than curl. | BSD-3-Clause | open\_source |
@@ -172,6 +173,7 @@ Frameworks, gateways and schema tooling for building APIs.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [ApiForge](https://github.com/Zer-0ne/apiforge) | Native desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP, with collections, a headless CLI runner and mocks; local-first, no account. | MIT | open\_source |
 | [Mockoon](https://mockoon.com) | Desktop app for running local mock API servers from routes or an OpenAPI specification. | MIT | open\_source |
 | [Postman](https://postman.com) | API platform with collections, environments, mock servers and monitoring, used as the reference point in API tool comparisons. | — | freemium |
 | [Scalar](https://scalar.com) | OpenAPI reference generator with an interactive API client and framework integrations. | MIT | open\_source |
@@ -717,6 +719,10 @@ Connecting apps and automating steps.
 
 Encryption, authentication, auditing and tools that keep data on your device.
 
+| Tool | Description | Categories | Licence |
+|---|---|---|---|
+| [Vaulty](https://github.com/Zer-0ne/vaulty) | Local-first Bitwarden-compatible password manager written in Rust: CLI and native desktop GUI over one encrypted vault file, Bitwarden JSON import/export and sync with Bitwarden/Vaultwarden servers. | password-managers, privacy-security | AGPL-3.0 |
+
 ### Encryption
 
 Encrypting files, disks, messages and backups.
@@ -750,6 +756,7 @@ Credential and secret storage.
 | [Bitwarden](https://bitwarden.com) | Password manager with clients for browsers and phones, end-to-end encrypted sync and a self-hostable server. | — | open\_source |
 | [KeePassXC](https://keepassxc.org) | Offline password manager that stores credentials in a local encrypted KDBX file, with browser integration. | — | open\_source |
 | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | Lightweight Rust server compatible with Bitwarden clients, for self-hosting a password vault. | AGPL-3.0 | open\_source |
+| [Vaulty](https://github.com/Zer-0ne/vaulty) | Local-first Bitwarden-compatible password manager written in Rust: CLI and native desktop GUI over one encrypted vault file, Bitwarden JSON import/export and sync with Bitwarden/Vaultwarden servers. | AGPL-3.0 | open\_source |
 
 ### Authentication
 

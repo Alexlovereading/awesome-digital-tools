@@ -4,10 +4,11 @@ Part of **Developer Tools**.
 
 Clients and suites for exercising HTTP APIs.
 
-6 listed tools · generated from `data/tools/` on 2026-12-28 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+7 listed tools · generated from `data/tools/` on 2026-12-28 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
+| [ApiForge](https://github.com/Zer-0ne/apiforge) | Native desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP, with collections, a headless CLI runner and mocks; local-first, no account. | MIT | open\_source | unknown |
 | [Bruno](https://usebruno.com) | API client that keeps collections as plain files on disk instead of syncing them to a cloud account. | MIT | open\_source | unknown |
 | [Hoppscotch](https://hoppscotch.io) | Browser-based client for HTTP, GraphQL and WebSocket that can be installed as a PWA or self-hosted. | MIT | open\_source | yes |
 | [HTTPie](https://httpie.io) | Terminal client for HTTP requests with JSON-first output, syntax highlighting and a friendlier request syntax than curl. | BSD-3-Clause | open\_source | unknown |

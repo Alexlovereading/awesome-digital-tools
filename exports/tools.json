@@ -4,7 +4,7 @@
  "version": "1.0.0",
  "schema_version": "1.0.0",
  "generated_at": "2026-12-28T00:00:00Z",
- "count": 204,
+ "count": 206,
  "license": "CC0-1.0",
  "source": "https://github.com/Zer-0ne/awesome-digital-tools",
  "schema": "https://github.com/Zer-0ne/awesome-digital-tools/blob/main/schema/tool.schema.json",
@@ -359,6 +359,85 @@
    },
    "submitted_by": "catalogue-bootstrap",
    "maintainer_affiliation": false,
+   "added_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "apiforge",
+   "name": "ApiForge",
+   "description": "Native desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP, with collections, a headless CLI runner and mocks; local-first, no account.",
+   "website": "https://github.com/Zer-0ne/apiforge",
+   "repository": "https://github.com/Zer-0ne/apiforge",
+   "documentation": "https://github.com/Zer-0ne/apiforge/blob/main/docs/INDEX.md",
+   "categories": [
+    "api-testing",
+    "api-development"
+   ],
+   "tags": [],
+   "capabilities": [
+    "api-testing",
+    "api-mocking",
+    "local-processing",
+    "offline-use",
+    "cli-access"
+   ],
+   "use_cases": [
+    "api-testing",
+    "api-development"
+   ],
+   "supported_platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "cli"
+   ],
+   "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+   },
+   "open_source": true,
+   "license": "MIT",
+   "self_hosted": null,
+   "no_signup": true,
+   "offline_support": true,
+   "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+   },
+   "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+   },
+   "alternatives_to": [
+    "postman"
+   ],
+   "limitations": [
+    "Initial 0.1.0 release: Linux is the most-tested platform, macOS/Windows builds are CI-built and need smoke-testing.",
+    "The HTTP/3 path does not support an HTTP proxy or multipart request bodies.",
+    "Workspace files are plain JSON on disk (a separate passphrase vault exists for secrets, but history and collections are not encrypted at rest)."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+     "https://github.com/Zer-0ne/apiforge",
+     "https://github.com/Zer-0ne/apiforge/blob/main/docs/INDEX.md"
+    ],
+    "notes": "quoted: 4/6; unconfirmed: no_signup, offline_support",
+    "checked_by": "verification-pass-2"
+   },
+   "submitted_by": "Zer-0ne",
+   "maintainer_affiliation": true,
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
    "status": "active"
@@ -13131,6 +13210,86 @@
    },
    "submitted_by": "catalogue-bootstrap",
    "maintainer_affiliation": false,
+   "added_at": "2026-12-28",
+   "updated_at": "2026-12-28",
+   "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "vaulty",
+   "name": "Vaulty",
+   "description": "Local-first Bitwarden-compatible password manager written in Rust: CLI and native desktop GUI over one encrypted vault file, Bitwarden JSON import/export and sync with Bitwarden/Vaultwarden servers.",
+   "website": "https://github.com/Zer-0ne/vaulty",
+   "repository": "https://github.com/Zer-0ne/vaulty",
+   "documentation": "https://github.com/Zer-0ne/vaulty/blob/main/docs/CLI.md",
+   "categories": [
+    "password-managers",
+    "privacy-security"
+   ],
+   "tags": [],
+   "capabilities": [
+    "password-storage",
+    "encryption",
+    "authentication",
+    "local-processing",
+    "offline-use",
+    "cli-access"
+   ],
+   "use_cases": [
+    "password-management",
+    "privacy-protection"
+   ],
+   "supported_platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "cli"
+   ],
+   "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+   },
+   "open_source": true,
+   "license": "AGPL-3.0",
+   "self_hosted": null,
+   "no_signup": true,
+   "offline_support": true,
+   "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+   },
+   "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+   },
+   "alternatives_to": [
+    "bitwarden"
+   ],
+   "limitations": [
+    "Unofficial and not affiliated with Bitwarden, Inc.; implements a compatible subset of the protocol.",
+    "Early release (0.2.1): keep an independent backup of critical credentials.",
+    "Passkeys are stored and synced, but browser passkey assertions are not implemented yet."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+     "https://github.com/Zer-0ne/vaulty",
+     "https://github.com/Zer-0ne/vaulty/blob/main/docs/CLI.md"
+    ],
+    "notes": "quoted: 5/6; unconfirmed: no_signup",
+    "checked_by": "verification-pass-2"
+   },
+   "submitted_by": "Zer-0ne",
+   "maintainer_affiliation": true,
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
    "status": "active"

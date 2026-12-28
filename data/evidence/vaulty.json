@@ -1,0 +1,52 @@
+{
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "quote": "hy local-first: one encrypted file you own; works offline. small and fast: rust binaries ( vaulty cli, vaulty-gui egui desktop",
+    "source": "https://github.com/Zer-0ne/vaulty",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "t bitwarden-compatible password manager in rust \u2014 cli + desktop gui + mobile, sync with bitwarden/vaultwarden servers, pass",
+    "source": "https://github.com/Zer-0ne/vaulty",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "d real device testing. android debug apk is built locally; release apk needs a keystore. legacy duo web (pre-oidc) 2fa. third-p",
+    "source": "https://github.com/Zer-0ne/vaulty",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/Zer-0ne/vaulty",
+    "source": "https://github.com/Zer-0ne/vaulty",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/Zer-0ne/vaulty",
+    "source": "https://github.com/Zer-0ne/vaulty",
+    "kind": "metadata"
+   }
+  ],
+  "unsupported": [
+   "no_signup"
+  ]
+ }
+}

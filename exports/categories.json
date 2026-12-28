@@ -208,7 +208,7 @@
     "developer-productivity"
    ],
    "description": "Clients and suites for exercising HTTP APIs.",
-   "count": 6
+   "count": 7
   },
   {
    "id": "api-development",
@@ -224,7 +224,7 @@
     "code-editors"
    ],
    "description": "Frameworks, gateways and schema tooling for building APIs.",
-   "count": 5
+   "count": 6
   },
   {
    "id": "code-editors",
@@ -1011,7 +1011,7 @@
    "aliases": [],
    "related": [],
    "description": "Encryption, authentication, auditing and tools that keep data on your device.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "encryption",
@@ -1060,7 +1060,7 @@
     "privacy-utilities"
    ],
    "description": "Credential and secret storage.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "authentication",
