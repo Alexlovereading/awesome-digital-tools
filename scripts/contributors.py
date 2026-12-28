@@ -63,7 +63,7 @@ def main() -> int:
         "as well.",
         "",
         "Email addresses are deliberately not published here. A public credits page can be added at launch;",
-        "see `LAUNCH_CHECKLIST.md`.",
+        "see `CONTRIBUTING.md`.",
         "",
     ]
     OUT.write_text("\n".join(lines), encoding="utf-8")

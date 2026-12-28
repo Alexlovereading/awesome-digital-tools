@@ -81,6 +81,12 @@
   --container-measure: 66ch;
 }
 
+@property --wipe-r {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
 /* ------------------------------------------------------------- base layer */
 
 @layer base {
@@ -1321,7 +1327,11 @@
     inset: 0;
     z-index: 9999;
     pointer-events: none;
-    will-change: clip-path;
+    will-change: clip-path, mask-image, --wipe-r;
+  }
+  .theme-wipe.wipe-in {
+    -webkit-mask-image: radial-gradient(circle at var(--wipe-x) var(--wipe-y), transparent 0 var(--wipe-r), #000 calc(var(--wipe-r) + 0.6px));
+    mask-image: radial-gradient(circle at var(--wipe-x) var(--wipe-y), transparent 0 var(--wipe-r), #000 calc(var(--wipe-r) + 0.6px));
   }
   @media (prefers-reduced-motion: reduce) { .theme-wipe { display: none; } }
 

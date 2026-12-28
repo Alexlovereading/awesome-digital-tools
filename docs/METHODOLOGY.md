@@ -49,8 +49,8 @@ One JSON file at `data/tools/<id>.json`. Everything else — `CATALOG.md`, categ
   separately in the evidence file and is not a verification.
 - We did not invent download counts, ratings, reviews or testimonials. There is no `aggregateRating`
   in the structured data because there are no ratings on the page.
-- We did not run a keyword-volume tool; none was available. See `research/KEYWORD_RESEARCH.md` for what
-  was measured instead and what was not measured at all.
+- We did not run a keyword-volume tool; none was available at the time, so keyword demand is not
+  measured here.
 
 ## Known limits of the initial pass
 
