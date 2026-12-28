@@ -1,0 +1,18 @@
+{
+  "id": "metadata-removal-tools",
+  "title": "Tools that remove photo and document metadata",
+  "question": "How do I strip EXIF, GPS and document metadata before publishing a file?",
+  "answer": "Metaryo and ExifCleaner are point-and-click browser or desktop tools for photos, video and PDFs; ExifTool is the command-line option that covers the widest range of formats and fields. All three work on the file locally, so nothing is uploaded.",
+  "criteria": {
+    "text": "Tools whose listing declares the 'metadata-removal' capability.",
+    "filter": {
+      "capability": "metadata-removal"
+    }
+  },
+  "tool_ids": [
+    "metaryo",
+    "exifcleaner",
+    "exiftool"
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data downloads — Awesome Digital Tools</title>
+<meta name="description" content="Download the catalogue as JSON, JSONL or CSV under CC0: 204 digital tools with licence, pricing, self-hosting and verification fields.">
+<link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/data/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Digital Tools">
+<meta property="og:title" content="Data downloads — Awesome Digital Tools">
+<meta property="og:description" content="Download the catalogue as JSON, JSONL or CSV under CC0: 204 digital tools with licence, pricing, self-hosting and verification fields.">
+<meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/data/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "Data", "item": "https://zer-0ne.github.io/awesome-digital-tools/data/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="../">Awesome Digital Tools</a>
+    <nav class="main" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/" aria-current="page">Data</a><a href="../docs/">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li aria-current="page">Data</li></ol></nav>
+  
+<h1>Data downloads</h1>
+<p class="lede">The whole catalogue is downloadable as open data under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</a>.
+Copy it, mirror it, index it, ship it in your product — no attribution required.</p>
+
+<h2>Files</h2>
+<table>
+<thead><tr><th>File</th><th>Format</th><th>Use it for</th></tr></thead>
+<tbody>
+<tr><td><a href="../catalog.json">catalog.json</a></td><td>JSON object with an envelope and a <code>tools</code> array</td><td>Loading the catalogue in one request</td></tr>
+<tr><td><a href="../catalog.jsonl">catalog.jsonl</a></td><td>One JSON object per line</td><td>Streaming, embeddings, bulk import</td></tr>
+<tr><td><a href="../catalog.csv">catalog.csv</a></td><td>Flat CSV, 31 columns</td><td>Spreadsheets and quick analysis</td></tr>
+<tr><td><a href="../categories.json">categories.json</a></td><td>Taxonomy with stable ids, parents, aliases</td><td>Mapping category ids to names</td></tr>
+<tr><td><a href="../schema.json">schema.json</a></td><td>JSON Schema 2020-12</td><td>Validating submissions or your own copy</td></tr>
+<tr><td><a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a></td><td>Markdown</td><td>Giving an agent a compact or complete view</td></tr>
+</tbody></table>
+
+<h2>What is in each record</h2>
+<pre><code>{
+  "id": "bruno",
+  "name": "Bruno",
+  "description": "...",
+  "website": "https://www.usebruno.com",
+  "repository": "https://github.com/usebruno/bruno",
+  "categories": ["api-testing", "developer-productivity"],
+  "pricing": { "model": "open_source", "free_plan": null, "price": null },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "privacy": { "local_processing": true, "account_required": false, "data_collection": "none" },
+  "integrations": { "api": null, "mcp": null, "cli": true },
+  "verification": { "status": "maintainer_submitted", "last_checked": "2026-12-28", "sources": ["https://www.usebruno.com", "https://github.com/usebruno/bruno"] },
+  "status": "active"
+}</code></pre>
+
+<h2>How to read it</h2>
+<ul>
+<li><strong>null means unknown</strong>, not false. We only store false when a source says so.</li>
+<li><strong>verification.status</strong> — <code>verified</code> (we read the official sources and confirmed every value), <code>maintainer_submitted</code> (the vendor's own claims), <code>stale</code> (more than 180 days since a check). 60 of 204 are currently <code>verified</code>.</li>
+<li><strong>verification.last_checked</strong> — ISO date of the last confirmation. Compare it to today before trusting a price.</li>
+<li><strong>pricing.model</strong> — <code>free</code>, <code>freemium</code>, <code>open_source</code>, <code>paid</code>, <code>free_trial</code>, <code>contact_sales</code>, <code>unknown</code>.</li>
+<li><strong>status</strong> — <code>active</code>, or <code>unmaintained</code> when the upstream repository is archived (those entries say so on their page).</li>
+</ul>
+
+<h2>Refresh cadence</h2>
+<p class="small">Regenerated on every merge to <code>main</code>. The build date of the copy you are reading is 2026-12-28.
+Each listing also exists as a single file at <code>data/tools/&lt;id&gt;.json</code> in the repository if you prefer one request per tool.</p>
+
+<h2>Licence</h2>
+<p class="small">Catalog data: CC0-1.0. Code: MIT. Tool names and logos belong to their owners; we do not host logos.</p>
+
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap footer-cols">
+    <div>
+      <strong>Awesome Digital Tools</strong>
+      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="small">Generated 2026-12-28. 204 listings.</p>
+    </div>
+    <div>
+      <strong>Browse</strong>
+      <ul class="small">
+        <li><a href="../tools/">All tools</a></li>
+        <li><a href="../categories/">Categories</a></li>
+        <li><a href="../collections/">Collections</a></li>
+        <li><a href="../comparisons/">Comparisons</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>For machines</strong>
+      <ul class="small">
+        <li><a href="../catalog.json">catalog.json</a></li>
+        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+        <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../llms.txt">llms.txt</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>Contribute</strong>
+      <ul class="small">
+        <li><a href="../docs/submit.html">Submit a tool</a></li>
+        <li><a href="../docs/contributing.html">Contributing guide</a></li>
+        <li><a href="../docs/methodology.html">Methodology</a></li>
+        <li><a href="../docs/verification.html">What "verified" means</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

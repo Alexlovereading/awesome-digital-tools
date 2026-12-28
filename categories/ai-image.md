@@ -1,0 +1,20 @@
+# AI Image Tools
+
+Part of **Artificial Intelligence**.
+
+Image generation, editing and upscaling.
+
+4 listed tools · generated from `data/tools/` on 2026-12-28 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+
+| Tool | What it does | Licence | Pricing | Self-hosted |
+|---|---|---|---|---|
+| [ComfyUI](https://comfy.org) | Node-based interface for image diffusion workflows that run locally and can be scripted through an API. | GPL-3.0 | open\_source | unknown |
+| [InvokeAI](https://invoke.com) | Local image generation studio with a unified canvas, model management and a web interface. | Apache-2.0 | open\_source | yes |
+| [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Feature-rich browser interface for running Stable Diffusion models locally with extensions and an API. | AGPL-3.0 | open\_source | unknown |
+| [Tesseract OCR](https://tesseract-ocr.github.io) | Open-source OCR engine with command-line and library interfaces; ships trained data for more than 100 languages. | Apache-2.0 | open\_source | unknown |
+
+Related categories: AI Assistants, AI Agents.
+
+---
+
+*Lists are CC0. Verify pricing and licence on the vendor site before relying on them; each listing records when it was last checked.*

@@ -1,0 +1,23 @@
+{
+  "id": "open-source-pdf-toolkit",
+  "title": "Open-source PDF tools without a subscription",
+  "question": "Which PDF tools can I use without a paid subscription?",
+  "answer": "Stirling PDF is the self-hosted workbench with a web interface; qpdf and pdfcpu are command-line tools for encryption, splitting, merging and validation; PDF.js is the renderer behind Firefox's built-in viewer. None of them requires an account.",
+  "criteria": {
+    "text": "Listed under Everyday Digital Tools \u2192 PDF tools and licensed as open source.",
+    "filter": {
+      "category": "pdf-tools",
+      "pricing_in": [
+        "open_source",
+        "free"
+      ]
+    }
+  },
+  "tool_ids": [
+    "stirling-pdf",
+    "qpdf",
+    "pdfcpu",
+    "pdfjs"
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "local-ai-tools-that-run-offline",
+  "title": "Local AI tools that run without a cloud account",
+  "question": "What can I run locally for chat, speech and images without sending data to a provider?",
+  "answer": "A local runtime plus a model is enough for most tasks: Ollama or llama.cpp for text, whisper.cpp or faster-whisper for transcription, ComfyUI or InvokeAI for images. All of these run on your own hardware; speed depends on your GPU, and the licence of each model is separate from the tool's licence.",
+  "criteria": {
+    "text": "Listed under Artificial Intelligence \u2192 Local AI. Each entry records whether it works offline and whether processing stays on the local machine.",
+    "filter": {
+      "category": "local-ai"
+    }
+  },
+  "tool_ids": [
+    "ollama",
+    "llama-cpp",
+    "jan",
+    "gpt4all",
+    "lm-studio",
+    "localai",
+    "whisper-cpp",
+    "faster-whisper",
+    "comfyui",
+    "invokeai",
+    "whisper",
+    "stable-diffusion-webui"
+  ],
+  "updated": "2026-12-28"
+}

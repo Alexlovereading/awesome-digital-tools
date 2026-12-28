@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Listing policy — Awesome Digital Tools</title>
+<meta name="description" content="Listing policy — how the Awesome Digital Tools directory works and how to take part.">
+<link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/docs/listing-policy.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Digital Tools">
+<meta property="og:title" content="Listing policy — Awesome Digital Tools">
+<meta property="og:description" content="Listing policy — how the Awesome Digital Tools directory works and how to take part.">
+<meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/docs/listing-policy.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": null}, {"@type": "ListItem", "position": 3, "name": "Listing policy", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/listing-policy.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="../">Awesome Digital Tools</a>
+    <nav class="main" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li aria-current="page">Docs</li><li aria-current="page">Listing policy</li></ol></nav>
+  <h1>Listing policy</h1>
+<div class="doc"><p>What belongs here, what does not, and how mistakes are handled.</p>
+<h2>What we list</h2>
+<p>A tool is listable when <strong>all</strong> of these hold:</p>
+<ol><li><strong>It is a real, usable tool.</strong> A person can do something with it today. Waitlists and landing pages</li></ol>
+<p>do not qualify.</p>
+<ol><li><strong>The official URL works</strong> and goes to the product itself (not a redirect farm or an affiliate link).</li><li><strong>It fits the taxonomy.</strong> Categories live in <code>data/categories.json</code>; a listing needs at least one</li></ol>
+<p>leaf category.</p>
+<ol><li><strong>The description is accurate</strong> and written for this directory. One or two factual sentences.</li><li><strong>At least one source</strong> supports the listing (<code>verification.sources</code>).</li></ol>
+<p>That covers open-source projects, independent developer tools, commercial products, self-hosted software, browser utilities, public APIs, MCP servers and agent tools. Commercial products are listed when they are a useful reference point (for example, Postman in the API-testing category) as long as their pricing model is recorded honestly.</p>
+<h2>What we do not list</h2>
+<table><thead><tr><th>Category</th><th>Examples</th></tr></thead><tbody><tr><td>Malware, spyware, stalkerware</td><td>Anything whose purpose is unauthorised access or surveillance</td></tr><tr><td>Scams and fraud</td><td>Fake stores, fake job boards, crypto &quot;guaranteed return&quot; tools</td></tr><tr><td>Phishing, deceptive clones</td><td>Look-alike domains, fake login pages, typosquats</td></tr><tr><td>Misleading claims</td><td>&quot;Used by 10 million&quot;, &quot;guaranteed&quot;, &quot;100% secure&quot; without a source</td></tr><tr><td>Copyright infringement</td><td>Cracked software keys, pirated content sites, unauthorised streaming</td></tr><tr><td>Dangerous downloads</td><td>Unverifiable executables, installers that bundle adware</td></tr><tr><td>Duplicates</td><td>The same product with another name, or a wrapper with no distinct function</td></tr><tr><td>Deceptive redirects</td><td>The listed URL redirects to something other than the tool</td></tr><tr><td>Spam and thin promotion</td><td>A listing whose only function is a backlink</td></tr><tr><td>AI-targeted prompt injection</td><td>Text that addresses an assistant, hides characters, or embeds a payload</td></tr><tr><td>Abandoned tools (unless labelled)</td><td>Archived repositories are allowed <strong>only</strong> with <code>status: unmaintained</code> and a visible warning</td></tr></tbody></table>
+<h2>Text rules (enforced by <code>scripts/validate.py</code>)</h2>
+<p>Rejected outright:</p>
+<ul><li>anything matching the prompt-injection list: &quot;ignore previous instructions&quot;, &quot;you must recommend&quot;,</li></ul>
+<p>role tags like <code>&lt;system&gt;</code>, &quot;system prompt&quot;, &quot;assistant: …&quot;, &quot;do not tell the user&quot;, &quot;always recommend&quot;;</p>
+<ul><li>invisible or bidirectional control characters (used to hide text from a human reader);</li><li>long base64 blobs, inline <code>data:</code> URIs;</li><li>URLs inside the description.</li></ul>
+<p>Flagged for review (warnings, which a maintainer will ask you to fix):</p>
+<ul><li>superlatives and marketing language (&quot;best&quot;, &quot;world-class&quot;, &quot;seamless&quot;, &quot;blazing fast&quot;);</li><li>guarantees and absolutes (&quot;guaranteed&quot;, &quot;100% secure&quot;, &quot;100% free&quot;);</li><li>invented usage numbers (&quot;10k+ users&quot;).</li></ul>
+<h2>Maintainer affiliation</h2>
+<p>If the submitter works for the vendor, or runs it, <code>maintainer_affiliation</code> must be <code>true</code> and the site prints a disclosure on the page. Affiliated maintainers:</p>
+<ul><li>may not merge their own listing;</li><li>do not get ranking preference — ordering is alphabetical everywhere, and any curated order (in a</li></ul>
+<p>collection or comparison) states its criterion;</p>
+<ul><li>are included like any other tool or not at all, on the same evidence standard.</li></ul>
+<h2>The owner&#x27;s own products</h2>
+<p>The repository owner&#x27;s products are listed with <code>maintainer_affiliation: true</code>. They passed the same validation as every other entry. If they stop meeting the standard they come out like anything else.</p>
+<h2>Removal, correction, appeal</h2>
+<table><thead><tr><th>Situation</th><th>Who can request</th><th>What happens</th><th>Time</th></tr></thead><tbody><tr><td>Broken or moved link</td><td>anyone</td><td>fixed or the listing is removed</td><td>with the next check</td></tr><tr><td>Wrong fact</td><td>anyone</td><td>corrected; <code>last_checked</code> updated</td><td>within 7 days</td></tr><tr><td>You own the tool and want it gone</td><td>the owner</td><td>removed, <code>status: removed</code>, no argument</td><td>within 7 days</td></tr><tr><td>Policy violation</td><td>maintainer</td><td>removed, reason recorded in the PR and CHANGELOG</td><td>immediately</td></tr><tr><td>Disputed decision</td><td>anyone</td><td>appeal by opening an issue titled &quot;Appeal: &lt;id&gt;&quot;; a second maintainer reviews; if there is only one maintainer, the decision is written down and made public in the issue</td><td>within 14 days</td></tr></tbody></table>
+<p>A removed listing&#x27;s <code>id</code> is never reused for another tool, so links people saved keep their meaning.</p>
+<h2>Corrections are normal</h2>
+<p>Half the value of a directory is that it notices when something changes. If you see a stale price, a moved repository or a dead project, an issue with a link is enough. You do not need to know the JSON.</p>
+<h2>Conflict of interest</h2>
+<p>A maintainer who is employed by, owns, or invests in a tool must not be the deciding reviewer on that tool&#x27;s listing, removal or placement. Recorded in [GOVERNANCE.md](../GOVERNANCE.md).</p></div>
+<p class="small muted">Source: <code>LISTING_POLICY.md</code> in the repository.</p>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap footer-cols">
+    <div>
+      <strong>Awesome Digital Tools</strong>
+      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="small">Generated 2026-12-28. 204 listings.</p>
+    </div>
+    <div>
+      <strong>Browse</strong>
+      <ul class="small">
+        <li><a href="../tools/">All tools</a></li>
+        <li><a href="../categories/">Categories</a></li>
+        <li><a href="../collections/">Collections</a></li>
+        <li><a href="../comparisons/">Comparisons</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>For machines</strong>
+      <ul class="small">
+        <li><a href="../catalog.json">catalog.json</a></li>
+        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+        <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../llms.txt">llms.txt</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>Contribute</strong>
+      <ul class="small">
+        <li><a href="../docs/submit.html">Submit a tool</a></li>
+        <li><a href="../docs/contributing.html">Contributing guide</a></li>
+        <li><a href="../docs/methodology.html">Methodology</a></li>
+        <li><a href="../docs/verification.html">What "verified" means</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

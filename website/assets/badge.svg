@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="28" viewBox="0 0 180 28" role="img" aria-label="Listed on Awesome Digital Tools">
+  <rect width="180" height="28" rx="5" fill="#14161a"/>
+  <rect x="0.5" y="0.5" width="179" height="27" rx="4.5" fill="none" stroke="#2b323d"/>
+  <path d="M9 20l5-11 2.2 4.2L19 9l4.6 11h-2.8l-1.2-3.4-2.4 4.2-2.4-4.2L13.6 20z" fill="#6ea8fe"/>
+  <text x="30" y="18.2" font-family="system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="10.5" fill="#e6e9ef">Listed on<tspan fill="#6ea8fe" font-weight="700"> Awesome Digital Tools</tspan></text>
+</svg>

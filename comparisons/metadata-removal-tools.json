@@ -1,0 +1,27 @@
+{
+  "id": "metadata-removal-tools",
+  "title": "EXIF and metadata removal tools compared",
+  "question": "Which metadata removal tool should I use for photos, video and PDFs?",
+  "answer": "ExifTool handles the widest range of formats and metadata fields and works from the command line; ExifCleaner is a desktop app with drag and drop; Metaryo is a browser tool that shows the fields first and then removes them without re-encoding. All three process files locally.",
+  "criteria": {
+    "text": "Tools whose listing declares the 'metadata-removal' capability. Ordered by breadth of format support.",
+    "filter": {
+      "capability": "metadata-removal"
+    }
+  },
+  "attributes": [
+    "license",
+    "pricing_model",
+    "self_hosted",
+    "no_signup",
+    "local_processing",
+    "has_cli",
+    "last_checked"
+  ],
+  "tool_ids": [
+    "exiftool",
+    "exifcleaner",
+    "metaryo"
+  ],
+  "updated": "2026-12-28"
+}

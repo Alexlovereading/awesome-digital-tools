@@ -1,0 +1,25 @@
+{
+  "id": "self-hosted-developer-infrastructure",
+  "title": "Self-hosted developer infrastructure",
+  "question": "What do I need to run my own Git hosting, CI and deployments?",
+  "answer": "A typical stack is Gitea or Forgejo for Git, Woodpecker CI for pipelines, Coolify, Dokploy or CapRover for deployments, and Traefik or Caddy for TLS and routing. Add Uptime Kuma for checks and Dozzle for container logs. Every item runs on a single small server with Docker.",
+  "criteria": {
+    "text": "Listed tools with self_hosted: true that cover Git hosting, CI, deployment, routing, monitoring or container logs.",
+    "filter": {
+      "self_hosted": true
+    }
+  },
+  "tool_ids": [
+    "gitea",
+    "forgejo",
+    "woodpecker-ci",
+    "coolify",
+    "dokploy",
+    "caprover",
+    "traefik",
+    "caddy",
+    "uptime-kuma",
+    "dozzle"
+  ],
+  "updated": "2026-12-28"
+}

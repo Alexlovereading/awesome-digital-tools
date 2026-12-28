@@ -1,0 +1,20 @@
+{
+  "id": "mcp-servers-for-developers",
+  "title": "MCP servers for software developers",
+  "question": "Which MCP servers are worth wiring into a coding agent today?",
+  "answer": "Five entries in the catalogue declare an MCP server for developer workflows: the reference server set (filesystem, Git, fetch), GitHub's own server, Microsoft's Playwright server for browser control, Context7 for current library documentation, and FastMCP for building your own. Only GitHub's server needs a token; the rest run locally over stdio.",
+  "criteria": {
+    "text": "Listed in the agent-ecosystem \u2192 MCP servers category and declaring the 'mcp-server' capability. Ordered by how directly each serves day-to-day coding tasks.",
+    "filter": {
+      "capability": "mcp-server"
+    }
+  },
+  "tool_ids": [
+    "github-mcp-server",
+    "playwright-mcp",
+    "context7",
+    "mcp-servers",
+    "fastmcp"
+  ],
+  "updated": "2026-12-28"
+}

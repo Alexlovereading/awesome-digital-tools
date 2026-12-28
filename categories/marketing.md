@@ -1,0 +1,19 @@
+# Marketing
+
+Part of **Business and Startup Tools**.
+
+Campaign tools, email marketing and landing pages.
+
+3 listed tools · generated from `data/tools/` on 2026-12-28 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+
+| Tool | What it does | Licence | Pricing | Self-hosted |
+|---|---|---|---|---|
+| [Formbricks](https://formbricks.com) | Survey and experience-management platform with in-app micro-surveys, link surveys and an API. | AGPL-3.0 | open\_source | yes |
+| [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source | yes |
+| [Listmonk](https://listmonk.app) | Self-hosted newsletter and mailing-list manager with a single binary, PostgreSQL storage and an API. | AGPL-3.0 | open\_source | yes |
+
+Related categories: SaaS Products, Startup Resources.
+
+---
+
+*Lists are CC0. Verify pricing and licence on the vendor site before relying on them; each listing records when it was last checked.*

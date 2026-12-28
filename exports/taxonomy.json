@@ -1,0 +1,780 @@
+{
+  "version": 1,
+  "updated": "2026-12-28",
+  "notes": "Controlled vocabulary. Ids are stable; aliases exist for search only.",
+  "supported_platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios",
+    "docker",
+    "self-hosted",
+    "cli",
+    "api",
+    "browser-extension"
+  ],
+  "pricing_models": [
+    "free",
+    "freemium",
+    "open_source",
+    "paid",
+    "free_trial",
+    "contact_sales",
+    "unknown"
+  ],
+  "verification_statuses": [
+    "verified",
+    "maintainer_submitted",
+    "unverified",
+    "stale"
+  ],
+  "data_collection": [
+    "none",
+    "minimal",
+    "telemetry",
+    "personal_data",
+    "unknown"
+  ],
+  "tool_statuses": [
+    "active",
+    "deprecated",
+    "unmaintained",
+    "removed"
+  ],
+  "capabilities": [
+    {
+      "id": "text-generation",
+      "name": "Text generation",
+      "aliases": [
+        "writing",
+        "copywriting",
+        "llm text"
+      ]
+    },
+    {
+      "id": "code-generation",
+      "name": "Code generation",
+      "aliases": [
+        "codegen",
+        "ai code"
+      ]
+    },
+    {
+      "id": "code-completion",
+      "name": "Code completion",
+      "aliases": [
+        "autocomplete",
+        "copilot"
+      ]
+    },
+    {
+      "id": "chat",
+      "name": "Chat",
+      "aliases": [
+        "assistant",
+        "conversation"
+      ]
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "aliases": [
+        "query",
+        "lookup"
+      ]
+    },
+    {
+      "id": "summarization",
+      "name": "Summarization",
+      "aliases": [
+        "summarise",
+        "tldr"
+      ]
+    },
+    {
+      "id": "translation",
+      "name": "Translation",
+      "aliases": [
+        "translate"
+      ]
+    },
+    {
+      "id": "image-generation",
+      "name": "Image generation",
+      "aliases": [
+        "text to image",
+        "diffusion"
+      ]
+    },
+    {
+      "id": "image-editing",
+      "name": "Image editing",
+      "aliases": [
+        "photo editing",
+        "resize"
+      ]
+    },
+    {
+      "id": "video-editing",
+      "name": "Video editing",
+      "aliases": [
+        "trim video",
+        "encode"
+      ]
+    },
+    {
+      "id": "audio-editing",
+      "name": "Audio editing",
+      "aliases": [
+        "trim audio",
+        "normalize"
+      ]
+    },
+    {
+      "id": "speech-to-text",
+      "name": "Speech to text",
+      "aliases": [
+        "transcription",
+        "stt"
+      ]
+    },
+    {
+      "id": "text-to-speech",
+      "name": "Text to speech",
+      "aliases": [
+        "tts",
+        "voice synthesis"
+      ]
+    },
+    {
+      "id": "ocr",
+      "name": "OCR",
+      "aliases": [
+        "text recognition",
+        "scan"
+      ]
+    },
+    {
+      "id": "document-editing",
+      "name": "Document editing",
+      "aliases": [
+        "pdf editing",
+        "word processing"
+      ]
+    },
+    {
+      "id": "file-conversion",
+      "name": "File conversion",
+      "aliases": [
+        "convert",
+        "format conversion"
+      ]
+    },
+    {
+      "id": "compression",
+      "name": "Compression",
+      "aliases": [
+        "zip",
+        "archive",
+        "minify"
+      ]
+    },
+    {
+      "id": "metadata-removal",
+      "name": "Metadata removal",
+      "aliases": [
+        "strip exif",
+        "anonymise file"
+      ]
+    },
+    {
+      "id": "encryption",
+      "name": "Encryption",
+      "aliases": [
+        "encrypt",
+        "zero knowledge"
+      ]
+    },
+    {
+      "id": "password-storage",
+      "name": "Password storage",
+      "aliases": [
+        "vault",
+        "credentials"
+      ]
+    },
+    {
+      "id": "authentication",
+      "name": "Authentication",
+      "aliases": [
+        "sso",
+        "2fa",
+        "identity"
+      ]
+    },
+    {
+      "id": "api-testing",
+      "name": "API testing",
+      "aliases": [
+        "http requests",
+        "rest client"
+      ]
+    },
+    {
+      "id": "api-mocking",
+      "name": "API mocking",
+      "aliases": [
+        "mock server",
+        "stub"
+      ]
+    },
+    {
+      "id": "browser-automation",
+      "name": "Browser automation",
+      "aliases": [
+        "playwright",
+        "headless browser"
+      ]
+    },
+    {
+      "id": "web-scraping",
+      "name": "Web scraping",
+      "aliases": [
+        "crawler",
+        "extract html"
+      ]
+    },
+    {
+      "id": "database-query",
+      "name": "Database query",
+      "aliases": [
+        "sql client",
+        "db ui"
+      ]
+    },
+    {
+      "id": "vector-search",
+      "name": "Vector search",
+      "aliases": [
+        "embedding search",
+        "similarity search"
+      ]
+    },
+    {
+      "id": "monitoring",
+      "name": "Monitoring",
+      "aliases": [
+        "uptime",
+        "metrics"
+      ]
+    },
+    {
+      "id": "alerting",
+      "name": "Alerting",
+      "aliases": [
+        "notifications",
+        "on-call"
+      ]
+    },
+    {
+      "id": "logging",
+      "name": "Logging",
+      "aliases": [
+        "log search",
+        "log aggregation"
+      ]
+    },
+    {
+      "id": "ci-cd",
+      "name": "CI/CD",
+      "aliases": [
+        "pipeline",
+        "build automation"
+      ]
+    },
+    {
+      "id": "deployment",
+      "name": "Deployment",
+      "aliases": [
+        "deploy",
+        "hosting"
+      ]
+    },
+    {
+      "id": "container-management",
+      "name": "Container management",
+      "aliases": [
+        "docker",
+        "podman",
+        "compose"
+      ]
+    },
+    {
+      "id": "self-hosting",
+      "name": "Self-hosting",
+      "aliases": [
+        "self-hosted",
+        "homelab"
+      ]
+    },
+    {
+      "id": "static-site-generation",
+      "name": "Static site generation",
+      "aliases": [
+        "ssg",
+        "docs site"
+      ]
+    },
+    {
+      "id": "note-taking",
+      "name": "Note taking",
+      "aliases": [
+        "notes",
+        "markdown notes"
+      ]
+    },
+    {
+      "id": "task-management",
+      "name": "Task management",
+      "aliases": [
+        "todo",
+        "kanban"
+      ]
+    },
+    {
+      "id": "file-sharing",
+      "name": "File sharing",
+      "aliases": [
+        "send files",
+        "transfer"
+      ]
+    },
+    {
+      "id": "qr-generation",
+      "name": "QR code generation",
+      "aliases": [
+        "qr"
+      ]
+    },
+    {
+      "id": "diffing",
+      "name": "Diffing",
+      "aliases": [
+        "compare",
+        "merge conflict"
+      ]
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "aliases": [
+        "run tests",
+        "test runner",
+        "qa automation"
+      ]
+    },
+    {
+      "id": "debugging",
+      "name": "Debugging",
+      "aliases": [
+        "debugger",
+        "breakpoints"
+      ]
+    },
+    {
+      "id": "linting",
+      "name": "Linting",
+      "aliases": [
+        "static analysis",
+        "format check"
+      ]
+    },
+    {
+      "id": "dependency-scanning",
+      "name": "Dependency scanning",
+      "aliases": [
+        "sbom",
+        "vulnerability scan"
+      ]
+    },
+    {
+      "id": "workflow-automation",
+      "name": "Workflow automation",
+      "aliases": [
+        "zapier",
+        "automate"
+      ]
+    },
+    {
+      "id": "offline-use",
+      "name": "Offline use",
+      "aliases": [
+        "no internet",
+        "local only"
+      ]
+    },
+    {
+      "id": "cli-access",
+      "name": "CLI access",
+      "aliases": [
+        "command line",
+        "terminal"
+      ]
+    },
+    {
+      "id": "mcp-server",
+      "name": "MCP server",
+      "aliases": [
+        "model context protocol"
+      ]
+    },
+    {
+      "id": "webhook-delivery",
+      "name": "Webhooks",
+      "aliases": [
+        "callback",
+        "http hook"
+      ]
+    },
+    {
+      "id": "local-processing",
+      "name": "Local processing",
+      "aliases": [
+        "on-device",
+        "client side"
+      ]
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "api-development",
+      "name": "API development",
+      "aliases": [
+        "build api",
+        "rest api"
+      ]
+    },
+    {
+      "id": "api-testing",
+      "name": "API testing",
+      "aliases": [
+        "test endpoints",
+        "postman"
+      ]
+    },
+    {
+      "id": "code-review",
+      "name": "Code review",
+      "aliases": [
+        "pull request review",
+        "pr review"
+      ]
+    },
+    {
+      "id": "debugging",
+      "name": "Debugging",
+      "aliases": [
+        "fix bug",
+        "troubleshoot"
+      ]
+    },
+    {
+      "id": "documentation",
+      "name": "Documentation",
+      "aliases": [
+        "docs",
+        "readme"
+      ]
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "aliases": [
+        "qa",
+        "test automation"
+      ]
+    },
+    {
+      "id": "content-writing",
+      "name": "Content writing",
+      "aliases": [
+        "blogging",
+        "copywriting"
+      ]
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "aliases": [
+        "literature",
+        "web research"
+      ]
+    },
+    {
+      "id": "learning",
+      "name": "Learning",
+      "aliases": [
+        "study",
+        "tutorial"
+      ]
+    },
+    {
+      "id": "design",
+      "name": "Design",
+      "aliases": [
+        "ui design",
+        "graphics"
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "aliases": [
+        "campaigns",
+        "growth"
+      ]
+    },
+    {
+      "id": "seo",
+      "name": "SEO",
+      "aliases": [
+        "search ranking",
+        "keywords"
+      ]
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics",
+      "aliases": [
+        "traffic",
+        "metrics"
+      ]
+    },
+    {
+      "id": "customer-support",
+      "name": "Customer support",
+      "aliases": [
+        "helpdesk",
+        "tickets"
+      ]
+    },
+    {
+      "id": "project-management",
+      "name": "Project management",
+      "aliases": [
+        "tasks",
+        "planning"
+      ]
+    },
+    {
+      "id": "note-taking",
+      "name": "Note taking",
+      "aliases": [
+        "knowledge base",
+        "second brain"
+      ]
+    },
+    {
+      "id": "pdf-editing",
+      "name": "PDF editing",
+      "aliases": [
+        "merge pdf",
+        "sign pdf"
+      ]
+    },
+    {
+      "id": "file-conversion",
+      "name": "File conversion",
+      "aliases": [
+        "convert files",
+        "export"
+      ]
+    },
+    {
+      "id": "image-editing",
+      "name": "Image editing",
+      "aliases": [
+        "crop",
+        "upscale"
+      ]
+    },
+    {
+      "id": "video-editing",
+      "name": "Video editing",
+      "aliases": [
+        "trim",
+        "subtitles"
+      ]
+    },
+    {
+      "id": "audio-editing",
+      "name": "Audio editing",
+      "aliases": [
+        "podcast",
+        "record"
+      ]
+    },
+    {
+      "id": "privacy-protection",
+      "name": "Privacy protection",
+      "aliases": [
+        "block trackers",
+        "anonymity"
+      ]
+    },
+    {
+      "id": "security-audit",
+      "name": "Security audit",
+      "aliases": [
+        "vulnerability scan",
+        "pentest"
+      ]
+    },
+    {
+      "id": "self-hosting",
+      "name": "Self-hosting",
+      "aliases": [
+        "homelab",
+        "own server"
+      ]
+    },
+    {
+      "id": "deployment",
+      "name": "Deployment",
+      "aliases": [
+        "ship",
+        "release"
+      ]
+    },
+    {
+      "id": "monitoring",
+      "name": "Monitoring",
+      "aliases": [
+        "uptime",
+        "alerts"
+      ]
+    },
+    {
+      "id": "data-analysis",
+      "name": "Data analysis",
+      "aliases": [
+        "spreadsheet",
+        "bi"
+      ]
+    },
+    {
+      "id": "data-cleaning",
+      "name": "Data cleaning",
+      "aliases": [
+        "etl",
+        "csv cleanup"
+      ]
+    },
+    {
+      "id": "automation",
+      "name": "Automation",
+      "aliases": [
+        "workflow",
+        "no-code"
+      ]
+    },
+    {
+      "id": "agent-orchestration",
+      "name": "Agent orchestration",
+      "aliases": [
+        "multi-agent",
+        "agent workflow"
+      ]
+    },
+    {
+      "id": "memory-management",
+      "name": "Agent memory",
+      "aliases": [
+        "context store",
+        "recall"
+      ]
+    },
+    {
+      "id": "browser-automation",
+      "name": "Browser automation",
+      "aliases": [
+        "scrape",
+        "headless"
+      ]
+    },
+    {
+      "id": "web-scraping",
+      "name": "Web scraping",
+      "aliases": [
+        "crawl",
+        "extract"
+      ]
+    },
+    {
+      "id": "prototyping",
+      "name": "Prototyping",
+      "aliases": [
+        "mockup",
+        "mvp"
+      ]
+    },
+    {
+      "id": "collaboration",
+      "name": "Collaboration",
+      "aliases": [
+        "shared workspace",
+        "team"
+      ]
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "aliases": [
+        "chat",
+        "video call"
+      ]
+    },
+    {
+      "id": "password-management",
+      "name": "Password management",
+      "aliases": [
+        "credentials",
+        "vault"
+      ]
+    },
+    {
+      "id": "file-sharing",
+      "name": "File sharing",
+      "aliases": [
+        "send large files",
+        "we transfer"
+      ]
+    },
+    {
+      "id": "backup",
+      "name": "Backup",
+      "aliases": [
+        "snapshot",
+        "restore"
+      ]
+    },
+    {
+      "id": "email",
+      "name": "Email",
+      "aliases": [
+        "inbox",
+        "smtp"
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-commerce",
+      "aliases": [
+        "store",
+        "checkout"
+      ]
+    }
+  ]
+}

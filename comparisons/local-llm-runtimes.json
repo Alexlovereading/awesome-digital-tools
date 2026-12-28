@@ -1,0 +1,31 @@
+{
+  "id": "local-llm-runtimes",
+  "title": "Local LLM runtimes compared",
+  "question": "Which local LLM runtime should I use to run models on my own machine?",
+  "answer": "Ollama is the easiest way to pull and serve a model; llama.cpp is the underlying engine with the most control over quantisation; LM Studio is a desktop app for people who prefer a GUI; Jan and GPT4All bundle a chat interface with local model management; LocalAI exposes an OpenAI-compatible API for several modalities. All of them keep inference on your hardware.",
+  "criteria": {
+    "text": "Tools listed under Artificial Intelligence \u2192 Local AI that run language models. Ordered from simplest to most manual.",
+    "filter": {
+      "category": "local-ai"
+    }
+  },
+  "attributes": [
+    "license",
+    "pricing_model",
+    "self_hosted",
+    "no_signup",
+    "offline_support",
+    "has_api",
+    "has_cli",
+    "last_checked"
+  ],
+  "tool_ids": [
+    "ollama",
+    "llama-cpp",
+    "lm-studio",
+    "jan",
+    "gpt4all",
+    "localai"
+  ],
+  "updated": "2026-12-28"
+}

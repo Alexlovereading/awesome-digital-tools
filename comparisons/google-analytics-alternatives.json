@@ -1,0 +1,29 @@
+{
+  "id": "google-analytics-alternatives",
+  "title": "Privacy-friendly alternatives to Google Analytics",
+  "question": "What can I use instead of Google Analytics that does not need a cookie banner?",
+  "answer": "Plausible and Umami are lightweight, cookie-free analytics that can be self-hosted or hosted; Matomo is the full-featured self-hosted option; PostHog adds session replay and feature flags. Google Search Console is included because it is the one Google tool these do not replace \u2014 it reports search queries, not on-site behaviour.",
+  "criteria": {
+    "text": "Tools listed under analytics. Ordered by how directly they replace a page-view analytics tool.",
+    "filter": {
+      "category": "analytics"
+    }
+  },
+  "attributes": [
+    "license",
+    "pricing_model",
+    "self_hosted",
+    "no_signup",
+    "has_api",
+    "has_cli",
+    "last_checked"
+  ],
+  "tool_ids": [
+    "plausible",
+    "umami",
+    "matomo",
+    "posthog",
+    "google-search-console"
+  ],
+  "updated": "2026-12-28"
+}
