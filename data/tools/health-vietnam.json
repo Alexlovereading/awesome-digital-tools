@@ -1,0 +1,86 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "health-vietnam",
+  "name": "Health Vietnam",
+  "description": "Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server.",
+  "website": "https://healthvietnam.com/en",
+  "repository": "https://github.com/healthvietnam/healthvietnam.com",
+  "documentation": "https://healthvietnam.com/en/ai-agent",
+  "categories": [
+    "mcp-servers",
+    "calculators",
+    "agent-skills",
+    "education"
+  ],
+  "tags": [
+    "health",
+    "clinical-calculators",
+    "mcp",
+    "vietnam",
+    "zero-phi"
+  ],
+  "capabilities": [
+    "mcp-server",
+    "search",
+    "local-processing"
+  ],
+  "use_cases": [
+    "research",
+    "learning",
+    "agent-orchestration"
+  ],
+  "supported_platforms": [
+    "web",
+    "api"
+  ],
+  "pricing": {
+    "model": "free",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Clinical tools, quizzes, and guides are educational reference only, not medical advice.",
+      "Free for personal and educational use; commercial licensing is offered separately."
+    ]
+  },
+  "open_source": null,
+  "license": "CC-BY-4.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": "https://healthvietnam.com/en/ai-agent",
+    "mcp": true,
+    "mcp_endpoint": "https://healthvietnam.com/mcp",
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Educational reference only; calculator outputs and clinical guides do not constitute medical diagnosis or treatment.",
+    "Browser calculators run locally in the browser; remote MCP calls are stateless and callers should omit personally identifiable health data.",
+    "Automated requests to /mcp and /openapi.json require an explicit client User-Agent header (generic scraper User-Agents receive HTTP 403)."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://healthvietnam.com/en/ai-agent",
+      "https://github.com/healthvietnam/healthvietnam.com"
+    ],
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 3/6; unconfirmed: self_hosted, no_signup, privacy.local_processing"
+  },
+  "submitted_by": "pluginmd",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active",
+  "_path": "data/tools/health-vietnam.json"
+}
