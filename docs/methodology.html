@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology — Awesome Digital Tools</title>
+<meta name="description" content="Methodology — how the Awesome Digital Tools directory works and how to take part.">
+<link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/docs/methodology.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Digital Tools">
+<meta property="og:title" content="Methodology — Awesome Digital Tools">
+<meta property="og:description" content="Methodology — how the Awesome Digital Tools directory works and how to take part.">
+<meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/docs/methodology.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": null}, {"@type": "ListItem", "position": 3, "name": "Methodology", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/methodology.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="../">Awesome Digital Tools</a>
+    <nav class="main" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li aria-current="page">Docs</li><li aria-current="page">Methodology</li></ol></nav>
+  <h1>Methodology</h1>
+<div class="doc"><p>How the initial catalogue was researched, and how later listings are checked. The point of writing this down is that you can audit it.</p>
+<h2>What a listing is</h2>
+<p>One JSON file at <code>data/tools/&lt;id&gt;.json</code>. Everything else — <code>CATALOG.md</code>, category pages, the website, <code>exports/tools.json</code>, <code>llms-full.txt</code> — is generated from those files by <code>scripts/generate.py</code>, <code>scripts/export.py</code> and <code>scripts/build_site.py</code>. Nothing hand-edits the generated output.</p>
+<h2>How the first 200+ listings were produced</h2>
+<ol><li><strong>Candidate selection.</strong> Tools were chosen per category from the official project sites and</li></ol>
+<p>repositories: established open-source projects, smaller independent ones, self-hosted software, browser utilities and a small number of commercial products needed as comparison points (Postman, Photopea, TablePlus, LM Studio and others). Owner-affiliated products were included and disclosed.</p>
+<ol><li><strong>Repository facts.</strong> For every listing with a GitHub repository, the API was queried on</li></ol>
+<p><strong>2026-12-28</strong> for the licence, archive status, last push and star count. Where GitHub&#x27;s detector returned &quot;Other&quot;, the repository&#x27;s <code>LICENSE</code> file was fetched and classified by explicit markers (see <code>LICENSE_MARKERS</code> in <code>scripts/build_catalogue.py</code>). Those raw responses are kept in <code>data/evidence/&lt;id&gt;.json</code>.</p>
+<ol><li><strong>Site facts.</strong> Each official homepage was fetched through the SSRF-safe fetcher in</li></ol>
+<p><code>scripts/lib/net.py</code>. The response status, title and final URL are stored in the evidence file.</p>
+<ol><li><strong>Claim checking.</strong> Each non-null boolean claim (<code>self_hosted</code>, <code>no_signup</code>, <code>api</code>, <code>mcp</code>,</li></ol>
+<p><code>offline_support</code>, <code>local_processing</code>) and the pricing model were checked against the fetched text with keyword evidence. A claim with no supporting evidence is listed in <code>claims_unsupported</code> for that entry.</p>
+<ol><li><strong>Status assignment.</strong></li><li><code>verified</code> — the site answered, the repository metadata answered, and <strong>every</strong> claim was supported</li></ol>
+<p>by evidence. 60 listings reached this bar in the initial pass.</p>
+<ul><li><code>maintainer_submitted</code> — one or more claims could not be machine-confirmed from the fetched pages.</li></ul>
+<p>144 listings. Their pages say so.</p>
+<ul><li><code>unverified</code> — no usable official page. 1 candidate (Screaming Frog returns HTTP 403 to automated</li></ul>
+<p>clients), kept in <code>data/candidates/</code> and not published.</p>
+<ul><li><code>unmaintained</code> — the repository is archived. 5 listings (MinIO, Flowise, File Browser, AutoGen,</li></ul>
+<p>Watchtower were archived as of this date). They stay visible with a warning rather than vanishing.</p>
+<ol><li><strong>Descriptions.</strong> Written for this directory, not copied from the projects. Banned patterns</li></ol>
+<p>(superlatives, guarantees, invented user counts) are enforced by the validator&#x27;s content scan.</p>
+<h2>What we did not do</h2>
+<ul><li>We did not copy entries from other directories, including the ones in the competitor research.</li><li>We did not claim a price. <code>price</code> is null for every listing in this pass; only the pricing <em>model</em> is</li></ul>
+<p>recorded. Prices move monthly and a wrong number is worse than an empty field.</p>
+<ul><li>We did not mark anything &quot;verified&quot; because a homepage returned HTTP 200. Availability is recorded</li></ul>
+<p>separately in the evidence file and is not a verification.</p>
+<ul><li>We did not invent download counts, ratings, reviews or testimonials. There is no <code>aggregateRating</code></li></ul>
+<p>in the structured data because there are no ratings on the page.</p>
+<ul><li>We did not run a keyword-volume tool; none was available. See <code>research/KEYWORD_RESEARCH.md</code> for what</li></ul>
+<p>was measured instead and what was not measured at all.</p>
+<h2>Known limits of the initial pass</h2>
+<ul><li><strong>Breadth over depth.</strong> 204 listings got a real check of identity, licence and explicit flags; none got</li></ul>
+<p>a human reading of every pricing page. That is why 144 are labelled <code>maintainer_submitted</code> and the number of <code>verified</code> entries is reported honestly rather than inflated.</p>
+<ul><li><strong>English only.</strong> Descriptions are English. The taxonomy is English.</li><li><strong>Pricing detail is thin on purpose.</strong> <code>pricing.price</code> is null throughout. Free-plan availability is</li></ul>
+<p>null unless the vendor states it plainly.</p>
+<ul><li><strong>Feature claims are conservative.</strong> Where a capability was not clearly documented, it is absent from</li></ul>
+<p><code>capabilities</code> rather than assumed.</p>
+<ul><li><strong>One point in time.</strong> Everything is dated 2026-12-28. Repositories get archived and pricing pages</li></ul>
+<p>change; that is what <code>check-links</code> and the stale rule (180 days) are for.</p>
+<h2>How to re-run or extend the research</h2>
+<pre><code>GH_TOKEN=... python3 scripts/build_catalogue.py     # re-fetch metadata for the seed rows
+python3 scripts/validate.py                         # schema + duplicate + content checks
+python3 scripts/audit.py                            # coverage report: what is unknown where
+python3 scripts/check_links.py                      # are the URLs still alive</code></pre>
+<p><code>scripts/audit.py</code> prints the fields with the most <code>null</code> values per category, which is where the next review pass should go.</p>
+<h2>Reviewing an update (for maintainers)</h2>
+<ol><li><code>python3 scripts/validate.py --entry data/tools/&lt;id&gt;.json</code></li><li>Open the first source in <code>verification.sources</code>. Check price, licence and the flagged booleans.</li><li>Edit the file if the numbers changed; set <code>verification.last_checked</code> to today and bump <code>updated_at</code>.</li><li>If you checked everything, set <code>verification.status</code> to <code>verified</code>, <code>verification.checked_by</code> to your</li></ol>
+<p>handle, and put what you saw in <code>verification.notes</code>.</p>
+<ol><li>If the source is gone, set <code>status</code> to <code>removed</code> (or <code>unmaintained</code> if the project is archived) and</li></ol>
+<p>say why in <code>limitations</code> or the issue.</p>
+<h2>Corrections</h2>
+<p>Anyone can report an incorrect listing. A correction that cites a source is applied within the review target (7 days) and the listing keeps its history in the commit that changed it.</p></div>
+<p class="small muted">Source: <code>METHODOLOGY.md</code> in the repository.</p>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap footer-cols">
+    <div>
+      <strong>Awesome Digital Tools</strong>
+      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="small">Generated 2026-12-28. 204 listings.</p>
+    </div>
+    <div>
+      <strong>Browse</strong>
+      <ul class="small">
+        <li><a href="../tools/">All tools</a></li>
+        <li><a href="../categories/">Categories</a></li>
+        <li><a href="../collections/">Collections</a></li>
+        <li><a href="../comparisons/">Comparisons</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>For machines</strong>
+      <ul class="small">
+        <li><a href="../catalog.json">catalog.json</a></li>
+        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+        <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../llms.txt">llms.txt</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>Contribute</strong>
+      <ul class="small">
+        <li><a href="../docs/submit.html">Submit a tool</a></li>
+        <li><a href="../docs/contributing.html">Contributing guide</a></li>
+        <li><a href="../docs/methodology.html">Methodology</a></li>
+        <li><a href="../docs/verification.html">What "verified" means</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

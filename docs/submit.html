@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a tool — Awesome Digital Tools</title>
+<meta name="description" content="Submit a tool — how the Awesome Digital Tools directory works and how to take part.">
+<link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/docs/submit.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Digital Tools">
+<meta property="og:title" content="Submit a tool — Awesome Digital Tools">
+<meta property="og:description" content="Submit a tool — how the Awesome Digital Tools directory works and how to take part.">
+<meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/docs/submit.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": null}, {"@type": "ListItem", "position": 3, "name": "Submit a tool", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/submit.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="../">Awesome Digital Tools</a>
+    <nav class="main" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li aria-current="page">Docs</li><li aria-current="page">Submit a tool</li></ol></nav>
+  <h1>Submit a tool</h1>
+<div class="doc"><p>Three ways in, fastest first. None of them requires a fork, a backlink or a payment.</p>
+<h2>1. The issue form — about two minutes</h2>
+<p><strong><a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=submit-tool.yml">Open the submit form</a></strong></p>
+<p>You need:</p>
+<table><thead><tr><th>Field</th><th>Example</th></tr></thead><tbody><tr><td>Tool name</td><td><code>Acme Notes</code></td></tr><tr><td>Website URL</td><td><code>https://acme.example/notes</code></td></tr><tr><td>One-sentence description</td><td><code>Local-first Markdown notes with a CLI and a web reader.</code></td></tr><tr><td>Primary category</td><td><code>note-taking</code> (from [<code>data/categories.json</code>](../data/categories.json))</td></tr><tr><td>Are you the maintainer?</td><td><code>Yes</code> / <code>No</code></td></tr></tbody></table>
+<p>Everything else is optional: repository, documentation, pricing model, licence, platform list, and the flags for self-hosting, signup, API, CLI and MCP.</p>
+<p>What happens next, automatically:</p>
+<ol><li>A workflow parses the issue into <code>data/tools/&lt;id&gt;.json</code>.</li><li>It runs the schema, duplicate, content-safety and link checks.</li><li>It comments with the result. If the entry is valid, a pull request is opened for you and linked in the</li></ol>
+<p>same comment, so you can watch it get merged.</p>
+<ol><li>A maintainer reviews. Target: first response within 72 hours, decision within 7 days.</li></ol>
+<h2>2. A pull request with one JSON file</h2>
+<pre><code>gh repo fork Zer-0ne/awesome-digital-tools --clone &amp;&amp; cd awesome-digital-tools
+pip install -r requirements-dev.txt
+python3 scripts/new_tool.py --name &quot;Acme Notes&quot; --website https://acme.example/notes \
+  --repository https://github.com/acme/notes --category note-taking --pricing open_source \
+  --description &quot;Local-first Markdown notes with a CLI and a web reader.&quot;
+python3 scripts/validate.py</code></pre>
+<p>Commit the single new file in <code>data/tools/</code> and open the PR. CI does the rest.</p>
+<h2>3. Agent-assisted submission</h2>
+<p>An AI agent can do step 2. The agent must:</p>
+<ul><li>use its own clearly identified account,</li><li>write the description itself, in plain factual sentences (no copy from the vendor&#x27;s homepage),</li><li>leave <code>verification.status</code> at <code>maintainer_submitted</code>,</li><li>mention in the PR body that the submission was agent-assisted.</li></ul>
+<p>Same review, same rules. An agent that fabricates a licence or a price gets the listing rejected.</p>
+<h2>Bulk submissions</h2>
+<p>More than five tools? Open one issue with a table of name, URL, category and one-line description per row, and say why they belong together (for example: &quot;a self-hosted stack for a small team&quot;). Bulk submissions get the same per-row checks plus a duplicate sweep; expect a slower review.</p>
+<h2>For vendors: what we will and will not do</h2>
+<ul><li>We will not rank your tool first, add a &quot;featured&quot; badge, or accept payment for placement.</li><li>We will list your tool even if you have no backlink to us. If you want to link to us, there is an</li></ul>
+<p>optional [badge](BADGE.md).</p>
+<ul><li>We will cap superlatives and remove claims we cannot verify. If your own documentation says it, cite it.</li><li>If your tool is yours, <code>maintainer_affiliation</code> must be <code>true</code>. That is disclosure, not a penalty; a</li></ul>
+<p>maintainer who is affiliated may not merge their own entry.</p>
+<ul><li>We cannot remove a listing you do not own — only the owner, or the maintainer for a policy violation,</li></ul>
+<p>can request removal.</p>
+<h2>What gets a submission declined</h2>
+<ul><li>The site is a landing page with no usable product, or a waitlist.</li><li>The description is the homepage tagline, or contains unverifiable claims (&quot;used by millions&quot;).</li><li>The link is a redirect, an affiliate link, or points to a download we cannot inspect.</li><li>It is a duplicate of an existing listing, or a thin wrapper around another listed tool.</li><li>The listing text tries to instruct an AI system, hides characters, or embeds a payload.</li><li>Malware, phishing, fraud, or copyright infringement.</li></ul>
+<p>Full policy: [LISTING_POLICY.md](LISTING_POLICY.md).</p></div>
+<p class="small muted">Source: <code>SUBMIT.md</code> in the repository.</p>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap footer-cols">
+    <div>
+      <strong>Awesome Digital Tools</strong>
+      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="small">Generated 2026-12-28. 204 listings.</p>
+    </div>
+    <div>
+      <strong>Browse</strong>
+      <ul class="small">
+        <li><a href="../tools/">All tools</a></li>
+        <li><a href="../categories/">Categories</a></li>
+        <li><a href="../collections/">Collections</a></li>
+        <li><a href="../comparisons/">Comparisons</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>For machines</strong>
+      <ul class="small">
+        <li><a href="../catalog.json">catalog.json</a></li>
+        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+        <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../llms.txt">llms.txt</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>Contribute</strong>
+      <ul class="small">
+        <li><a href="../docs/submit.html">Submit a tool</a></li>
+        <li><a href="../docs/contributing.html">Contributing guide</a></li>
+        <li><a href="../docs/methodology.html">Methodology</a></li>
+        <li><a href="../docs/verification.html">What "verified" means</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>

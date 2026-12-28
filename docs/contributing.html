@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contributing — Awesome Digital Tools</title>
+<meta name="description" content="Contributing — how the Awesome Digital Tools directory works and how to take part.">
+<link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/docs/contributing.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Digital Tools">
+<meta property="og:title" content="Contributing — Awesome Digital Tools">
+<meta property="og:description" content="Contributing — how the Awesome Digital Tools directory works and how to take part.">
+<meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/docs/contributing.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": null}, {"@type": "ListItem", "position": 3, "name": "Contributing", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/contributing.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="../">Awesome Digital Tools</a>
+    <nav class="main" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li aria-current="page">Docs</li><li aria-current="page">Contributing</li></ol></nav>
+  <h1>Contributing</h1>
+<div class="doc"><p>Thank you for adding to the directory. Two paths, pick either.</p>
+<h2>Path 1 — the issue form (about two minutes)</h2>
+<p>Open <strong><a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=submit-tool.yml">Submit a tool</a></strong> and fill five fields: name, website, description, category, and whether you are the maintainer. The rest is optional.</p>
+<p>A workflow turns your issue into <code>data/tools/&lt;id&gt;.json</code> and runs the validator. The bot comments with one of three outcomes:</p>
+<ul><li><strong>ready</strong> — a maintainer will review it; a pull request is opened for you and linked here;</li><li><strong>needs changes</strong> — the comment lists the exact fields to fix, each with the reason;</li><li><strong>not eligible</strong> — the policy below explains which rule applies.</li></ul>
+<p>You do not need to fork, clone or run anything.</p>
+<h2>Path 2 — a pull request</h2>
+<p>Cloning is fine too.</p>
+<pre><code>gh repo fork Zer-0ne/awesome-digital-tools --clone &amp;&amp; cd awesome-digital-tools
+python3 scripts/new_tool.py --name &quot;Tool Name&quot; --website https://tool.example \
+    --repository https://github.com/vendor/tool --category note-taking \
+    --pricing open_source --description &quot;One factual sentence about what it does.&quot;</code></pre>
+<p>Or copy an existing file in <code>data/tools/</code>, edit it, and:</p>
+<pre><code>pip install -r requirements-dev.txt
+python3 scripts/validate.py          # must print 0 errors
+python3 scripts/export.py &amp;&amp; python3 scripts/generate.py</code></pre>
+<p>Commit <strong>only</strong> <code>data/tools/&lt;id&gt;.json</code> (and, if you added a category, <code>data/categories.json</code>). The generated files are rebuilt by CI; a PR that edits <code>CATALOG.md</code>, <code>exports/</code> or <code>website/</code> by hand will be asked to drop those hunks so the diff stays reviewable.</p>
+<h3>One file per tool</h3>
+<pre><code>{
+  &quot;$schema_version&quot;: &quot;1.0.0&quot;,
+  &quot;id&quot;: &quot;example-tool&quot;,
+  &quot;name&quot;: &quot;Example Tool&quot;,
+  &quot;description&quot;: &quot;One factual sentence, 40–320 characters, in your own words.&quot;,
+  &quot;website&quot;: &quot;https://example.com&quot;,
+  &quot;repository&quot;: null,
+  &quot;categories&quot;: [&quot;note-taking&quot;],
+  &quot;pricing&quot;: { &quot;model&quot;: &quot;unknown&quot;, &quot;free_plan&quot;: null, &quot;price&quot;: null, &quot;currency&quot;: null, &quot;limitations&quot;: [] },
+  &quot;verification&quot;: { &quot;status&quot;: &quot;maintainer_submitted&quot;, &quot;last_checked&quot;: &quot;2026-01-01&quot;, &quot;sources&quot;: [&quot;https://example.com&quot;] },
+  &quot;status&quot;: &quot;active&quot;,
+  &quot;added_at&quot;: &quot;2026-01-01&quot;,
+  &quot;updated_at&quot;: &quot;2026-01-01&quot;
+}</code></pre>
+<p>The full contract is [<code>schema/tool.schema.json</code>](schema/tool.schema.json). Fields you leave out or set to <code>null</code> render as &quot;unknown&quot; — <strong>do not</strong> set <code>false</code> to mean &quot;I did not check&quot;.</p>
+<h2>What the validator checks</h2>
+<table><thead><tr><th>Check</th><th>Fails the build?</th></tr></thead><tbody><tr><td>JSON Schema (types, enums, lengths, HTTPS-only URLs)</td><td>yes</td></tr><tr><td><code>id</code> matches the filename, and is unique</td><td>yes</td></tr><tr><td>Category ids exist; at least one leaf category</td><td>error / warning</td></tr><tr><td>Capabilities, use cases and platforms are in the controlled vocabulary</td><td>yes</td></tr><tr><td>Duplicate name, website, domain, repository or identical description</td><td>yes</td></tr><tr><td><code>sources</code> empty, or a private IP / shortener / non-HTTPS URL</td><td>yes</td></tr><tr><td><code>verified</code> without <code>last_checked</code>, or <code>last_checked</code> older than 180 days</td><td>yes</td></tr><tr><td><code>maintainer_submitted</code> without <code>submitted_by</code></td><td>yes</td></tr><tr><td><code>no_signup: true</code> together with <code>account_required: true</code></td><td>yes</td></tr><tr><td>URLs with <code>www.</code>, a trailing slash or tracking parameters</td><td>yes (must be normalised)</td></tr><tr><td>Text that addresses an AI system, hides characters, or contains a base64 blob</td><td>yes</td></tr><tr><td>Marketing superlatives, guarantees, invented user counts</td><td>warning</td></tr><tr><td>Description shorter than 60 characters, or starting with the tool&#x27;s own name</td><td>warning</td></tr></tbody></table>
+<p>Run it yourself: <code>python3 scripts/validate.py --entry data/tools/your-file.json</code></p>
+<h2>Review: what happens after you submit</h2>
+<ol><li><strong>Automated</strong> — schema, duplicates, content safety, link reachability. Minutes.</li><li><strong>Maintainer check</strong> — is it a real, working tool? Is the description accurate? Are the claims</li></ol>
+<p>supported by the listed sources? Is it already listed under another name?</p>
+<ol><li><strong>Decision</strong> — target is a first response within 72 hours and a decision within 7 days. If we need</li></ol>
+<p>something from you, we say what; we do not leave issues open without a reason.</p>
+<p>Reviewers are listed in [<code>.github/CODEOWNERS</code>](.github/CODEOWNERS). A reviewer who is affiliated with the submitted tool must not merge it themselves; see [GOVERNANCE.md](GOVERNANCE.md).</p>
+<h2>What gets rejected</h2>
+<p>Short version: malware, scams, phishing, misleading claims, copyright infringement, duplicate listings, deceptive redirects, SEO-spam and AI-targeted prompt injection.</p>
+<p>Long version with examples: [docs/docs/LISTING_POLICY.md](docs/LISTING_POLICY.md).</p>
+<h2>Descriptions</h2>
+<ul><li>One or two factual sentences, 60–320 characters, in your own words.</li><li><strong>Not</strong> the product&#x27;s own tagline — identical text across directories makes the data useless.</li><li>No superlatives (&quot;best&quot;, &quot;world-class&quot;), no guarantees, no invented numbers.</li><li>Say what it is and what it does: &quot;Self-hosted PDF workbench for merging, splitting and signing files.&quot;</li><li>Limitations are welcome and improve the listing. &quot;None documented&quot; is not a limitation.</li></ul>
+<h2>Adding a category</h2>
+<p>Categories have stable ids (<code>data/categories.json</code>). To propose one, use the <a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=suggest-category.yml">suggest a category</a> form. A new category needs <strong>at least three real tools</strong> behind it before it gets a page — we do not create empty pages. Never rename an existing id; add an alias and deprecate it instead.</p>
+<h2>Updating or removing a listing</h2>
+<ul><li><strong>Update</strong>: use the <a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=update-tool.yml">update a listing</a></li></ul>
+<p>form, or edit the JSON in a PR. Bump <code>updated_at</code> and <code>verification.last_checked</code> when you re-check facts.</p>
+<ul><li><strong>Broken link</strong>: <a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=broken-link.yml">report a broken link</a>.</li></ul>
+<p>A site that 404s or redirects somewhere else gets fixed or removed.</p>
+<ul><li><strong>Wrong information</strong>: <a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=report-incorrect.yml">report an incorrect listing</a>.</li><li><strong>Remove your own listing</strong>: open an issue or a PR setting <code>&quot;status&quot;: &quot;removed&quot;</code>; removal is done at</li></ul>
+<p>your request, no argument.</p>
+<h2>Agent-assisted contributions</h2>
+<p>Agents may open issues and pull requests under a clearly identified account and must disclose that the submission was agent-assisted in the PR description. The same rules apply; a bot&#x27;s work is reviewed like anyone else&#x27;s. See [AGENTS.md](AGENTS.md) for the data contract.</p>
+<h2>Commit style</h2>
+<p><code>data(&lt;id&gt;): add &lt;name&gt;</code>, <code>data(&lt;id&gt;): fix licence</code>, <code>feat(site): …</code>, <code>docs: …</code>, <code>fix(validate): …</code></p>
+<h2>Local checks before opening a PR</h2>
+<pre><code>python3 scripts/validate.py
+python3 -m unittest discover -s tests -v
+python3 scripts/check_links.py --entry data/tools/your-file.json</code></pre>
+<h2>No-ask list</h2>
+<p>We never require a backlink, a star, a follow, a payment, or a reciprocal listing. Anyone who tells you otherwise is not acting for this project.</p></div>
+<p class="small muted">Source: <code>CONTRIBUTING.md</code> in the repository.</p>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap footer-cols">
+    <div>
+      <strong>Awesome Digital Tools</strong>
+      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="small">Generated 2026-12-28. 204 listings.</p>
+    </div>
+    <div>
+      <strong>Browse</strong>
+      <ul class="small">
+        <li><a href="../tools/">All tools</a></li>
+        <li><a href="../categories/">Categories</a></li>
+        <li><a href="../collections/">Collections</a></li>
+        <li><a href="../comparisons/">Comparisons</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>For machines</strong>
+      <ul class="small">
+        <li><a href="../catalog.json">catalog.json</a></li>
+        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+        <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../llms.txt">llms.txt</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>Contribute</strong>
+      <ul class="small">
+        <li><a href="../docs/submit.html">Submit a tool</a></li>
+        <li><a href="../docs/contributing.html">Contributing guide</a></li>
+        <li><a href="../docs/methodology.html">Methodology</a></li>
+        <li><a href="../docs/verification.html">What "verified" means</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
