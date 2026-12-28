@@ -226,3 +226,19 @@ without re-doing work: each entry says what was done, what was verified, and wha
   1440 1163→643 px (−45%), 390 1531→870 px (−43%); hero 591→508 / 947→778 px.
 - Deliverables: screenshots in /home/ubuntu/adt-audit/design-preview/final (1440×900, 1920×1080,
   390×844; light+dark; above-fold + full-page for home/directory/tool/category/comparison + mobile search).
+
+
+## Entry 026 — 2026-12-28 — v3 final luxury UI polish (PR #8, NOT merged)
+
+- Tool pages: actions→Facts 0→36 px gap; `.wrap > h2` rhythm 36 px; facts grid label/value 14 px gap
+  (was 997 px); 320 px tag wrap fix.
+- Directory: rows 118–139→86–109 px at 1440, doc height 10,279→8,119 px; meta column 21.5 rem;
+  status pill inline with metadata; underline + hover + focus ring on names.
+- Home: "Suggested searches" label, chips single row desktop, 44 px mobile, wrap at 320.
+- Mobile: header theme toggle ≥376 px (works, toggles to dark), hero→search gap 18 px.
+- Large screens: container 1440 px (content 1344 px) at 1920/2560; prose 66 ch.
+- Data: Hoppscotch self_hosted=true with official docs quote (submitted status kept); pricing
+  semantics fixed across build_site/app.js/MCP/tests/schema/METHODOLOGY; JS/no-JS copy clarified.
+- QA: 128 tests OK (1 skip), html_check 0, seo_audit 0, axe 0/34, overflow 0 (15 widths incl. 320,
+  2560), touch 0, console [], Firefox smoke pass (fonts, focus ring visible). 82 screenshots in
+  /home/ubuntu/adt-audit/design-preview/final.

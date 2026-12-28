@@ -52,3 +52,30 @@
 - No screen-reader (VoiceOver/NVDA/Orca) walkthrough; axe covers roughly a third of real barriers.
 - WebKit/Safari untested (issue #4).
 - Very long single-word tool names at 320 px were spot-checked only through the overflow suite.
+
+
+## v3 polish pass (2026-12-28)
+
+- **320 → 2560 verified**: overflow 0 across 15 widths × 9 page types (including 320 px on tool
+  detail and directory pages); `facts` category tags wrap inside the value column at 320 px.
+- **Directory rows** tightened: 1440 px row height 118–139 → **86–109 px**, page height 10,279 →
+  **8,119 px** (−21%); baseline alignment kept across number / name / description / meta columns;
+  names carry a permanent underline (accent 72%) plus row-wide hover and 2 px focus ring; status
+  pill and metadata now share a wrapping right-aligned line instead of three stacked rows.
+- **Tool detail**: 36 px gap between the primary actions and the Facts heading (was 0 px);
+  36 px consistent rhythm between `.wrap > h2` sections; Facts rows are a two-column grid
+  (label min 6.5–10.5 rem, value beside it, 14 px gap — was 997 px of space-between at 1440),
+  left-aligned values; category tags wrap at narrow widths.
+- **Homepage search**: chips sit under a "Suggested searches" label (no popularity claim);
+  all four chips render on one row at 1440/1920/2560 and 390 (44 px targets); 320 px wraps
+  cleanly instead of clipping.
+- **Mobile header**: theme toggle is a direct 44 px header control from 390 px up (hidden below
+  376 px where the brand + toggle + Menu would not fit; the toggle stays in the mobile menu);
+  hero gap to search reduced 24 → 18 px; 320 px home 6,472 px, no overflow.
+- **Large screens**: editorial container 78 rem → **90 rem (1440 px)**; content width capped at
+  1344 px at 1920 and 2560 (centred); prose measure remains 66 ch; descriptions capped at 68 ch.
+- **Content semantics**: pricing model is never treated as licence or as "free"; `isAccessibleForFree`
+  only for `pricing.model = free`; "free" filter and `find_free_tools` use `free` only; tool facts
+  read "Open source licence — price not recorded"; directory copy states browsing/pagination work
+  without JS while interactive search and filtering require JS; Hoppscotch `self_hosted` = yes,
+  backed by official self-host documentation (comparison prose and table now agree).

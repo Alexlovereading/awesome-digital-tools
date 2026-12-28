@@ -224,3 +224,26 @@ fails CI.
 - **Quick links:** wrap (never a clipped horizontal scroller); 44 px targets on mobile; labels hidden
   below 48rem but the group carries `aria-label="Popular searches"`.
 - All changes remain on `design/luxury-editorial`; not merged, not deployed.
+
+
+## 2026-12-28 — v3 final luxury UI polish (PR #8, not merged)
+
+- **Directory rows stay row-shaped.** Meta column widened to 21.5 rem so tags, metadata and the
+  verification pill share two lines instead of three; names get a permanent accent underline plus
+  a row-wide hover/focus state; no card conversion.
+- **Facts is a definition grid, not a space-between list.** Label column max 10.5 rem, value starts
+  0.9 rem later, 14 px gap at 1440 (was 997 px); tags wrap at 320 px.
+- **"Suggested searches", not "Popular".** No popularity data exists; label describes function.
+  Chips are 44 px on mobile, one row at desktop, wrapping beneath the label at 320 px.
+- **Theme toggle lives in the mobile header from 376 px up.** Below that, brand + toggle + Menu do
+  not fit, so the toggle remains in the mobile menu.
+- **Container 78 → 90 rem (1440 px).** Satisfies large-screen utilization without stretching prose
+  (66 ch) or descriptions (68 ch).
+- **Open source is a licence, not a price.** `pricing.model = open_source` no longer counts as
+  "free" anywhere (JSON-LD `isAccessibleForFree`, directory filter, MCP `find_free_tools`, README
+  counts); facts show "Open source licence — price not recorded".
+- **Hoppscotch self-hosting** set to `true` with official docs quote
+  (docs.hoppscotch.io/documentation/self-host/community-edition/getting-started); verification stays
+  `maintainer_submitted` because `no_signup` and `privacy.local_processing` remain unconfirmed.
+- **JS clarification** on the directory: browsing and pagination work without JavaScript;
+  interactive search/filtering require it (form submission still works).

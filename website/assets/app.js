@@ -101,7 +101,7 @@
     if (f.flag && f.flag.value) {
       var flag = f.flag.value;
       var ok = flag === "free"
-        ? (t.pricing.model === "free" || t.pricing.model === "open_source")
+        ? (t.pricing.model === "free")
         : (flag === "self_hosted" ? t.self_hosted === true
           : (flag === "no_signup" ? t.no_signup === true
             : (t.integrations || {})[flag] === true));
@@ -124,7 +124,7 @@
     desc.textContent = t.description;
     var meta = document.createElement("span");
     meta.className = "row-meta";
-    var bits = [t.pricing.model === "open_source" ? "open source" : t.pricing.model.replace(/_/g, " "),
+    var bits = [t.pricing.model === "open_source" ? "open source licence" : t.pricing.model.replace(/_/g, " "),
                 t.self_hosted ? "self-hosted" : "", t.no_signup ? "no signup" : "",
                 (t.integrations || {}).cli ? "CLI" : "", (t.integrations || {}).api ? "API" : "",
                 (t.integrations || {}).mcp ? "MCP" : "", t.status === "unmaintained" ? "archived" : ""];

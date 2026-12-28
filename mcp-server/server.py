@@ -206,7 +206,8 @@ class Catalog:
 
 def _flag_true(t: dict[str, Any], flag: str) -> bool:
     if flag == "free":
-        return t["pricing"]["model"] in ("free", "open_source")
+        # "free" is a pricing statement only; an open-source licence does not imply free of charge
+        return t["pricing"]["model"] == "free"
     if flag in ("api", "cli", "mcp"):
         return (t.get("integrations") or {}).get(flag) is True
     return t.get(flag) is True
@@ -250,7 +251,7 @@ TOOLS: list[dict[str, Any]] = [
             "required": ["capability"],
         },
     },
-    {"name": "find_free_tools", "description": "Tools that cost nothing to use: pricing model 'free' or 'open_source'.",
+    {"name": "find_free_tools", "description": "Tools whose recorded pricing model is 'free' (vendor states the core product costs nothing). Open-source licences are a separate filter; open source does not imply free of charge.",
      "inputSchema": {"type": "object", "properties": {"query": {"type": "string"}, "limit": {"type": "integer"}, "offset": {"type": "integer"}}}},
     {"name": "find_open_source_tools", "description": "Tools whose listing explicitly records open_source: true.",
      "inputSchema": {"type": "object", "properties": {"query": {"type": "string"}, "limit": {"type": "integer"}, "offset": {"type": "integer"}}}},

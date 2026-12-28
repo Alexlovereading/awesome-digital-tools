@@ -9,7 +9,7 @@ Bruno, Hoppscotch, Insomnia and HTTPie cover the same core job — send requests
 | Tool | Licence | Pricing | Self-hosted | No signup | API | CLI | MCP | Last checked |
 |---|---|---|---|---|---|---|---|---|
 | [Bruno](https://usebruno.com) | MIT | open\_source | unknown | yes | unknown | yes | unknown | 2026-12-28 |
-| [Hoppscotch](https://hoppscotch.io) | MIT | open\_source | unknown | yes | unknown | unknown | unknown | 2026-12-28 |
+| [Hoppscotch](https://hoppscotch.io) | MIT | open\_source | yes | yes | unknown | unknown | unknown | 2026-12-28 |
 | [HTTPie](https://httpie.io) | BSD-3-Clause | open\_source | unknown | yes | unknown | yes | unknown | 2026-12-28 |
 | [Insomnia](https://insomnia.rest) | Apache-2.0 | open\_source | unknown | yes | unknown | yes | unknown | 2026-12-28 |
 | [Postman](https://postman.com) | — | freemium | unknown | unknown | yes | yes | unknown | 2026-12-28 |

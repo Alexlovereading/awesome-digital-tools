@@ -31,10 +31,13 @@
   <div class="wrap bar">
     <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">Independent · Sourced</span></a>
     <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
-    <details class="mobile-menu" id="mobile-menu">
-      <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
-      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li><li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
-    </details>
+    <div class="bar-actions">
+      <button class="theme-toggle theme-toggle-mobile js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button>
+      <details class="mobile-menu" id="mobile-menu">
+        <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li><li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
+      </details>
+    </div>
   </div>
 </header>
 <main id="main">
@@ -93,7 +96,14 @@ python3 scripts/check_links.py                      # are the URLs still alive</
 <ol><li>If the source is gone, set <code>status</code> to <code>removed</code> (or <code>unmaintained</code> if the project is archived) and</li></ol>
 <p>say why in <code>limitations</code> or the issue.</p>
 <h2>Corrections</h2>
-<p>Anyone can report an incorrect listing. A correction that cites a source is applied within the review target (7 days) and the listing keeps its history in the commit that changed it.</p></article>
+<p>Anyone can report an incorrect listing. A correction that cites a source is applied within the review target (7 days) and the listing keeps its history in the commit that changed it.</p>
+<h2>Pricing model vs licence (clarified 2026-12-28)</h2>
+<p><code>pricing.model</code> and <code>license</code> are different facts and are never substituted for each other:</p>
+<ul><li><strong><code>license</code></strong> (SPDX id or <code>proprietary</code>) describes the software licence.</li><li><strong><code>pricing.model = open_source</code></strong> records that a product is open-source licensed. It does <strong>not</strong></li></ul>
+<p>assert that the hosted service or paid tiers are free of charge. The listing shows &quot;Open source licence — price not recorded&quot; unless a price is verified.</p>
+<ul><li><strong><code>pricing.model = free</code></strong> means the vendor states the core product costs nothing. Only this value</li></ul>
+<p>drives the &quot;free&quot; filter, the <code>find_free_tools</code> MCP filter and <code>isAccessibleForFree</code> in JSON-LD.</p>
+<ul><li><strong><code>unknown</code>/<code>null</code></strong> stays unknown; no price or licence is inferred from another field.</li></ul></article>
   </div>
 </main>
 <footer class="site-footer">

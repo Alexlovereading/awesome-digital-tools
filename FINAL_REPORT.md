@@ -73,8 +73,12 @@ static generator, mandated Ivory & Champagne / Obsidian & Brushed Gold palette, 
 IBM Plex Mono self-hosted. v2 refinement (after owner review): search moved directly under the headline
 on mobile, gold Search CTA as the single filled hero action, stats band below hero, sentence-case UI,
 compact recent rows, simplified category cards. QA: axe 0/34, overflow 0 (15 widths), touch 0,
-CLS 0.010, 128 tests pass, html_check 0, seo_audit 0. Homepage 1440: 5573→4138 px (−25.7%); mobile:
-8626→5622 px (−34.8%). Production (`main`/`gh-pages`) untouched until visual approval.
+CLS 0.010, 128 tests pass, html_check 0, seo_audit 0. Homepage 1440: 5573→4038 px (−27.5%); mobile:
+8626→5614 px (−34.9%). v3 polish (owner-approved direction): directory rows 118–139→86–109 px (−28%),
+tool facts 14 px label gap / 36 px section gaps, "Suggested searches" chips, mobile header theme
+toggle, 90 rem container (1344 px content at 1920/2560), pricing vs licence clarified (open source is
+not counted as free), Hoppscotch self-hosting verified from official docs; overflow 0 down to 320 px.
+Production (`main`/`gh-pages`) untouched until visual approval.
 
 # Pre-launch remediation record (baseline `a724006` → launch)
 

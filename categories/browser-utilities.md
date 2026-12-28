@@ -10,7 +10,7 @@ Bookmarklets, extensions and in-browser helpers.
 |---|---|---|---|---|
 | [CyberChef](https://gchq.github.io/CyberChef) | Browser 'cyber swiss army knife' for encoding, decoding, hashing, compressing and transforming data without uploading it. | Apache-2.0 | open\_source | unknown |
 | [DevDocs](https://devdocs.io) | Searchable documentation browser covering hundreds of APIs, languages and tools, usable offline. | MPL-2.0 | open\_source | yes |
-| [Hoppscotch](https://hoppscotch.io) | Browser-based client for HTTP, GraphQL and WebSocket that can be installed as a PWA or self-hosted. | MIT | open\_source | unknown |
+| [Hoppscotch](https://hoppscotch.io) | Browser-based client for HTTP, GraphQL and WebSocket that can be installed as a PWA or self-hosted. | MIT | open\_source | yes |
 | [IT-Tools](https://it-tools.tech) | Collection of browser utilities for developers and IT work: hashing, encoding, converters, generators and more. | GPL-3.0 | open\_source | yes |
 | [JSON Crack](https://jsoncrack.com) | Turns JSON, YAML, CSV and XML into an interactive graph you can explore in the browser. | — | open\_source | yes |
 | [PairDrop](https://pairdrop.net) | Browser file transfer over WebRTC, with device pairing on the local network and optional room passwords. | GPL-3.0 | open\_source | yes |

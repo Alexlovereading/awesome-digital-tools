@@ -209,10 +209,13 @@ def layout(
   <div class="wrap bar">
     <a class="brand" href="{rel}"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">Independent · Sourced</span></a>
     <nav class="nav nav-desktop" aria-label="Primary">{nav_links}<button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
-    <details class="mobile-menu" id="mobile-menu">
-      <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
-      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul>{mobile_links}<li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
-    </details>
+    <div class="bar-actions">
+      <button class="theme-toggle theme-toggle-mobile js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button>
+      <details class="mobile-menu" id="mobile-menu">
+        <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul>{mobile_links}<li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
+      </details>
+    </div>
   </div>
 </header>
 <main id="main">
@@ -373,9 +376,33 @@ def status_pill(t: dict[str, Any]) -> str:
     return f'<span class="pill {cls}">{e(label)}</span>'
 
 
+PRICING_LABEL = {
+    "open_source": "open source licence",   # licence != price; do not imply free of charge
+    "free": "free",
+    "freemium": "freemium",
+    "paid": "paid",
+    "free_trial": "free trial",
+    "contact_sales": "contact sales",
+    "unknown": "pricing unknown",
+}
+
+
+def pricing_label(model: str) -> str:
+    return PRICING_LABEL.get(model, human(model))
+
+
+def pricing_fact(t: dict[str, Any]) -> str:
+    model = t["pricing"]["model"]
+    if model == "open_source":
+        return "Open source licence — price not recorded"
+    if model == "free":
+        return "Free"
+    return human(model)
+
+
 def flags_line(t: dict[str, Any]) -> str:
     pm = t["pricing"]["model"]
-    bits = ["open source" if pm == "open_source" else human(pm)]
+    bits = [pricing_label(pm)]
     if t.get("self_hosted"):
         bits.append("self-hosted")
     if t.get("no_signup"):
@@ -458,7 +485,6 @@ def build_home(c: Ctx) -> str:
     verified = sum(1 for t in c.tools if t["verification"]["status"] == "verified")
     oss = sum(1 for t in c.tools if t.get("open_source") is True)
     selfh = sum(1 for t in c.tools if t.get("self_hosted") is True)
-    free = sum(1 for t in c.tools if t["pricing"]["model"] in ("free", "open_source"))
     recent = sorted(c.tools, key=lambda t: (t.get("added_at") or "", t["name"]), reverse=True)[:6]
 
     stats = "".join(
@@ -516,7 +542,7 @@ def build_home(c: Ctx) -> str:
         <button class="btn" type="submit">Search</button>
       </div>
     </form>
-    <div class="quick-links" aria-label="Popular searches"><span class="ql-label">Popular</span>
+    <div class="quick-links" aria-label="Suggested searches"><span class="ql-label">Suggested searches</span>
       <span class="ql-links">
         <a href="{rel}tools/?q=pdf">PDF</a>
         <a href="{rel}tools/?q=mcp">MCP</a>
@@ -621,8 +647,8 @@ def build_tools_index(c: Ctx) -> None:
             pager = f'<nav aria-label="Pagination"><ul class="pagination">{"".join(items)}</ul></nav>'
         body = f"""
 <h1>{e(title)}</h1>
-<p class="lede">{len(c.tools)} reviewed listings. Search by task, filter by category, pricing, licence or
-integration. Works without JavaScript; with it, filters apply as you type and search covers the whole catalogue.</p>
+<p class="lede">{len(c.tools)} reviewed listings. Browsing the list and moving between pages works
+without JavaScript. Interactive search and filtering require JavaScript (with it, filters apply as you type across the whole catalogue; without it you still get the full paginated list and can submit the form).</p>
 
 <form class="filters" data-filter-form data-catalog="{rel}search-index.json" role="search" action="{rel}tools/" method="get">
   <label class="field field-search">Search
@@ -632,8 +658,8 @@ integration. Works without JavaScript; with it, filters apply as you type and se
     <select name="category"><option value="">All</option>{cat_options}</select>
   </label>
   <label class="field">Pricing
-    <select name="pricing"><option value="">Any</option><option value="open_source">open source</option>
-    <option value="free">free</option><option value="freemium">freemium</option><option value="paid">paid</option></select>
+    <select name="pricing"><option value="">Any</option><option value="free">free</option>
+    <option value="freemium">freemium</option><option value="open_source">open source licence</option><option value="paid">paid</option></select>
   </label>
   <label class="field">Only
     <select name="flag"><option value="">No filter</option><option value="self_hosted">self-hostable</option>
@@ -674,7 +700,7 @@ def build_tool_page(c: Ctx, t: dict[str, Any]) -> str:
             (f'<a class="tag" href="{rel}categories/{c2["id"]}.html">{e(c2["name"])}</a>'
              if c2["id"] in c.cat_pages else f'<span class="tag">{e(c2["name"])}</span>')
             for c2 in (c.cats.get(x) for x in t["categories"]) if c2)),
-        ("Pricing model", e(human(t["pricing"]["model"]))),
+        ("Pricing", e(pricing_fact(t))),
         ("Licence", e(t.get("license") or "unknown")),
         ("Open source", yn_html(t.get("open_source"))),
         ("Self-hostable", yn_html(t.get("self_hosted"))),
@@ -745,10 +771,11 @@ def build_tool_page(c: Ctx, t: dict[str, Any]) -> str:
             "name": t["name"], "description": t["description"], "url": t["website"],
             "applicationCategory": primary.get("name") or "DeveloperApplication",
             "operatingSystem": ", ".join(t.get("supported_platforms") or []) or "any",
-            "isAccessibleForFree": t["pricing"]["model"] in ("free", "open_source"),
         },
         breadcrumb_jsonld([("Home", ""), ("All tools", "tools/"), (primary["name"], f"categories/{primary['id']}.html"), (t["name"], f"tools/{t['id']}.html")]),
     ]
+    if t["pricing"]["model"] == "free":
+        jsonld[0]["isAccessibleForFree"] = True
     if t.get("license"):
         jsonld[0]["license"] = t["license"]
     if t.get("repository"):

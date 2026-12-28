@@ -44,6 +44,19 @@ Measured at 1440×900: homepage 5573 → 4138 px (−25.7%), hero 591 → 508 px
 8626 → 5622 px (−34.8%), hero 947 → 778 px. CSS 17.5 → ~41 KB raw / ~9 KB gzip; fonts 78 KB; 0
 third-party requests.
 
+## v3 final polish (2026-12-28, PR #8)
+
+- Directory: meta column 21.5 rem, tags + status share one wrapping line, rows 86–109 px at 1440
+  (−28% vs 118–139), persistent underline on tool names, focus ring; still editorial rows, not cards.
+- Tool page: actions→Facts gap 0 → 36 px, consistent h2 rhythm, facts table as compact two-column
+  grid (label 10.5 rem max, 14 px gap instead of full-width space-between).
+- Home: chips under "Suggested searches" label, 44 px on mobile, single row desktop, wrap at 320.
+- Mobile: header theme toggle ≥376 px, hero→search gap 18 px, 320 px overflow-free.
+- Large screens: container 90 rem (1440 px); prose 66 ch; descriptions 68 ch.
+- Semantics: pricing model ≠ licence; open source does not imply free (`isAccessibleForFree` only for
+  `free`, free filter / MCP `find_free_tools` free-only, facts text "Open source licence — price not
+  recorded"); JS/no-JS copy clarified; Hoppscotch self-hosting verified from official docs and consistent.
+
 ## Design tokens (mandated palette, WCAG-adjusted where needed)
 
 Light — *Ivory & Champagne*: `--color-bg #F8F6F0`, surface `#FFFEFA`, ink `#171715`,
