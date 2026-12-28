@@ -29,7 +29,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: encryption, cli-tools
 - summary: Modern file encryption tool and Go library with small explicit keys and no configuration.
 - pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Aider
 - id: aider
@@ -56,7 +56,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: productivity, desktop-apps, self-hosted
 - summary: Local-first workspace for notes, documents and kanban boards, built as an open-source Notion alternative.
 - pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## asdf
 - id: asdf
@@ -65,7 +65,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: package-management, developer-productivity
 - summary: Single CLI that manages multiple language runtime versions through a plugin system.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## ast-grep
 - id: ast-grep
@@ -74,7 +74,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: developer-productivity, cli-tools
 - summary: Structural search and rewrite tool for source code built on tree-sitter, with a Rust CLI and Node/Python bindings.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Authelia
 - id: authelia
@@ -83,7 +83,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: authentication, self-hosted
 - summary: Companion authentication and authorisation server that puts SSO and two-factor login in front of self-hosted services.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Authentik
 - id: authentik
@@ -101,7 +101,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: agent-frameworks, agent-orchestration
 - summary: Microsoft's framework for multi-agent conversations and event-driven agent systems.
 - pricing: open_source; licence: CC-BY-4.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## awesome-mcp-servers
 - id: awesome-mcp-servers
@@ -128,7 +128,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, developer-productivity
 - summary: cat clone with syntax highlighting, line numbers and Git change markers.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Beekeeper Studio
 - id: beekeeper-studio
@@ -137,7 +137,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: databases, desktop-apps
 - summary: SQL client and table editor with a clean interface and a free community edition.
 - pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Bitwarden
 - id: bitwarden
@@ -155,7 +155,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: browser-agents, ai-agents
 - summary: Python library that gives an LLM control of a Chrome browser to complete web tasks.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Bruno
 - id: bruno
@@ -182,7 +182,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: networking, self-hosted
 - summary: Web server and reverse proxy that obtains and renews TLS certificates automatically by default.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Cal.com
 - id: cal-com
@@ -191,7 +191,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: productivity, saas
 - summary: Scheduling infrastructure with booking pages, calendar sync and a self-hostable server.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Calibre
 - id: calibre
@@ -227,7 +227,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: customer-support, self-hosted
 - summary: Customer-support platform with a shared inbox, live chat widget and omnichannel messaging.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Chroma
 - id: chroma
@@ -263,7 +263,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: ai-image, local-ai
 - summary: Node-based interface for image diffusion workflows that run locally and can be scripted through an API.
 - pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Context7
 - id: context7
@@ -272,7 +272,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: mcp-servers, documentation
 - summary: MCP server and hosted service that injects up-to-date library documentation into prompts.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: True; MCP: True
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Continue
 - id: continue
@@ -289,8 +289,8 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/coollabsio/coolify
 - categories: hosting, self-hosted, devops
 - summary: Self-hosted platform for deploying applications, databases and static sites onto your own servers with Git-based deploys.
-- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
 
 ## Crawl4AI
 - id: crawl4ai
@@ -299,7 +299,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: ai-automation, browser-agents
 - summary: Python crawler that turns web pages into LLM-friendly Markdown with extraction strategies and caching.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## CrewAI
 - id: crewai
@@ -308,7 +308,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: agent-frameworks, agent-orchestration
 - summary: Framework that organises role-playing agents into crews and flows, independent of language-model frameworks.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Cryptomator
 - id: cryptomator
@@ -326,7 +326,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, developer-tools
 - summary: Command-line client and library for transferring data over HTTP, FTP, SFTP and many other protocols.
 - pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## CyberChef
 - id: cyberchef
@@ -371,7 +371,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: databases, desktop-apps
 - summary: Universal database client for SQL and NoSQL engines, with a free community edition and a paid enterprise edition.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## delta
 - id: git-delta
@@ -397,8 +397,8 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/freeCodeCamp/devdocs
 - categories: documentation, browser-utilities
 - summary: Searchable documentation browser covering hundreds of APIs, languages and tools, usable offline.
-- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
 
 ## difftastic
 - id: difftastic
@@ -407,7 +407,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: git-utilities, cli-tools
 - summary: Structural diff that compares code by syntax tree rather than line by line.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Dify
 - id: dify
@@ -451,8 +451,8 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/amir20/dozzle
 - categories: logging, containers
 - summary: Lightweight web viewer for Docker container logs with live streaming and search.
-- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
 
 ## dupeGuru
 - id: dupeguru
@@ -470,7 +470,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: collaboration, design-tools
 - summary: Virtual whiteboard with a hand-drawn style, real-time collaboration and end-to-end encrypted shared rooms.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## ExifCleaner
 - id: exifcleaner
@@ -497,7 +497,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, developer-productivity
 - summary: Modern replacement for ls with file icons, git status, extended attributes and a tree view.
 - pricing: open_source; licence: EUPL-1.2; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## faster-whisper
 - id: faster-whisper
@@ -506,7 +506,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: ai-audio, local-ai
 - summary: Reimplementation of Whisper on CTranslate2 that transcribes faster with lower memory use.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## FastMCP
 - id: fastmcp
@@ -524,7 +524,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, developer-productivity
 - summary: Simple and fast find alternative with sane defaults, regex support and .gitignore awareness.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## FFmpeg
 - id: ffmpeg
@@ -533,7 +533,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: video-utilities, audio-utilities, cli-tools
 - summary: Command-line toolkit for transcoding, filtering, recording and streaming audio and video.
 - pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## File Browser
 - id: file-browser
@@ -541,8 +541,8 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/filebrowser/filebrowser
 - categories: file-management, self-hosted
 - summary: Web-based file manager for a server directory, distributed as a single Go binary.
-- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
 
 ## Firecrawl
 - id: firecrawl
@@ -551,7 +551,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: ai-automation, browser-agents, self-hosted
 - summary: Crawler and scraper that returns LLM-ready Markdown or structured JSON, available hosted or self-hosted.
 - pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Flowise
 - id: flowise
@@ -560,7 +560,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: ai-automation, agent-frameworks
 - summary: Drag-and-drop builder for LLM chains and agents, packaged as a Node application with an API.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Forgejo
 - id: forgejo
@@ -587,7 +587,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, developer-productivity
 - summary: General-purpose interactive fuzzy finder for files, history and arbitrary lists in the terminal.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Gemini CLI
 - id: gemini-cli
@@ -605,7 +605,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: marketing, saas
 - summary: Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Git
 - id: git
@@ -614,7 +614,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: git-utilities, developer-tools
 - summary: Distributed version control system with staging areas, branching and signed commits.
 - pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Gitea
 - id: gitea
@@ -632,7 +632,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: mcp-servers, developer-tools
 - summary: Official MCP server that exposes GitHub repositories, issues, pull requests and code search to MCP clients.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: True; MCP: True
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## GitUI
 - id: gitui
@@ -641,7 +641,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: git-utilities, cli-tools
 - summary: Fast terminal Git client written in Rust with staging, log and branch views.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Google Search Console
 - id: google-search-console
@@ -659,7 +659,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: local-ai, desktop-apps
 - summary: Desktop app and Python SDK for running quantised models locally, with a built-in local document chat.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Grafana
 - id: grafana
@@ -677,7 +677,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: logging, monitoring
 - summary: Log aggregation system that indexes labels instead of full text, keeping storage costs low.
 - pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Graphiti
 - id: graphiti
@@ -686,7 +686,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: agent-memory, vector-databases
 - summary: Temporal knowledge-graph framework for agents that tracks how facts change over time.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## HandBrake
 - id: handbrake
@@ -704,7 +704,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: networking, self-hosted, privacy-utilities
 - summary: Self-hosted implementation of the Tailscale control server for mesh VPN coordination.
 - pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Helix
 - id: helix
@@ -731,7 +731,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: api-testing, cli-tools
 - summary: Terminal client for HTTP requests with JSON-first output, syntax highlighting and a friendlier request syntax than curl.
 - pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Hugging Face Hub
 - id: hugging-face
@@ -749,7 +749,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, testing
 - summary: Command-line benchmarking tool with warmup runs, statistical analysis and export to JSON.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## ImageMagick
 - id: imagemagick
@@ -775,7 +775,7 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/invoke-ai/InvokeAI
 - categories: ai-image, local-ai
 - summary: Local image generation studio with a unified canvas, model management and a web interface.
-- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
 ## IT-Tools
@@ -784,7 +784,7 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/CorentinTh/it-tools
 - categories: browser-utilities, developer-productivity
 - summary: Collection of browser utilities for developers and IT work: hashing, encoding, converters, generators and more.
-- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
 ## Jan
@@ -794,7 +794,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: local-ai, desktop-apps
 - summary: Desktop chat application that runs local models offline and can connect to OpenAI-compatible endpoints.
 - pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## jq
 - id: jq
@@ -803,7 +803,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, data-processing
 - summary: Command-line JSON processor for filtering, transforming and formatting JSON.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## JSON Crack
 - id: json-crack
@@ -811,7 +811,7 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/AykutSarac/jsoncrack
 - categories: browser-utilities, data-processing
 - summary: Turns JSON, YAML, CSV and XML into an interactive graph you can explore in the browser.
-- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: True; API: None; MCP: None
+- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: None; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
 ## just
@@ -821,7 +821,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, developer-productivity
 - summary: Command runner that saves project recipes in a Justfile and runs them with tab completion.
 - pricing: open_source; licence: CC0-1.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## k6
 - id: k6
@@ -839,7 +839,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: password-managers, desktop-apps
 - summary: Offline password manager that stores credentials in a local encrypted KDBX file, with browser integration.
 - pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Keycloak
 - id: keycloak
@@ -875,7 +875,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: git-utilities, cli-tools
 - summary: Terminal UI for staging hunks, resolving conflicts, rebasing and browsing Git history.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Lefthook
 - id: lefthook
@@ -938,7 +938,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: local-ai, desktop-apps
 - summary: Desktop application for downloading and running local models with a local OpenAI-compatible server.
 - pricing: free; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## LocalAI
 - id: localai
@@ -946,8 +946,8 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/mudler/LocalAI
 - categories: local-ai, llm-infrastructure
 - summary: Drop-in OpenAI-compatible API server for local models covering text, images, audio and embeddings.
-- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
 
 ## LocalSend
 - id: localsend
@@ -983,7 +983,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: mcp-servers, developer-tools
 - summary: Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: True
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Mem0
 - id: mem0
@@ -1010,7 +1010,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: analytics, databases
 - summary: Business-intelligence tool that lets non-technical users query databases and build dashboards.
 - pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Metaryo
 - id: metaryo
@@ -1019,7 +1019,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: metadata-tools, metadata-removal
 - summary: Browser tool that shows and removes EXIF, GPS, XMP and IPTC metadata from photos, video, audio and PDFs without re-encoding.
 - pricing: free; licence: Proprietary; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## micro
 - id: micro
@@ -1099,8 +1099,8 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/netdata/netdata
 - categories: monitoring, self-hosted
 - summary: Real-time monitoring agent with automatic metric discovery and per-second dashboards.
-- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
 
 ## NocoDB
 - id: nocodb
@@ -1127,7 +1127,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: tool-registries, mcp-servers
 - summary: Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Ollama
 - id: ollama
@@ -1135,7 +1135,7 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/ollama/ollama
 - categories: local-ai, llm-infrastructure
 - summary: Runs open-weight language models locally with one command, a local API and a model library.
-- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
 ## Open WebUI
@@ -1145,7 +1145,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: ai-assistants, self-hosted
 - summary: Self-hosted chat interface for Ollama and OpenAI-compatible APIs, with users, workspaces and document chat.
 - pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## OpenHands
 - id: openhands
@@ -1154,7 +1154,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: ai-agents, ai-coding
 - summary: Open-source software engineering agent that runs in a sandboxed container with a browser, shell and editor.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## PairDrop
 - id: pairdrop
@@ -1172,7 +1172,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: file-converters, documentation
 - summary: Document converter between Markdown, DOCX, HTML, LaTeX, EPUB, PPTX and dozens of other formats.
 - pricing: open_source; licence: GPL-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## PDF.js
 - id: pdfjs
@@ -1181,7 +1181,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: pdf-tools, browser-utilities
 - summary: JavaScript PDF renderer used by Firefox; renders documents in the browser without a plugin.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## pdfcpu
 - id: pdfcpu
@@ -1190,7 +1190,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: pdf-tools, cli-tools
 - summary: Go command-line and library toolkit for validating, merging, splitting and stamping PDFs.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Penpot
 - id: penpot
@@ -1244,7 +1244,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: mcp-servers, browser-agents
 - summary: MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: True
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## pnpm
 - id: pnpm
@@ -1280,7 +1280,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: analytics, self-hosted
 - summary: Product analytics suite with session replay, feature flags and experiments, offered as cloud or self-hosted.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Postman
 - id: postman
@@ -1289,7 +1289,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: api-testing, api-development
 - summary: API platform with collections, environments, mock servers and monitoring, used as the reference point in API tool comparisons.
 - pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## pre-commit
 - id: pre-commit
@@ -1298,7 +1298,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: git-utilities, developer-productivity
 - summary: Framework for running linters, formatters and custom hooks automatically before each commit.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Privacy Badger
 - id: privacy-badger
@@ -1315,7 +1315,7 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/PrivateBin/PrivateBin
 - categories: privacy-utilities, self-hosted
 - summary: Pastebin that encrypts text in the browser and stores only the ciphertext on the server.
-- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
 ## Prometheus
@@ -1334,7 +1334,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: public-apis, tool-registries
 - summary: Community-maintained Markdown list of free public APIs grouped by category, with authentication and TLS columns.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## pytest
 - id: pytest
@@ -1361,7 +1361,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: pdf-tools, cli-tools
 - summary: Command-line PDF transformer that linearises, encrypts, decrypts, splits and validates PDF files.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## QR Code Monkey
 - id: qr-code-monkey
@@ -1379,7 +1379,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: rag-tools, self-hosted
 - summary: RAG engine built on deep document understanding, with chunking templates and citation output.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Regex101
 - id: regex101
@@ -1406,7 +1406,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: developer-tools, saas
 - summary: Transactional email API for developers with React-based templates and delivery logs.
 - pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## ripgrep
 - id: ripgrep
@@ -1415,7 +1415,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, developer-productivity
 - summary: Recursive regular-expression search that respects .gitignore files by default.
 - pricing: open_source; licence: Unlicense; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Ruff
 - id: ruff
@@ -1424,7 +1424,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: developer-productivity, cli-tools
 - summary: Python linter and formatter written in Rust, replacing Flake8, Black and isort in one binary.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Runtipi
 - id: runtipi
@@ -1442,7 +1442,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: api-development, documentation
 - summary: OpenAPI reference generator with an interactive API client and framework integrations.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Scriptiii
 - id: scriptiii
@@ -1451,7 +1451,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: browser-utilities, file-converters
 - summary: Browser-based utility suite of 204 tools for images, PDFs, lookups, calculators and developer formats, with processing done in the tab and no accounts.
 - pricing: free; licence: Proprietary; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Scriptiii AI Tools
 - id: scriptiii-ai-tools
@@ -1469,7 +1469,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: browser-utilities, design-tools
 - summary: Browser text-styling tool that previews and copies 248 Unicode font styles, symbols and bio templates without uploading text.
 - pricing: free; licence: Proprietary; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## ShellCheck
 - id: shellcheck
@@ -1531,7 +1531,7 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/Stirling-Tools/Stirling-PDF
 - categories: pdf-tools, self-hosted
 - summary: Self-hosted PDF workbench for merging, splitting, converting, OCR and signing files, run with Docker or a jar.
-- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
 ## Supabase
@@ -1541,7 +1541,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: databases, hosting, self-hosted
 - summary: Postgres-based backend platform with authentication, storage, realtime subscriptions and edge functions.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Swagger UI
 - id: swagger-ui
@@ -1558,7 +1558,7 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/syncthing/syncthing
 - categories: file-management, self-hosted
 - summary: Continuous peer-to-peer folder synchronisation between devices with no central server.
-- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
+- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
 ## TablePlus
@@ -1568,7 +1568,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: databases, desktop-apps
 - summary: Native database GUI for MySQL, PostgreSQL, SQLite and other engines; the free version is limited per session.
 - pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Tally
 - id: tally
@@ -1595,7 +1595,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: ocr, ai-image
 - summary: Open-source OCR engine with command-line and library interfaces; ships trained data for more than 100 languages.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## tldraw
 - id: tldraw
@@ -1613,7 +1613,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, developer-tools
 - summary: Counts lines of code, comments and blank lines by language across a repository.
 - pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Traefik
 - id: traefik
@@ -1631,7 +1631,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: crm, saas, self-hosted
 - summary: Open-source CRM with a modern UI, custom objects and a GraphQL API.
 - pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## uBlock Origin
 - id: ublock-origin
@@ -1649,7 +1649,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: analytics, self-hosted
 - summary: Privacy-focused web analytics with a simple dashboard, MySQL or PostgreSQL storage and an API.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Unstructured
 - id: unstructured
@@ -1658,7 +1658,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: rag-tools, data-processing
 - summary: Python library that cleans and partitions documents into elements for retrieval pipelines.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Uptime Kuma
 - id: uptime-kuma
@@ -1666,8 +1666,8 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/louislam/uptime-kuma
 - categories: monitoring, self-hosted
 - summary: Self-hosted uptime monitor with web, TCP and DNS checks, status pages and notification integrations.
-- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
 
 ## uv
 - id: uv
@@ -1676,7 +1676,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: package-management, developer-productivity
 - summary: Python package and project manager written in Rust with lockfiles, virtualenvs and managed interpreters.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Valkey
 - id: valkey
@@ -1685,7 +1685,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: databases, self-hosted
 - summary: In-memory key-value store forked from Redis after its 2024 licence change, maintained under a Linux Foundation project.
 - pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Vaultwarden
 - id: vaultwarden
@@ -1693,8 +1693,8 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/dani-garcia/vaultwarden
 - categories: password-managers, self-hosted
 - summary: Lightweight Rust server compatible with Bitwarden clients, for self-hosting a password vault.
-- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
 
 ## VeraCrypt
 - id: veracrypt
@@ -1712,7 +1712,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: project-management, self-hosted
 - summary: Self-hosted to-do and project manager with lists, kanban boards, reminders and CalDAV sync.
 - pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Visual Studio Code
 - id: visual-studio-code
@@ -1739,7 +1739,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: testing, developer-tools
 - summary: Unit test framework powered by Vite, with a Jest-compatible API and fast watch mode.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## vLLM
 - id: vllm
@@ -1757,7 +1757,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: code-editors, privacy-utilities
 - summary: Community-built binaries of VS Code with telemetry disabled and the Microsoft-branded services removed.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Watchtower
 - id: watchtower
@@ -1784,7 +1784,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: ai-audio, local-ai
 - summary: C/C++ port of Whisper for CPU and Apple silicon inference with no Python dependency.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## WireMock
 - id: wiremock
@@ -1820,7 +1820,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: cli-tools, data-processing
 - summary: Command-line YAML, JSON and XML processor with jq-style syntax.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## Zed
 - id: zed
@@ -1829,7 +1829,7 @@ Licence of this document and the dataset: CC0-1.0.
 - categories: code-editors
 - summary: GPU-accelerated code editor with collaborative editing, built-in terminals and an extension system.
 - pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
-- verification: maintainer_submitted as of 2026-12-28
+- verification: verified as of 2026-12-28
 
 ## ZXing
 - id: zxing

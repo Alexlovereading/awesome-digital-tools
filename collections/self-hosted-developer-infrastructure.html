@@ -3,29 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>Self-hosted developer infrastructure — Awesome Digital Tools</title>
-<meta name="description" content="A typical stack is Gitea or Forgejo for Git, Woodpecker CI for pipelines, Coolify, Dokploy or CapRover for deployments, and Traefik or Caddy for TLS and routing">
+<meta name="description" content="A typical stack is Gitea or Forgejo for Git, Woodpecker CI for pipelines, Coolify, Dokploy or CapRover for deployments, and Traefik or Caddy for TLS and…">
 <link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/collections/self-hosted-developer-infrastructure.html">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome Digital Tools">
 <meta property="og:title" content="Self-hosted developer infrastructure — Awesome Digital Tools">
-<meta property="og:description" content="A typical stack is Gitea or Forgejo for Git, Woodpecker CI for pipelines, Coolify, Dokploy or CapRover for deployments, and Traefik or Caddy for TLS and routing. Add Uptime Kuma for checks and Dozzle ">
+<meta property="og:description" content="A typical stack is Gitea or Forgejo for Git, Woodpecker CI for pipelines, Coolify, Dokploy or CapRover for deployments, and Traefik or Caddy for TLS and…">
 <meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/collections/self-hosted-developer-infrastructure.html">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Self-hosted developer infrastructure", "description": "A typical stack is Gitea or Forgejo for Git, Woodpecker CI for pipelines, Coolify, Dokploy or CapRover for deployments, and Traefik or Caddy for TLS and routing. Add Uptime Kuma for checks and Dozzle for container logs. Every item runs on a single small server with Docker.", "url": "https://zer-0ne.github.io/awesome-digital-tools/collections/self-hosted-developer-infrastructure.html"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do I need to run my own Git hosting, CI and deployments?", "acceptedAnswer": {"@type": "Answer", "text": "A typical stack is Gitea or Forgejo for Git, Woodpecker CI for pipelines, Coolify, Dokploy or CapRover for deployments, and Traefik or Caddy for TLS and routing. Add Uptime Kuma for checks and Dozzle for container logs. Every item runs on a single small server with Docker."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "Collections", "item": "https://zer-0ne.github.io/awesome-digital-tools/collections/"}, {"@type": "ListItem", "position": 3, "name": "Self-hosted developer infrastructure", "item": "https://zer-0ne.github.io/awesome-digital-tools/collections/self-hosted-developer-infrastructure.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 2, "name": "Collections", "item": "https://zer-0ne.github.io/awesome-digital-tools/collections/"}, {"@type": "ListItem", "position": 3, "name": "Self-hosted developer infrastructure", "item": "https://zer-0ne.github.io/awesome-digital-tools/collections/self-hosted-developer-infrastructure.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site">
+<header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="../">Awesome Digital Tools</a>
-    <nav class="main" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/" aria-current="page">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+    <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
+    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/" aria-current="page">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/">Docs</a><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
+  </div>
+  <div class="wrap">
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li></ul></nav>
   </div>
 </header>
 <main id="main">
@@ -34,52 +45,51 @@
   
 <h1>Self-hosted developer infrastructure</h1>
 <p class="lede">What do I need to run my own Git hosting, CI and deployments?</p>
-<div class="note"><p>A typical stack is Gitea or Forgejo for Git, Woodpecker CI for pipelines, Coolify, Dokploy or CapRover for deployments, and Traefik or Caddy for TLS and routing. Add Uptime Kuma for checks and Dozzle for container logs. Every item runs on a single small server with Docker.</p></div>
+<div class="callout"><p>A typical stack is Gitea or Forgejo for Git, Woodpecker CI for pipelines, Coolify, Dokploy or CapRover for deployments, and Traefik or Caddy for TLS and routing. Add Uptime Kuma for checks and Dozzle for container logs. Every item runs on a single small server with Docker.</p></div>
 <h2>How these were selected</h2>
 <p>Listed tools with self_hosted: true that cover Git hosting, CI, deployment, routing, monitoring or container logs.</p>
-<p class="small muted">Criteria checked 2026-12-28 · 10 tools · sorted by relevance to the question.</p>
+<p class="small muted">Criteria checked 2026-12-28 · 10 tools</p>
 <h2>The list</h2>
-<table>
-<caption class="small muted">Facts as published on each tool's own page; "unknown" means not verified.</caption>
-<thead><tr><th>Tool</th><th>What it does</th><th>Pricing</th><th>Licence</th><th>Self-hosted</th><th>No signup</th><th>Verification</th></tr></thead>
-<tbody><tr><td><a href="../tools/gitea.html">Gitea</a></td><td>Lightweight self-hosted Git service with issues, pull requests, packages and CI.</td><td>open_source</td><td>MIT</td><td>yes</td><td>yes</td><td>verified<br><span class="muted small">2026-12-28</span></td></tr><tr><td><a href="../tools/forgejo.html">Forgejo</a></td><td>Self-hosted Git forge governed by a non-profit, with issues, pull requests and a built-in CI runner.</td><td>open_source</td><td>—</td><td>yes</td><td>unknown</td><td>maintainer_submitted<br><span class="muted small">2026-12-28</span></td></tr><tr><td><a href="../tools/woodpecker-ci.html">Woodpecker CI</a></td><td>Container-based continuous integration server that plugs into Gitea, Forgejo and GitHub.</td><td>open_source</td><td>Apache-2.0</td><td>yes</td><td>unknown</td><td>verified<br><span class="muted small">2026-12-28</span></td></tr><tr><td><a href="../tools/coolify.html">Coolify</a></td><td>Self-hosted platform for deploying applications, databases and static sites onto your own servers with Git-based deploys.</td><td>open_source</td><td>Apache-2.0</td><td>yes</td><td>yes</td><td>maintainer_submitted<br><span class="muted small">2026-12-28</span></td></tr><tr><td><a href="../tools/dokploy.html">Dokploy</a></td><td>Self-hosted deployment platform built on Docker Swarm and Traefik with a web dashboard and CLI.</td><td>open_source</td><td>—</td><td>yes</td><td>yes</td><td>verified<br><span class="muted small">2026-12-28</span></td></tr><tr><td><a href="../tools/caprover.html">CapRover</a></td><td>Self-hosted app and database deployment server with one-click app templates and automatic HTTPS.</td><td>open_source</td><td>—</td><td>yes</td><td>yes</td><td>verified<br><span class="muted small">2026-12-28</span></td></tr><tr><td><a href="../tools/traefik.html">Traefik</a></td><td>Reverse proxy and load balancer that discovers services from Docker, Kubernetes and other providers and issues certificates automatically.</td><td>open_source</td><td>MIT</td><td>yes</td><td>unknown</td><td>verified<br><span class="muted small">2026-12-28</span></td></tr><tr><td><a href="../tools/caddy.html">Caddy</a></td><td>Web server and reverse proxy that obtains and renews TLS certificates automatically by default.</td><td>open_source</td><td>Apache-2.0</td><td>yes</td><td>unknown</td><td>maintainer_submitted<br><span class="muted small">2026-12-28</span></td></tr><tr><td><a href="../tools/uptime-kuma.html">Uptime Kuma</a></td><td>Self-hosted uptime monitor with web, TCP and DNS checks, status pages and notification integrations.</td><td>open_source</td><td>MIT</td><td>yes</td><td>yes</td><td>maintainer_submitted<br><span class="muted small">2026-12-28</span></td></tr><tr><td><a href="../tools/dozzle.html">Dozzle</a></td><td>Lightweight web viewer for Docker container logs with live streaming and search.</td><td>open_source</td><td>MIT</td><td>yes</td><td>yes</td><td>maintainer_submitted<br><span class="muted small">2026-12-28</span></td></tr></tbody></table>
-<p class="small muted">Pricing and limits change. Check the vendor page before relying on a row; the verification date tells you when we last did.</p>
-<p><a href="../collections/">All collections →</a></p>
+<ul class="rows"><li class="row" data-tool data-search="gitea lightweight self-hosted git service with issues, pull requests, packages and ci.  self-hosting ci-cd diffing collaboration self-hosting github gitlab self-hosted docker linux web" data-cats="git-utilities self-hosted devops" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="true" data-api="true" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/gitea.html"><span class="row-name">Gitea</span><span class="row-desc">Lightweight self-hosted Git service with issues, pull requests, packages and CI.</span><span class="row-meta"><span class="tag">Git Utilities</span> <span class="tag">Self-Hosted Software</span><span>open source · self-hosted · no signup · CLI · API</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="forgejo self-hosted git forge governed by a non-profit, with issues, pull requests and a built-in ci runner.  self-hosting ci-cd diffing collaboration self-hosting github self-hosted docker linux web" data-cats="git-utilities self-hosted devops" data-pricing="open_source" data-open_source="false" data-self_hosted="true" data-no_signup="false" data-api="true" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/forgejo.html"><span class="row-name">Forgejo</span><span class="row-desc">Self-hosted Git forge governed by a non-profit, with issues, pull requests and a built-in CI runner.</span><span class="row-meta"><span class="tag">Git Utilities</span> <span class="tag">Self-Hosted Software</span><span>open source · self-hosted · CLI · API</span><span class="pill pill-submitted">Maintainer-submitted</span></span></a></li><li class="row" data-tool data-search="woodpecker ci container-based continuous integration server that plugs into gitea, forgejo and github.  ci-cd self-hosting deployment  self-hosted docker linux" data-cats="ci-cd self-hosted devops" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="false" data-api="true" data-mcp="false" data-cli="false"><a class="row-link" href="../tools/woodpecker-ci.html"><span class="row-name">Woodpecker CI</span><span class="row-desc">Container-based continuous integration server that plugs into Gitea, Forgejo and GitHub.</span><span class="row-meta"><span class="tag">CI/CD</span> <span class="tag">Self-Hosted Software</span><span>open source · self-hosted · API</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="coolify self-hosted platform for deploying applications, databases and static sites onto your own servers with git-based deploys.  deployment self-hosting container-management deployment self-hosting heroku vercel self-hosted docker linux" data-cats="hosting self-hosted devops" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="false" data-api="true" data-mcp="false" data-cli="false"><a class="row-link" href="../tools/coolify.html"><span class="row-name">Coolify</span><span class="row-desc">Self-hosted platform for deploying applications, databases and static sites onto your own servers with Git-based deploys.</span><span class="row-meta"><span class="tag">Hosting and Deployment</span> <span class="tag">Self-Hosted Software</span><span>open source · self-hosted · API</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="dokploy self-hosted deployment platform built on docker swarm and traefik with a web dashboard and cli.  deployment self-hosting container-management deployment self-hosting heroku self-hosted docker linux" data-cats="hosting self-hosted devops" data-pricing="open_source" data-open_source="false" data-self_hosted="true" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/dokploy.html"><span class="row-name">Dokploy</span><span class="row-desc">Self-hosted deployment platform built on Docker Swarm and Traefik with a web dashboard and CLI.</span><span class="row-meta"><span class="tag">Hosting and Deployment</span> <span class="tag">Self-Hosted Software</span><span>open source · self-hosted · no signup · CLI</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="caprover self-hosted app and database deployment server with one-click app templates and automatic https.  deployment self-hosting container-management deployment self-hosting  self-hosted docker linux" data-cats="hosting self-hosted" data-pricing="open_source" data-open_source="false" data-self_hosted="true" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/caprover.html"><span class="row-name">CapRover</span><span class="row-desc">Self-hosted app and database deployment server with one-click app templates and automatic HTTPS.</span><span class="row-meta"><span class="tag">Hosting and Deployment</span> <span class="tag">Self-Hosted Software</span><span>open source · self-hosted · no signup · CLI</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="traefik reverse proxy and load balancer that discovers services from docker, kubernetes and other providers and issues certificates automatically.  deployment self-hosting deployment self-hosting  docker linux self-hosted" data-cats="networking self-hosted devops" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="false" data-api="false" data-mcp="false" data-cli="false"><a class="row-link" href="../tools/traefik.html"><span class="row-name">Traefik</span><span class="row-desc">Reverse proxy and load balancer that discovers services from Docker, Kubernetes and other providers and issues certificates automatically.</span><span class="row-meta"><span class="tag">Networking</span> <span class="tag">Self-Hosted Software</span><span>open source · self-hosted</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="caddy web server and reverse proxy that obtains and renews tls certificates automatically by default.  deployment self-hosting deployment self-hosting  linux macos windows docker" data-cats="networking self-hosted" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="false" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/caddy.html"><span class="row-name">Caddy</span><span class="row-desc">Web server and reverse proxy that obtains and renews TLS certificates automatically by default.</span><span class="row-meta"><span class="tag">Networking</span> <span class="tag">Self-Hosted Software</span><span>open source · self-hosted · CLI</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="uptime kuma self-hosted uptime monitor with web, tcp and dns checks, status pages and notification integrations.  monitoring alerting self-hosting monitoring uptime robot docker self-hosted linux" data-cats="monitoring self-hosted" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="false" data-api="false" data-mcp="false" data-cli="false"><a class="row-link" href="../tools/uptime-kuma.html"><span class="row-name">Uptime Kuma</span><span class="row-desc">Self-hosted uptime monitor with web, TCP and DNS checks, status pages and notification integrations.</span><span class="row-meta"><span class="tag">Monitoring</span> <span class="tag">Self-Hosted Software</span><span>open source · self-hosted</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="dozzle lightweight web viewer for docker container logs with live streaming and search.  logging container-management debugging monitoring  docker self-hosted" data-cats="logging containers" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="false" data-api="false" data-mcp="false" data-cli="false"><a class="row-link" href="../tools/dozzle.html"><span class="row-name">Dozzle</span><span class="row-desc">Lightweight web viewer for Docker container logs with live streaming and search.</span><span class="row-meta"><span class="tag">Logging</span> <span class="tag">Docker and Podman</span><span>open source · self-hosted</span><span class="pill pill-verified">Verified</span></span></a></li></ul>
+<p class="small muted" style="margin-top:1rem">Pricing and limits change. Each row links to a tool page with its sources and check date.</p>
 
   </div>
 </main>
-<footer class="site">
-  <div class="wrap footer-cols">
-    <div>
-      <strong>Awesome Digital Tools</strong>
-      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="small">Generated 2026-12-28. 204 listings.</p>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="about">
+      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
+      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
     </div>
     <div>
-      <strong>Browse</strong>
-      <ul class="small">
+      <h2>Browse</h2>
+      <ul>
         <li><a href="../tools/">All tools</a></li>
         <li><a href="../categories/">Categories</a></li>
         <li><a href="../collections/">Collections</a></li>
         <li><a href="../comparisons/">Comparisons</a></li>
+        <li><a href="../recent.html">Recently added</a></li>
       </ul>
     </div>
     <div>
-      <strong>For machines</strong>
-      <ul class="small">
+      <h2>For machines</h2>
+      <ul>
         <li><a href="../catalog.json">catalog.json</a></li>
         <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
         <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../schema.json">schema.json</a></li>
         <li><a href="../llms.txt">llms.txt</a></li>
       </ul>
     </div>
     <div>
-      <strong>Contribute</strong>
-      <ul class="small">
-        <li><a href="../docs/submit.html">Submit a tool</a></li>
+      <h2>Contribute</h2>
+      <ul>
+        <li><a href="../contribute.html">Submit a tool</a></li>
         <li><a href="../docs/contributing.html">Contributing guide</a></li>
         <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">What "verified" means</a></li>
+        <li><a href="../docs/verification.html">Verification</a></li>
+        <li><a href="../embed.html">Embed the catalog</a></li>
       </ul>
     </div>
   </div>

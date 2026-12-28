@@ -3,34 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>Badge — Awesome Digital Tools</title>
 <meta name="description" content="Badge — how the Awesome Digital Tools directory works and how to take part.">
 <link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/docs/badge.html">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome Digital Tools">
 <meta property="og:title" content="Badge — Awesome Digital Tools">
 <meta property="og:description" content="Badge — how the Awesome Digital Tools directory works and how to take part.">
 <meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/docs/badge.html">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": null}, {"@type": "ListItem", "position": 3, "name": "Badge", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/badge.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 3, "name": "Badge", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/badge.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site">
+<header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="../">Awesome Digital Tools</a>
-    <nav class="main" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+    <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
+    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
+  </div>
+  <div class="wrap">
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li></ul></nav>
   </div>
 </header>
 <main id="main">
   <div class="wrap">
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li aria-current="page">Docs</li><li aria-current="page">Badge</li></ol></nav>
-  <h1>Badge</h1>
-<div class="doc"><p>An optional badge for projects that are listed here. Nothing about your listing depends on adding it — there is no backlink requirement, and no ranking benefit.</p>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li><a href="../docs/">Docs</a></li><li aria-current="page">Badge</li></ol></nav>
+  <article class="prose"><h1>Badge</h1>
+<p>An optional badge for projects that are listed here. Nothing about your listing depends on adding it — there is no backlink requirement, and no ranking benefit.</p>
 <pre><code>&lt;a href=&quot;https://zer-0ne.github.io/awesome-digital-tools/&quot;&gt;
   &lt;img src=&quot;https://zer-0ne.github.io/awesome-digital-tools/assets/badge.svg&quot;
        alt=&quot;Listed on Awesome Digital Tools&quot; width=&quot;180&quot; height=&quot;28&quot;&gt;
@@ -38,42 +49,44 @@
 <p>Markdown:</p>
 <pre><code>[![Listed on Awesome Digital Tools](https://zer-0ne.github.io/awesome-digital-tools/assets/badge.svg)](https://zer-0ne.github.io/awesome-digital-tools/)</code></pre>
 <p>Or copy <code>assets/badge.svg</code> into your repository and self-host it — the SVG has no external references and no fonts to load.</p>
-<p><strong>It will 404 until the site is deployed.</strong> The site is built but not published while the repository is private; the URL above is the intended address, not a live one yet.</p></div>
-<p class="small muted">Source: <code>BADGE.md</code> in the repository.</p>
+<p><strong>It will 404 until the site is deployed.</strong> The site is built but not published while the repository is private; the URL above is the intended address, not a live one yet.</p></article>
   </div>
 </main>
-<footer class="site">
-  <div class="wrap footer-cols">
-    <div>
-      <strong>Awesome Digital Tools</strong>
-      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="small">Generated 2026-12-28. 204 listings.</p>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="about">
+      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
+      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
     </div>
     <div>
-      <strong>Browse</strong>
-      <ul class="small">
+      <h2>Browse</h2>
+      <ul>
         <li><a href="../tools/">All tools</a></li>
         <li><a href="../categories/">Categories</a></li>
         <li><a href="../collections/">Collections</a></li>
         <li><a href="../comparisons/">Comparisons</a></li>
+        <li><a href="../recent.html">Recently added</a></li>
       </ul>
     </div>
     <div>
-      <strong>For machines</strong>
-      <ul class="small">
+      <h2>For machines</h2>
+      <ul>
         <li><a href="../catalog.json">catalog.json</a></li>
         <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
         <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../schema.json">schema.json</a></li>
         <li><a href="../llms.txt">llms.txt</a></li>
       </ul>
     </div>
     <div>
-      <strong>Contribute</strong>
-      <ul class="small">
-        <li><a href="../docs/submit.html">Submit a tool</a></li>
+      <h2>Contribute</h2>
+      <ul>
+        <li><a href="../contribute.html">Submit a tool</a></li>
         <li><a href="../docs/contributing.html">Contributing guide</a></li>
         <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">What "verified" means</a></li>
+        <li><a href="../docs/verification.html">Verification</a></li>
+        <li><a href="../embed.html">Embed the catalog</a></li>
       </ul>
     </div>
   </div>

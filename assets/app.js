@@ -1,78 +1,223 @@
-/* Progressive enhancement only. Every page works without this file. */
+/* Awesome Digital Tools — progressive enhancement only.
+   Every page works without this file: navigation, theme, forms and the tool list are HTML. */
 (function () {
   "use strict";
 
-  // Theme toggle (stored preference wins over prefers-color-scheme)
+  /* ---------------------------------------------------------------- theme */
   var root = document.documentElement;
+  var btn = document.getElementById("theme-toggle");
+  function isDark() {
+    var t = root.getAttribute("data-theme");
+    if (t) return t === "dark";
+    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function paintToggle() {
+    if (!btn) return;
+    btn.textContent = isDark() ? "Light" : "Dark";
+    btn.setAttribute("aria-pressed", String(isDark()));
+    btn.setAttribute("aria-label", isDark() ? "Switch to light theme" : "Switch to dark theme");
+  }
   try {
     var saved = localStorage.getItem("adt-theme");
     if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
   } catch (e) { /* storage blocked */ }
-  var btn = document.getElementById("theme-toggle");
   if (btn) {
     btn.hidden = false;
+    paintToggle();
     btn.addEventListener("click", function () {
-      var current = root.getAttribute("data-theme");
-      var isDark = current ? current === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-      var next = isDark ? "light" : "dark";
+      var next = isDark() ? "light" : "dark";
       root.setAttribute("data-theme", next);
       try { localStorage.setItem("adt-theme", next); } catch (e) { /* ignore */ }
-      btn.textContent = next === "dark" ? "Light mode" : "Dark mode";
+      paintToggle();
+    });
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(prefers-color-scheme: dark)");
+      if (mq.addEventListener) mq.addEventListener("change", paintToggle);
+    }
+  }
+
+  /* ------------------------------------------------------------ mobile nav */
+  var menuBtn = document.getElementById("menu-btn");
+  var mobileNav = document.getElementById("mobile-nav");
+  if (menuBtn && mobileNav) {
+    function setMenu(open) {
+      if (open) mobileNav.removeAttribute("hidden"); else mobileNav.setAttribute("hidden", "");
+      menuBtn.setAttribute("aria-expanded", String(open));
+      menuBtn.textContent = open ? "Close" : "Menu";
+    }
+    menuBtn.addEventListener("click", function () {
+      var open = mobileNav.hasAttribute("hidden");
+      setMenu(open);
+      if (open) {
+        var first = mobileNav.querySelector("a");
+        if (first) first.focus();
+      }
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && !mobileNav.hasAttribute("hidden")) {
+        setMenu(false);
+        menuBtn.focus();
+      }
     });
   }
 
-  // Catalogue filter: data-filter-form on a <form> with data-tools list items
+  /* --------------------------------------------------------------- filters */
   var form = document.querySelector("[data-filter-form]");
   var list = document.getElementById("tool-list");
   if (!form || !list) return;
-  var items = Array.prototype.slice.call(list.querySelectorAll("[data-tool]"));
-  var count = document.getElementById("result-count");
-  var empty = document.getElementById("no-results");
-  var fields = {
+
+  var countEl = document.getElementById("result-count");
+  var noteEl = document.getElementById("filter-note");
+  var emptyEl = document.getElementById("no-results");
+  var loadingEl = document.getElementById("loading");
+  var f = {
     q: form.querySelector('[name="q"]'),
     category: form.querySelector('[name="category"]'),
     pricing: form.querySelector('[name="pricing"]'),
     flag: form.querySelector('[name="flag"]')
   };
+  var serverRows = Array.prototype.slice.call(list.children);
+  var PAGE = 24;
+  var catalog = null;
+  var loading = false;
+  var shown = PAGE;
+  var queue = null;
 
-  function apply() {
-    var q = (fields.q && fields.q.value || "").trim().toLowerCase();
-    var terms = q.split(/\s+/).filter(Boolean);
-    var cat = fields.category && fields.category.value;
-    var pricing = fields.pricing && fields.pricing.value;
-    var flag = fields.flag && fields.flag.value;
-    var shown = 0;
-    items.forEach(function (el) {
-      var hay = el.getAttribute("data-search") || "";
-      var ok = terms.every(function (t) { return hay.indexOf(t) !== -1; });
-      if (ok && cat) ok = (el.getAttribute("data-cats") || "").split(" ").indexOf(cat) !== -1;
-      if (ok && pricing) ok = el.getAttribute("data-pricing") === pricing;
-      if (ok && flag) ok = el.getAttribute("data-" + flag) === "true";
-      el.classList.toggle("hidden", !ok);
-      if (ok) shown++;
-    });
-    if (count) count.textContent = shown + (shown === 1 ? " tool" : " tools");
-    if (empty) empty.classList.toggle("hidden", shown !== 0);
+  function active() {
+    return Boolean((f.q && f.q.value.trim()) || (f.category && f.category.value) ||
+                   (f.pricing && f.pricing.value) || (f.flag && f.flag.value));
   }
 
-  Object.keys(fields).forEach(function (k) {
-    if (fields[k]) fields[k].addEventListener("input", apply);
-  });
+  function matches(t) {
+    var q = (f.q && f.q.value || "").trim().toLowerCase();
+    var terms = q.split(/\s+/).filter(Boolean);
+    if (terms.length) {
+      var hay = [t.name, t.description, (t.tags || []).join(" "), (t.capabilities || []).join(" "),
+                 (t.use_cases || []).join(" "), (t.alternatives_to || []).join(" "),
+                 (t.supported_platforms || []).join(" ")].join(" ").toLowerCase();
+      for (var i = 0; i < terms.length; i++) if (hay.indexOf(terms[i]) === -1) return false;
+    }
+    if (f.category && f.category.value && (t.categories || []).indexOf(f.category.value) === -1) return false;
+    if (f.pricing && f.pricing.value && t.pricing.model !== f.pricing.value) return false;
+    if (f.flag && f.flag.value) {
+      var flag = f.flag.value;
+      var ok = flag === "free"
+        ? (t.pricing.model === "free" || t.pricing.model === "open_source")
+        : (flag === "self_hosted" ? t.self_hosted === true
+          : (flag === "no_signup" ? t.no_signup === true
+            : (t.integrations || {})[flag] === true));
+      if (!ok) return false;
+    }
+    return true;
+  }
+
+  function buildRow(t) {
+    var li = document.createElement("li");
+    li.className = "row";
+    var a = document.createElement("a");
+    a.className = "row-link";
+    a.href = "../tools/" + encodeURIComponent(t.id) + ".html";
+    var name = document.createElement("span");
+    name.className = "row-name";
+    name.textContent = t.name;
+    var desc = document.createElement("span");
+    desc.className = "row-desc";
+    desc.textContent = t.description;
+    var meta = document.createElement("span");
+    meta.className = "row-meta";
+    var bits = [t.pricing.model === "open_source" ? "open source" : t.pricing.model.replace(/_/g, " "),
+                t.self_hosted ? "self-hosted" : "", t.no_signup ? "no signup" : "",
+                (t.integrations || {}).cli ? "CLI" : "", (t.integrations || {}).api ? "API" : "",
+                (t.integrations || {}).mcp ? "MCP" : "", t.status === "unmaintained" ? "archived" : ""];
+    var span = document.createElement("span");
+    span.textContent = bits.filter(Boolean).join(" · ");
+    var pill = document.createElement("span");
+    pill.className = "pill " + (t.verification.status === "verified" ? "pill-verified" : "pill-submitted");
+    pill.textContent = t.verification.status === "verified" ? "Verified" : "Maintainer-submitted";
+    meta.appendChild(span);
+    meta.appendChild(pill);
+    a.appendChild(name); a.appendChild(desc); a.appendChild(meta);
+    li.appendChild(a);
+    return li;
+  }
+
+  function clearList() { while (list.firstChild) list.removeChild(list.firstChild); }
+
+  function updateUrl() {
+    var params = new URLSearchParams();
+    ["q", "category", "pricing", "flag"].forEach(function (k) { if (f[k] && f[k].value) params.set(k, f[k].value); });
+    var qs = params.toString();
+    try { history.replaceState(null, "", window.location.pathname + (qs ? "?" + qs : "")); } catch (e) { /* ignore */ }
+  }
+
+  function render() {
+    if (!catalog) return;
+    var out = [];
+    for (var i = 0; i < catalog.tools.length; i++) if (matches(catalog.tools[i])) out.push(catalog.tools[i]);
+    clearList();
+    out.slice(0, shown).forEach(function (t) { list.appendChild(buildRow(t)); });
+    if (countEl) countEl.textContent = out.length + (out.length === 1 ? " tool" : " tools");
+    if (noteEl) noteEl.textContent = active() ? " · matching your filters" : "";
+    if (emptyEl) emptyEl.classList.toggle("hidden", out.length !== 0);
+    if (out.length > shown) {
+      var more = document.createElement("p");
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "btn btn-ghost";
+      b.textContent = "Show " + Math.min(PAGE, out.length - shown) + " more";
+      b.addEventListener("click", function () { shown += PAGE; render(); });
+      more.appendChild(b); list.appendChild(more);
+    }
+    var pag = document.querySelector(".pagination");
+    if (pag && pag.parentNode) pag.parentNode.classList.toggle("hidden", active());
+  }
+
+  function apply() {
+    shown = PAGE;
+    updateUrl();
+    var pag = document.querySelector(".pagination");
+    if (!active()) {
+      clearList();
+      serverRows.forEach(function (r) { list.appendChild(r); });
+      if (countEl) countEl.textContent = serverRows.length + " tools";
+      if (noteEl) noteEl.textContent = "";
+      if (emptyEl) emptyEl.classList.add("hidden");
+      if (pag && pag.parentNode) pag.parentNode.classList.remove("hidden");
+      return;
+    }
+    if (catalog) { render(); return; }
+    if (loading) return;
+    loading = true;
+    if (loadingEl) loadingEl.classList.remove("hidden");
+    fetch(form.getAttribute("data-catalog") || "../catalog.json")
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (data) {
+        catalog = data;
+        if (loadingEl) loadingEl.classList.add("hidden");
+        loading = false;
+        render();
+      })
+      .catch(function (err) {
+        loading = false;
+        if (loadingEl) loadingEl.classList.add("hidden");
+        if (emptyEl) {
+          emptyEl.textContent = "Search could not load the catalogue (" + err.message + "). Clear the filters to see the full list.";
+          emptyEl.classList.remove("hidden");
+        }
+      });
+  }
+
+  function debounce(fn, ms) {
+    return function () { clearTimeout(queue); queue = setTimeout(fn, ms); };
+  }
+  var run = debounce(apply, 120);
+  Object.keys(f).forEach(function (k) { if (f[k]) f[k].addEventListener("input", run); });
   form.addEventListener("submit", function (ev) { ev.preventDefault(); apply(); });
 
-  // Deep link: /tools/?q=mcp&category=mcp-servers
+  /* deep link ?q=…&category=… */
   try {
-    var params = new URLSearchParams(window.location.search);
-    var has = false;
-    Object.keys(fields).forEach(function (k) {
-      if (fields[k] && params.get(k)) { fields[k].value = params.get(k); has = true; }
-    });
-    if (has) {
-      apply();
-      var state = { q: fields.q && fields.q.value, category: fields.category && fields.category.value };
-      history.replaceState(null, "", window.location.pathname + "?" + new URLSearchParams(
-        Object.keys(state).filter(function (k) { return state[k]; }).map(function (k) { return [k, state[k]]; })
-      ).toString());
-    }
-  } catch (e) { /* older browser: ignore */ }
+    var p = new URLSearchParams(window.location.search);
+    var deep = false;
+    ["q", "category", "pricing", "flag"].forEach(function (k) { if (p.get(k) && f[k]) { f[k].value = p.get(k); deep = true; } });
+    if (deep) apply();
+  } catch (e) { /* ignore */ }
 })();

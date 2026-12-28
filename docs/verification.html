@@ -3,34 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>What verified means — Awesome Digital Tools</title>
 <meta name="description" content="What verified means — how the Awesome Digital Tools directory works and how to take part.">
 <link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/docs/verification.html">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome Digital Tools">
 <meta property="og:title" content="What verified means — Awesome Digital Tools">
 <meta property="og:description" content="What verified means — how the Awesome Digital Tools directory works and how to take part.">
 <meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/docs/verification.html">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": null}, {"@type": "ListItem", "position": 3, "name": "What verified means", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/verification.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 3, "name": "What verified means", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/verification.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site">
+<header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="../">Awesome Digital Tools</a>
-    <nav class="main" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+    <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
+    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
+  </div>
+  <div class="wrap">
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li></ul></nav>
   </div>
 </header>
 <main id="main">
   <div class="wrap">
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li aria-current="page">Docs</li><li aria-current="page">What verified means</li></ol></nav>
-  <h1>What verified means</h1>
-<div class="doc"><p>The word is used in one specific way here, and the field is deliberately narrow.</p>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li><a href="../docs/">Docs</a></li><li aria-current="page">What verified means</li></ol></nav>
+  <article class="prose"><h1>What verified means</h1>
+<p>The word is used in one specific way here, and the field is deliberately narrow.</p>
 <table><thead><tr><th><code>verification.status</code></th><th>What it claims</th><th>What it does not claim</th></tr></thead><tbody><tr><td><code>verified</code></td><td>A maintainer read the official sources listed in <code>verification.sources</code> on <code>last_checked</code> and confirmed <strong>every value shown in the listing</strong></td><td>That the tool is good, safe, actively developed, or that its own marketing is true</td></tr><tr><td><code>maintainer_submitted</code></td><td>The values come from the vendor&#x27;s own material (or the submitter&#x27;s notes) and were <strong>not</strong> independently confirmed</td><td>Nothing beyond &quot;this is what they say&quot;</td></tr><tr><td><code>stale</code></td><td>It was verified, but <code>last_checked</code> is older than 180 days</td><td>Nothing current</td></tr><tr><td><code>unverified</code></td><td>A candidate that has not been checked. Kept in <code>data/candidates/</code>, never published</td><td>—</td></tr></tbody></table>
 <h2>A 200 response is not verification</h2>
 <p>An availability check proves the page loads. That is recorded separately, in <code>data/evidence/&lt;id&gt;.json</code> (<code>website.status</code>, <code>website.final_url</code>), and it does <strong>not</strong> change <code>verification.status</code>. A site can return 200 while the price, the licence and the feature list on it are all different from what a directory says.</p>
@@ -57,43 +68,45 @@
 <p>&quot;Other&quot;, or from the vendor page for a handful of non-GitHub projects;</p>
 <ul><li>identity and availability — official homepage fetched; status and title recorded;</li><li>explicit flags — matched against the fetched page text, with the unmatched ones recorded in</li></ul>
 <p><code>data/evidence/&lt;id&gt;.json</code> → <code>claims_unsupported</code>;</p>
-<ul><li>60 of 204 listings had every claim supported and are marked <code>verified</code>; 144 are</li></ul>
-<p><code>maintainer_submitted</code> with the gaps recorded per entry.</p></div>
-<p class="small muted">Source: <code>VERIFICATION.md</code> in the repository.</p>
+<ul><li>148 of 204 listings have every non-null claim supported and are marked <code>verified</code>; 56 are</li></ul>
+<p><code>maintainer_submitted</code> with the gaps recorded per entry (<code>data/evidence/&lt;id&gt;.json</code>).</p></article>
   </div>
 </main>
-<footer class="site">
-  <div class="wrap footer-cols">
-    <div>
-      <strong>Awesome Digital Tools</strong>
-      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="small">Generated 2026-12-28. 204 listings.</p>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="about">
+      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
+      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
     </div>
     <div>
-      <strong>Browse</strong>
-      <ul class="small">
+      <h2>Browse</h2>
+      <ul>
         <li><a href="../tools/">All tools</a></li>
         <li><a href="../categories/">Categories</a></li>
         <li><a href="../collections/">Collections</a></li>
         <li><a href="../comparisons/">Comparisons</a></li>
+        <li><a href="../recent.html">Recently added</a></li>
       </ul>
     </div>
     <div>
-      <strong>For machines</strong>
-      <ul class="small">
+      <h2>For machines</h2>
+      <ul>
         <li><a href="../catalog.json">catalog.json</a></li>
         <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
         <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../schema.json">schema.json</a></li>
         <li><a href="../llms.txt">llms.txt</a></li>
       </ul>
     </div>
     <div>
-      <strong>Contribute</strong>
-      <ul class="small">
-        <li><a href="../docs/submit.html">Submit a tool</a></li>
+      <h2>Contribute</h2>
+      <ul>
+        <li><a href="../contribute.html">Submit a tool</a></li>
         <li><a href="../docs/contributing.html">Contributing guide</a></li>
         <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">What "verified" means</a></li>
+        <li><a href="../docs/verification.html">Verification</a></li>
+        <li><a href="../embed.html">Embed the catalog</a></li>
       </ul>
     </div>
   </div>
