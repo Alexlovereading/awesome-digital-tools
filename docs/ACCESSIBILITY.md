@@ -1,62 +1,49 @@
-# Accessibility review
+# Accessibility and design QA — luxury editorial redesign
 
-Automated checks plus a keyboard and no-JavaScript pass on the last local build (2026-12-28, after
-the remediation). This is not a screen-reader audit; the limits are listed at the end.
+**Last QA run:** 2026-12-28 on the `design/luxury-editorial` feature branch (not yet deployed).
 
-## axe-core (WCAG 2.2 A/AA + best-practice rules)
+## Automated results
 
-`python3 scripts/a11y_check.py` — axe-core 4.14.1, Chromium, 17 pages × 2 colour schemes (34 renders).
+| Check | Result |
+|---|---|
+| axe-core 4.14.1 (WCAG 2.2 A/AA + best-practice), 17 pages × light/dark = 34 renders | **0 violations** |
+| Responsive overflow: 15 widths (320, 360, 375, 390, 414, 480, 640, 768, 820, 1024, 1280, 1440, 1536, 1920, 2560) × 7 page types | **0 document overflow, 0 protruding elements** |
+| Touch targets < 24 × 24 px at 390 px (all links/buttons/inputs/summary) | **0 undersized** |
+| Console / page errors (desktop, mobile, dark) | **0** |
+| Fonts loaded: Bodoni Moda, Manrope, IBM Plex Mono; external requests | loaded · **0 third-party requests** |
+| `html_check.py` (295 pages) | **0 problems** |
+| `seo_audit.py` (294 pages) | **0 errors, 0 warnings, 0 notes** |
+| CLS (Chromium, homepage load) | **0.020** (good) · LCP 256 ms local |
+| Keyboard: theme toggle (buttons), `<details>` menu (Escape / click-outside), visible `:focus-visible` double brass ring, skip link | manual + Playwright checks |
 
-- **Result: 0 violations on all 34 renders.**
-- Raw: `reports/a11y-axe.json` (regenerate; not committed).
-
-## Layout and interaction checks
-
-`python3 scripts/screenshot_site.py` — 15 screenshots (written to a git-ignored `assets/screenshots/`; not published) (Chromium, light/dark, 390/1280/2560 px):
-0 console errors, one H1 per page, parseable JSON-LD, **no document-level horizontal overflow**.
-
-Independent audit script (11 widths 320 → 2560 × 13 pages = 143 combinations): **document
-`scrollWidth` never exceeds the viewport**; elements that extend past the viewport are the off-screen
-skip link and code blocks/captions inside their own scroll containers. CLS after client-side filter
-render: 0.0004.
-
-## What was fixed in the remediation
-
-| Audit finding | Fix | Verified by |
-|---|---|---|
-| No theme control on mobile (toggle was inside the desktop-only nav) | the mobile panel now contains its own `js-theme-toggle` button, same behaviour and label | 390 px Playwright: one visible toggle, clicking sets `data-theme="dark"` |
-| Mobile menu required JavaScript | the menu is now a native `<details>`/`<summary>` disclosure; JS only adds Escape-to-close and click-outside-to-close | JS-disabled Chromium: click "Menu" → `#mobile-nav` visible |
-| Touch targets under 24 px (`.more` links 21 px, home category links 20 px) | `.more`, category links, panel title links and mobile nav rows are now ≥44 px; pagination controls 40 px | touch-target probe at 390 px: **0 undersized targets** on home, tools, tool page and category page |
-| `docs/ACCESSIBILITY.md` claimed filters work without JavaScript | corrected: the listing and pagination are HTML-only, **search and filters need JavaScript**; the page copy says so | no-JS `/tools/?q=pdf` shows 204 tools / page 1 |
-
-## What is implemented
-
-- Skip link, landmarks, `aria-current` on nav/breadcrumb/pagination; visible `:focus-visible`
-  box-shadow ring on every interactive element.
-- `<details>` menu with 44 px summary, `aria-controls`, Escape closes and returns focus.
-- Theme: system preference by default, toggle with `aria-pressed`, label updates; the choice is
-  stored in `localStorage`. Both desktop and mobile expose a control.
-- Forms: labels on every input; result count and empty state announced with `aria-live="polite"`;
-  the empty state names the next action; a failed `fetch` shows an inline error and the server-rendered
-  list stays usable.
-- Tables: caption and header cells; scroll inside the page at narrow widths rather than forcing
-  page-level scrolling.
-- Motion: only a 0.12 s hover colour transition; `prefers-reduced-motion` respected.
-- No-JavaScript: every page's content (204 listings across 3 pages, categories, collections,
-  comparisons, docs, data files), the mobile menu, and pagination are HTML. **Search/filter are the
-  only JS-dependent interaction** and the page states that.
-
-## Browser matrix (2026-12-28)
+## Browser matrix
 
 | Engine | Result |
 |---|---|
-| Chromium | PASS — overflow 0, theme toggle, menu open/Escape, search results, empty state |
-| Firefox | PASS — overflow 0 at 375/768/1280, theme toggle, menu, search |
-| WebKit | **NOT TESTED** — Playwright's WebKit refuses to launch here: "Host system is missing dependencies to run browsers"; installing them needs root. See `BLOCKERS.md` B-14. |
+| Chromium 143 | PASS — overflow 0, theme toggle, menu, search (`pdf` → 10 tools), fonts, dark mode |
+| Firefox 146 | PASS — fonts loaded, overflow 0, theme toggle → dark, search `pdf` → 10 tools |
+| WebKit | **NOT TESTED** — Playwright WebKit cannot launch on this host (missing system libs; needs root) |
+
+## Design system (see `design/README.md`)
+
+- Palette: light Ivory & Champagne (`#F8F6F0` bg, `#FFFEFA` surface, `#171715` ink, `#A68A56` accent,
+  `#80663E` strong gold, `#DED9CF` border; muted darkened to `#6B6358` for AA); dark Obsidian &
+  Brushed Gold (`#101110`, `#1B1C1A`, `#F0EDE5`, `#C5AA78`, `#AAA79F`, `#35332D`).
+- Type: Bodoni Moda (display), Manrope (body/interface), IBM Plex Mono (technical/metadata);
+  self-hosted WOFF2 (78 KB total, OFL-1.1, `website/assets/fonts/LICENSES.md`), `font-display: swap`.
+- Layout: 12/8/4 column editorial grid (`.ed-grid`), 4→128 px spacing scale, 2 px radii,
+  hairline rules instead of shadows, numbered sections via CSS counters, numbered tool rows.
+- Components: masthead, nav + `<details>` mobile menu, theme toggle, kicker, hero, buttons,
+  filters/fields, tool rows, tags, verification pills, panels, ledger/facts dotted leaders,
+  breadcrumbs, pagination, callouts, tables (`.table-scroll`), prose, invitation band, editorial
+  footer with mega-link, 404/empty/error states.
+- Reduced motion: transitions/animations collapsed under `prefers-reduced-motion`;
+  `html { scroll-behavior: auto }`. Print styles hide chrome.
+- Progressive enhancement unchanged: all content in HTML; search/filter needs JS and says so;
+  the `<details>` menu works without JS; theme follows system preference without JS.
 
 ## Known gaps
 
-- No screen-reader walkthrough (VoiceOver/NVDA/Orca). axe covers roughly a third of real barriers.
-- The embeddable widget (`assets/widget.js`) renders its own input with `aria-label` only; not
-  covered by axe (it lives on `/embed.html`, which is covered).
-- The details-based menu's placement at very short viewports was not tested.
+- No screen-reader (VoiceOver/NVDA/Orca) walkthrough; axe covers roughly a third of real barriers.
+- WebKit/Safari untested (issue #4).
+- Very long single-word tool names at 320 px were spot-checked only through the overflow suite.

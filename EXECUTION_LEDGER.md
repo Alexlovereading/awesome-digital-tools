@@ -192,3 +192,20 @@ without re-doing work: each entry says what was done, what was verified, and wha
   analytics README updated. 90-day plan `analytics/GROWTH_90_DAY.md`.
 - Docs: FINAL_REPORT, BLOCKERS, LAUNCH_CHECKLIST, DECISIONS, this ledger, `docs/SEARCH_ENGINE_VERIFICATION.md`.
 - Tests: 128 pass; validation 0 errors; no site files changed.
+
+
+## Entry 024 — 2026-12-28 — luxury editorial redesign (branch design/luxury-editorial, NOT merged)
+
+- Built Tailwind v4 pipeline (`design/input.css`, `design/package.json`, compiled style.css 34 KB /
+  7.6 KB gzip) with the mandated palette tokens, Bodoni Moda / Manrope / IBM Plex Mono self-hosted.
+- Reworked masthead, hero ("Exceptional tools. Considered choices."), stats ledger, section numbering,
+  filter bar, tool rows (stacked right rail + dates on recent), tags/pills, panels, breadcrumbs,
+  pagination, callouts, tables (`.table-scroll`), prose, docs, 404, new "How listings are checked" +
+  contributor invite bands, and a four-column editorial footer with mega-link; new favicon + OG card.
+- QA: axe-core 0/34, overflow 0 across 15 widths × 7 page types, touch 0 undersized, 0 console errors,
+  0 third-party requests, fonts loaded, CLS 0.020, LCP 256 ms local; Firefox smoke pass; WebKit still
+  unavailable (host libs). 128 tests pass, html_check 0, seo_audit 0.
+- Perf delta: CSS 17.5 → 34.0 KB (gzip 4.5 → 7.6 KB), +78 KB fonts (4 WOFF2), homepage HTML
+  18.9 → 21.7 KB, whole site 4.47 → 4.85 MB (+8.4%).
+- Preview: screenshots in `/home/ubuntu/adt-audit/design-preview/`; local preview server on :8130.
+  PR opened for review; **not merged, not deployed**.

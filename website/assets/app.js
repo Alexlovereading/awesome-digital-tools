@@ -3,6 +3,10 @@
 (function () {
   "use strict";
 
+  /* ------------------------------------------------------------ footer year */
+  var yearEl = document.querySelector("[data-year]");
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
   /* ---------------------------------------------------------------- theme */
   var root = document.documentElement;
   var btns = Array.prototype.slice.call(document.querySelectorAll(".js-theme-toggle"));
@@ -129,8 +133,14 @@
     var pill = document.createElement("span");
     pill.className = "pill " + (t.verification.status === "verified" ? "pill-verified" : "pill-submitted");
     pill.textContent = t.verification.status === "verified" ? "Verified" : "Maintainer-submitted";
-    meta.appendChild(span);
-    meta.appendChild(pill);
+    var tags = document.createElement("span");
+    tags.className = "row-tags";
+    var status = document.createElement("span");
+    status.className = "row-status";
+    status.appendChild(span);
+    status.appendChild(pill);
+    meta.appendChild(tags);
+    meta.appendChild(status);
     a.appendChild(name); a.appendChild(desc); a.appendChild(meta);
     li.appendChild(a);
     return li;

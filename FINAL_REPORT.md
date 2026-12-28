@@ -65,6 +65,14 @@ git add .github/workflows && git commit -m "ci: install workflows" && git push
 
 ---
 
+## Luxury editorial redesign (preview — NOT merged, NOT deployed)
+
+Feature branch `design/luxury-editorial`, previewed locally + in `/home/ubuntu/adt-audit/design-preview/`.
+Tailwind v4 compiled at build time (`design/`), shadcn-style tokens/components on the unchanged Python
+static generator, mandated Ivory & Champagne / Obsidian & Brushed Gold palette, Bodoni Moda / Manrope /
+IBM Plex Mono self-hosted. QA: axe 0/34, overflow 0 (15 widths), touch 0, CLS 0.020, 128 tests pass,
+html_check 0, seo_audit 0. Production (`main`/`gh-pages`) is untouched until visual approval.
+
 # Pre-launch remediation record (baseline `a724006` → launch)
 
 

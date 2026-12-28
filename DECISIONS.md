@@ -180,3 +180,27 @@ fails CI.
   90-day plan and are labelled targets.
 - **External publication stays gated:** MCP package/registry, Glama/Smithery/PulseMCP, HF dataset,
   community posts and newsletters are fully drafted but not sent (see approval request).
+
+
+## 2026-12-28 — luxury editorial redesign (feature branch, pending visual approval)
+
+- **Approach:** stay on the Python static generator; compile Tailwind CSS v4 at build time
+  (`design/input.css` → `website/assets/style.css`) with shadcn-style token → component layering.
+  No React/Next/Astro, no runtime framework, no CDN. Node is a devDependency only; the site build
+  never needs it.
+- **Palette:** mandated Ivory & Champagne / Obsidian & Brushed Gold tokens; `--color-muted` darkened
+  from `#746C61` to `#6B6358` in light mode to keep small metadata text at WCAG AA. Gold is
+  restricted to accents/eyebrows/italic hero line/links; no gradients or metallic effects.
+- **Typography:** Bodoni Moda (display), Manrope (body/UI), IBM Plex Mono (metadata), self-hosted
+  WOFF2 from Fontsource (OFL-1.1, 78 KB total, `font-display: swap`). Fluid `clamp()` scale follows
+  the brief (hero 44–75 px, H1 36–64, H2 28–46, H3 22–30, body 15–17, meta 11–12).
+- **Rows:** the server and `app.js` row builders are restructured into `.row-tags` + `.row-status`
+  (stacked right rail) so rows keep a consistent rhythm and `no&nbsp;signup` never splits; category
+  cards keep left-flowing tag clouds via `.panel .row-meta` override.
+- **Verification visibility:** `Verified` stays green; `Maintainer-submitted` was quieted to a
+  neutral outline so submission provenance does not outrank verification.
+- **Homepage addition:** "How listings are checked" (three columns) and a contributor invitation
+  band; recent listings show their `added_at` date; footer rewritten as an editorial four-column
+  footer with a serif mega-link.
+- **No deploy before approval:** all work sits on `design/luxury-editorial`; `gh-pages` and `main`
+  are untouched. Preview via local server + screenshots; merge only after the owner approves.

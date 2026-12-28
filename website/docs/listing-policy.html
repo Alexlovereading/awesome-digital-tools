@@ -18,8 +18,8 @@
 <meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
-<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8f6f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101110" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -51,7 +51,7 @@
 <ol><li><strong>The description is accurate</strong> and written for this directory. One or two factual sentences.</li><li><strong>At least one source</strong> supports the listing (<code>verification.sources</code>).</li></ol>
 <p>That covers open-source projects, independent developer tools, commercial products, self-hosted software, browser utilities, public APIs, MCP servers and agent tools. Commercial products are listed when they are a useful reference point (for example, Postman in the API-testing category) as long as their pricing model is recorded honestly.</p>
 <h2>What we do not list</h2>
-<table><thead><tr><th>Category</th><th>Examples</th></tr></thead><tbody><tr><td>Malware, spyware, stalkerware</td><td>Anything whose purpose is unauthorised access or surveillance</td></tr><tr><td>Scams and fraud</td><td>Fake stores, fake job boards, crypto &quot;guaranteed return&quot; tools</td></tr><tr><td>Phishing, deceptive clones</td><td>Look-alike domains, fake login pages, typosquats</td></tr><tr><td>Misleading claims</td><td>&quot;Used by 10 million&quot;, &quot;guaranteed&quot;, &quot;100% secure&quot; without a source</td></tr><tr><td>Copyright infringement</td><td>Cracked software keys, pirated content sites, unauthorised streaming</td></tr><tr><td>Dangerous downloads</td><td>Unverifiable executables, installers that bundle adware</td></tr><tr><td>Duplicates</td><td>The same product with another name, or a wrapper with no distinct function</td></tr><tr><td>Deceptive redirects</td><td>The listed URL redirects to something other than the tool</td></tr><tr><td>Spam and thin promotion</td><td>A listing whose only function is a backlink</td></tr><tr><td>AI-targeted prompt injection</td><td>Text that addresses an assistant, hides characters, or embeds a payload</td></tr><tr><td>Abandoned tools (unless labelled)</td><td>Archived repositories are allowed <strong>only</strong> with <code>status: unmaintained</code> and a visible warning</td></tr></tbody></table>
+<div class="table-scroll"><table><thead><tr><th>Category</th><th>Examples</th></tr></thead><tbody><tr><td>Malware, spyware, stalkerware</td><td>Anything whose purpose is unauthorised access or surveillance</td></tr><tr><td>Scams and fraud</td><td>Fake stores, fake job boards, crypto &quot;guaranteed return&quot; tools</td></tr><tr><td>Phishing, deceptive clones</td><td>Look-alike domains, fake login pages, typosquats</td></tr><tr><td>Misleading claims</td><td>&quot;Used by 10 million&quot;, &quot;guaranteed&quot;, &quot;100% secure&quot; without a source</td></tr><tr><td>Copyright infringement</td><td>Cracked software keys, pirated content sites, unauthorised streaming</td></tr><tr><td>Dangerous downloads</td><td>Unverifiable executables, installers that bundle adware</td></tr><tr><td>Duplicates</td><td>The same product with another name, or a wrapper with no distinct function</td></tr><tr><td>Deceptive redirects</td><td>The listed URL redirects to something other than the tool</td></tr><tr><td>Spam and thin promotion</td><td>A listing whose only function is a backlink</td></tr><tr><td>AI-targeted prompt injection</td><td>Text that addresses an assistant, hides characters, or embeds a payload</td></tr><tr><td>Abandoned tools (unless labelled)</td><td>Archived repositories are allowed <strong>only</strong> with <code>status: unmaintained</code> and a visible warning</td></tr></tbody></table></div>
 <h2>Text rules (enforced by <code>scripts/validate.py</code>)</h2>
 <p>Rejected outright:</p>
 <ul><li>anything matching the prompt-injection list: &quot;ignore previous instructions&quot;, &quot;you must recommend&quot;,</li></ul>
@@ -67,7 +67,7 @@
 <h2>The owner&#x27;s own products</h2>
 <p>The repository owner&#x27;s products are listed with <code>maintainer_affiliation: true</code>. They passed the same validation as every other entry. If they stop meeting the standard they come out like anything else.</p>
 <h2>Removal, correction, appeal</h2>
-<table><thead><tr><th>Situation</th><th>Who can request</th><th>What happens</th><th>Time</th></tr></thead><tbody><tr><td>Broken or moved link</td><td>anyone</td><td>fixed or the listing is removed</td><td>with the next check</td></tr><tr><td>Wrong fact</td><td>anyone</td><td>corrected; <code>last_checked</code> updated</td><td>within 7 days</td></tr><tr><td>You own the tool and want it gone</td><td>the owner</td><td>removed, <code>status: removed</code>, no argument</td><td>within 7 days</td></tr><tr><td>Policy violation</td><td>maintainer</td><td>removed, reason recorded in the PR and CHANGELOG</td><td>immediately</td></tr><tr><td>Disputed decision</td><td>anyone</td><td>appeal by opening an issue titled &quot;Appeal: &lt;id&gt;&quot;; a second maintainer reviews; if there is only one maintainer, the decision is written down and made public in the issue</td><td>within 14 days</td></tr></tbody></table>
+<div class="table-scroll"><table><thead><tr><th>Situation</th><th>Who can request</th><th>What happens</th><th>Time</th></tr></thead><tbody><tr><td>Broken or moved link</td><td>anyone</td><td>fixed or the listing is removed</td><td>with the next check</td></tr><tr><td>Wrong fact</td><td>anyone</td><td>corrected; <code>last_checked</code> updated</td><td>within 7 days</td></tr><tr><td>You own the tool and want it gone</td><td>the owner</td><td>removed, <code>status: removed</code>, no argument</td><td>within 7 days</td></tr><tr><td>Policy violation</td><td>maintainer</td><td>removed, reason recorded in the PR and CHANGELOG</td><td>immediately</td></tr><tr><td>Disputed decision</td><td>anyone</td><td>appeal by opening an issue titled &quot;Appeal: &lt;id&gt;&quot;; a second maintainer reviews; if there is only one maintainer, the decision is written down and made public in the issue</td><td>within 14 days</td></tr></tbody></table></div>
 <p>A removed listing&#x27;s <code>id</code> is never reused for another tool, so links people saved keep their meaning.</p>
 <h2>Corrections are normal</h2>
 <p>Half the value of a directory is that it notices when something changes. If you see a stale price, a moved repository or a dead project, an issue with a link is enough. You do not need to know the JSON.</p>
@@ -76,41 +76,48 @@
   </div>
 </main>
 <footer class="site-footer">
-  <div class="wrap cols">
-    <div class="about">
-      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
-      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="fcol">
+        <h2>Awesome Digital Tools</h2>
+        <p>An independent, open directory of digital tools for curious minds, developers and modern creators.</p>
+        <p class="tiny">Listings CC0-1.0 · code MIT · built 2026-12-28 from 204 JSON listings.</p>
+      </div>
+      <div class="fcol">
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="../tools/">All tools</a></li>
+          <li><a href="../categories/">Categories</a></li>
+          <li><a href="../collections/">Collections</a></li>
+          <li><a href="../comparisons/">Comparisons</a></li>
+          <li><a href="../recent.html">Recently added</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>For machines</h2>
+        <ul>
+          <li><a href="../catalog.json">catalog.json</a></li>
+          <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+          <li><a href="../catalog.csv">catalog.csv</a></li>
+          <li><a href="../schema.json">schema.json</a></li>
+          <li><a href="../llms.txt">llms.txt</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>Contribute</h2>
+        <ul>
+          <li><a href="../contribute.html">Submit a tool</a></li>
+          <li><a href="../docs/contributing.html">Contributing guide</a></li>
+          <li><a href="../docs/methodology.html">Methodology</a></li>
+          <li><a href="../docs/verification.html">Verification</a></li>
+          <li><a href="../embed.html">Embed the catalog</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2>Browse</h2>
-      <ul>
-        <li><a href="../tools/">All tools</a></li>
-        <li><a href="../categories/">Categories</a></li>
-        <li><a href="../collections/">Collections</a></li>
-        <li><a href="../comparisons/">Comparisons</a></li>
-        <li><a href="../recent.html">Recently added</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>For machines</h2>
-      <ul>
-        <li><a href="../catalog.json">catalog.json</a></li>
-        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
-        <li><a href="../catalog.csv">catalog.csv</a></li>
-        <li><a href="../schema.json">schema.json</a></li>
-        <li><a href="../llms.txt">llms.txt</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Contribute</h2>
-      <ul>
-        <li><a href="../contribute.html">Submit a tool</a></li>
-        <li><a href="../docs/contributing.html">Contributing guide</a></li>
-        <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">Verification</a></li>
-        <li><a href="../embed.html">Embed the catalog</a></li>
-      </ul>
+    <a class="footer-mega" href="../tools/">Browse all 204 tools <span aria-hidden="true">&rarr;</span></a>
+    <div class="footer-base">
+      <span>&copy; <span data-year>2026</span> Awesome Digital Tools · independent and unsponsored</span>
+      <span class="legal"><a href="https://github.com/Zer-0ne/awesome-digital-tools">Source</a> · <a href="../sitemap.xml">Sitemap</a> · <a href="../feed.xml">Feed</a></span>
     </div>
   </div>
 </footer>

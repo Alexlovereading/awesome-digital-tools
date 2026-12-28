@@ -18,8 +18,8 @@
 <meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
-<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8f6f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101110" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -49,7 +49,7 @@
                    ──▶ website/*.html</code></pre>
 <p>Do not edit generated files (<code>README.md</code>, <code>CATALOG.md</code>, <code>categories/</code>, <code>collections/*.md</code>, <code>comparisons/*.md</code>, <code>exports/</code>, <code>website/</code>, <code>llms.txt</code>, <code>llms-full.txt</code>) by hand — edit data and run the scripts. <code>README.md</code> is generated from <code>docs/README.source.md</code>.</p>
 <h2>Where things live</h2>
-<table><thead><tr><th>Path</th><th>What it is</th></tr></thead><tbody><tr><td><code>data/tools/&lt;id&gt;.json</code></td><td>one listing; schema in <code>schema/tool.schema.json</code></td></tr><tr><td><code>data/categories.json</code></td><td>taxonomy: stable ids, parent, aliases, description</td></tr><tr><td><code>data/taxonomy.json</code></td><td>controlled vocabularies: capabilities, use_cases, platforms, pricing models</td></tr><tr><td><code>data/candidates/</code></td><td>unverified candidates that are <strong>not</strong> published</td></tr><tr><td><code>data/evidence/&lt;id&gt;.json</code></td><td>the raw check for a listing: HTTP status, repo metadata, claims confirmed</td></tr><tr><td><code>data/duplicates-allowlist.json</code></td><td>reviewed exceptions for domains serving several products</td></tr><tr><td><code>scripts/validate.py</code></td><td>the gate. Exit 1 on errors</td></tr><tr><td><code>scripts/export.py</code></td><td>rebuild <code>exports/</code> and <code>website/data/</code></td></tr><tr><td><code>scripts/generate.py</code></td><td>rebuild README, CATALOG, category pages, llms files</td></tr><tr><td><code>scripts/build_site.py</code></td><td>rebuild <code>website/</code></td></tr><tr><td><code>mcp-server/server.py</code></td><td>read-only MCP server over <code>exports/tools.json</code></td></tr><tr><td><code>schema/tool.schema.json</code></td><td>the contract (JSON Schema 2020-12, version 1.0.0)</td></tr><tr><td><code>tests/</code></td><td><code>python3 -m unittest discover -s tests -v</code></td></tr></tbody></table>
+<div class="table-scroll"><table><thead><tr><th>Path</th><th>What it is</th></tr></thead><tbody><tr><td><code>data/tools/&lt;id&gt;.json</code></td><td>one listing; schema in <code>schema/tool.schema.json</code></td></tr><tr><td><code>data/categories.json</code></td><td>taxonomy: stable ids, parent, aliases, description</td></tr><tr><td><code>data/taxonomy.json</code></td><td>controlled vocabularies: capabilities, use_cases, platforms, pricing models</td></tr><tr><td><code>data/candidates/</code></td><td>unverified candidates that are <strong>not</strong> published</td></tr><tr><td><code>data/evidence/&lt;id&gt;.json</code></td><td>the raw check for a listing: HTTP status, repo metadata, claims confirmed</td></tr><tr><td><code>data/duplicates-allowlist.json</code></td><td>reviewed exceptions for domains serving several products</td></tr><tr><td><code>scripts/validate.py</code></td><td>the gate. Exit 1 on errors</td></tr><tr><td><code>scripts/export.py</code></td><td>rebuild <code>exports/</code> and <code>website/data/</code></td></tr><tr><td><code>scripts/generate.py</code></td><td>rebuild README, CATALOG, category pages, llms files</td></tr><tr><td><code>scripts/build_site.py</code></td><td>rebuild <code>website/</code></td></tr><tr><td><code>mcp-server/server.py</code></td><td>read-only MCP server over <code>exports/tools.json</code></td></tr><tr><td><code>schema/tool.schema.json</code></td><td>the contract (JSON Schema 2020-12, version 1.0.0)</td></tr><tr><td><code>tests/</code></td><td><code>python3 -m unittest discover -s tests -v</code></td></tr></tbody></table></div>
 <h2>Commands</h2>
 <pre><code>pip install -r requirements-dev.txt        # only jsonschema
 python3 scripts/validate.py                # 0 errors required
@@ -95,41 +95,48 @@ python3 scripts/check_links.py --limit 25  # are URLs alive (SSRF-safe, rate lim
   </div>
 </main>
 <footer class="site-footer">
-  <div class="wrap cols">
-    <div class="about">
-      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
-      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="fcol">
+        <h2>Awesome Digital Tools</h2>
+        <p>An independent, open directory of digital tools for curious minds, developers and modern creators.</p>
+        <p class="tiny">Listings CC0-1.0 · code MIT · built 2026-12-28 from 204 JSON listings.</p>
+      </div>
+      <div class="fcol">
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="../tools/">All tools</a></li>
+          <li><a href="../categories/">Categories</a></li>
+          <li><a href="../collections/">Collections</a></li>
+          <li><a href="../comparisons/">Comparisons</a></li>
+          <li><a href="../recent.html">Recently added</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>For machines</h2>
+        <ul>
+          <li><a href="../catalog.json">catalog.json</a></li>
+          <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+          <li><a href="../catalog.csv">catalog.csv</a></li>
+          <li><a href="../schema.json">schema.json</a></li>
+          <li><a href="../llms.txt">llms.txt</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>Contribute</h2>
+        <ul>
+          <li><a href="../contribute.html">Submit a tool</a></li>
+          <li><a href="../docs/contributing.html">Contributing guide</a></li>
+          <li><a href="../docs/methodology.html">Methodology</a></li>
+          <li><a href="../docs/verification.html">Verification</a></li>
+          <li><a href="../embed.html">Embed the catalog</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2>Browse</h2>
-      <ul>
-        <li><a href="../tools/">All tools</a></li>
-        <li><a href="../categories/">Categories</a></li>
-        <li><a href="../collections/">Collections</a></li>
-        <li><a href="../comparisons/">Comparisons</a></li>
-        <li><a href="../recent.html">Recently added</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>For machines</h2>
-      <ul>
-        <li><a href="../catalog.json">catalog.json</a></li>
-        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
-        <li><a href="../catalog.csv">catalog.csv</a></li>
-        <li><a href="../schema.json">schema.json</a></li>
-        <li><a href="../llms.txt">llms.txt</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Contribute</h2>
-      <ul>
-        <li><a href="../contribute.html">Submit a tool</a></li>
-        <li><a href="../docs/contributing.html">Contributing guide</a></li>
-        <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">Verification</a></li>
-        <li><a href="../embed.html">Embed the catalog</a></li>
-      </ul>
+    <a class="footer-mega" href="../tools/">Browse all 204 tools <span aria-hidden="true">&rarr;</span></a>
+    <div class="footer-base">
+      <span>&copy; <span data-year>2026</span> Awesome Digital Tools · independent and unsponsored</span>
+      <span class="legal"><a href="https://github.com/Zer-0ne/awesome-digital-tools">Source</a> · <a href="../sitemap.xml">Sitemap</a> · <a href="../feed.xml">Feed</a></span>
     </div>
   </div>
 </footer>

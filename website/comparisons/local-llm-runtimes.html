@@ -18,8 +18,8 @@
 <meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
-<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8f6f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101110" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -48,11 +48,13 @@
 <h2>How these were chosen</h2>
 <p>Tools listed under Artificial Intelligence → Local AI that run language models. Ordered from simplest to most manual.</p>
 <h2>Side by side</h2>
+<div class="table-scroll">
 <table>
 <caption>Facts come from each structured listing. “unknown” means we have not verified it, not that the answer is no.</caption>
 <thead><tr><th>Tool</th><th>Licence</th><th>Pricing</th><th>Self-hosted</th><th>No signup</th><th>Offline</th><th>API</th><th>CLI</th><th>Checked</th></tr></thead>
 <tbody><tr><td><a href="../tools/ollama.html">Ollama</a></td><td>MIT</td><td>open source</td><td>yes</td><td>unknown</td><td>yes</td><td>yes</td><td>yes</td><td>2026-12-28</td></tr><tr><td><a href="../tools/llama-cpp.html">llama.cpp</a></td><td>MIT</td><td>open source</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>2026-12-28</td></tr><tr><td><a href="../tools/lm-studio.html">LM Studio</a></td><td>—</td><td>free</td><td>unknown</td><td>yes</td><td>yes</td><td>unknown</td><td>unknown</td><td>2026-12-28</td></tr><tr><td><a href="../tools/jan.html">Jan</a></td><td>—</td><td>open source</td><td>unknown</td><td>yes</td><td>yes</td><td>unknown</td><td>unknown</td><td>2026-12-28</td></tr><tr><td><a href="../tools/gpt4all.html">GPT4All</a></td><td>MIT</td><td>open source</td><td>unknown</td><td>yes</td><td>yes</td><td>unknown</td><td>yes</td><td>2026-12-28</td></tr><tr><td><a href="../tools/localai.html">LocalAI</a></td><td>MIT</td><td>open source</td><td>yes</td><td>unknown</td><td>unknown</td><td>yes</td><td>unknown</td><td>2026-12-28</td></tr></tbody>
 </table>
+</div>
 <h2>Known limitations</h2>
 <ul><li><strong>Ollama</strong> — no limitation documented in our sources</li><li><strong>llama.cpp</strong> — no limitation documented in our sources</li><li><strong>LM Studio</strong> — The application is proprietary; the licence prohibits commercial use on company networks without permission.</li><li><strong>Jan</strong> — no limitation documented in our sources</li><li><strong>GPT4All</strong> — no limitation documented in our sources</li><li><strong>LocalAI</strong> — no limitation documented in our sources</li></ul>
 <p class="small muted">Each tool name links to a page listing its sources and check date.</p>
@@ -60,41 +62,48 @@
   </div>
 </main>
 <footer class="site-footer">
-  <div class="wrap cols">
-    <div class="about">
-      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
-      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="fcol">
+        <h2>Awesome Digital Tools</h2>
+        <p>An independent, open directory of digital tools for curious minds, developers and modern creators.</p>
+        <p class="tiny">Listings CC0-1.0 · code MIT · built 2026-12-28 from 204 JSON listings.</p>
+      </div>
+      <div class="fcol">
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="../tools/">All tools</a></li>
+          <li><a href="../categories/">Categories</a></li>
+          <li><a href="../collections/">Collections</a></li>
+          <li><a href="../comparisons/">Comparisons</a></li>
+          <li><a href="../recent.html">Recently added</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>For machines</h2>
+        <ul>
+          <li><a href="../catalog.json">catalog.json</a></li>
+          <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+          <li><a href="../catalog.csv">catalog.csv</a></li>
+          <li><a href="../schema.json">schema.json</a></li>
+          <li><a href="../llms.txt">llms.txt</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>Contribute</h2>
+        <ul>
+          <li><a href="../contribute.html">Submit a tool</a></li>
+          <li><a href="../docs/contributing.html">Contributing guide</a></li>
+          <li><a href="../docs/methodology.html">Methodology</a></li>
+          <li><a href="../docs/verification.html">Verification</a></li>
+          <li><a href="../embed.html">Embed the catalog</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2>Browse</h2>
-      <ul>
-        <li><a href="../tools/">All tools</a></li>
-        <li><a href="../categories/">Categories</a></li>
-        <li><a href="../collections/">Collections</a></li>
-        <li><a href="../comparisons/">Comparisons</a></li>
-        <li><a href="../recent.html">Recently added</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>For machines</h2>
-      <ul>
-        <li><a href="../catalog.json">catalog.json</a></li>
-        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
-        <li><a href="../catalog.csv">catalog.csv</a></li>
-        <li><a href="../schema.json">schema.json</a></li>
-        <li><a href="../llms.txt">llms.txt</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Contribute</h2>
-      <ul>
-        <li><a href="../contribute.html">Submit a tool</a></li>
-        <li><a href="../docs/contributing.html">Contributing guide</a></li>
-        <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">Verification</a></li>
-        <li><a href="../embed.html">Embed the catalog</a></li>
-      </ul>
+    <a class="footer-mega" href="../tools/">Browse all 204 tools <span aria-hidden="true">&rarr;</span></a>
+    <div class="footer-base">
+      <span>&copy; <span data-year>2026</span> Awesome Digital Tools · independent and unsponsored</span>
+      <span class="legal"><a href="https://github.com/Zer-0ne/awesome-digital-tools">Source</a> · <a href="../sitemap.xml">Sitemap</a> · <a href="../feed.xml">Feed</a></span>
     </div>
   </div>
 </footer>

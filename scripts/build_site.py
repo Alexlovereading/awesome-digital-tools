@@ -197,8 +197,8 @@ def layout(
 <meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{e(SITE)}/assets/og.png">
-<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8f6f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101110" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="{rel}assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="{rel}feed.xml">
 <link rel="icon" href="{rel}assets/favicon.svg" type="image/svg+xml">
@@ -222,41 +222,48 @@ def layout(
   </div>
 </main>
 <footer class="site-footer">
-  <div class="wrap cols">
-    <div class="about">
-      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
-      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="tiny">Built {BUILD_DATE} from {len(ctx.tools)} JSON listings.</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="fcol">
+        <h2>Awesome Digital Tools</h2>
+        <p>An independent, open directory of digital tools for curious minds, developers and modern creators.</p>
+        <p class="tiny">Listings CC0-1.0 · code MIT · built {BUILD_DATE} from {len(ctx.tools)} JSON listings.</p>
+      </div>
+      <div class="fcol">
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="{rel}tools/">All tools</a></li>
+          <li><a href="{rel}categories/">Categories</a></li>
+          <li><a href="{rel}collections/">Collections</a></li>
+          <li><a href="{rel}comparisons/">Comparisons</a></li>
+          <li><a href="{rel}recent.html">Recently added</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>For machines</h2>
+        <ul>
+          <li><a href="{rel}catalog.json">catalog.json</a></li>
+          <li><a href="{rel}catalog.jsonl">catalog.jsonl</a></li>
+          <li><a href="{rel}catalog.csv">catalog.csv</a></li>
+          <li><a href="{rel}schema.json">schema.json</a></li>
+          <li><a href="{rel}llms.txt">llms.txt</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>Contribute</h2>
+        <ul>
+          <li><a href="{rel}contribute.html">Submit a tool</a></li>
+          <li><a href="{rel}docs/contributing.html">Contributing guide</a></li>
+          <li><a href="{rel}docs/methodology.html">Methodology</a></li>
+          <li><a href="{rel}docs/verification.html">Verification</a></li>
+          <li><a href="{rel}embed.html">Embed the catalog</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2>Browse</h2>
-      <ul>
-        <li><a href="{rel}tools/">All tools</a></li>
-        <li><a href="{rel}categories/">Categories</a></li>
-        <li><a href="{rel}collections/">Collections</a></li>
-        <li><a href="{rel}comparisons/">Comparisons</a></li>
-        <li><a href="{rel}recent.html">Recently added</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>For machines</h2>
-      <ul>
-        <li><a href="{rel}catalog.json">catalog.json</a></li>
-        <li><a href="{rel}catalog.jsonl">catalog.jsonl</a></li>
-        <li><a href="{rel}catalog.csv">catalog.csv</a></li>
-        <li><a href="{rel}schema.json">schema.json</a></li>
-        <li><a href="{rel}llms.txt">llms.txt</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Contribute</h2>
-      <ul>
-        <li><a href="{rel}contribute.html">Submit a tool</a></li>
-        <li><a href="{rel}docs/contributing.html">Contributing guide</a></li>
-        <li><a href="{rel}docs/methodology.html">Methodology</a></li>
-        <li><a href="{rel}docs/verification.html">Verification</a></li>
-        <li><a href="{rel}embed.html">Embed the catalog</a></li>
-      </ul>
+    <a class="footer-mega" href="{rel}tools/">Browse all {len(ctx.tools)} tools <span aria-hidden="true">&rarr;</span></a>
+    <div class="footer-base">
+      <span>&copy; <span data-year>{BUILD_DATE[:4]}</span> Awesome Digital Tools · independent and unsponsored</span>
+      <span class="legal"><a href="https://github.com/Zer-0ne/awesome-digital-tools">Source</a> · <a href="{rel}sitemap.xml">Sitemap</a> · <a href="{rel}feed.xml">Feed</a></span>
     </div>
   </div>
 </footer>
@@ -327,10 +334,10 @@ def md_to_html(md: str) -> str:
             while i < len(lines) and lines[i].strip().startswith("|"):
                 rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
                 i += 1
-            t = "<table><thead><tr>" + "".join(f"<th>{md_inline(h)}</th>" for h in header) + "</tr></thead><tbody>"
+            t = '<div class="table-scroll"><table><thead><tr>' + "".join(f"<th>{md_inline(h)}</th>" for h in header) + "</tr></thead><tbody>"
             for r in rows:
                 t += "<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in r) + "</tr>"
-            out.append(t + "</tbody></table>")
+            out.append(t + "</tbody></table></div>")
             continue
         if re.match(r"^[-*]\s+", s) or re.match(r"^\d+\.\s+", s):
             flush()
@@ -381,7 +388,7 @@ def flags_line(t: dict[str, Any]) -> str:
         bits.append("MCP")
     if t.get("status") == "unmaintained":
         bits.append("archived")
-    return " · ".join(bits)
+    return " · ".join(b.replace(" ", "\u00a0") for b in bits)
 
 
 def search_text(t: dict[str, Any]) -> str:
@@ -392,14 +399,16 @@ def search_text(t: dict[str, Any]) -> str:
     ]).lower()
 
 
-def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True) -> str:
+def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True, show_date: bool = False) -> str:
     cats = " ".join(f'<span class="tag">{e(cat_name(c))}</span>' for c in t["categories"][:2]) if show_cats else ""
+    date_bit = f'<span class="row-date">{e(t.get("added_at") or "")}</span>' if show_date and t.get("added_at") else ""
     return (
         '<li class="row" data-tool>'
         f'<a class="row-link" href="{rel}tools/{e(t["id"])}.html">'
         f'<span class="row-name">{e(t["name"])}</span>'
         f'<span class="row-desc">{e(t["description"])}</span>'
-        f'<span class="row-meta">{cats}<span>{e(flags_line(t))}</span>{status_pill(t)}</span>'
+        f'<span class="row-meta"><span class="row-tags">{cats}</span>'
+        f'<span class="row-status">{date_bit}<span>{e(flags_line(t))}</span>{status_pill(t)}</span></span>'
         f'</a></li>'
     )
 
@@ -412,14 +421,16 @@ def search_text(t: dict[str, Any]) -> str:
     ]).lower()
 
 
-def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True) -> str:
+def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True, show_date: bool = False) -> str:
     cats = " ".join(f'<span class="tag">{e(cat_name(c))}</span>' for c in t["categories"][:2]) if show_cats else ""
+    date_bit = f'<span class="row-date">{e(t.get("added_at") or "")}</span>' if show_date and t.get("added_at") else ""
     return (
         f'<li class="row" data-tool>'
 f'<a class="row-link" href="{rel}tools/{e(t["id"])}.html">'
         f'<span class="row-name">{e(t["name"])}</span>'
         f'<span class="row-desc">{e(t["description"])}</span>'
-        f'<span class="row-meta">{cats}<span>{e(flags_line(t))}</span>{status_pill(t)}</span>'
+        f'<span class="row-meta"><span class="row-tags">{cats}</span>'
+        f'<span class="row-status">{date_bit}<span>{e(flags_line(t))}</span>{status_pill(t)}</span></span>'
         f'</a></li>'
     )
 
@@ -438,7 +449,7 @@ def build_home(c: Ctx) -> str:
 
     stats = ledger([
         ("Reviewed listings", str(len(c.tools))),
-        ("Verified against sources", str(verified)),
+        ("Verified listings", str(verified)),
         ("Open source", str(oss)),
         ("Self-hostable", str(selfh)),
         ("Free to use", str(free)),
@@ -470,18 +481,20 @@ def build_home(c: Ctx) -> str:
     body = f"""
 <section class="hero">
   <div class="hero-copy">
-    <h1>Every tool here has a source and a date.</h1>
-    <p class="lede">A curated directory of {len(c.tools)} digital tools — open-source software, developer
-    utilities, AI agents, MCP servers, public APIs and self-hosted apps. Unknown facts stay unknown; verified
-    ones carry the date they were checked.</p>
+    <p class="kicker">Independent · Sourced · Dated</p>
+    <h1><span class="line">Exceptional tools.</span> <span class="line"><em>Considered choices.</em></span></h1>
+    <p class="lede">An independent, open directory of digital tools for curious minds, developers and modern
+    creators — open-source software, developer utilities, AI agents, MCP servers, public APIs and self-hosted
+    apps.</p>
+    <p class="small muted">Every listing carries its sources and the date it was checked. If a value has not been
+    verified it reads &ldquo;unknown&rdquo; — never &ldquo;no&rdquo;.</p>
     <p class="actions">
-      <a class="btn" href="{rel}tools/">Browse {len(c.tools)} tools</a>
+      <a class="btn" href="{rel}tools/">Browse the directory</a>
       <a class="btn btn-ghost" href="{rel}contribute.html">Submit a tool</a>
     </p>
   </div>
   <div class="hero-stats">{stats}
-    <p class="tiny muted" style="margin-top:.6rem">One JSON file per listing. If we did not check a value, it reads
-    <em>unknown</em> — never <em>no</em>.</p>
+    <p class="tiny muted" style="margin-top:.9rem">One JSON file per listing. Checked values carry a date and a source.</p>
   </div>
 </section>
 
@@ -506,12 +519,13 @@ def build_home(c: Ctx) -> str:
 
 <section class="block">
   <div class="block-head"><h2>Recently added</h2><a class="more" href="{rel}recent.html">All recent</a></div>
-  <ul class="rows">{"".join(row_html(t, rel) for t in recent)}</ul>
+  <ul class="rows">{"".join(row_html(t, rel, show_date=True) for t in recent)}</ul>
 </section>
 
 <section class="block">
   <div class="block-head"><h2>Categories</h2><a class="more" href="{rel}categories/">All categories</a></div>
   <div class="grid-3">{"".join(groups)}</div>
+  <p class="small muted" style="margin-top:1.1rem">A tool can sit in more than one category, so these counts add up to more than {len(c.tools)}.</p>
 </section>
 
 <section class="block">
@@ -520,6 +534,24 @@ def build_home(c: Ctx) -> str:
     <div><h3>Built around one question</h3><ul class="cat-list">{lists}</ul></div>
     <div><h3>Side-by-side facts</h3><ul class="cat-list">{comps}</ul></div>
   </div>
+</section>
+
+<section class="block">
+  <div class="block-head"><h2>How listings are checked</h2><a class="more" href="{rel}docs/verification.html">Verification</a></div>
+  <div class="grid-3">
+    <div class="panel"><h3>Quoted sources</h3><p>A claim counts only when official text states it — the URL, the passage and the date stay in the listing's evidence file.</p></div>
+    <div class="panel"><h3>Repository facts</h3><p>Licences and archived status come from repository metadata. Structural guesses never count as proof.</p></div>
+    <div class="panel"><h3>Two honest states</h3><p>{verified} listings are verified; {len(c.tools) - verified} are maintainer-submitted with every unconfirmed claim named in the open.</p></div>
+  </div>
+</section>
+
+<section class="block invite">
+  <div class="invite-copy">
+    <p class="kicker">Contribute</p>
+    <h2>Two minutes. Five fields. One sourced listing.</h2>
+    <p class="lede">Know a tool that deserves to be here? Send it through the form — a maintainer checks the facts against its official source before it is published.</p>
+  </div>
+  <p class="actions"><a class="btn" href="{rel}contribute.html">Submit a tool</a><a class="btn btn-ghost" href="{rel}docs/contributing.html">Read the guide</a></p>
 </section>
 
 <section class="block">
@@ -890,11 +922,13 @@ def build_comparison_page(c: Ctx, comp: dict[str, Any]) -> str:
 <h2>How these were chosen</h2>
 <p>{e(comp["criteria"]["text"])}</p>
 <h2>Side by side</h2>
+<div class="table-scroll">
 <table>
 <caption>Facts come from each structured listing. “unknown” means we have not verified it, not that the answer is no.</caption>
 <thead><tr><th>Tool</th>{head}</tr></thead>
 <tbody>{rows}</tbody>
 </table>
+</div>
 <h2>Known limitations</h2>
 <ul>{lims}</ul>
 <p class="small muted">Each tool name links to a page listing its sources and check date.</p>
@@ -916,7 +950,7 @@ def build_recent_page(c: Ctx) -> str:
 <h1>Recently added</h1>
 <p class="lede">Newest listings first, with the date each was added. The same list is available as an Atom feed at
 <a href="feed.xml">feed.xml</a>.</p>
-<ul class="rows">{"".join(row_html(t, rel) for t in ordered[:60])}</ul>
+<ul class="rows">{"".join(row_html(t, rel, show_date=True) for t in ordered[:60])}</ul>
 """
     return layout(c, depth=0, title=f"Recently added — {SITE_NAME}",
                   description="The newest tools added to the Awesome Digital Tools directory, with the date each listing was added.",

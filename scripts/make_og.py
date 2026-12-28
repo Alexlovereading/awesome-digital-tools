@@ -20,17 +20,19 @@ from lib import adt  # noqa: E402
 
 CARD = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
 *{box-sizing:border-box;margin:0}
-body{width:1200px;height:630px;background:#f1f4f2;color:#141b19;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
-     padding:64px 72px;display:flex;flex-direction:column;justify-content:space-between;border-top:14px solid #12496e}
-.brand{font-size:26px;letter-spacing:-.01em}
-.brand span{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:17px;color:#5a6763;margin-left:14px}
-h1{font-size:76px;line-height:1.02;letter-spacing:-.03em;max-width:15ch;font-weight:600}
-.foot{display:flex;justify-content:space-between;align-items:flex-end;font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:21px;color:#3c4a46}
-.rule{height:1px;background:#c8d2ce;margin:26px 0}
-b{font-weight:600;color:#141b19}
+body{width:1200px;height:630px;background:#F8F6F0;color:#171715;font-family:Georgia,"Times New Roman",serif;
+     padding:62px 76px;display:flex;flex-direction:column;justify-content:space-between;border-top:10px solid #A68A56}
+.brand{font-family:"Helvetica Neue",Arial,sans-serif;font-size:19px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.brand span{font-family:"SF Mono",Menlo,monospace;font-size:15px;font-weight:500;letter-spacing:.06em;color:#80663E;margin-left:16px;text-transform:none}
+h1{font-size:74px;line-height:1.03;letter-spacing:-.02em;max-width:16ch;font-weight:400}
+h1 em{font-style:italic;color:#A68A56}
+.kick{font-family:"SF Mono",Menlo,monospace;font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:#80663E;margin-bottom:18px}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;font-family:"Helvetica Neue",Arial,sans-serif;font-size:19px;color:#746C61}
+.rule{height:1px;background:#DED9CF;margin:24px 0}
+b{font-weight:600;color:#171715}
 </style></head><body>
 <div class="brand">Awesome Digital Tools<span>__SITE__</span></div>
-<div><h1>Every tool here has a source and a date.</h1><div class="rule"></div>
+<div><div class="kick">Independent · Sourced · Dated</div><h1>Exceptional tools. <em>Considered choices.</em></h1><div class="rule"></div>
 <div class="foot"><div><b>__N__</b> reviewed listings · open source, self-hosted, APIs, MCP</div><div>__LIC__</div></div></div>
 </body></html>"""
 
