@@ -315,7 +315,9 @@ def build_readme(tools: list[dict[str, Any]], cats: dict[str, Any], collections:
         for c in collections:
             out.append(f"- [{esc(c['title'])}](collections/{c['id']}.md) — {esc(c['question'])}")
     block = "\n".join(out)
-    return src.replace("<!-- generated:stats -->", block).replace("<!-- /generated -->", "")
+    return (src.replace("<!-- generated section: do not edit between the markers -->\n", "")
+               .replace("<!-- generated:stats -->", block)
+               .replace("<!-- /generated -->", ""))
 
 
 def main() -> int:

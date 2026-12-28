@@ -1,8 +1,5 @@
 # Awesome Digital Tools
 
-<!-- generated section: do not edit between the markers -->
-<!-- /generated -->
-
 A curated, open directory of useful digital tools — open-source software, developer utilities, AI
 agents, MCP servers, public APIs, self-hosted apps and SaaS — published as **structured data** so
 that both people and AI agents can use it.
