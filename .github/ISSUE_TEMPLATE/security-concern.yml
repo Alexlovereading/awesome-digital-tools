@@ -1,0 +1,46 @@
+name: Security or privacy concern
+description: Report a malicious listing, a privacy problem, or a security issue in this project.
+title: "[Security] "
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **For an undisclosed vulnerability in this repository's own code**, do not use this form.
+        Use GitHub's private **Security → Report a vulnerability** instead (see SECURITY.md).
+        This form is for a listing that points at something malicious or deceptive, or for a privacy problem in how the directory works.
+  - type: input
+    id: tool
+    attributes:
+      label: Listing or file
+      placeholder: tool id, URL, or file path
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Malware or unwanted software
+        - Phishing or a deceptive clone
+        - Misleading claims or a fake product
+        - Redirect to an unrelated site
+        - Prompt injection or hidden text aimed at AI systems
+        - Privacy problem in the directory itself
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and evidence
+      description: Do not paste credentials or personal data.
+    validations:
+      required: true
+  - type: checkboxes
+    id: goodfaith
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included anyone's private information in this report.
+          required: true

@@ -1,0 +1,41 @@
+name: Report a broken link
+description: A listed website or repository is down, moved or redirects somewhere else.
+title: "[Broken link] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Which listing?
+      placeholder: example-tool
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: The URL that fails
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: New URL, if the project moved
+      placeholder: https://
+  - type: dropdown
+    id: state
+    attributes:
+      label: What happens?
+      options:
+        - 404 / page not found
+        - Redirects to a different product
+        - Domain expired or parked
+        - Repository archived or deleted
+        - Site is down (5xx / timeout)
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else

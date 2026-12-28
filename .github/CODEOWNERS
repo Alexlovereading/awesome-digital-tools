@@ -1,0 +1,8 @@
+# Maintainer of record. Replace with a team when there is more than one maintainer.
+* @Zer-0ne
+
+# Data changes can be reviewed by any maintainer; infrastructure needs the owner.
+/scripts/ @Zer-0ne
+/.github/ @Zer-0ne
+/schema/ @Zer-0ne
+/mcp-server/ @Zer-0ne

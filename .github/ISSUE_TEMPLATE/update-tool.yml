@@ -1,0 +1,37 @@
+name: Update an existing tool
+description: Correct or refresh the facts for a listed tool (price, licence, category, flags, dead project).
+title: "[Update] "
+labels: ["update"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Which listing?
+      description: The tool id (e.g. stirling-pdf) or its page URL.
+      placeholder: stirling-pdf
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: What needs to change?
+      description: One field per line, the new value, and the source that confirms it.
+      placeholder: |
+        licence: MIT -> AGPL-3.0 (https://github.com/.../LICENSE)
+        pricing.model: open_source -> freemium (https://.../pricing)
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL for the change
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you affiliated with this tool?
+      options: ["No", "Yes"]
+    validations:
+      required: true

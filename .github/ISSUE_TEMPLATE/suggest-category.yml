@@ -1,0 +1,40 @@
+name: Suggest a category
+description: Propose a new category, or a change to the taxonomy.
+title: "[Category] "
+labels: ["taxonomy"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Category name
+      placeholder: Screen recording
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Parent category id
+      placeholder: everyday-tools
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-line description of what belongs in it
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: At least three real tools that would live here
+      description: A new category gets a page only when at least three listings are in it. List name + URL per line.
+      placeholder: |
+        OBS Studio — https://obsproject.com
+        Kooha — https://github.com/SeaDve/Kooha
+    validations:
+      required: true
+  - type: input
+    id: aliases
+    attributes:
+      label: Alternative names people might search for
+      placeholder: screen recorder, screencast

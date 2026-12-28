@@ -1,0 +1,221 @@
+name: Submit a tool
+description: Add a tool to the directory. Takes about two minutes; a bot turns it into the listing file.
+title: "[Tool] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing. Fill the first five fields and you are done — the rest is optional.
+        We never require a backlink, a star or a payment. Review target: first response in 72 hours, decision in 7 days.
+  - type: input
+    id: tool_name
+    attributes:
+      label: Tool name
+      placeholder: Acme Notes
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website URL
+      description: The official https URL of the product (not a redirect, not an affiliate link).
+      placeholder: https://acme-notes.com
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-sentence description
+      description: What it is and what it does, in your own words. Do not copy the site's tagline. 60-320 characters.
+      placeholder: Local-first Markdown notes with a command-line interface and a small web reader.
+    validations:
+      required: true
+  - type: dropdown
+    id: primary_category
+    attributes:
+      label: Primary category
+      description: Ids come from data/categories.json. Pick the closest one.
+      options:
+        - ai-assistants
+        - ai-agents
+        - ai-coding
+        - ai-image
+        - ai-audio
+        - ai-automation
+        - local-ai
+        - llm-infrastructure
+        - rag-tools
+        - api-testing
+        - api-development
+        - code-editors
+        - cli-tools
+        - developer-productivity
+        - testing
+        - git-utilities
+        - documentation
+        - package-management
+        - self-hosted
+        - containers
+        - databases
+        - vector-databases
+        - monitoring
+        - hosting
+        - ci-cd
+        - networking
+        - pdf-tools
+        - file-converters
+        - image-utilities
+        - video-utilities
+        - audio-utilities
+        - metadata-tools
+        - ocr
+        - file-management
+        - file-sharing
+        - browser-utilities
+        - qr-codes
+        - analytics
+        - seo
+        - marketing
+        - customer-support
+        - productivity
+        - project-management
+        - automation
+        - crm
+        - saas
+        - encryption
+        - privacy-utilities
+        - password-managers
+        - authentication
+        - metadata-removal
+        - mcp-servers
+        - agent-frameworks
+        - agent-memory
+        - agent-orchestration
+        - browser-agents
+        - public-apis
+        - tool-registries
+        - desktop-apps
+        - mobile-apps
+        - browser-extensions
+        - design-tools
+        - data-processing
+        - collaboration
+        - other
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you the maintainer or affiliated with this tool?
+      description: Disclosure is not a penalty. Affiliated maintainers simply cannot merge their own listing.
+      options:
+        - "No"
+        - "Yes, I maintain it"
+        - "Yes, I work for the vendor"
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/acme/notes
+  - type: input
+    id: documentation
+    attributes:
+      label: Documentation URL
+      placeholder: https://acme-notes.com/docs
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing model
+      options:
+        - free
+        - freemium
+        - open_source
+        - paid
+        - free_trial
+        - contact_sales
+        - unknown
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Licence
+      description: SPDX id if open source (MIT, Apache-2.0, AGPL-3.0…), or the licence name. Leave blank if unsure.
+      placeholder: MIT
+  - type: dropdown
+    id: open_source
+    attributes:
+      label: Is the source code open source?
+      options: ["Yes", "No", "Not sure"]
+  - type: dropdown
+    id: self_hosted
+    attributes:
+      label: Can it be self-hosted?
+      options: ["Yes", "No", "Not sure"]
+  - type: dropdown
+    id: no_signup
+    attributes:
+      label: Can it be used without an account?
+      options: ["Yes", "No", "Not sure"]
+  - type: dropdown
+    id: api
+    attributes:
+      label: Does it have an API?
+      options: ["Yes", "No", "Not sure"]
+  - type: dropdown
+    id: cli
+    attributes:
+      label: Does it have a command-line interface?
+      options: ["Yes", "No", "Not sure"]
+  - type: dropdown
+    id: mcp
+    attributes:
+      label: Does it have an MCP server?
+      options: ["Yes", "No", "Not sure"]
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Supported platforms
+      options:
+        - label: Web
+          required: false
+        - label: Windows
+          required: false
+        - label: macOS
+          required: false
+        - label: Linux
+          required: false
+        - label: Android
+          required: false
+        - label: iOS
+          required: false
+        - label: Docker / self-hosted
+          required: false
+        - label: CLI
+          required: false
+        - label: API
+          required: false
+        - label: Browser extension
+          required: false
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations
+      description: One per line. Documented limits make a listing more useful, not less.
+  - type: input
+    id: submitter
+    attributes:
+      label: Your name or GitHub handle
+      placeholder: "@yourhandle"
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: The facts above are accurate to the best of my knowledge, and I can point to a source for them.
+          required: true
+        - label: This is not malware, a scam, a phishing site, or a copy of an existing listing.
+          required: true

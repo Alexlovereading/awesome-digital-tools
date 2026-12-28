@@ -1,0 +1,30 @@
+name: Report an incorrect listing
+description: Something in a listing is wrong — a claim, a category, a licence, a description.
+title: "[Incorrect] "
+labels: ["correction"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Which listing?
+      placeholder: stirling-pdf
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Which field or sentence?
+      placeholder: "pricing.model"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source that shows the correct value
+      placeholder: https://
