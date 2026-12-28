@@ -1,0 +1,41 @@
+name: stale listings
+
+on:
+  schedule:
+    - cron: "23 5 1 * *"   # first of the month, 05:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Audit
+        run: python3 scripts/audit.py --out reports
+      - name: Open or update the stale-listings issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY' > /tmp/stale.md
+          import json, pathlib
+          r = json.loads(pathlib.Path('reports/audit.json').read_text())
+          print('Listings that need re-checking (more than 180 days since `verification.last_checked`).\n')
+          if not r['stale']:
+              print('Nothing is stale today.')
+          for item in r['stale'][:200]:
+              print(f"- [ ] `{item['id']}` — last checked {item['last_checked']}")
+          PY
+          TITLE="Stale listings $(date -u +%Y-%m)"
+          NUM=$(gh issue list --state open --search "$TITLE in:title" --json number --jq '.[0].number' || true)
+          if [ -n "$NUM" ]; then gh issue edit "$NUM" --body-file /tmp/stale.md; else
+            gh issue create --title "$TITLE" --body-file /tmp/stale.md --label "maintenance" || true
+          fi

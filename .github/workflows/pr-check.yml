@@ -1,0 +1,50 @@
+name: submission check
+
+# Runs on pull requests that touch data/, collections/ or comparisons/.
+# SECURITY MODEL
+#   * no pull_request_target, no contributor checkout of code;
+#   * git is asked for NUL-delimited paths; scripts/pr_check.py -- a Python allowlist/validator --
+#     reads them, so spaces, quotes and shell metacharacters in filenames are just data;
+#   * only data/tools/<id>.json and data/evidence/<id>.json are accepted; a pull request that mixes
+#     listing data with any other path is rejected so infrastructure changes get their own review.
+on:
+  pull_request:
+    paths:
+      - "data/**"
+      - "collections/**"
+      - "comparisons/**"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  changed-listings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check -r requirements-dev.txt
+      - name: Collect changed files as NUL-delimited paths
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags origin "+refs/heads/${BASE_REF}:refs/remotes/origin/${BASE_REF}"
+          git diff -z --name-only --diff-filter=ACMR "origin/${BASE_REF}...HEAD" > /tmp/changed.z
+          git diff -z --name-only "origin/${BASE_REF}...HEAD" > /tmp/all-changed.z
+      - name: Validate listing data only
+        run: |
+          python3 scripts/pr_check.py --changed /tmp/changed.z --all-changed /tmp/all-changed.z \
+            --log /tmp/validate.log --comment /tmp/comment.md
+      - name: Comment the findings on the pull request
+        if: always() && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          if [ -s /tmp/comment.md ]; then gh pr comment "$PR_NUMBER" --body-file /tmp/comment.md || true; fi
