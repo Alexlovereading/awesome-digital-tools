@@ -49,6 +49,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
 - verification: verified as of 2026-12-28
 
+## ApiForge
+- id: apiforge
+- website: https://github.com/Zer-0ne/apiforge
+- repository: https://github.com/Zer-0ne/apiforge
+- categories: api-testing, api-development
+- summary: Native desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP, with collections, a headless CLI runner and mocks; local-first, no account.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
 ## AppFlowy
 - id: appflowy
 - website: https://appflowy.io
@@ -1695,6 +1704,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: Lightweight Rust server compatible with Bitwarden clients, for self-hosting a password vault.
 - pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
 - verification: verified as of 2026-12-28
+
+## Vaulty
+- id: vaulty
+- website: https://github.com/Zer-0ne/vaulty
+- repository: https://github.com/Zer-0ne/vaulty
+- categories: password-managers, privacy-security
+- summary: Local-first Bitwarden-compatible password manager written in Rust: CLI and native desktop GUI over one encrypted vault file, Bitwarden JSON import/export and sync with Bitwarden/Vaultwarden servers.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
 
 ## VeraCrypt
 - id: veracrypt

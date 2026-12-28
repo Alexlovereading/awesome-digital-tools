@@ -27,20 +27,20 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 
 ## What is in it
 
-**204 reviewed tools** · 166 open source · 72 self-hostable · 8 free to use · 5 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
+**206 reviewed tools** · 168 open source · 72 self-hostable · 8 free to use · 5 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
 
 | Category | Tools | What it covers |
 |---|---:|---|
 | [Artificial Intelligence](categories/artificial-intelligence.md) | 49 | AI assistants, agents, generators, local models and the infrastructure around them. |
-| [Developer Tools](categories/developer-tools.md) | 123 | Everything used to write, test, debug, ship and document software. |
+| [Developer Tools](categories/developer-tools.md) | 125 | Everything used to write, test, debug, ship and document software. |
 | [Infrastructure](categories/infrastructure.md) | 93 | Self-hosting, containers, databases, observability and deployment. |
 | [Everyday Digital Tools](categories/everyday-tools.md) | 38 | Practical utilities for documents, media and files — mostly free, many browser-based. |
 | [Business and Startup Tools](categories/business-startup.md) | 29 | Tools for building, selling, marketing and running a small company. |
-| [Privacy and Security](categories/privacy-security.md) | 21 | Encryption, authentication, auditing and tools that keep data on your device. |
+| [Privacy and Security](categories/privacy-security.md) | 23 | Encryption, authentication, auditing and tools that keep data on your device. |
 | [Agent Ecosystem](categories/agent-ecosystem.md) | 34 | MCP servers, agent frameworks, memory, orchestration and the registries that index them. |
 | [Other Categories](categories/other.md) | 41 | Desktop and mobile apps, browser extensions, design, data and collaboration. |
 
-All 204 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
+All 206 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
 
 ### Recently added
 
