@@ -23,19 +23,19 @@
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Keycloak", "description": "Identity and access management server from the CNCF ecosystem with SSO, social login and fine-grained authorisation.", "url": "https://keycloak.org", "applicationCategory": "Authentication", "operatingSystem": "docker, self-hosted, linux", "isAccessibleForFree": true, "license": "Apache-2.0", "sameAs": ["https://github.com/keycloak/keycloak"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 2, "name": "All tools", "item": "https://zer-0ne.github.io/awesome-digital-tools/tools/"}, {"@type": "ListItem", "position": 3, "name": "Authentication", "item": "https://zer-0ne.github.io/awesome-digital-tools/categories/authentication.html"}, {"@type": "ListItem", "position": 4, "name": "Keycloak", "item": "https://zer-0ne.github.io/awesome-digital-tools/tools/keycloak.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Keycloak","description":"Identity and access management server from the CNCF ecosystem with SSO, social login and fine-grained authorisation.","url":"https://keycloak.org","applicationCategory":"Authentication","operatingSystem":"docker, self-hosted, linux","isAccessibleForFree":true,"license":"Apache-2.0","sameAs":["https://github.com/keycloak/keycloak"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://zer-0ne.github.io/awesome-digital-tools/"},{"@type":"ListItem","position":2,"name":"All tools","item":"https://zer-0ne.github.io/awesome-digital-tools/tools/"},{"@type":"ListItem","position":3,"name":"Authentication","item":"https://zer-0ne.github.io/awesome-digital-tools/categories/authentication.html"},{"@type":"ListItem","position":4,"name":"Keycloak","item":"https://zer-0ne.github.io/awesome-digital-tools/tools/keycloak.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
-    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/" aria-current="page">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/">Docs</a><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
-  </div>
-  <div class="wrap">
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li></ul></nav>
+    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/" aria-current="page">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/">Docs</a><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
+    <details class="mobile-menu" id="mobile-menu">
+      <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li><li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
+    </details>
   </div>
 </header>
 <main id="main">
@@ -56,14 +56,14 @@
 <section class="block">
   <div class="block-head"><h2>More in Authentication</h2>
   <a class="more" href="../categories/authentication.html">See all</a></div>
-  <ul class="rows"><li class="row" data-tool data-search="authelia companion authentication and authorisation server that puts sso and two-factor login in front of self-hosted services.  authentication self-hosting self-hosting  docker self-hosted linux" data-cats="authentication self-hosted" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="false" data-api="false" data-mcp="false" data-cli="false"><a class="row-link" href="../tools/authelia.html"><span class="row-name">Authelia</span><span class="row-desc">Companion authentication and authorisation server that puts SSO and two-factor login in front of self-hosted services.</span><span class="row-meta"><span>open source · self-hosted</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="authentik identity provider for single sign-on, mfa and user management with oauth2, oidc, saml and ldap support.  authentication self-hosting self-hosting okta auth0 docker self-hosted linux" data-cats="authentication self-hosted security-auditing" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="false" data-api="true" data-mcp="false" data-cli="false"><a class="row-link" href="../tools/authentik.html"><span class="row-name">Authentik</span><span class="row-desc">Identity provider for single sign-on, MFA and user management with OAuth2, OIDC, SAML and LDAP support.</span><span class="row-meta"><span>open source · self-hosted · API</span><span class="pill pill-verified">Verified</span></span></a></li></ul>
+  <ul class="rows"><li class="row" data-tool><a class="row-link" href="../tools/authelia.html"><span class="row-name">Authelia</span><span class="row-desc">Companion authentication and authorisation server that puts SSO and two-factor login in front of self-hosted services.</span><span class="row-meta"><span>open source · self-hosted</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool><a class="row-link" href="../tools/authentik.html"><span class="row-name">Authentik</span><span class="row-desc">Identity provider for single sign-on, MFA and user management with OAuth2, OIDC, SAML and LDAP support.</span><span class="row-meta"><span>open source · self-hosted · API</span><span class="pill pill-verified">Verified</span></span></a></li></ul>
 </section>
 
 <section class="block verify">
   <div class="panel">
     <h3>How this listing was checked</h3>
-    <p class="small">quoted: 4/5; unconfirmed: integrations.cli</p>
-    <p class="small muted">These values come from the vendor&#x27;s own material and were not independently confirmed. Unconfirmed values read <em>unknown</em>, never guessed.</p>
+    <p class="small">pass 3: 4/5 claims backed; unconfirmed: integrations.cli</p>
+    <p class="small muted">Vendor-submitted: at least one claim could not be backed by official text or repository metadata and is listed in the evidence file as unconfirmed. Unconfirmed values read unknown, never guessed.</p>
     <ul class="small"><li><a href="https://keycloak.org" rel="noopener">https://keycloak.org</a></li><li><a href="https://github.com/keycloak/keycloak" rel="noopener">https://github.com/keycloak/keycloak</a></li></ul>
   </div>
 </section>

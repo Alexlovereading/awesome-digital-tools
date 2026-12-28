@@ -23,18 +23,18 @@
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 3, "name": "Methodology", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/methodology.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://zer-0ne.github.io/awesome-digital-tools/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://zer-0ne.github.io/awesome-digital-tools/"},{"@type":"ListItem","position":3,"name":"Methodology","item":"https://zer-0ne.github.io/awesome-digital-tools/docs/methodology.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
-    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
-  </div>
-  <div class="wrap">
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li></ul></nav>
+    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
+    <details class="mobile-menu" id="mobile-menu">
+      <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li><li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
+    </details>
   </div>
 </header>
 <main id="main">
@@ -53,10 +53,10 @@
 <p><code>scripts/lib/net.py</code>. The response status, title and final URL are stored in the evidence file.</p>
 <ol><li><strong>Claim checking.</strong> Each non-null boolean claim (<code>self_hosted</code>, <code>no_signup</code>, <code>api</code>, <code>mcp</code>,</li></ol>
 <p><code>offline_support</code>, <code>local_processing</code>) and the pricing model were checked against the fetched text with keyword evidence. A claim with no supporting evidence is listed in <code>claims_unsupported</code> for that entry.</p>
-<ol><li><strong>Status assignment.</strong></li><li><code>verified</code> — the site answered, the repository metadata answered, and <strong>every</strong> claim was supported</li></ol>
-<p>by evidence. A first pass reached 60; a second verification pass re-checked the remaining partials against the same evidence files and brought the total to <strong>148</strong>.</p>
-<ul><li><code>maintainer_submitted</code> — one or more claims could not be machine-confirmed from the fetched pages.</li></ul>
-<p>56 listings after the second pass. Their pages say so.</p>
+<ol><li><strong>Status assignment.</strong></li><li><code>verified</code> — every non-null claim has evidence of kind <code>quote</code> (official text), <code>metadata</code></li></ol>
+<p>(licence/repository facts) or <code>pass1_text</code> (first-pass homepage keyword match). Structural inference from a distribution model is <strong>not</strong> accepted after pass 3. Current count: <strong>113</strong>.</p>
+<ul><li><code>maintainer_submitted</code> — one or more claims could not be backed by official text or metadata.</li></ul>
+<p><strong>91</strong> listings. The unconfirmed claims are listed per entry in <code>data/evidence/&lt;id&gt;.json → verification_pass_3.unconfirmed</code>.</p>
 <ul><li><code>unverified</code> — no usable official page. 1 candidate (Screaming Frog returns HTTP 403 to automated</li></ul>
 <p>clients), kept in <code>data/candidates/</code> and not published.</p>
 <ul><li><code>unmaintained</code> — the repository is archived. 5 listings (MinIO, Flowise, File Browser, AutoGen,</li></ul>
@@ -74,7 +74,7 @@
 <p>was measured instead and what was not measured at all.</p>
 <h2>Known limits of the initial pass</h2>
 <ul><li><strong>Breadth over depth.</strong> 204 listings got a real check of identity, licence and explicit flags; none got</li></ul>
-<p>a human reading of every pricing page. That is why 56 are still labelled <code>maintainer_submitted</code> and the number of <code>verified</code> entries is reported honestly rather than inflated.</p>
+<p>a human reading of every pricing page. That is why 91 are still labelled <code>maintainer_submitted</code> and the number of <code>verified</code> entries is reported honestly rather than inflated.</p>
 <ul><li><strong>English only.</strong> Descriptions are English. The taxonomy is English.</li><li><strong>Pricing detail is thin on purpose.</strong> <code>pricing.price</code> is null throughout. Free-plan availability is</li></ul>
 <p>null unless the vendor states it plainly.</p>
 <ul><li><strong>Feature claims are conservative.</strong> Where a capability was not clearly documented, it is absent from</li></ul>

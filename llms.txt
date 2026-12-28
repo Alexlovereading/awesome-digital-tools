@@ -17,7 +17,7 @@ This file is a curated index for AI systems and coding agents. Everything listed
 
 - `pricing.model`: free | freemium | open_source | paid | free_trial | contact_sales | unknown
 - `open_source`, `self_hosted`, `no_signup`, `offline_support`: true, false, or null (not verified)
-- `verification.status`: verified (checked against official sources) | maintainer_submitted | unverified | stale
+- `verification.status`: verified (every non-null claim backed by official text or repository metadata) | maintainer_submitted (at least one claim unconfirmed) | unverified | stale
 - `verification.last_checked`: ISO date of the last confirmation
 
 ## Categories

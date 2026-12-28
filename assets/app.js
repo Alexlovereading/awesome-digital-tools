@@ -5,31 +5,34 @@
 
   /* ---------------------------------------------------------------- theme */
   var root = document.documentElement;
-  var btn = document.getElementById("theme-toggle");
+  var btns = Array.prototype.slice.call(document.querySelectorAll(".js-theme-toggle"));
   function isDark() {
     var t = root.getAttribute("data-theme");
     if (t) return t === "dark";
     return window.matchMedia("(prefers-color-scheme: dark)").matches;
   }
   function paintToggle() {
-    if (!btn) return;
-    btn.textContent = isDark() ? "Light" : "Dark";
-    btn.setAttribute("aria-pressed", String(isDark()));
-    btn.setAttribute("aria-label", isDark() ? "Switch to light theme" : "Switch to dark theme");
+    btns.forEach(function (b) {
+      b.textContent = isDark() ? "Light" : "Dark";
+      b.setAttribute("aria-pressed", String(isDark()));
+      b.setAttribute("aria-label", isDark() ? "Switch to light theme" : "Switch to dark theme");
+    });
   }
   try {
     var saved = localStorage.getItem("adt-theme");
     if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
   } catch (e) { /* storage blocked */ }
-  if (btn) {
-    btn.hidden = false;
-    paintToggle();
-    btn.addEventListener("click", function () {
-      var next = isDark() ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      try { localStorage.setItem("adt-theme", next); } catch (e) { /* ignore */ }
-      paintToggle();
+  if (btns.length) {
+    btns.forEach(function (b) {
+      b.hidden = false;
+      b.addEventListener("click", function () {
+        var next = isDark() ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem("adt-theme", next); } catch (e) { /* ignore */ }
+        paintToggle();
+      });
     });
+    paintToggle();
     if (window.matchMedia) {
       var mq = window.matchMedia("(prefers-color-scheme: dark)");
       if (mq.addEventListener) mq.addEventListener("change", paintToggle);
@@ -37,27 +40,19 @@
   }
 
   /* ------------------------------------------------------------ mobile nav */
-  var menuBtn = document.getElementById("menu-btn");
-  var mobileNav = document.getElementById("mobile-nav");
-  if (menuBtn && mobileNav) {
-    function setMenu(open) {
-      if (open) mobileNav.removeAttribute("hidden"); else mobileNav.setAttribute("hidden", "");
-      menuBtn.setAttribute("aria-expanded", String(open));
-      menuBtn.textContent = open ? "Close" : "Menu";
-    }
-    menuBtn.addEventListener("click", function () {
-      var open = mobileNav.hasAttribute("hidden");
-      setMenu(open);
-      if (open) {
-        var first = mobileNav.querySelector("a");
-        if (first) first.focus();
+  /* The mobile menu is a <details> element, so it opens and closes without JavaScript.
+     These handlers only add Escape-to-close and click-outside-to-close. */
+  var menu = document.getElementById("mobile-menu");
+  if (menu) {
+    var summary = menu.querySelector("summary");
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && menu.open) {
+        menu.open = false;
+        if (summary) summary.focus();
       }
     });
-    document.addEventListener("keydown", function (ev) {
-      if (ev.key === "Escape" && !mobileNav.hasAttribute("hidden")) {
-        setMenu(false);
-        menuBtn.focus();
-      }
+    document.addEventListener("click", function (ev) {
+      if (menu.open && !menu.contains(ev.target)) menu.open = false;
     });
   }
 
