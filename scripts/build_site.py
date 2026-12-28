@@ -272,11 +272,19 @@ def layout(
 
 def md_inline(text: str) -> str:
     text = e(text)
-    text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
+    # code spans first, parked behind placeholders so emphasis/link rules never touch their content
+    codes: list[str] = []
+
+    def park(m: re.Match[str]) -> str:
+        codes.append(m.group(1))
+        return f"\u0000{len(codes) - 1}\u0000"
+
+    text = re.sub(r"`([^`]+)`", park, text)
     text = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', text)
     text = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", text)
+    text = re.sub(r"\u0000(\d+)\u0000", lambda m: f"<code>{codes[int(m.group(1))]}</code>", text)
     return text
 
 

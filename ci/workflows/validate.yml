@@ -41,6 +41,8 @@ jobs:
           fi
       - name: SEO and structured-data audit
         run: python3 scripts/seo_audit.py
+      - name: HTML structure check
+        run: python3 scripts/html_check.py
       - name: Unit and integration tests
         run: python3 -m unittest discover -s tests -v
       - name: Markdown lint (basic)

@@ -25,6 +25,7 @@ exercise it (verified separately: all six workflow files parse).
 |---|---|---|
 | Full catalogue validation | `python3 scripts/validate.py` | 0 errors, 15 warnings |
 | SEO / AEO static audit | `python3 scripts/seo_audit.py` | 294 pages, 0 errors, 0 warnings, 0 notes |
+| HTML structure | `python3 scripts/html_check.py` | 295 pages, 0 unclosed tags, 0 duplicate ids |
 | Accessibility (axe-core 4.14.1) | `python3 scripts/a11y_check.py` | 34 renders (17 pages × light/dark), 0 violations |
 | Responsive / overflow | `python3 scripts/screenshot_site.py` | 0 overflow in 84 page×width combos; CLS 0.0004; 0 console errors |
 | Cross-browser | `python3 scripts/cross_browser_check.py` | Chromium + Firefox pass; **WebKit skipped** (missing system libraries) |
