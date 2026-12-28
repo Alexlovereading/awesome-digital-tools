@@ -21,7 +21,7 @@ Status per acceptance criterion from the brief. Evidence column points at the th
 | 15 | MCP server works locally | PASS | 16 tests over real JSON-RPC on stdio |
 | 16 | Security checks pass or limits documented | PARTIAL | content scan, SSRF-safe fetcher, least-privilege workflows, pinned actions; **no external pentest**; `pip-audit` not run (single pinned dependency) |
 | 17 | Automated tests pass | PASS | 69 tests, ~1.5 s |
-| 18 | Actions configured and tested where possible | PARTIAL | 6 workflows, YAML-valid, action SHAs pinned; never executed (private, no push yet) |
+| 18 | Actions configured and tested where possible | PARTIAL | 6 workflows written, YAML-valid, action SHAs pinned, but **staged in `ci/workflows/`** because the token lacks `workflow` scope (B-12); they have never executed |
 | 19 | Public deployment disabled | PASS | `pages.yml` only `workflow_dispatch`, refuses private repos |
 | 20 | No secrets committed | PASS | secret scan pass, no tokens in files; `.env` never created |
 | 21 | No external promotion | PASS | nothing posted, submitted or published |

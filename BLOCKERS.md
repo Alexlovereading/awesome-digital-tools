@@ -16,6 +16,7 @@ without an external account.
 | B-9 | `pricing.price` is null everywhere | Prices move monthly and were not read one by one | Not planned; the pricing *model* is recorded instead | no |
 | B-10 | GitHub search position, stars, clones | Private repository: search API hides it and traffic API needs the owner's push token | B-1, then `scripts/measure_visibility.py` | no |
 | B-11 | No billing/payment, no sponsored listings | By design; no monetisation exists | Out of scope for v1 | **yes** if wanted |
+| B-12 | Workflows are staged in `ci/workflows/`, not `.github/workflows/` | The token used for the build has `repo` scope only; GitHub rejects any change under `.github/workflows/**` without `workflow` scope (confirmed: a normal file created via API returns 201, the same file under `.github/workflows/` returns 404) | Grant `workflow` scope to the token, then `mkdir -p .github/workflows && cp ci/workflows/*.yml .github/workflows/ && git add .github/workflows && git commit -m "ci: install workflows" && git push` — see `ci/README.md` | **yes** (token scope) |
 
 ## Not a blocker, but worth knowing
 

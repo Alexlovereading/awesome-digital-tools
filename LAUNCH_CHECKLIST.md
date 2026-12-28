@@ -16,6 +16,14 @@ sequence, not an authorisation.
 - [x] `LICENSE`, `DATA_LICENSE`, `SECURITY.md`, `GOVERNANCE.md`, `CODE_OF_CONDUCT.md`
 - [x] Research, analytics baseline, roadmap, changelog
 
+## A2. Before anything runs on GitHub (needs a token with `workflow` scope)
+
+- [ ] Install the six workflows: `mkdir -p .github/workflows && cp ci/workflows/*.yml .github/workflows/`
+      then commit and push (see `ci/README.md`)
+- [ ] Create the labels the automation uses: `submission`, `needs-review`, `update`, `correction`,
+      `broken-link`, `taxonomy`, `security`, `maintenance`
+- [ ] Watch the first `validate` run and fix anything the first real execution turns up
+
 ## B. Owner review — the gate
 
 - [ ] Owner reads `IMPLEMENTATION_STATUS.md`, `TEST_REPORT.md`, `BLOCKERS.md`, `DECISIONS.md`

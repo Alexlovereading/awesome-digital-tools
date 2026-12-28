@@ -17,7 +17,7 @@ record of what actually happened, in order.
 | 9 | Static site | `website/` | done, 289 pages |
 | 10 | SEO / GEO / AEO | per-page metadata, JSON-LD, sitemap, robots, collections, comparisons | done |
 | 11 | Growth strategy | `research/GROWTH_OPPORTUNITIES.md`, `docs/community/` | researched, nothing published |
-| 12 | Automation | `.github/workflows/` | done, 6 workflows |
+| 12 | Automation | `ci/workflows/` → move to `.github/workflows/` (token scope blocker B-12) | written, YAML-valid, not yet installed |
 | 13 | Quality, security, governance | `validate.py`, `SECURITY.md`, `GOVERNANCE.md`, `docs/LISTING_POLICY.md` | done |
 | 14 | Measurement | `analytics/` | framework done, baseline honest about what cannot be measured |
 | 15 | 90-day roadmap | `ROADMAP.md` | done |
