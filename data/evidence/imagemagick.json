@@ -1,42 +1,84 @@
 {
-  "id": "imagemagick",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://imagemagick.org",
-    "status": 200,
-    "final_url": "https://imagemagick.org",
-    "title": "ImageMagick | Mastering Digital Image Alchemy",
-    "error": "",
-    "elapsed_ms": 13
-  },
-  "github": {
-    "full_name": "ImageMagick/ImageMagick",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 18169,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "command-line-image-tool",
-      "digital-image-editing",
-      "image-conversion",
-      "image-manipulation",
-      "image-processing",
-      "imagemagick",
-      "mastering-digital-image-alchemy",
-      "open-source-software"
-    ],
-    "homepage": "https://imagemagick.org",
-    "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
-    "is_template": false,
-    "language": "C"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "imagemagick",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://imagemagick.org",
+  "status": 200,
+  "final_url": "https://imagemagick.org",
+  "title": "ImageMagick | Mastering Digital Image Alchemy",
+  "error": "",
+  "elapsed_ms": 13
+ },
+ "github": {
+  "full_name": "ImageMagick/ImageMagick",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 18169,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "command-line-image-tool",
+   "digital-image-editing",
+   "image-conversion",
+   "image-manipulation",
+   "image-processing",
+   "imagemagick",
+   "mastering-digital-image-alchemy",
+   "open-source-software"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://imagemagick.org",
+  "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
+  "is_template": false,
+  "language": "C"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://imagemagick.org",
+    "quote": "g digital image alchemy imagemagick is a powerful open-source software suite for creating, editing, converting, and manipulating im"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 1
+  }
+ }
 }

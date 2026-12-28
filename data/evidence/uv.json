@@ -77,5 +77,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://docs.astral.sh/uv/",
+    "quote": "ld backend authentication authentication the auth cli http credentials git credentials tls certificates third-party service"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/astral-sh/uv/HEAD/README.md",
+    "quote": "ion 2.0, ([license-apache](license-apache) or ) - mit license ([license-mit](license-mit) or ) at your option. unless you e"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/astral-sh/uv",
+    "quote": "license=Apache-2.0 repository=https://github.com/astral-sh/uv"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

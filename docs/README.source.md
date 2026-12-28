@@ -83,7 +83,9 @@ say so — `maintainer_affiliation` exists for that and it does not stop the lis
 
 Every listing carries `verification.status`, `last_checked` and `sources`:
 
-- **verified** — a maintainer read the official sources and confirmed every value shown.
+- **verified** — every non-null claim is backed by official text, repository metadata or the
+  first-pass quote check on the date shown. Structural inference (for example "installed app,
+  therefore no signup") is **not** counted.
 - **maintainer_submitted** — the vendor's own claims; not independently confirmed.
 - **stale** — no check for more than 180 days.
 - **unverified** — kept in `data/candidates/`, never shown in the catalogue or exports.

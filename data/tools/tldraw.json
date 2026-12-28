@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "tldraw",
-  "name": "tldraw",
-  "description": "Infinite-canvas whiteboard with an embeddable SDK for building custom drawing apps.",
-  "website": "https://tldraw.com",
-  "repository": "https://github.com/tldraw/tldraw",
-  "documentation": null,
-  "categories": [
-    "design-tools",
-    "collaboration"
+ "$schema_version": "1.0.0",
+ "id": "tldraw",
+ "name": "tldraw",
+ "description": "Infinite-canvas whiteboard with an embeddable SDK for building custom drawing apps.",
+ "website": "https://tldraw.com",
+ "repository": "https://github.com/tldraw/tldraw",
+ "documentation": null,
+ "categories": [
+  "design-tools",
+  "collaboration"
+ ],
+ "tags": [],
+ "capabilities": [
+  "local-processing"
+ ],
+ "use_cases": [
+  "design",
+  "prototyping"
+ ],
+ "supported_platforms": [
+  "web"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": null,
+ "license": null,
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "miro"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://tldraw.com",
+   "https://github.com/tldraw/tldraw"
   ],
-  "tags": [],
-  "capabilities": [
-    "local-processing"
-  ],
-  "use_cases": [
-    "design",
-    "prototyping"
-  ],
-  "supported_platforms": [
-    "web"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": null,
-  "license": null,
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "miro"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://tldraw.com",
-      "https://github.com/tldraw/tldraw"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 0/2; unconfirmed: privacy.local_processing, pricing.open_source"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/tldraw.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 1/2 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/tldraw.json"
 }

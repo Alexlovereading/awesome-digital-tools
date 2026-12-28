@@ -5,7 +5,7 @@
   "url": "https://ollama.com",
   "status": 200,
   "final_url": "https://ollama.com",
-  "title": "Ollama \u00b7 Ready for work",
+  "title": "Ollama · Ready for work",
   "error": "",
   "elapsed_ms": 413
  },
@@ -106,5 +106,63 @@
   "unsupported": [
    "offline_support"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/ollama/ollama/HEAD/README.md",
+    "quote": "//github.com/open-webui/open-webui) - extensible, self-hosted ai interface - [onyx](https://github.com/onyx-dot-app/onyx) - connect"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://ollama.com",
+    "quote": "ared billing, usage and spend tracked by user and api key. $500 /month get team no commitment. cancel anytime. everything in pr"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/ollama/ollama/HEAD/README.md",
+    "quote": "s://docs.ollama.com/integrations/codex), [copilot cli](https://docs.ollama.com/integrations/copilot-cli), [deepseek harness"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://ollama.com",
+    "quote": "e most private way to build with open models. run locally or in the cloud. download talk to us developers use ollama every mont"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/ollama/ollama",
+    "quote": "license=MIT repository=https://github.com/ollama/ollama"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/ollama/ollama",
+    "quote": "license=MIT repository=https://github.com/ollama/ollama"
+   }
+  ],
+  "unconfirmed": [
+   "offline_support"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 7,
+   "supported": 6,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

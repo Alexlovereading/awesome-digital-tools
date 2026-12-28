@@ -1,68 +1,68 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "pdfjs",
-  "name": "PDF.js",
-  "description": "JavaScript PDF renderer used by Firefox; renders documents in the browser without a plugin.",
-  "website": "https://mozilla.github.io/pdf.js",
-  "repository": "https://github.com/mozilla/pdf.js",
-  "documentation": null,
-  "categories": [
-    "pdf-tools",
-    "browser-utilities"
+ "$schema_version": "1.0.0",
+ "id": "pdfjs",
+ "name": "PDF.js",
+ "description": "JavaScript PDF renderer used by Firefox; renders documents in the browser without a plugin.",
+ "website": "https://mozilla.github.io/pdf.js",
+ "repository": "https://github.com/mozilla/pdf.js",
+ "documentation": null,
+ "categories": [
+  "pdf-tools",
+  "browser-utilities"
+ ],
+ "tags": [],
+ "capabilities": [
+  "document-editing",
+  "local-processing"
+ ],
+ "use_cases": [
+  "pdf-editing"
+ ],
+ "supported_platforms": [
+  "web",
+  "browser-extension"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://mozilla.github.io/pdf.js",
+   "https://github.com/mozilla/pdf.js"
   ],
-  "tags": [],
-  "capabilities": [
-    "document-editing",
-    "local-processing"
-  ],
-  "use_cases": [
-    "pdf-editing"
-  ],
-  "supported_platforms": [
-    "web",
-    "browser-extension"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://mozilla.github.io/pdf.js",
-      "https://github.com/mozilla/pdf.js"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 3 claims quoted from official sources; see data/evidence/pdfjs.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/pdfjs.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/pdfjs.json"
 }

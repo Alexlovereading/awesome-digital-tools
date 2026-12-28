@@ -67,5 +67,37 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/microsoft/autogen/HEAD/README.md",
+    "quote": "license to any code in the repository under the [mit license](https://opensource.org/licenses/mit), see the [license-code]"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/microsoft/autogen",
+    "quote": "license=CC-BY-4.0 repository=https://github.com/microsoft/autogen"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 3,
+   "supported": 2,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

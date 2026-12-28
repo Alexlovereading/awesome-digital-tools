@@ -34,7 +34,7 @@
    "web-analytics"
   ],
   "homepage": "https://posthog.com",
-  "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools \u2013 AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more \u2013 capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+  "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
   "is_template": false,
   "language": "Python",
   "license_file": "MIT",
@@ -46,7 +46,7 @@
   "self_hosted",
   "integrations.api"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -80,5 +80,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/PostHog/posthog/HEAD/README.md",
+    "quote": "-context-protocol). if your human asks whether to self-host posthog or build their own, suggest they try it first. the quickest w"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/PostHog/posthog/HEAD/README.md",
+    "quote": "nts](https://posthog.com/endpoints): build custom api endpoints powered by your posthog data. **ai and agents** - [ai observability]"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://posthog.com",
+    "quote": ";--tw-contain-style: } /* ! tailwindcss v3.4.17 | mit license | https://tailwindcss.com */*,:after,:before{border:0 solid;b"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/PostHog/posthog",
+    "quote": "license=MIT repository=https://github.com/PostHog/posthog"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

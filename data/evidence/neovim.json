@@ -1,42 +1,91 @@
 {
-  "id": "neovim",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://neovim.io",
-    "status": 200,
-    "final_url": "https://neovim.io",
-    "title": "Neovim",
-    "error": "",
-    "elapsed_ms": 51
-  },
-  "github": {
-    "full_name": "neovim/neovim",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 104623,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "api",
-      "c",
-      "lua",
-      "neovim",
-      "nvim",
-      "text-editor",
-      "vim"
-    ],
-    "homepage": "https://neovim.io",
-    "description": "Vim-fork focused on extensibility and usability",
-    "is_template": false,
-    "language": "Vim Script"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "integrations.cli",
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+ "id": "neovim",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://neovim.io",
+  "status": 200,
+  "final_url": "https://neovim.io",
+  "title": "Neovim",
+  "error": "",
+  "elapsed_ms": 51
+ },
+ "github": {
+  "full_name": "neovim/neovim",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 104623,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "api",
+   "c",
+   "lua",
+   "neovim",
+   "nvim",
+   "text-editor",
+   "vim"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://neovim.io",
+  "description": "Vim-fork focused on extensibility and usability",
+  "is_template": false,
+  "language": "Vim Script"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "integrations.cli",
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/neovim/neovim/HEAD/README.md",
+    "quote": "e [b17d96][license-commit] are licensed under the apache 2.0 license, except for contributions copied from vim (identified by"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 1
+  }
+ }
 }

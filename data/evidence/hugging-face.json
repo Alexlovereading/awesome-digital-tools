@@ -5,7 +5,7 @@
   "url": "https://huggingface.co",
   "status": 200,
   "final_url": "https://huggingface.co",
-  "title": "Hugging Face \u2013 The AI community building the future.",
+  "title": "Hugging Face – The AI community building the future.",
   "error": "",
   "elapsed_ms": 208
  },
@@ -47,5 +47,29 @@
    "integrations.api",
    "integrations.cli"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://huggingface.co",
+    "quote": "k models datasets spaces buckets docs enterprise pricing more website tasks huggingchat container repos kernels collections or"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.api",
+   "integrations.cli"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 1,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

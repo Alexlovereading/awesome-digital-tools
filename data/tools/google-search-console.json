@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "google-search-console",
-  "name": "Google Search Console",
-  "description": "Google's free dashboard for search impressions, clicks, indexing status, sitemaps and Core Web Vitals.",
-  "website": "https://search.google.com/search-console",
-  "repository": null,
-  "documentation": null,
-  "categories": [
-    "seo",
-    "analytics"
-  ],
-  "tags": [],
-  "capabilities": [
-    "monitoring",
-    "search"
-  ],
-  "use_cases": [
-    "seo",
-    "analytics"
-  ],
-  "supported_platforms": [
-    "web"
-  ],
-  "pricing": {
-    "model": "free",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "Requires a Google account and site ownership verification; data is retained for 16 months."
-    ]
-  },
-  "open_source": null,
-  "license": null,
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": false,
-    "account_required": true,
-    "data_collection": "personal_data"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "google-search-console",
+ "name": "Google Search Console",
+ "description": "Google's free dashboard for search impressions, clicks, indexing status, sitemaps and Core Web Vitals.",
+ "website": "https://search.google.com/search-console",
+ "repository": null,
+ "documentation": null,
+ "categories": [
+  "seo",
+  "analytics"
+ ],
+ "tags": [],
+ "capabilities": [
+  "monitoring",
+  "search"
+ ],
+ "use_cases": [
+  "seo",
+  "analytics"
+ ],
+ "supported_platforms": [
+  "web"
+ ],
+ "pricing": {
+  "model": "free",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "Requires a Google account and site ownership verification; data is retained for 16 months."
+   "Requires a Google account and site ownership verification; data is retained for 16 months."
+  ]
+ },
+ "open_source": null,
+ "license": null,
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": false,
+  "account_required": true,
+  "data_collection": "personal_data"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Requires a Google account and site ownership verification; data is retained for 16 months."
+ ],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://search.google.com/search-console"
   ],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://search.google.com/search-console"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 0/3; unconfirmed: integrations.api, privacy.local_processing, pricing.free"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/google-search-console.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 0/3 claims backed; unconfirmed: integrations.api, privacy.local_processing, pricing.free"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/google-search-console.json"
 }

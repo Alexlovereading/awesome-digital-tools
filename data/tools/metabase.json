@@ -1,72 +1,72 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "metabase",
-  "name": "Metabase",
-  "description": "Business-intelligence tool that lets non-technical users query databases and build dashboards.",
-  "website": "https://metabase.com",
-  "repository": "https://github.com/metabase/metabase",
-  "documentation": null,
-  "categories": [
-    "analytics",
-    "databases"
+ "$schema_version": "1.0.0",
+ "id": "metabase",
+ "name": "Metabase",
+ "description": "Business-intelligence tool that lets non-technical users query databases and build dashboards.",
+ "website": "https://metabase.com",
+ "repository": "https://github.com/metabase/metabase",
+ "documentation": null,
+ "categories": [
+  "analytics",
+  "databases"
+ ],
+ "tags": [],
+ "capabilities": [
+  "database-query",
+  "monitoring"
+ ],
+ "use_cases": [
+  "data-analysis"
+ ],
+ "supported_platforms": [
+  "docker",
+  "self-hosted",
+  "web"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": null,
+ "license": null,
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": true,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "tableau",
+  "looker"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://metabase.com",
+   "https://github.com/metabase/metabase"
   ],
-  "tags": [],
-  "capabilities": [
-    "database-query",
-    "monitoring"
-  ],
-  "use_cases": [
-    "data-analysis"
-  ],
-  "supported_platforms": [
-    "docker",
-    "self-hosted",
-    "web"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": null,
-  "license": null,
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": true,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "tableau",
-    "looker"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://metabase.com",
-      "https://github.com/metabase/metabase"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 3 claims quoted from official sources; see data/evidence/metabase.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/metabase.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/metabase.json"
 }

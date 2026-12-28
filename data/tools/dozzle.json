@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "dozzle",
-  "name": "Dozzle",
-  "description": "Lightweight web viewer for Docker container logs with live streaming and search.",
-  "website": "https://dozzle.dev",
-  "repository": "https://github.com/amir20/dozzle",
-  "documentation": null,
-  "categories": [
-    "logging",
-    "containers"
+ "$schema_version": "1.0.0",
+ "id": "dozzle",
+ "name": "Dozzle",
+ "description": "Lightweight web viewer for Docker container logs with live streaming and search.",
+ "website": "https://dozzle.dev",
+ "repository": "https://github.com/amir20/dozzle",
+ "documentation": null,
+ "categories": [
+  "logging",
+  "containers"
+ ],
+ "tags": [],
+ "capabilities": [
+  "logging",
+  "container-management"
+ ],
+ "use_cases": [
+  "debugging",
+  "monitoring"
+ ],
+ "supported_platforms": [
+  "docker",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://dozzle.dev",
+   "https://github.com/amir20/dozzle"
   ],
-  "tags": [],
-  "capabilities": [
-    "logging",
-    "container-management"
-  ],
-  "use_cases": [
-    "debugging",
-    "monitoring"
-  ],
-  "supported_platforms": [
-    "docker",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://dozzle.dev",
-      "https://github.com/amir20/dozzle"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 3 claims quoted from official sources; see data/evidence/dozzle.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/dozzle.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/dozzle.json"
 }

@@ -77,5 +77,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://git-scm.com",
+    "quote": "a huge ecosystem of guis , hosting services , and command-line tools . about git's performance and ecosystem learn pro git book, vid"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://git-scm.com",
+    "quote": "git show all results... git is a free and open source distributed version control system designed to handle everything from"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/git/git",
+    "quote": "license=GPL-3.0 repository=https://github.com/git/git"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

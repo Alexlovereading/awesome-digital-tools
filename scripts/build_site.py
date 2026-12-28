@@ -168,7 +168,7 @@ def layout(
         for label, href in NAV
     )
     mobile_links = "".join(f'<li><a href="{rel}{href}">{e(label)}</a></li>' for label, href in NAV)
-    scripts = [json.dumps(j, ensure_ascii=False).replace("</", "<\\/") for j in (jsonld or [])]
+    scripts = [json.dumps(j, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") for j in (jsonld or [])]
     ld = "".join(f'<script type="application/ld+json">{s}</script>\n' for s in scripts)
     crumb = breadcrumbs_html(rel, crumbs) if crumbs else ""
     robots = '<meta name="robots" content="noindex">' if noindex else ""
@@ -208,11 +208,11 @@ def layout(
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="{rel}"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">{len(ctx.tools)} tools</span></a>
-    <nav class="nav nav-desktop" aria-label="Primary">{nav_links}<button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
-  </div>
-  <div class="wrap">
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul>{mobile_links}</ul></nav>
+    <nav class="nav nav-desktop" aria-label="Primary">{nav_links}<button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
+    <details class="mobile-menu" id="mobile-menu">
+      <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul>{mobile_links}<li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
+    </details>
   </div>
 </header>
 <main id="main">
@@ -395,13 +395,28 @@ def search_text(t: dict[str, Any]) -> str:
 def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True) -> str:
     cats = " ".join(f'<span class="tag">{e(cat_name(c))}</span>' for c in t["categories"][:2]) if show_cats else ""
     return (
-        f'<li class="row" data-tool data-search="{e(search_text(t))}" data-cats="{e(" ".join(t["categories"]))}" '
-        f'data-pricing="{e(t["pricing"]["model"])}" data-open_source="{str(t.get("open_source") is True).lower()}" '
-        f'data-self_hosted="{str(t.get("self_hosted") is True).lower()}" data-no_signup="{str(t.get("no_signup") is True).lower()}" '
-        f'data-api="{str((t.get("integrations") or {}).get("api") is True).lower()}" '
-        f'data-mcp="{str((t.get("integrations") or {}).get("mcp") is True).lower()}" '
-        f'data-cli="{str((t.get("integrations") or {}).get("cli") is True).lower()}">'
+        '<li class="row" data-tool>'
         f'<a class="row-link" href="{rel}tools/{e(t["id"])}.html">'
+        f'<span class="row-name">{e(t["name"])}</span>'
+        f'<span class="row-desc">{e(t["description"])}</span>'
+        f'<span class="row-meta">{cats}<span>{e(flags_line(t))}</span>{status_pill(t)}</span>'
+        f'</a></li>'
+    )
+
+
+def search_text(t: dict[str, Any]) -> str:
+    return " ".join([
+        t["name"], t["description"], " ".join(t.get("tags", [])), " ".join(t.get("capabilities", [])),
+        " ".join(t.get("use_cases", [])), " ".join(t.get("alternatives_to", [])),
+        " ".join(t.get("supported_platforms", [])),
+    ]).lower()
+
+
+def row_html(t: dict[str, Any], rel: str, *, show_cats: bool = True) -> str:
+    cats = " ".join(f'<span class="tag">{e(cat_name(c))}</span>' for c in t["categories"][:2]) if show_cats else ""
+    return (
+        f'<li class="row" data-tool>'
+f'<a class="row-link" href="{rel}tools/{e(t["id"])}.html">'
         f'<span class="row-name">{e(t["name"])}</span>'
         f'<span class="row-desc">{e(t["description"])}</span>'
         f'<span class="row-meta">{cats}<span>{e(flags_line(t))}</span>{status_pill(t)}</span>'
@@ -555,7 +570,7 @@ def build_tools_index(c: Ctx) -> None:
 <p class="lede">{len(c.tools)} reviewed listings. Search by task, filter by category, pricing, licence or
 integration. Works without JavaScript; with it, filters apply as you type and search covers the whole catalogue.</p>
 
-<form class="filters" data-filter-form data-catalog="{rel}catalog.json" role="search" action="{rel}tools/" method="get">
+<form class="filters" data-filter-form data-catalog="{rel}search-index.json" role="search" action="{rel}tools/" method="get">
   <label class="field field-search">Search
     <input type="search" name="q" placeholder="pdf, mcp, self-hosted, screenshot" autocomplete="off">
   </label>
@@ -639,7 +654,7 @@ def build_tool_page(c: Ctx, t: dict[str, Any]) -> str:
             'longer receives fixes. Kept here for reference.</p></div>') if t.get("status") == "unmaintained" else ""
     own = ('<div class="callout"><p><strong>Disclosure:</strong> maintained by the author of this directory. Listed under '
            'the same rules and checked the same way as every other entry.</p></div>') if t.get("maintainer_affiliation") else ""
-    related = [x for x in c.index.get(t["categories"][0], []) if x["id"] != t["id"]][:5]
+    related = [x for x in c.index.get(t["categories"][0], []) if x["id"] != t["id"]][:3]
     notes = (v.get("notes") or "").replace("site 200", "official site responded HTTP 200")
     notes = re.sub(r"(\d{4,}) stars", lambda m: f"{int(m.group(1)):,} stars", notes)
 
@@ -665,7 +680,7 @@ def build_tool_page(c: Ctx, t: dict[str, Any]) -> str:
   <div class="panel">
     <h3>How this listing was checked</h3>
     <p class="small">{e(notes)}</p>
-    <p class="small muted">{e("Verified: every value that is not 'unknown' is backed by the sources below." if v["status"] == "verified" else "These values come from the vendor's own material and were not independently confirmed.")} Unconfirmed values read <em>unknown</em>, never guessed.</p>
+    <p class="small muted">{e("Verified: every non-null claim is backed by official text, repository metadata or the first-pass quote check. Structural guesses (e.g. from the distribution model) are not counted." if v["status"] == "verified" else "Vendor-submitted: at least one claim could not be backed by official text or repository metadata and is listed in the evidence file as unconfirmed. Unconfirmed values read unknown, never guessed.")}</p>
     <ul class="small">{srcs}</ul>
   </div>
 </section>
@@ -1007,9 +1022,9 @@ ship it — no attribution required.</p>
 <h2>How to read it</h2>
 <ul>
   <li><strong>null means unknown</strong>, not false. We only store false when a source says so.</li>
-  <li><strong>verification.status</strong> — <code>verified</code> (every value that is not null is backed by a quoted
-  source or repository metadata), <code>maintainer_submitted</code> (the vendor's own claims), <code>stale</code>
-  (no check for more than 180 days). {verified} of {len(c.tools)} are <code>verified</code>.</li>
+  <li><strong>verification.status</strong> — <code>verified</code> (every non-null claim is backed by a quoted official
+  source, repository metadata or the first-pass quote check; structural inference does not count),
+  <code>maintainer_submitted</code> (at least one claim is unconfirmed), <code>stale</code> (no check for more than 180 days). {verified} of {len(c.tools)} are <code>verified</code>.</li>
   <li><strong>last_checked</strong> — ISO date. Compare it to today before trusting a price.</li>
   <li><strong>status</strong> — <code>active</code>, or <code>unmaintained</code> when the upstream repository is archived.</li>
 </ul>
@@ -1218,7 +1233,25 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect w
 """
 
 
+def ensure_llms() -> None:
+    """build_site is runnable on its own: if generate.py has not run yet, run it now."""
+    if all((adt.ROOT / n).exists() for n in ("llms.txt", "llms-full.txt")):
+        return
+    import generate
+    rc = generate.main()
+    if rc != 0:
+        raise SystemExit("build_site: could not generate llms.txt (generate.py failed)")
+
+
 def main() -> int:
+    import validate as V
+    errs = V.gate()
+    if errs:
+        for f in errs[:20]:
+            print(f"  {f}")
+        print(f"build_site: refused — {len(errs)} validation error(s); nothing was written.")
+        return 1
+    ensure_llms()
     c = Ctx()
     global _NAMES
     _NAMES = {cid: cat["name"] for cid, cat in c.cats.items()}

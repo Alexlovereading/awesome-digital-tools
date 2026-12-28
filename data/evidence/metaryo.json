@@ -18,7 +18,7 @@
   "pricing.model"
  ],
  "claims_unsupported": [],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -39,7 +39,7 @@
    {
     "claim": "pricing.free",
     "supported": true,
-    "quote": "os \u00b7 video \u00b7 audio \u00b7 pdf \u00b7 forensics max checking free \u00b7 no account needed fig. 02 / what this file carries 3d view list exa",
+    "quote": "os · video · audio · pdf · forensics max checking free · no account needed fig. 02 / what this file carries 3d view list exa",
     "source": "https://metaryo.scriptiii.com",
     "kind": "quote"
    },
@@ -52,5 +52,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://metaryo.scriptiii.com/pricing/",
+    "quote": "ccount for the free plan? no. the free plan works without an account. paid plans need an account to hold the subscription and any api keys"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://metaryo.scriptiii.com",
+    "quote": "arks. are my files uploaded or stored? files stay in your browser. reading, cleaning, watermarking and content credentials checks happe"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://metaryo.scriptiii.com",
+    "quote": "os · video · audio · pdf · forensics max checking free · no account needed fig. 02 / what this file carries 3d view list exa"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": null,
+    "quote": "license=Proprietary repository=None"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

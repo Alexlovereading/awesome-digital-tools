@@ -21,7 +21,7 @@
    "tree-sitter"
   ],
   "homepage": "https://difftastic.wilfred.me.uk/",
-  "description": "a structural diff that understands syntax \ud83d\udfe5\ud83d\udfe9",
+  "description": "a structural diff that understands syntax 🟥🟩",
   "is_template": false,
   "language": "Rust"
  },
@@ -48,7 +48,7 @@
    {
     "claim": "integrations.cli",
     "supported": true,
-    "quote": "syntax github \ud83d\udcd6 manual \ud83d\udea6 install difftastic is a cli diff tool that compares files based on their syntax, not line-by-line",
+    "quote": "syntax github 📖 manual 🚦 install difftastic is a cli diff tool that compares files based on their syntax, not line-by-line",
     "source": "https://difftastic.wilfred.me.uk",
     "kind": "quote"
    },
@@ -75,5 +75,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://difftastic.wilfred.me.uk",
+    "quote": "syntax github 📖 manual 🚦 install difftastic is a cli diff tool that compares files based on their syntax, not line-by-line"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://difftastic.wilfred.me.uk",
+    "quote": "t configuration instructions in the manual. fully open source difftastic is mit licensed . download it, modify it, share it with yo"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/Wilfred/difftastic",
+    "quote": "license=MIT repository=https://github.com/Wilfred/difftastic"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

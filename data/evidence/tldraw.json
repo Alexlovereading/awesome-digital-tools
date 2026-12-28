@@ -5,7 +5,7 @@
   "url": "https://www.tldraw.com",
   "status": 200,
   "final_url": "https://www.tldraw.com",
-  "title": "tldraw \u2022 very good free whiteboard",
+  "title": "tldraw • very good free whiteboard",
   "error": "",
   "elapsed_ms": 340
  },
@@ -63,5 +63,28 @@
    "privacy.local_processing",
    "pricing.open_source"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/tldraw/tldraw/HEAD/README.md",
+    "quote": "rface needed for common applications. each kit is mit-licensed. hack together a prototype, build out an app on top, or refe"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 2,
+   "supported": 1,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 1
+  }
  }
 }

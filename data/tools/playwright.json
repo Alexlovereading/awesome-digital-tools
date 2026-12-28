@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "playwright",
-  "name": "Playwright",
-  "description": "Cross-browser automation library and test runner for Chromium, Firefox and WebKit with tracing and codegen.",
-  "website": "https://playwright.dev",
-  "repository": "https://github.com/microsoft/playwright",
-  "documentation": null,
-  "categories": [
-    "testing",
-    "browser-agents"
+ "$schema_version": "1.0.0",
+ "id": "playwright",
+ "name": "Playwright",
+ "description": "Cross-browser automation library and test runner for Chromium, Firefox and WebKit with tracing and codegen.",
+ "website": "https://playwright.dev",
+ "repository": "https://github.com/microsoft/playwright",
+ "documentation": null,
+ "categories": [
+  "testing",
+  "browser-agents"
+ ],
+ "tags": [],
+ "capabilities": [
+  "browser-automation"
+ ],
+ "use_cases": [
+  "testing",
+  "browser-automation"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows",
+  "docker"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "selenium"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://playwright.dev",
+   "https://github.com/microsoft/playwright"
   ],
-  "tags": [],
-  "capabilities": [
-    "browser-automation"
-  ],
-  "use_cases": [
-    "testing",
-    "browser-automation"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows",
-    "docker"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "selenium"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://playwright.dev",
-      "https://github.com/microsoft/playwright"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 103669 stars, last push 2026-12-27"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 5/5 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

@@ -1,72 +1,72 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "grafana",
-  "name": "Grafana",
-  "description": "Dashboard and alerting platform for metrics, logs and traces from many data sources.",
-  "website": "https://grafana.com/oss/grafana",
-  "repository": "https://github.com/grafana/grafana",
-  "documentation": null,
-  "categories": [
-    "monitoring",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "grafana",
+ "name": "Grafana",
+ "description": "Dashboard and alerting platform for metrics, logs and traces from many data sources.",
+ "website": "https://grafana.com/oss/grafana",
+ "repository": "https://github.com/grafana/grafana",
+ "documentation": null,
+ "categories": [
+  "monitoring",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "monitoring",
+  "alerting",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "monitoring",
+  "data-analysis"
+ ],
+ "supported_platforms": [
+  "docker",
+  "linux",
+  "self-hosted",
+  "web"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "AGPL-3.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": true,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://grafana.com/oss/grafana",
+   "https://github.com/grafana/grafana"
   ],
-  "tags": [],
-  "capabilities": [
-    "monitoring",
-    "alerting",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "monitoring",
-    "data-analysis"
-  ],
-  "supported_platforms": [
-    "docker",
-    "linux",
-    "self-hosted",
-    "web"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "AGPL-3.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": true,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://grafana.com/oss/grafana",
-      "https://github.com/grafana/grafana"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 3/4; unconfirmed: integrations.api"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/grafana.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 3/4 claims backed; unconfirmed: integrations.api"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/grafana.json"
 }

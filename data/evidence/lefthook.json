@@ -1,42 +1,91 @@
 {
-  "id": "lefthook",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://lefthook.dev",
-    "status": 200,
-    "final_url": "https://lefthook.dev",
-    "title": "What is Lefthook? : Lefthook",
-    "error": "",
-    "elapsed_ms": 15
-  },
-  "github": {
-    "full_name": "evilmartians/lefthook",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 9134,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "git",
-      "go",
-      "golang",
-      "hacktoberfest",
-      "hooks",
-      "lefthook",
-      "manager"
-    ],
-    "homepage": "http://lefthook.dev/",
-    "description": "Fast and powerful Git hooks manager for any type of projects.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "lefthook",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://lefthook.dev",
+  "status": 200,
+  "final_url": "https://lefthook.dev",
+  "title": "What is Lefthook? : Lefthook",
+  "error": "",
+  "elapsed_ms": 15
+ },
+ "github": {
+  "full_name": "evilmartians/lefthook",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 9134,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "git",
+   "go",
+   "golang",
+   "hacktoberfest",
+   "hooks",
+   "lefthook",
+   "manager"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "http://lefthook.dev/",
+  "description": "Fast and powerful Git hooks manager for any type of projects.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/evilmartians/lefthook",
+    "quote": "license=MIT repository=https://github.com/evilmartians/lefthook"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/evilmartians/lefthook",
+    "quote": "license=MIT repository=https://github.com/evilmartians/lefthook"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

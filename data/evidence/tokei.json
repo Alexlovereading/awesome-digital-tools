@@ -5,7 +5,7 @@
   "url": "https://github.com/XAMPPRocky/tokei",
   "status": 200,
   "final_url": "https://github.com/XAMPPRocky/tokei",
-  "title": "GitHub - XAMPPRocky/tokei: Count your code, quickly. \u00b7 GitHub",
+  "title": "GitHub - XAMPPRocky/tokei: Count your code, quickly. · GitHub",
   "error": "",
   "elapsed_ms": 897
  },
@@ -77,5 +77,44 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/XAMPPRocky/tokei",
+    "quote": "tory about count your code, quickly. topics badge cli cloc code command-line-tool linux macos rust sloc statistics tokei wi"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/XAMPPRocky/tokei",
+    "quote": "tatistics tokei windows resources readme license, mit licenses found code of conduct code of conduct contributing contribut"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

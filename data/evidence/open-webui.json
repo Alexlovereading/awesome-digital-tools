@@ -47,7 +47,7 @@
  "claims_unsupported": [
   "integrations.api"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -81,5 +81,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://openwebui.com",
+    "quote": "open webui: self-hosted ai platform product open webui private ai for your organization. a co"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/open-webui/open-webui/HEAD/README.md",
+    "quote": "openai_api_key=your_secret_key` | set your openai api key | | `-e hf_hub_offline=1` | disable hugging face model downloads for"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/open-webui/open-webui",
+    "quote": "license=BSD-3-Clause repository=https://github.com/open-webui/open-webui"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/open-webui/open-webui",
+    "quote": "license=BSD-3-Clause repository=https://github.com/open-webui/open-webui"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

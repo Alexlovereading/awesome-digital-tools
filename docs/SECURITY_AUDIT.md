@@ -53,3 +53,22 @@ Not in scope: the 204 listed third-party products, external hosting, GitHub itse
 4. **`secrets` usage**: workflows use only `github.token` and the default context; no PATs, no
    repository secrets are required to run them.
 5. **SSRF tests** expanded to 15 blocked URLs including metadata endpoints and IPv6 loopback.
+
+
+## Remediation pass (2026-12-28, after the independent audit)
+
+| Finding | Fix | Regression evidence |
+|---|---|---|
+| **SEC-1 HIGH** — `submission.yml` interpolated `github.event.issue.body`/`user.login` into shell | rewritten: body and login are read from `GITHUB_EVENT_PATH` by `scripts/issue_to_entry.py --event` (length-capped, login sanitised); no `${{ }}` expressions in any `run:` block; parsing job is `contents: read`, only the separate `publish` job has `contents: write` | `tests/test_remediation.py::TestWorkflowHardening` (static scan of every `run:` block) and `TestIssueEventParsing` |
+| **SEC-2 Medium** — unquoted filename list in `pr-check.yml` | `git diff -z` → NUL-delimited files → `scripts/pr_check.py` (Python allowlist: only `data/tools/<id>.json` / `data/evidence/<id>.json`; rejects traversal, `..`, spaces/metacharacters in disallowed names, and any PR mixing listing data with infrastructure paths) | `TestPrCheckPaths` incl. `x;touch pwned;.json`, `$(touch pwned).json`, `../`, mixed infra change |
+| **SEC-3 Medium** — persisted checkout credentials / write scope on issue trigger | every `actions/checkout` in all six workflows sets `persist-credentials: false`; the publish job authenticates with `gh auth setup-git` using `GH_TOKEN` only for its own step; top-level `permissions: {}` and per-job permissions | `test_every_checkout_drops_persisted_credentials`, `test_submission_workflow_separates_privileges` |
+| **SEC-4 Medium** — `export.py` never validated; invalid listings reached exports and MCP | `validate_catalog()` extracted; `export.py`, `generate.py`, `build_site.py` call a fail-closed `gate()`; writes are atomic (temp file + `os.replace`); export writes `exports/.validated.json` (data fingerprint + sha256 of `tools.json`); the MCP server refuses to start (exit 3) without a matching stamp; the site filter loads a compact `search-index.json` produced by the same validated export | `TestExportGate` (invalid catalogue → exit 1, previous exports unchanged, no `.tmp-*` left, injection listing never reaches exports/index), `TestMcpRefusesUnvalidatedExport` |
+| SEC-5 Low — repo setting `sha_pinning_required: false` | not changed (needs repo admin/plan); convention + tests enforce SHAs. Recorded in BLOCKERS | `test_all_uses_are_pinned_to_sha` |
+| SEC-6 Low — raw `ValueError` text leaked by MCP; unknown `flag`/`category` silently ignored | strict integer/string validation, 1–50 limit, 0–1,000,000 offset, enum checks with explicit `invalid_args` errors, `isError` responses, generic `internal_error` with no exception text | `tests/test_mcp.py` (`test_invalid_filter_values_are_errors`, `test_no_raw_exception_text_is_returned`, …) |
+| SEC-7 Low — `<meta>` CSP with `'unsafe-inline'` | unchanged (documented limit; GitHub Pages cannot set headers) | — |
+| SEC-8 Info — historical third-party AWS key *ID* | determined: it is an **access key ID** of a long-expired presigned S3 URL inside a captured third-party README (`snort_manual.pdf`), not a secret key; redacted at HEAD. History not rewritten (owner approval would be needed); documented in `research/SOURCES.md` | `git log -S` shows commit `e086d86` only |
+
+Dependency audit re-run: `pip-audit -r requirements-dev.txt` → no known vulnerabilities (jsonschema 4.26.0).
+Tree secret scan: 0 hits. History scan: 0 `ghp_`/`sk-` hits; 2 `AKIA` hits (same third-party ID, redacted at HEAD).
+SSRF/redirect/XSS/CSV/prompt-injection protections unchanged and still covered by the 22 tests in
+`tests/test_security.py`.

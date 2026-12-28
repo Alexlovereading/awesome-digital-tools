@@ -80,5 +80,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/HEAD/README.md",
+    "quote": "ntains an **ocr engine** - `libtesseract` and a **command line program** - `tesseract`. tesseract 4 adds a new neural net (lstm) bas"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/HEAD/README.md",
+    "quote": "and some c++izing in 1998. in 2005 tesseract was open sourced by hp. from 2006 until august 2017 it was developed by google. major"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/tesseract-ocr/tesseract",
+    "quote": "license=Apache-2.0 repository=https://github.com/tesseract-ocr/tesseract"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

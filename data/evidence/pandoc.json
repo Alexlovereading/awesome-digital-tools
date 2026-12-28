@@ -69,7 +69,7 @@
    {
     "claim": "pricing.open_source",
     "supported": true,
-    "quote": "dule. pandoc is free software, released under the gpl . copyright 2006\u20132025 john macfarlane . code signing policy &times; s",
+    "quote": "dule. pandoc is free software, released under the gpl . copyright 2006–2025 john macfarlane . code signing policy &times; s",
     "source": "https://pandoc.org",
     "kind": "quote"
    },
@@ -82,5 +82,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://pandoc.org",
+    "quote": "nic , wkhtmltopdf , weasyprint , prince , pagedjs-cli , context , or pdfroff . pandoc understands a number of useful markdo"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://pandoc.org",
+    "quote": "dule. pandoc is free software, released under the gpl . copyright 2006–2025 john macfarlane . code signing policy &times; s"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/jgm/pandoc",
+    "quote": "license=GPL-2.0 repository=https://github.com/jgm/pandoc"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

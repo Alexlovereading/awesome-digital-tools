@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "whisper-cpp",
-  "name": "whisper.cpp",
-  "description": "C/C++ port of Whisper for CPU and Apple silicon inference with no Python dependency.",
-  "website": "https://github.com/ggml-org/whisper.cpp",
-  "repository": "https://github.com/ggml-org/whisper.cpp",
-  "documentation": null,
-  "categories": [
-    "ai-audio",
-    "local-ai"
+ "$schema_version": "1.0.0",
+ "id": "whisper-cpp",
+ "name": "whisper.cpp",
+ "description": "C/C++ port of Whisper for CPU and Apple silicon inference with no Python dependency.",
+ "website": "https://github.com/ggml-org/whisper.cpp",
+ "repository": "https://github.com/ggml-org/whisper.cpp",
+ "documentation": null,
+ "categories": [
+  "ai-audio",
+  "local-ai"
+ ],
+ "tags": [],
+ "capabilities": [
+  "speech-to-text",
+  "local-processing"
+ ],
+ "use_cases": [
+  "audio-editing"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": true,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://github.com/ggml-org/whisper.cpp",
+   "https://github.com/ggml-org/whisper.cpp"
   ],
-  "tags": [],
-  "capabilities": [
-    "speech-to-text",
-    "local-processing"
-  ],
-  "use_cases": [
-    "audio-editing"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": true,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://github.com/ggml-org/whisper.cpp",
-      "https://github.com/ggml-org/whisper.cpp"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 6 claims quoted from official sources; see data/evidence/whisper-cpp.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/whisper-cpp.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 6/6 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/whisper-cpp.json"
 }

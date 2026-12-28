@@ -1,70 +1,70 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "cal-com",
-  "name": "Cal.com",
-  "description": "Scheduling infrastructure with booking pages, calendar sync and a self-hostable server.",
-  "website": "https://cal.com",
-  "repository": "https://github.com/calcom/cal.diy",
-  "documentation": null,
-  "categories": [
-    "productivity",
-    "saas"
+ "$schema_version": "1.0.0",
+ "id": "cal-com",
+ "name": "Cal.com",
+ "description": "Scheduling infrastructure with booking pages, calendar sync and a self-hostable server.",
+ "website": "https://cal.com",
+ "repository": "https://github.com/calcom/cal.diy",
+ "documentation": null,
+ "categories": [
+  "productivity",
+  "saas"
+ ],
+ "tags": [],
+ "capabilities": [
+  "self-hosting"
+ ],
+ "use_cases": [
+  "collaboration"
+ ],
+ "supported_platforms": [
+  "web",
+  "docker",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": true,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "calendly"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://cal.com",
+   "https://github.com/calcom/cal.com"
   ],
-  "tags": [],
-  "capabilities": [
-    "self-hosting"
-  ],
-  "use_cases": [
-    "collaboration"
-  ],
-  "supported_platforms": [
-    "web",
-    "docker",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": true,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "calendly"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://cal.com",
-      "https://github.com/calcom/cal.com"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/cal-com.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/cal-com.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/cal-com.json"
 }

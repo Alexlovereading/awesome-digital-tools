@@ -5,7 +5,7 @@
   "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
   "status": 200,
   "final_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-  "title": "GitHub - AUTOMATIC1111/stable-diffusion-webui: Stable Diffusion web UI \u00b7 GitHub",
+  "title": "GitHub - AUTOMATIC1111/stable-diffusion-webui: Stable Diffusion web UI · GitHub",
   "error": "",
   "elapsed_ms": 980
  },
@@ -91,5 +91,45 @@
   "unsupported": [
    "integrations.api"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "quote": "license=AGPL-3.0 repository=https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "quote": "license=AGPL-3.0 repository=https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup",
+   "integrations.api"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 3,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "crawl4ai",
-  "name": "Crawl4AI",
-  "description": "Python crawler that turns web pages into LLM-friendly Markdown with extraction strategies and caching.",
-  "website": "https://crawl4ai.com",
-  "repository": "https://github.com/unclecode/crawl4ai",
-  "documentation": null,
-  "categories": [
-    "ai-automation",
-    "browser-agents"
+ "$schema_version": "1.0.0",
+ "id": "crawl4ai",
+ "name": "Crawl4AI",
+ "description": "Python crawler that turns web pages into LLM-friendly Markdown with extraction strategies and caching.",
+ "website": "https://crawl4ai.com",
+ "repository": "https://github.com/unclecode/crawl4ai",
+ "documentation": null,
+ "categories": [
+  "ai-automation",
+  "browser-agents"
+ ],
+ "tags": [],
+ "capabilities": [
+  "web-scraping",
+  "browser-automation"
+ ],
+ "use_cases": [
+  "web-scraping",
+  "research"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows",
+  "docker"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://crawl4ai.com",
+   "https://github.com/unclecode/crawl4ai"
   ],
-  "tags": [],
-  "capabilities": [
-    "web-scraping",
-    "browser-automation"
-  ],
-  "use_cases": [
-    "web-scraping",
-    "research"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows",
-    "docker"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://crawl4ai.com",
-      "https://github.com/unclecode/crawl4ai"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/crawl4ai.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/crawl4ai.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/crawl4ai.json"
 }

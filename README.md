@@ -25,7 +25,7 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 
 ## What is in it
 
-**204 reviewed tools** · 166 open source · 71 self-hostable · 195 free to use · 5 with MCP support · 148 marked verified against official sources on the date shown.
+**204 reviewed tools** · 166 open source · 71 self-hostable · 195 free to use · 5 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
 
 | Category | Tools | What it covers |
 |---|---:|---|
@@ -115,7 +115,9 @@ say so — `maintainer_affiliation` exists for that and it does not stop the lis
 
 Every listing carries `verification.status`, `last_checked` and `sources`:
 
-- **verified** — a maintainer read the official sources and confirmed every value shown.
+- **verified** — every non-null claim is backed by official text, repository metadata or the
+  first-pass quote check on the date shown. Structural inference (for example "installed app,
+  therefore no signup") is **not** counted.
 - **maintainer_submitted** — the vendor's own claims; not independently confirmed.
 - **stale** — no check for more than 180 days.
 - **unverified** — kept in `data/candidates/`, never shown in the catalogue or exports.

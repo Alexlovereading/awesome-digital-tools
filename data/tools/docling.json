@@ -1,70 +1,70 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "docling",
-  "name": "Docling",
-  "description": "Library that converts PDF, DOCX, HTML and images into structured Markdown and JSON for RAG pipelines.",
-  "website": "https://docling-project.github.io/docling",
-  "repository": "https://github.com/docling-project/docling",
-  "documentation": null,
-  "categories": [
-    "rag-tools",
-    "data-processing"
+ "$schema_version": "1.0.0",
+ "id": "docling",
+ "name": "Docling",
+ "description": "Library that converts PDF, DOCX, HTML and images into structured Markdown and JSON for RAG pipelines.",
+ "website": "https://docling-project.github.io/docling",
+ "repository": "https://github.com/docling-project/docling",
+ "documentation": null,
+ "categories": [
+  "rag-tools",
+  "data-processing"
+ ],
+ "tags": [],
+ "capabilities": [
+  "file-conversion",
+  "ocr",
+  "local-processing"
+ ],
+ "use_cases": [
+  "data-cleaning",
+  "research"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://docling-project.github.io/docling",
+   "https://github.com/docling-project/docling"
   ],
-  "tags": [],
-  "capabilities": [
-    "file-conversion",
-    "ocr",
-    "local-processing"
-  ],
-  "use_cases": [
-    "data-cleaning",
-    "research"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://docling-project.github.io/docling",
-      "https://github.com/docling-project/docling"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence MIT from GitHub API; 72517 stars, last push 2026-12-27"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

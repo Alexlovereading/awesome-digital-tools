@@ -1,52 +1,94 @@
 {
-  "id": "authentik",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://goauthentik.io",
-    "status": 200,
-    "final_url": "https://goauthentik.io",
-    "title": "Welcome | authentik",
-    "error": "",
-    "elapsed_ms": 133
-  },
-  "github": {
-    "full_name": "goauthentik/authentik",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 26800,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "authentication",
-      "authentik",
-      "authorization",
-      "kubernetes",
-      "oauth2",
-      "oauth2-client",
-      "oauth2-server",
-      "oidc",
-      "oidc-client",
-      "oidc-provider",
-      "proxy",
-      "reverse-proxy",
-      "saml",
-      "saml-idp",
-      "saml-sp",
-      "security",
-      "sso"
-    ],
-    "homepage": "https://goauthentik.io",
-    "description": "The authentication glue you need.",
-    "is_template": false,
-    "language": "Python",
-    "license_file": "MIT",
-    "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "self_hosted",
-    "integrations.api"
+ "id": "authentik",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://goauthentik.io",
+  "status": 200,
+  "final_url": "https://goauthentik.io",
+  "title": "Welcome | authentik",
+  "error": "",
+  "elapsed_ms": 133
+ },
+ "github": {
+  "full_name": "goauthentik/authentik",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 26800,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "authentication",
+   "authentik",
+   "authorization",
+   "kubernetes",
+   "oauth2",
+   "oauth2-client",
+   "oauth2-server",
+   "oidc",
+   "oidc-client",
+   "oidc-provider",
+   "proxy",
+   "reverse-proxy",
+   "saml",
+   "saml-idp",
+   "saml-sp",
+   "security",
+   "sso"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://goauthentik.io",
+  "description": "The authentication glue you need.",
+  "is_template": false,
+  "language": "Python",
+  "license_file": "MIT",
+  "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "self_hosted",
+  "integrations.api"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://goauthentik.io",
+    "quote": "comprehensive apis. security through transparency open source code is continuously reviewed by experts in the community, and we pri"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://goauthentik.io",
+    "quote": "comprehensive apis. security through transparency open source code is continuously reviewed by experts in the community, and we pri"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

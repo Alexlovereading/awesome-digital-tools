@@ -1,68 +1,68 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "tokei",
-  "name": "tokei",
-  "description": "Counts lines of code, comments and blank lines by language across a repository.",
-  "website": "https://github.com/XAMPPRocky/tokei",
-  "repository": "https://github.com/XAMPPRocky/tokei",
-  "documentation": null,
-  "categories": [
-    "cli-tools",
-    "developer-tools"
+ "$schema_version": "1.0.0",
+ "id": "tokei",
+ "name": "tokei",
+ "description": "Counts lines of code, comments and blank lines by language across a repository.",
+ "website": "https://github.com/XAMPPRocky/tokei",
+ "repository": "https://github.com/XAMPPRocky/tokei",
+ "documentation": null,
+ "categories": [
+  "cli-tools",
+  "developer-tools"
+ ],
+ "tags": [],
+ "capabilities": [
+  "cli-access"
+ ],
+ "use_cases": [
+  "code-review"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": null,
+ "license": null,
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://github.com/XAMPPRocky/tokei",
+   "https://github.com/XAMPPRocky/tokei"
   ],
-  "tags": [],
-  "capabilities": [
-    "cli-access"
-  ],
-  "use_cases": [
-    "code-review"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": null,
-  "license": null,
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://github.com/XAMPPRocky/tokei",
-      "https://github.com/XAMPPRocky/tokei"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/tokei.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/tokei.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 3/4 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/tokei.json"
 }

@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "stable-diffusion-webui",
-  "name": "Stable Diffusion web UI",
-  "description": "Feature-rich browser interface for running Stable Diffusion models locally with extensions and an API.",
-  "website": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-  "repository": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-  "documentation": null,
-  "categories": [
-    "ai-image",
-    "local-ai"
+ "$schema_version": "1.0.0",
+ "id": "stable-diffusion-webui",
+ "name": "Stable Diffusion web UI",
+ "description": "Feature-rich browser interface for running Stable Diffusion models locally with extensions and an API.",
+ "website": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+ "repository": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+ "documentation": null,
+ "categories": [
+  "ai-image",
+  "local-ai"
+ ],
+ "tags": [],
+ "capabilities": [
+  "image-generation",
+  "local-processing"
+ ],
+ "use_cases": [
+  "design"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "AGPL-3.0",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+   "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
   ],
-  "tags": [],
-  "capabilities": [
-    "image-generation",
-    "local-processing"
-  ],
-  "use_cases": [
-    "design"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "AGPL-3.0",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 4/5; unconfirmed: integrations.api"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/stable-diffusion-webui.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 3/5 claims backed; unconfirmed: no_signup, integrations.api"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/stable-diffusion-webui.json"
 }

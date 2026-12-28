@@ -1,47 +1,77 @@
 {
-  "id": "nocodb",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://nocodb.com",
-    "status": 200,
-    "final_url": "https://nocodb.com",
-    "title": "NocoDB — The no-code platform for databases, apps, automations and agents",
-    "error": "",
-    "elapsed_ms": 1934
-  },
-  "github": {
-    "full_name": "nocodb/nocodb",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 65862,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "airtable",
-      "airtable-alternative",
-      "automatic-api",
-      "hacktoberfest",
-      "low-code",
-      "no-code",
-      "no-code-database",
-      "no-code-platform",
-      "postgresql",
-      "rest-api",
-      "restful-api",
-      "spreadsheet",
-      "sqlite",
-      "swagger"
-    ],
-    "homepage": "https://nocodb.com",
-    "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "self_hosted",
-    "integrations.api"
+ "id": "nocodb",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://nocodb.com",
+  "status": 200,
+  "final_url": "https://nocodb.com",
+  "title": "NocoDB — The no-code platform for databases, apps, automations and agents",
+  "error": "",
+  "elapsed_ms": 1934
+ },
+ "github": {
+  "full_name": "nocodb/nocodb",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 65862,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "airtable",
+   "airtable-alternative",
+   "automatic-api",
+   "hacktoberfest",
+   "low-code",
+   "no-code",
+   "no-code-database",
+   "no-code-platform",
+   "postgresql",
+   "rest-api",
+   "restful-api",
+   "spreadsheet",
+   "sqlite",
+   "swagger"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://nocodb.com",
+  "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "self_hosted",
+  "integrations.api"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   }
+  ],
+  "unconfirmed": [
+   "pricing.open_source"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 2,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
+ }
 }

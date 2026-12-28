@@ -1,73 +1,73 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "comfyui",
-  "name": "ComfyUI",
-  "description": "Node-based interface for image diffusion workflows that run locally and can be scripted through an API.",
-  "website": "https://comfy.org",
-  "repository": "https://github.com/Comfy-Org/ComfyUI",
-  "documentation": null,
-  "categories": [
-    "ai-image",
-    "local-ai"
-  ],
-  "tags": [],
-  "capabilities": [
-    "image-generation",
-    "local-processing"
-  ],
-  "use_cases": [
-    "design"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "Image generation needs a capable GPU for practical speed."
-    ]
-  },
-  "open_source": true,
-  "license": "GPL-3.0",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": true,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "comfyui",
+ "name": "ComfyUI",
+ "description": "Node-based interface for image diffusion workflows that run locally and can be scripted through an API.",
+ "website": "https://comfy.org",
+ "repository": "https://github.com/Comfy-Org/ComfyUI",
+ "documentation": null,
+ "categories": [
+  "ai-image",
+  "local-ai"
+ ],
+ "tags": [],
+ "capabilities": [
+  "image-generation",
+  "local-processing"
+ ],
+ "use_cases": [
+  "design"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "Image generation needs a capable GPU for practical speed."
+   "Image generation needs a capable GPU for practical speed."
+  ]
+ },
+ "open_source": true,
+ "license": "GPL-3.0",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": true,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Image generation needs a capable GPU for practical speed."
+ ],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://comfy.org",
+   "https://github.com/comfyanonymous/ComfyUI"
   ],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://comfy.org",
-      "https://github.com/comfyanonymous/ComfyUI"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 6 claims quoted from official sources; see data/evidence/comfyui.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/comfyui.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 5/6 claims backed; unconfirmed: no_signup"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/comfyui.json"
 }

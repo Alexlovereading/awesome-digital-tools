@@ -1,66 +1,66 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "vitest",
-  "name": "Vitest",
-  "description": "Unit test framework powered by Vite, with a Jest-compatible API and fast watch mode.",
-  "website": "https://vitest.dev",
-  "repository": "https://github.com/vitest-dev/vitest",
-  "documentation": null,
-  "categories": [
-    "testing",
-    "developer-tools"
+ "$schema_version": "1.0.0",
+ "id": "vitest",
+ "name": "Vitest",
+ "description": "Unit test framework powered by Vite, with a Jest-compatible API and fast watch mode.",
+ "website": "https://vitest.dev",
+ "repository": "https://github.com/vitest-dev/vitest",
+ "documentation": null,
+ "categories": [
+  "testing",
+  "developer-tools"
+ ],
+ "tags": [],
+ "capabilities": [],
+ "use_cases": [
+  "testing"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://vitest.dev",
+   "https://github.com/vitest-dev/vitest"
   ],
-  "tags": [],
-  "capabilities": [],
-  "use_cases": [
-    "testing"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://vitest.dev",
-      "https://github.com/vitest-dev/vitest"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 5 claims quoted from official sources; see data/evidence/vitest.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/vitest.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 4/5 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/vitest.json"
 }

@@ -5,7 +5,7 @@
   "url": "https://mifi.no/losslesscut/",
   "status": 200,
   "final_url": "https://losslesscut.app/",
-  "title": "LosslessCut \u2013 Official Download | Free Lossless Video Cutter",
+  "title": "LosslessCut – Official Download | Free Lossless Video Cutter",
   "error": "",
   "elapsed_ms": 108
  },
@@ -85,5 +85,40 @@
   "unsupported": [
    "offline_support"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/mifi/lossless-cut",
+    "quote": "license=GPL-2.0 repository=https://github.com/mifi/lossless-cut"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/mifi/lossless-cut",
+    "quote": "license=GPL-2.0 repository=https://github.com/mifi/lossless-cut"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup",
+   "offline_support",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup",
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 2,
+   "unconfirmed": 3,
+   "new_evidence_this_pass": 0
+  }
  }
 }

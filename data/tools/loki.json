@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "loki",
-  "name": "Grafana Loki",
-  "description": "Log aggregation system that indexes labels instead of full text, keeping storage costs low.",
-  "website": "https://grafana.com/oss/loki",
-  "repository": "https://github.com/grafana/loki",
-  "documentation": null,
-  "categories": [
-    "logging",
-    "monitoring"
+ "$schema_version": "1.0.0",
+ "id": "loki",
+ "name": "Grafana Loki",
+ "description": "Log aggregation system that indexes labels instead of full text, keeping storage costs low.",
+ "website": "https://grafana.com/oss/loki",
+ "repository": "https://github.com/grafana/loki",
+ "documentation": null,
+ "categories": [
+  "logging",
+  "monitoring"
+ ],
+ "tags": [],
+ "capabilities": [
+  "logging",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "monitoring"
+ ],
+ "supported_platforms": [
+  "docker",
+  "linux",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "AGPL-3.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://grafana.com/oss/loki",
+   "https://github.com/grafana/loki"
   ],
-  "tags": [],
-  "capabilities": [
-    "logging",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "monitoring"
-  ],
-  "supported_platforms": [
-    "docker",
-    "linux",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "AGPL-3.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://grafana.com/oss/loki",
-      "https://github.com/grafana/loki"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 3 claims quoted from official sources; see data/evidence/loki.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/loki.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/loki.json"
 }

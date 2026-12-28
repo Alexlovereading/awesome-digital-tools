@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "privatebin",
-  "name": "PrivateBin",
-  "description": "Pastebin that encrypts text in the browser and stores only the ciphertext on the server.",
-  "website": "https://privatebin.info",
-  "repository": "https://github.com/PrivateBin/PrivateBin",
-  "documentation": null,
-  "categories": [
-    "privacy-utilities",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "privatebin",
+ "name": "PrivateBin",
+ "description": "Pastebin that encrypts text in the browser and stores only the ciphertext on the server.",
+ "website": "https://privatebin.info",
+ "repository": "https://github.com/PrivateBin/PrivateBin",
+ "documentation": null,
+ "categories": [
+  "privacy-utilities",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "encryption",
+  "local-processing"
+ ],
+ "use_cases": [
+  "privacy-protection"
+ ],
+ "supported_platforms": [
+  "web",
+  "self-hosted",
+  "docker"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": false,
+  "data_collection": "minimal"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "pastebin"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://privatebin.info",
+   "https://github.com/PrivateBin/PrivateBin"
   ],
-  "tags": [],
-  "capabilities": [
-    "encryption",
-    "local-processing"
-  ],
-  "use_cases": [
-    "privacy-protection"
-  ],
-  "supported_platforms": [
-    "web",
-    "self-hosted",
-    "docker"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": false,
-    "data_collection": "minimal"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "pastebin"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://privatebin.info",
-      "https://github.com/PrivateBin/PrivateBin"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 3/4; unconfirmed: privacy.local_processing"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/privatebin.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 3/4 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/privatebin.json"
 }

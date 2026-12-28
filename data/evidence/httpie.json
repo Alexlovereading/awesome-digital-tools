@@ -5,7 +5,7 @@
   "url": "https://httpie.io",
   "status": 200,
   "final_url": "https://httpie.io",
-  "title": "HTTPie \u2013 API testing client that flows with you",
+  "title": "HTTPie – API testing client that flows with you",
   "error": "",
   "elapsed_ms": 57
  },
@@ -39,7 +39,7 @@
    "web"
   ],
   "homepage": "https://httpie.io",
-  "description": "\ud83e\udd67 HTTPie CLI  \u2014 modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
+  "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
   "is_template": false,
   "language": "Python"
  },
@@ -93,5 +93,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://httpie.io",
+    "quote": "get desktop app if you&#039;re in need of a great cli tool to use with http servers, restful apis, and web services you&#03"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://httpie.io",
+    "quote": ".org @github httpie for terminal the original. an open-source api testing client for open minds. $ &lt; tool &gt; install httpie ap"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/httpie/cli",
+    "quote": "license=BSD-3-Clause repository=https://github.com/httpie/cli"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

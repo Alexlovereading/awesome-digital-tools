@@ -1,73 +1,73 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "vaultwarden",
-  "name": "Vaultwarden",
-  "description": "Lightweight Rust server compatible with Bitwarden clients, for self-hosting a password vault.",
-  "website": "https://github.com/dani-garcia/vaultwarden",
-  "repository": "https://github.com/dani-garcia/vaultwarden",
-  "documentation": null,
-  "categories": [
-    "password-managers",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "vaultwarden",
+ "name": "Vaultwarden",
+ "description": "Lightweight Rust server compatible with Bitwarden clients, for self-hosting a password vault.",
+ "website": "https://github.com/dani-garcia/vaultwarden",
+ "repository": "https://github.com/dani-garcia/vaultwarden",
+ "documentation": null,
+ "categories": [
+  "password-managers",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "password-storage",
+  "self-hosting",
+  "encryption"
+ ],
+ "use_cases": [
+  "password-management"
+ ],
+ "supported_platforms": [
+  "docker",
+  "self-hosted",
+  "linux"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "AGPL-3.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": false,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "bitwarden",
+  "lastpass"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://github.com/dani-garcia/vaultwarden",
+   "https://github.com/dani-garcia/vaultwarden"
   ],
-  "tags": [],
-  "capabilities": [
-    "password-storage",
-    "self-hosting",
-    "encryption"
-  ],
-  "use_cases": [
-    "password-management"
-  ],
-  "supported_platforms": [
-    "docker",
-    "self-hosted",
-    "linux"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "AGPL-3.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": false,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "bitwarden",
-    "lastpass"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://github.com/dani-garcia/vaultwarden",
-      "https://github.com/dani-garcia/vaultwarden"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/vaultwarden.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/vaultwarden.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/vaultwarden.json"
 }

@@ -34,7 +34,7 @@
    "typescript"
   ],
   "homepage": "https://ast-grep.github.io/",
-  "description": "\u26a1A CLI tool for code structural search, lint and rewriting. Written in Rust",
+  "description": "⚡A CLI tool for code structural search, lint and rewriting. Written in Rust",
   "is_template": false,
   "language": "Rust"
  },
@@ -88,5 +88,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://ast-grep.github.io",
+    "quote": "ast-grep search k main navigation guide reference command line interface rule config rule object playground manual resources faq rul"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/ast-grep/ast-grep/HEAD/README.md",
+    "quote": "from cumbersome ast programming! * if you are an open-source library author, ast-grep can help your library users adopt breaking c"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/ast-grep/ast-grep",
+    "quote": "license=MIT repository=https://github.com/ast-grep/ast-grep"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

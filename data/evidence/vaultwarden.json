@@ -5,7 +5,7 @@
   "url": "https://github.com/dani-garcia/vaultwarden",
   "status": 200,
   "final_url": "https://github.com/dani-garcia/vaultwarden",
-  "title": "GitHub - dani-garcia/vaultwarden: Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs \u00b7 GitHub",
+  "title": "GitHub - dani-garcia/vaultwarden: Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs · GitHub",
   "error": "",
   "elapsed_ms": 789
  },
@@ -38,7 +38,7 @@
  "claims_unsupported": [
   "no_signup"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -77,5 +77,47 @@
   "nulled": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/dani-garcia/vaultwarden",
+    "quote": "ial bitwarden clients [ disclaimer ], perfect for self-hosted deployment where running the official resource-heavy service might no"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/dani-garcia/vaultwarden",
+    "quote": "nal vault send attachments website icons personal api key organizations collections , password sharing , member roles , groups"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/dani-garcia/vaultwarden",
+    "quote": "license=AGPL-3.0 repository=https://github.com/dani-garcia/vaultwarden"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/dani-garcia/vaultwarden",
+    "quote": "license=AGPL-3.0 repository=https://github.com/dani-garcia/vaultwarden"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

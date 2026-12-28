@@ -118,7 +118,7 @@ def main() -> int:
             row["validate"] = run([sys.executable, str(SCRIPT_DIR / "validate.py"), "--quiet"], env)
             row["export"] = run([sys.executable, str(SCRIPT_DIR / "export.py")], env)
             row["generate"] = run([sys.executable, str(SCRIPT_DIR / "generate.py")], env)
-            if not args.skip_site and n <= 10000:
+            if not args.skip_site:
                 row["site"] = run([sys.executable, str(SCRIPT_DIR / "build_site.py")], env)
                 row["site_mb"] = dir_size(root / "website")
                 row["site_pages"] = len(list((root / "website").rglob("*.html")))
@@ -129,14 +129,16 @@ def main() -> int:
 
     (ROOT / "reports").mkdir(exist_ok=True)
     (ROOT / "reports" / "benchmark.json").write_text(json.dumps(rows, indent=1), encoding="utf-8")
-    md = ["| Tools | validate | export | generate | build site | pages | site size | exports | MCP median | MCP p95 | validate RSS |",
-          "|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    md = ["| Tools | validate | export | generate | build site | pages | site size | exports | MCP median | MCP p95 | validate RSS | site RSS | exit codes |",
+          "|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
     for r in rows:
         site = f"{r['site']['seconds']}s" if "site" in r else "not run"
+        exits = f"v{r['validate']['exit']} e{r['export']['exit']} g{r['generate']['exit']} s{r.get('site', {}).get('exit', '—')}"
         md.append(
             f"| {r['tools']:,} | {r['validate']['seconds']}s | {r['export']['seconds']}s | {r['generate']['seconds']}s | "
             f"{site} | {r.get('site_pages', '—')} | {r.get('site_mb', '—')} MB | {r['exports_mb']} MB | "
-            f"{r['mcp']['median_ms']} ms | {r['mcp']['p95_ms']} ms | {r['validate']['peak_rss_mb']} MB |"
+            f"{r['mcp']['median_ms']} ms | {r['mcp']['p95_ms']} ms | {r['validate']['peak_rss_mb']} MB | "
+            f"{r.get('site', {}).get('peak_rss_mb', '—')} MB | {exits} |"
         )
     (ROOT / "reports" / "benchmark.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))

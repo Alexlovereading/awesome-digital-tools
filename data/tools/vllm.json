@@ -1,73 +1,73 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "vllm",
-  "name": "vLLM",
-  "description": "High-throughput LLM inference server using paged attention and continuous batching, with an OpenAI-compatible API.",
-  "website": "https://vllm.ai",
-  "repository": "https://github.com/vllm-project/vllm",
-  "documentation": null,
-  "categories": [
-    "llm-infrastructure",
-    "self-hosted"
-  ],
-  "tags": [],
-  "capabilities": [
-    "local-processing",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "deployment"
-  ],
-  "supported_platforms": [
-    "linux",
-    "docker",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "Targets NVIDIA/AMD GPUs; CPU inference is not the design goal."
-    ]
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "vllm",
+ "name": "vLLM",
+ "description": "High-throughput LLM inference server using paged attention and continuous batching, with an OpenAI-compatible API.",
+ "website": "https://vllm.ai",
+ "repository": "https://github.com/vllm-project/vllm",
+ "documentation": null,
+ "categories": [
+  "llm-infrastructure",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "local-processing",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "deployment"
+ ],
+ "supported_platforms": [
+  "linux",
+  "docker",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "Targets NVIDIA/AMD GPUs; CPU inference is not the design goal."
+   "Targets NVIDIA/AMD GPUs; CPU inference is not the design goal."
+  ]
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Targets NVIDIA/AMD GPUs; CPU inference is not the design goal."
+ ],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://vllm.ai",
+   "https://github.com/vllm-project/vllm"
   ],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://vllm.ai",
-      "https://github.com/vllm-project/vllm"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 4/5; unconfirmed: integrations.api"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/vllm.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 4/5 claims backed; unconfirmed: integrations.api"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/vllm.json"
 }

@@ -37,7 +37,7 @@
  "claims_unsupported": [
   "privacy.local_processing"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -58,7 +58,7 @@
    {
     "claim": "privacy.local_processing",
     "supported": true,
-    "quote": "u do not use in your project or have installed on your machine. for example scss-lint is a linter for scss written in ruby. if you\u2019r",
+    "quote": "u do not use in your project or have installed on your machine. for example scss-lint is a linter for scss written in ruby. if you’r",
     "source": "https://pre-commit.com",
     "kind": "quote"
    },
@@ -78,5 +78,54 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://pre-commit.com",
+    "quote": "alled using the system installation of the dotnet cli. hook repositories must contain a dotnet cli tool which can be pack e"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://pre-commit.com",
+    "quote": "u do not use in your project or have installed on your machine. for example scss-lint is a linter for scss written in ruby. if you’r"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/pre-commit/pre-commit",
+    "quote": "license=MIT repository=https://github.com/pre-commit/pre-commit"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/pre-commit/pre-commit",
+    "quote": "license=MIT repository=https://github.com/pre-commit/pre-commit"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

@@ -1,72 +1,72 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "open-webui",
-  "name": "Open WebUI",
-  "description": "Self-hosted chat interface for Ollama and OpenAI-compatible APIs, with users, workspaces and document chat.",
-  "website": "https://openwebui.com",
-  "repository": "https://github.com/open-webui/open-webui",
-  "documentation": null,
-  "categories": [
-    "ai-assistants",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "open-webui",
+ "name": "Open WebUI",
+ "description": "Self-hosted chat interface for Ollama and OpenAI-compatible APIs, with users, workspaces and document chat.",
+ "website": "https://openwebui.com",
+ "repository": "https://github.com/open-webui/open-webui",
+ "documentation": null,
+ "categories": [
+  "ai-assistants",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "chat",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "agent-orchestration",
+  "self-hosting"
+ ],
+ "supported_platforms": [
+  "docker",
+  "self-hosted",
+  "web"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "BSD-3-Clause",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": true,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "chatgpt"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://openwebui.com",
+   "https://github.com/open-webui/open-webui"
   ],
-  "tags": [],
-  "capabilities": [
-    "chat",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "agent-orchestration",
-    "self-hosting"
-  ],
-  "supported_platforms": [
-    "docker",
-    "self-hosted",
-    "web"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "BSD-3-Clause",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": true,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "chatgpt"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://openwebui.com",
-      "https://github.com/open-webui/open-webui"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/open-webui.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/open-webui.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/open-webui.json"
 }

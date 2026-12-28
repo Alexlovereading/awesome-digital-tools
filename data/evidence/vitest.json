@@ -76,5 +76,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/vitest-dev/vitest/HEAD/README.md",
+    "quote": "o: 'bar' }).tomatchsnapshot() }) }) ``` ```bash $ npx vitest ``` ## sponsors ## credits thanks to: - [the jest team and comm"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://vitest.dev",
+    "quote": "powered by oxc . see full features list free and open source vitest is free and open source, made possible by wonderful sponsors."
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/vitest-dev/vitest",
+    "quote": "license=MIT repository=https://github.com/vitest-dev/vitest"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

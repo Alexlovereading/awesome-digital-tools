@@ -5,7 +5,7 @@
   "url": "https://github.com/openai/whisper",
   "status": 200,
   "final_url": "https://github.com/openai/whisper",
-  "title": "GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision \u00b7 GitHub",
+  "title": "GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision · GitHub",
   "error": "",
   "elapsed_ms": 889
  },
@@ -82,5 +82,52 @@
   "unsupported": [
    "offline_support"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/openai/whisper",
+    "quote": "ithub.com/openai/whisper.git it also requires the command-line tool ffmpeg to be installed on your system, which is available from m"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/openai/whisper",
+    "quote": "license=MIT repository=https://github.com/openai/whisper"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/openai/whisper",
+    "quote": "license=MIT repository=https://github.com/openai/whisper"
+   }
+  ],
+  "unconfirmed": [
+   "offline_support",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 6,
+   "supported": 4,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

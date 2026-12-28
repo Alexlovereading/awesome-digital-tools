@@ -74,5 +74,36 @@
    "self_hosted",
    "integrations.api"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/chroma-core/chroma",
+    "quote": "license=Apache-2.0 repository=https://github.com/chroma-core/chroma"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/chroma-core/chroma",
+    "quote": "license=Apache-2.0 repository=https://github.com/chroma-core/chroma"
+   }
+  ],
+  "unconfirmed": [
+   "self_hosted",
+   "integrations.api"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 2,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

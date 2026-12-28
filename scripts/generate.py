@@ -76,7 +76,7 @@ def build_catalog_md(tools: list[dict[str, Any]], cats: dict[str, Any]) -> str:
         f"Generated index of {len(tools)} reviewed tools, grouped by category. "
         "The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.",
         "",
-        "> **Status legend** — verified: a maintainer confirmed the claims against official sources on the date shown; "
+        "> **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; "
         "maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. "
         "`unknown` means we did not verify it — it does not mean no.",
         "",
@@ -166,7 +166,7 @@ def build_llms_txt(tools: list[dict[str, Any]], cats: dict[str, Any], collection
         "",
         "- `pricing.model`: free | freemium | open_source | paid | free_trial | contact_sales | unknown",
         "- `open_source`, `self_hosted`, `no_signup`, `offline_support`: true, false, or null (not verified)",
-        "- `verification.status`: verified (checked against official sources) | maintainer_submitted | unverified | stale",
+        "- `verification.status`: verified (every non-null claim backed by official text or repository metadata) | maintainer_submitted (at least one claim unconfirmed) | unverified | stale",
         "- `verification.last_checked`: ISO date of the last confirmation",
         "",
         "## Categories",
@@ -295,7 +295,7 @@ def build_readme(tools: list[dict[str, Any]], cats: dict[str, Any], collections:
 
     out = [
         f"**{len(tools)} reviewed tools** · {oss} open source · {selfh} self-hostable · {free} free to use · "
-        f"{mcp} with MCP support · {verified} marked verified against official sources on the date shown.",
+        f"{mcp} with MCP support · {verified} marked verified (claims backed by official text or repository metadata on the date shown).",
         "",
         "| Category | Tools | What it covers |",
         "|---|---:|---|",
@@ -321,6 +321,13 @@ def build_readme(tools: list[dict[str, Any]], cats: dict[str, Any], collections:
 
 
 def main() -> int:
+    import validate as V
+    errs = V.gate()
+    if errs:
+        for f in errs[:20]:
+            print(f"  {f}")
+        print(f"generate: refused — {len(errs)} validation error(s); nothing was written.")
+        return 1
     tools = adt.published_tools()
     cats = adt.load_categories()
     index = by_category(tools)

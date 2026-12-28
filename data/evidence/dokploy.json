@@ -1,52 +1,94 @@
 {
-  "id": "dokploy",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://dokploy.com",
-    "status": 200,
-    "final_url": "https://dokploy.com",
-    "title": "Dokploy - Deploy your applications with ease",
-    "error": "",
-    "elapsed_ms": 1094
-  },
-  "github": {
-    "full_name": "Dokploy/dokploy",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 39244,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "agents",
-      "ai",
-      "backend",
-      "backups",
-      "databases",
-      "deployment",
-      "deployments",
-      "devops",
-      "docker",
-      "frontend",
-      "mariadb",
-      "mongodb",
-      "mysql",
-      "nextjs",
-      "postgresql",
-      "railway",
-      "self-hosted",
-      "vps"
-    ],
-    "homepage": "https://dokploy.com/",
-    "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "self_hosted",
-    "integrations.cli",
-    "no_signup"
+ "id": "dokploy",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://dokploy.com",
+  "status": 200,
+  "final_url": "https://dokploy.com",
+  "title": "Dokploy - Deploy your applications with ease",
+  "error": "",
+  "elapsed_ms": 1094
+ },
+ "github": {
+  "full_name": "Dokploy/dokploy",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 39244,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "agents",
+   "ai",
+   "backend",
+   "backups",
+   "databases",
+   "deployment",
+   "deployments",
+   "devops",
+   "docker",
+   "frontend",
+   "mariadb",
+   "mongodb",
+   "mysql",
+   "nextjs",
+   "postgresql",
+   "railway",
+   "self-hosted",
+   "vps"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://dokploy.com/",
+  "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "self_hosted",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://dokploy.com",
+    "quote": "ript, your terminal or an ai agent — official and open source. view on github → terraform projects, apps, databases and domains as"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 1
+  }
+ }
 }

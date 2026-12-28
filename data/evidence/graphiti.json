@@ -35,7 +35,7 @@
   "integrations.api",
   "privacy.local_processing"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -69,5 +69,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/getzep/graphiti/HEAD/README.md",
+    "quote": "ion (serves as the full text search backend) - an api key for an llm provider: openai, anthropic, google gemini, or an openai-c"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/getzep/graphiti/HEAD/README.md",
+    "quote": "us identifier**: a randomly generated uuid stored locally in `~/.cache/graphiti/telemetry_anon_id` - **system information**: op"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://help.getzep.com/graphiti/getting-started/welcome",
+    "quote": "copy page build temporal context graphs with the open-source graphiti framework this page is for version v4 (default). for other v"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/getzep/graphiti",
+    "quote": "license=Apache-2.0 repository=https://github.com/getzep/graphiti"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

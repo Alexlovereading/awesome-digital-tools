@@ -5,7 +5,7 @@
   "url": "https://github.com/sharkdp/bat",
   "status": 200,
   "final_url": "https://github.com/sharkdp/bat",
-  "title": "GitHub - sharkdp/bat: A cat(1) clone with wings. \u00b7 GitHub",
+  "title": "GitHub - sharkdp/bat: A cat(1) clone with wings. · GitHub",
   "error": "",
   "elapsed_ms": 822
  },
@@ -81,5 +81,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/sharkdp/bat",
+    "quote": "epository about a cat(1) clone with wings. topics cli command-line git hacktoberfest rust syntax-highlighting terminal tool"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/sharkdp/bat",
+    "quote": "ghting terminal tool resources readme apache-2.0, mit licenses found contributing contributing security policy security pol"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/sharkdp/bat",
+    "quote": "license=Apache-2.0 repository=https://github.com/sharkdp/bat"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

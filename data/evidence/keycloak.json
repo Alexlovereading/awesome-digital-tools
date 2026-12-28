@@ -78,5 +78,49 @@
   "unsupported": [
    "integrations.cli"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/keycloak/keycloak/HEAD/README.md",
+    "quote": "[sh|bat] start-dev alternatively, you can use the docker image by running: docker run quay.io/keycloak/keycloak start-dev for"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/keycloak/keycloak/HEAD/README.md",
+    "quote": "/img.shields.io/endpoint?url=https://clomonitor.io/api/projects/cncf/keycloak/badge)](https://clomonitor.io/projects/cncf/key"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/keycloak/keycloak",
+    "quote": "license=Apache-2.0 repository=https://github.com/keycloak/keycloak"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/keycloak/keycloak",
+    "quote": "license=Apache-2.0 repository=https://github.com/keycloak/keycloak"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.cli"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

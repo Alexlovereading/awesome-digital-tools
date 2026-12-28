@@ -5,7 +5,7 @@
   "url": "https://github.com/SYSTRAN/faster-whisper",
   "status": 200,
   "final_url": "https://github.com/SYSTRAN/faster-whisper",
-  "title": "GitHub - SYSTRAN/faster-whisper: Faster Whisper transcription with CTranslate2 \u00b7 GitHub",
+  "title": "GitHub - SYSTRAN/faster-whisper: Faster Whisper transcription with CTranslate2 · GitHub",
   "error": "",
   "elapsed_ms": 821
  },
@@ -81,5 +81,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/SYSTRAN/faster-whisper",
+    "quote": "ly deployable with docker, works with openai sdks/cli, supports streaming, and live transcription. whisperx is an award-win"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/SYSTRAN/faster-whisper",
+    "quote": "ity integrations here is a non exhaustive list of open-source projects using faster-whisper. feel free to add your project to the l"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/SYSTRAN/faster-whisper",
+    "quote": "license=MIT repository=https://github.com/SYSTRAN/faster-whisper"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

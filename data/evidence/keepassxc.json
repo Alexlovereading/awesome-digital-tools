@@ -31,7 +31,7 @@
    "yubikey"
   ],
   "homepage": "https://keepassxc.org/",
-  "description": "KeePassXC is a cross-platform community-driven port of the Windows application \u201cKeePass Password Safe\u201d.",
+  "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
   "is_template": false,
   "language": "C++"
  },
@@ -77,5 +77,44 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://keepassxc.org",
+    "quote": "es, passwords, urls, attachments, and notes in an offline, encrypted file that can be stored in any location, including private"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://keepassxc.org",
+    "quote": "ee, tracker-free, and cloud-free manner. free and open source. keepassxc has been awarded a security visa by the french national cy"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup"
+  ],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

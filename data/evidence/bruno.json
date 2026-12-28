@@ -1,49 +1,98 @@
 {
-  "id": "bruno",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.usebruno.com",
-    "status": 200,
-    "final_url": "https://www.usebruno.com",
-    "title": "Bruno - The Git-Native API Client",
-    "error": "",
-    "elapsed_ms": 2205
-  },
-  "github": {
-    "full_name": "usebruno/bruno",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 49047,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "api-client",
-      "api-testing",
-      "automation",
-      "developer-tools",
-      "git",
-      "graphql-client",
-      "http-client",
-      "javascript",
-      "openapi",
-      "openapi3",
-      "opensource",
-      "rest-api",
-      "testing",
-      "testing-tools"
-    ],
-    "homepage": "https://www.usebruno.com/",
-    "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
-    "is_template": false,
-    "language": "JavaScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "bruno",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.usebruno.com",
+  "status": 200,
+  "final_url": "https://www.usebruno.com",
+  "title": "Bruno - The Git-Native API Client",
+  "error": "",
+  "elapsed_ms": 2205
+ },
+ "github": {
+  "full_name": "usebruno/bruno",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 49047,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "api-client",
+   "api-testing",
+   "automation",
+   "developer-tools",
+   "git",
+   "graphql-client",
+   "http-client",
+   "javascript",
+   "openapi",
+   "openapi3",
+   "opensource",
+   "rest-api",
+   "testing",
+   "testing-tools"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://www.usebruno.com/",
+  "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+  "is_template": false,
+  "language": "JavaScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.usebruno.com/",
+    "quote": "code. works with git, your ide, and your agents. open-source, local, and built for developers. download explore docs trusted by or"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.usebruno.com/",
+    "quote": "code. works with git, your ide, and your agents. open-source, local, and built for developers. download explore docs trusted by or"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

@@ -1,43 +1,78 @@
 {
-  "id": "watchtower",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://containrrr.dev/watchtower/",
-    "status": 200,
-    "final_url": "https://containrrr.dev/watchtower/",
-    "title": "Watchtower",
-    "error": "",
-    "elapsed_ms": 15
-  },
-  "github": {
-    "full_name": "containrrr/watchtower",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": true,
-    "stars": 24543,
-    "pushed_at": "2025-12-17",
-    "topics": [
-      "automation",
-      "continuous-delivery",
-      "devops",
-      "docker",
-      "hacktoberfest",
-      "notifications",
-      "receive-notifications",
-      "registry",
-      "update-checker",
-      "watchtower"
-    ],
-    "homepage": "https://containrrr.dev/watchtower/",
-    "description": "A process for automating Docker container base image updates. ",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "watchtower",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://containrrr.dev/watchtower/",
+  "status": 200,
+  "final_url": "https://containrrr.dev/watchtower/",
+  "title": "Watchtower",
+  "error": "",
+  "elapsed_ms": 15
+ },
+ "github": {
+  "full_name": "containrrr/watchtower",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": true,
+  "stars": 24543,
+  "pushed_at": "2025-12-17",
+  "topics": [
+   "automation",
+   "continuous-delivery",
+   "devops",
+   "docker",
+   "hacktoberfest",
+   "notifications",
+   "receive-notifications",
+   "registry",
+   "update-checker",
+   "watchtower"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://containrrr.dev/watchtower/",
+  "description": "A process for automating Docker container base image updates. ",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/containrrr/watchtower/HEAD/README.md",
+    "quote": "s://github.com/containrrr/watchtower/releases) [![apache-2.0 license](https://img.shields.io/github/license/containrrr/watchto"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/containrrr/watchtower/HEAD/README.md",
+    "quote": "com/containrrr/watchtower/releases) [![apache-2.0 license](https://img.shields.io/github/license/containrrr/watchtower.svg)](ht"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

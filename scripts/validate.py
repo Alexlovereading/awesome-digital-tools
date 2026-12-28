@@ -14,6 +14,7 @@ Rules that are not obvious are documented in docs/LISTING_POLICY.md and docs/VER
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -278,6 +279,75 @@ def overlapping_names(entries: list[dict[str, Any]]) -> list[Finding]:
     return f
 
 
+STAMP = adt.EXPORTS / ".validated.json"
+
+
+def data_fingerprint() -> str:
+    """sha256 over every listing file plus the schema: changes whenever the catalogue changes."""
+    h = hashlib.sha256()
+    for fp in sorted(adt.TOOLS_DIR.glob("*.json")):
+        h.update(fp.name.encode())
+        h.update(fp.read_bytes())
+    h.update(adt.SCHEMA_FILE.read_bytes())
+    return h.hexdigest()
+
+
+def write_stamp(fingerprint: str, exports_sha: str | None = None) -> None:
+    adt.EXPORTS.mkdir(parents=True, exist_ok=True)
+    # Deterministic on purpose: a timestamp here would make every CI run rewrite the stamp and
+    # trip the generated-files drift check.
+    STAMP.write_text(json.dumps({
+        "fingerprint": fingerprint,
+        "exports_tools_sha256": exports_sha,
+        "algorithm": "sha256",
+    }, indent=1) + "\n", encoding="utf-8")
+
+
+def read_stamp() -> dict:
+    try:
+        data = json.loads(STAMP.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def gate() -> list["Finding"]:
+    """Fail-closed validation gate for export/generate/build_site.
+
+    If the validation stamp matches the current data fingerprint, the catalogue was already
+    validated in this exact state and the check is skipped (this is what keeps a 50k build
+    from validating three times). Otherwise the full validation runs; errors are returned and
+    the caller must refuse to write. On success the stamp is refreshed.
+    """
+    fp = data_fingerprint()
+    if read_stamp().get("fingerprint") == fp:
+        return []
+    errors = [f for f in validate_catalog() if f["severity"] == "error"]
+    if errors:
+        return errors
+    write_stamp(fp)
+    return []
+
+
+def validate_catalog() -> list["Finding"]:
+    """Validate every listing in data/tools plus cross-entry rules. Reused by export/generate/build."""
+    cats = adt.load_categories()
+    vocab = adt.vocab_ids()
+    findings: list[Finding] = []
+    entries = []
+    for path in sorted(adt.TOOLS_DIR.glob("*.json")):
+        try:
+            entry = adt.load_json(path)
+        except json.JSONDecodeError as exc:
+            findings.append(Finding("error", "json.parse", str(exc), path.stem))
+            continue
+        entries.append(entry)
+        findings.extend(validate_entry(entry, cats, vocab, path))
+    findings.extend(cross_entry_findings(entries))
+    findings.extend(overlapping_names(entries))
+    return findings
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--entry", help="validate a single entry file")
@@ -299,17 +369,7 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         findings.extend(validate_entry(entry, cats, vocab, path))
     else:
-        entries = []
-        for path in sorted(adt.TOOLS_DIR.glob("*.json")):
-            try:
-                entry = adt.load_json(path)
-            except json.JSONDecodeError as exc:
-                findings.append(Finding("error", "json.parse", str(exc), path.stem))
-                continue
-            entries.append(entry)
-            findings.extend(validate_entry(entry, cats, vocab, path))
-        findings.extend(cross_entry_findings(entries))
-        findings.extend(overlapping_names(entries))
+        findings.extend(validate_catalog())
 
     errors = [x for x in findings if x["severity"] == "error"]
     warnings = [x for x in findings if x["severity"] == "warning"]
@@ -320,6 +380,9 @@ def main(argv: list[str] | None = None) -> int:
             for x in findings:
                 print(str(x))
         print(f"\n{len(errors)} error(s), {len(warnings)} warning(s)")
+    if not args.entry and not errors:
+        # a clean catalogue validation is remembered so later steps need not repeat it
+        write_stamp(data_fingerprint())
     if args.strict and warnings:
         return 1
     return 1 if errors else 0

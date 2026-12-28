@@ -1,42 +1,91 @@
 {
-  "id": "d2",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://d2lang.com",
-    "status": 200,
-    "final_url": "https://d2lang.com",
-    "title": "Home | D2 Documentation",
-    "error": "",
-    "elapsed_ms": 111
-  },
-  "github": {
-    "full_name": "d2lang/d2",
-    "license": "MPL-2.0",
-    "license_raw": "Mozilla Public License 2.0",
-    "archived": false,
-    "stars": 26320,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "developer-tools",
-      "diagramming",
-      "diagrams",
-      "go",
-      "golang",
-      "software-architecture",
-      "text-to-diagram"
-    ],
-    "homepage": "https://d2lang.com",
-    "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "d2",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://d2lang.com",
+  "status": 200,
+  "final_url": "https://d2lang.com",
+  "title": "Home | D2 Documentation",
+  "error": "",
+  "elapsed_ms": 111
+ },
+ "github": {
+  "full_name": "d2lang/d2",
+  "license": "MPL-2.0",
+  "license_raw": "Mozilla Public License 2.0",
+  "archived": false,
+  "stars": 26320,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "developer-tools",
+   "diagramming",
+   "diagrams",
+   "go",
+   "golang",
+   "software-architecture",
+   "text-to-diagram"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://d2lang.com",
+  "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://d2lang.com",
+    "quote": "hings were built. go to blog d2 is an independent open-source project fiscally sponsored by hack club . donate github discord tour"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://d2lang.com",
+    "quote": "hings were built. go to blog d2 is an independent open-source project fiscally sponsored by hack club . donate github discord tour"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

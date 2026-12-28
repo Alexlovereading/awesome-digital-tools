@@ -67,7 +67,7 @@
    {
     "claim": "privacy.local_processing",
     "supported": true,
-    "quote": "up from anywhere. create, edit, and run workflows in your browser with your team\u2019s custom nodes and models. comfy cloud manages the gpu",
+    "quote": "up from anywhere. create, edit, and run workflows in your browser with your team’s custom nodes and models. comfy cloud manages the gpu",
     "source": "https://comfy.org",
     "kind": "quote"
    },
@@ -87,5 +87,58 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI/HEAD/README.md",
+    "quote": "rkflow that made it, seeds included. - runs fully offline: core does not download anything unless you request it. use `--offlin"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://comfy.org",
+    "quote": "of a neon coral reef at dusk\" }, ) learn more get api key python typescript curl from comfy_sdk import comfy client = comfy ( a"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://comfy.org",
+    "quote": "up from anywhere. create, edit, and run workflows in your browser with your team’s custom nodes and models. comfy cloud manages the gpu"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://comfy.org/pricing/",
+    "quote": "u one credit balance runs partner node models and open-source models on comfy cloud gpus. here is roughly how many generations each"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/Comfy-Org/ComfyUI",
+    "quote": "license=GPL-3.0 repository=https://github.com/Comfy-Org/ComfyUI"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup"
+  ],
+  "totals": {
+   "claims": 6,
+   "supported": 5,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

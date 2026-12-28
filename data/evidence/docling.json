@@ -1,49 +1,91 @@
 {
-  "id": "docling",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://docling-project.github.io/docling/",
-    "status": 200,
-    "final_url": "https://docling-project.github.io/docling/",
-    "title": "Documentation - Docling",
-    "error": "",
-    "elapsed_ms": 414
-  },
-  "github": {
-    "full_name": "docling-project/docling",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 72517,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "ai",
-      "convert",
-      "document-parser",
-      "document-parsing",
-      "documents",
-      "docx",
-      "html",
-      "markdown",
-      "pdf",
-      "pdf-converter",
-      "pdf-to-json",
-      "pdf-to-text",
-      "pptx",
-      "tables",
-      "xlsx"
-    ],
-    "homepage": "https://docling-project.github.io/docling",
-    "description": "Get your documents ready for gen AI",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "privacy.local_processing"
+ "id": "docling",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://docling-project.github.io/docling/",
+  "status": 200,
+  "final_url": "https://docling-project.github.io/docling/",
+  "title": "Documentation - Docling",
+  "error": "",
+  "elapsed_ms": 414
+ },
+ "github": {
+  "full_name": "docling-project/docling",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 72517,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "ai",
+   "convert",
+   "document-parser",
+   "document-parsing",
+   "documents",
+   "docx",
+   "html",
+   "markdown",
+   "pdf",
+   "pdf-converter",
+   "pdf-to-json",
+   "pdf-to-text",
+   "pptx",
+   "tables",
+   "xlsx"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://docling-project.github.io/docling",
+  "description": "Get your documents ready for gen AI",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://docling-project.github.io/docling/",
+    "quote": "what's next live assistant lf ai and data ibm ❤️ open source ai documentation docling simplifies document processing by parsing di"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://docling-project.github.io/docling/",
+    "quote": "what's next live assistant lf ai and data ibm ❤️ open source ai documentation docling simplifies document processing by parsing di"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

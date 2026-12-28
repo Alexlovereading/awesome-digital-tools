@@ -48,5 +48,29 @@
    "no_signup",
    "privacy.local_processing"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.qrcode-monkey.com/",
+    "quote": "qrcode monkey - the free qr code generator to create custom qr codes with logo --> --> the 100"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 1,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

@@ -77,5 +77,42 @@
   "unsupported": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://privacybadger.org",
+    "quote": "cks that advertiser from loading any more content in your browser. to the advertiser, it&rsquo;s like you suddenly disappeared. how is"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/EFForg/privacybadger",
+    "quote": "license=GPL-3.0 repository=https://github.com/EFForg/privacybadger"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/EFForg/privacybadger",
+    "quote": "license=GPL-3.0 repository=https://github.com/EFForg/privacybadger"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

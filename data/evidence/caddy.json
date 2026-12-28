@@ -46,7 +46,7 @@
  "claims_unsupported": [
   "self_hosted"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -80,5 +80,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://caddyserver.com",
+    "quote": "pts and tooling. caddy 2 is a highly extensible , self-hosted platform on which you can build, configure, and deploy long-running s"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://caddyserver.com",
+    "quote": "s posted through a restful admin api, and caddy's cli helps you work with config files easily. $ caddy start --config caddy"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://caddyserver.com",
+    "quote": "our private pki reliably at scale. --> powered by open source smallstep libraries , caddy becomes a self-managing certificate autho"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/caddyserver/caddy",
+    "quote": "license=Apache-2.0 repository=https://github.com/caddyserver/caddy"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

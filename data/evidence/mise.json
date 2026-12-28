@@ -1,34 +1,83 @@
 {
-  "id": "mise",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://mise.jdx.dev",
-    "status": 200,
-    "final_url": "https://mise.jdx.dev",
-    "title": "Dev tools, env vars, and tasks in one CLI | mise-en-place",
-    "error": "",
-    "elapsed_ms": 343
-  },
-  "github": {
-    "full_name": "jdx/mise",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 37503,
-    "pushed_at": "2026-12-28",
-    "topics": [],
-    "homepage": "https://mise.jdx.dev",
-    "description": "dev tools, env vars, task runner",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "mise",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://mise.jdx.dev",
+  "status": 200,
+  "final_url": "https://mise.jdx.dev",
+  "title": "Dev tools, env vars, and tasks in one CLI | mise-en-place",
+  "error": "",
+  "elapsed_ms": 343
+ },
+ "github": {
+  "full_name": "jdx/mise",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 37503,
+  "pushed_at": "2026-12-28",
+  "topics": [],
+  "homepage": "https://mise.jdx.dev",
+  "description": "dev tools, env vars, task runner",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://mise.jdx.dev",
+    "quote": "anage your dotfiles find a recipe in the cookbook open source · mit licensed · github read the terminal demo transcript → share car"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://mise.jdx.dev",
+    "quote": "anage your dotfiles find a recipe in the cookbook open source · mit licensed · github read the terminal demo transcript → share car"
+   }
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

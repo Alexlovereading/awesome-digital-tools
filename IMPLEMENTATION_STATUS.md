@@ -1,57 +1,48 @@
 # Implementation status
 
-Status per acceptance criterion, with the evidence that proves it. Updated 2026-12-28.
+Updated 2026-12-28 after the remediation pass. Status per criterion, with evidence.
 
 | # | Criterion | Status | Evidence |
 |---|---|---|---|
-| 1 | Repository exists under the correct account | PASS | `Zer-0ne/awesome-digital-tools`, owner verified via `/user` |
-| 2 | Repository is PRIVATE | PASS | API `private: true`, re-checked before this write-up |
-| 3 | README complete and professional | PASS | generated, 1,319 words, section test in `tests/test_site.py` |
-| 4 | Description and topics configured | PASS | description + 20 topics via API (`research/GITHUB_DISCOVERY.md`) |
-| 5 | Source and data licensing documented | PASS | `LICENSE` MIT, `DATA_LICENSE` CC0-1.0, README |
-| 6 | Listings are real and supported | PASS | 204 `data/tools/*.json` + `data/evidence/*.json` |
-| 7 | Unverified listings separated | PASS | 1 file in `data/candidates/`, excluded by `adt.published_tools()` |
-| 8 | Contribution workflow functional | PARTIAL | issue forms + parser + `submission.yml` written; parser covered by unit + lifecycle tests; the workflow has never run on GitHub (B-12) |
-| 9 | JSON Schema validation passes | PASS | `scripts/validate.py` → 0 errors |
-| 10 | Duplicate detection works | PASS | unit tests (name/domain/repo/description) + lifecycle duplicate-domain case |
-| 11 | Generated catalogues consistent | PASS | drift check in `ci/workflows/validate.yml`; tests compare exports ↔ data |
-| 12 | Static website builds | PASS | 295 HTML files (294 sitemap URLs + 404), 5.7 MB |
-| 13 | Website responsive and accessible | PASS (automated) | axe 0 violations / 34 renders; 0 overflow / 84 combos; CLS 0.0004; **no screen-reader pass** |
-| 14 | Search and filtering work | PASS | static `?q=` form + client filter over `catalog.json`; exercised in Chromium and Firefox (`reports/cross-browser.json`) |
-| 15 | MCP server works locally | PASS | 16 tests + 14/14 tool smoke; 14 tools; deterministic |
-| 16 | Security checks pass or limits documented | PASS | `docs/SECURITY_AUDIT.md`; pip-audit clean; 22 security tests; limits listed |
-| 17 | Automated tests pass | PASS | 102 tests, 1 skipped (PyYAML outside venv) |
-| 18 | Actions configured and tested where possible | **BLOCKED** | 6 workflows written, YAML-valid, SHA-pinned, staged in `ci/workflows/`; token lacks `workflow` scope (B-12) → never executed, no run URLs |
-| 19 | Public deployment disabled | PASS | `pages.yml` is `workflow_dispatch`-only and refuses private repos; `has_pages: false` |
-| 20 | No secrets committed | PASS | tree scan test; `git log -p` scan → one public key *ID* in third-party data, redacted in tree (documented) |
-| 21 | No external promotion | PASS | nothing posted, submitted or published |
-| 22 | Launch strategy ready | PASS | `LAUNCH_CHECKLIST.md`, `docs/community/`, `analytics/KEYWORDS.json` |
-| 23 | Owner review documentation | PASS | this file, `FINAL_REPORT.md`, `TEST_REPORT.md`, `DECISIONS.md`, `BLOCKERS.md` |
-| 24 | Branch protection on `main` | **BLOCKED** | GitHub 403: "Upgrade to GitHub Pro or make this repository public" (B-13) |
-| 25 | Automatic regeneration after merge | PASS (scripted) / NOT TESTED (CI) | `validate.yml` drift check + `changelog.py`; not executed on Actions (B-12) |
-| 26 | Benchmarks 1k/10k/50k | PASS | `docs/PERFORMANCE.md`, 1k/10k site build measured, 50k validate/export/generate/MCP |
-| 27 | Cross-browser (Chrome, Firefox, WebKit) | PARTIAL | Chromium + Firefox pass; WebKit not installed (B-14) |
-| 28 | SEO/AEO/GEO audit | PASS | `docs/SEO_AUDIT.md` — 294 pages, 0 findings |
-| 29 | MCP registry metadata prepared | PASS (prepared) | `mcp-server/server.json`, `registry.md`, `glama.json`, `pyproject.toml`; nothing published |
-| 30 | IndexNow / Search Console prepared | PASS (prepared) | env-driven verification meta, `scripts/indexnow.py` dry-run default |
-| 31 | Changelog / contributors / weekly digest automation | PASS | `scripts/changelog.py`, `contributors.py`, `weekly_digest.py`; `docs/digests/2026-W53.md` |
-| 32 | Embeddable widget | PASS | `website/assets/widget.js` + `embed.html` |
+| 1 | Repository exists, correct account | PASS | `Zer-0ne/awesome-digital-tools` |
+| 2 | Repository private | PASS | API `private: true`, `has_pages: false` |
+| 3 | README complete | PASS | generated; 1,319 words |
+| 4 | Description + topics | PASS | API, 20 topics |
+| 5 | Licensing documented | PASS | `LICENSE` MIT, `DATA_LICENSE` CC0 |
+| 6 | Real, sourced listings | PASS | 204 listings, 205 evidence files |
+| 7 | Unverified separated | PASS | 1 candidate excluded |
+| 8 | Contribution workflow functional on GitHub | **BLOCKED** | workflows staged, 0 installed (B-12); local lifecycle + parser tests pass |
+| 9 | JSON Schema validation | PASS | 0 errors, 15 warnings |
+| 10 | Duplicate detection | PASS | tests + lifecycle duplicate case |
+| 11 | Generated catalogues consistent | PASS | sha256 exports == website copies; drift check |
+| 12 | Static site builds | PASS | 294 pages + 404, 5.7 MB |
+| 13 | Responsive 320–2560 | PASS | 143 page×width combos, 0 document overflow |
+| 14 | Accessible (automated WCAG 2.2 AA) | PASS | axe 0 violations / 34 renders |
+| 15 | Accessibility claims accurate | PASS (fixed) | mobile toggle, details menu, ≥44 px targets, corrected no-JS statement |
+| 16 | Search / filter / pagination | PASS with JS; HTML-only listing + pagination, **filters require JS and say so** | `ui_audit` |
+| 17 | Category/collection/comparison pages | PASS | 63 + 5 + 4 |
+| 18 | MCP works locally | PASS | 14 tools, 21 tests, 14/14 smoke |
+| 19 | MCP with an external client | PASS | official MCP SDK 2.4.1 integration run |
+| 20 | MCP input validation | PASS (fixed) | strict args, no exception text, `invalid_args` |
+| 21 | Security tests | PASS | 22 + 21 remediation tests; pip-audit clean |
+| 22 | Workflow security | PASS (fixed) | SEC-1/2/3 fixed and regression-tested; SEC-5 noted |
+| 23 | Automated tests | PASS | 128 tests |
+| 24 | GitHub Actions executed | **BLOCKED** | 0 runs (B-12) |
+| 25 | Branch protection | **BLOCKED** | 403 private free plan (B-13) |
+| 26 | Public deployment disabled | PASS | `has_pages:false`, URL 404 |
+| 27 | Secrets | PASS tree; NOTE history third-party key ID | scans |
+| 28 | No external promotion | PASS | — |
+| 29 | SEO technical | PASS | 0 findings |
+| 30 | SEO content depth | PARTIAL | 204 no docs link, 33 no licence, no prices (disclosed) |
+| 31 | llms.txt / AGENTS / datasets | PASS | synced, validated |
+| 32 | Search Console / IndexNow | BLOCKED (prepared) | no public URL |
+| 33 | Benchmarks 1k/10k/50k | PASS | complete pipeline incl. 50k site, all exit 0 |
+| 34 | 50k within Pages limit | PARTIAL | 907.6 MB site vs ~1 GB limit; documented ceiling |
+| 35 | Chromium + Firefox | PASS | re-run |
+| 36 | WebKit | **NOT TESTED** | missing host libs (B-14) |
+| 37 | Coverage | PASS | 81% (scripts + MCP), security-critical ≥73% |
+| 38 | Docs match behaviour | PASS (fixed) | claims corrected, reports updated |
+| 39 | Registry metadata prepared | PASS (not published) | `mcp-server/server.json` |
+| 40 | Launch checklist ready | PASS | `LAUNCH_CHECKLIST.md` |
 
-## Counts on the day of this report
-
-| Metric | Value |
-|---|---:|
-| Listings in the catalogue | 204 |
-| `verified` | 148 |
-| `maintainer_submitted` | 56 |
-| Unverified candidates (held back) | 1 (`screaming-frog`) |
-| Listings marked `unmaintained` (archived upstream) | 5 |
-| Categories defined / in use | 94 / 72 |
-| Category pages generated (≥3 listings) | 63 |
-| Collections / comparisons | 5 / 4 |
-| Site pages | 294 + 404 |
-| Lint/test suite | 102 tests |
-| Open-source listings | 166 |
-| Self-hostable | 71 |
-| MCP-capable | 5 |
-| Free to use (free or open source) | 195 |
+Counts: PASS 33 · PARTIAL 2 · FAIL 0 · BLOCKED 4 · NOT TESTED 1 (blocked: 8, 24, 25, 32; not tested: 36; partial: 30, 34).

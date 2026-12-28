@@ -51,7 +51,7 @@
  "claims_unsupported": [
   "self_hosted"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -92,5 +92,54 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://supabase.com",
+    "quote": "le, and owned by the community. read, contribute, self-host. you&#x27;re never locked in, and always in control. view on github b"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://supabase.com",
+    "quote": "logo hugging face data apis instant ready-to-use rest apis . use one or all. best of breed products. integrated as a platform."
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://supabase.com/pricing",
+    "quote": "yes, you can use the docker setup or the supabase cli . supabase studio is also available in the docker setup. can i pause"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://supabase.com",
+    "quote": "abase, typescript and tailwind css. ai chatbot an open-source ai chatbot app template built with next.js, the vercel ai sdk, openai"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/supabase/supabase",
+    "quote": "license=Apache-2.0 repository=https://github.com/supabase/supabase"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

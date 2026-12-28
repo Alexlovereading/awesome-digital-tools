@@ -1,55 +1,104 @@
 {
-  "id": "cypress",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.cypress.io",
-    "status": 200,
-    "final_url": "https://www.cypress.io",
-    "title": "Web testing and quality for teams and AI agents | Cypress",
-    "error": "",
-    "elapsed_ms": 91
-  },
-  "github": {
-    "full_name": "cypress-io/cypress",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 51128,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "ai-testing",
-      "automated-testing",
-      "automation",
-      "browser-automation",
-      "component-testing",
-      "cypress",
-      "e2e",
-      "e2e-testing",
-      "end-to-end-testing",
-      "integration-testing",
-      "javascript",
-      "nodejs",
-      "qa",
-      "test-automation",
-      "testing",
-      "testing-framework",
-      "testing-tools",
-      "typescript",
-      "ui-testing",
-      "web-testing"
-    ],
-    "homepage": "https://cypress.io",
-    "description": "Fast, easy and reliable testing for anything that runs in a browser.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "cypress",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.cypress.io",
+  "status": 200,
+  "final_url": "https://www.cypress.io",
+  "title": "Web testing and quality for teams and AI agents | Cypress",
+  "error": "",
+  "elapsed_ms": 91
+ },
+ "github": {
+  "full_name": "cypress-io/cypress",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 51128,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "ai-testing",
+   "automated-testing",
+   "automation",
+   "browser-automation",
+   "component-testing",
+   "cypress",
+   "e2e",
+   "e2e-testing",
+   "end-to-end-testing",
+   "integration-testing",
+   "javascript",
+   "nodejs",
+   "qa",
+   "test-automation",
+   "testing",
+   "testing-framework",
+   "testing-tools",
+   "typescript",
+   "ui-testing",
+   "web-testing"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://cypress.io",
+  "description": "Fast, easy and reliable testing for anything that runs in a browser.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.cypress.io/",
+    "quote": "ypress app test your modern applications with our open-source app browser testing visual debugging test generation flake resistance"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.cypress.io/",
+    "quote": "ypress app test your modern applications with our open-source app browser testing visual debugging test generation flake resistance"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

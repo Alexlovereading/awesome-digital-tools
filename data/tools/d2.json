@@ -1,67 +1,67 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "d2",
-  "name": "D2",
-  "description": "Diagram scripting language with CLI rendering to SVG, PNG and PDF, and optional live layouts.",
-  "website": "https://d2lang.com",
-  "repository": "https://github.com/d2lang/d2",
-  "documentation": null,
-  "categories": [
-    "documentation",
-    "design-tools"
+ "$schema_version": "1.0.0",
+ "id": "d2",
+ "name": "D2",
+ "description": "Diagram scripting language with CLI rendering to SVG, PNG and PDF, and optional live layouts.",
+ "website": "https://d2lang.com",
+ "repository": "https://github.com/d2lang/d2",
+ "documentation": null,
+ "categories": [
+  "documentation",
+  "design-tools"
+ ],
+ "tags": [],
+ "capabilities": [
+  "static-site-generation"
+ ],
+ "use_cases": [
+  "documentation"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MPL-2.0",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://d2lang.com",
+   "https://github.com/terrastruct/d2"
   ],
-  "tags": [],
-  "capabilities": [
-    "static-site-generation"
-  ],
-  "use_cases": [
-    "documentation"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MPL-2.0",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://d2lang.com",
-      "https://github.com/terrastruct/d2"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence MPL-2.0 from GitHub API; 26320 stars, last push 2026-12-28"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 5/5 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

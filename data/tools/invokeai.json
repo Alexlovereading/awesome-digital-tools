@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "invokeai",
-  "name": "InvokeAI",
-  "description": "Local image generation studio with a unified canvas, model management and a web interface.",
-  "website": "https://invoke.com",
-  "repository": "https://github.com/invoke-ai/InvokeAI",
-  "documentation": null,
-  "categories": [
-    "ai-image",
-    "local-ai"
+ "$schema_version": "1.0.0",
+ "id": "invokeai",
+ "name": "InvokeAI",
+ "description": "Local image generation studio with a unified canvas, model management and a web interface.",
+ "website": "https://invoke.com",
+ "repository": "https://github.com/invoke-ai/InvokeAI",
+ "documentation": null,
+ "categories": [
+  "ai-image",
+  "local-ai"
+ ],
+ "tags": [],
+ "capabilities": [
+  "image-generation",
+  "local-processing"
+ ],
+ "use_cases": [
+  "design"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows",
+  "docker"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://github.com/invoke-ai/InvokeAI"
   ],
-  "tags": [],
-  "capabilities": [
-    "image-generation",
-    "local-processing"
-  ],
-  "use_cases": [
-    "design"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows",
-    "docker"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://github.com/invoke-ai/InvokeAI"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 3/4; unconfirmed: privacy.local_processing"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/invokeai.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 3/4 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/invokeai.json"
 }

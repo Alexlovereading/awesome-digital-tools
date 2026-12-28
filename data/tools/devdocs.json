@@ -1,68 +1,68 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "devdocs",
-  "name": "DevDocs",
-  "description": "Searchable documentation browser covering hundreds of APIs, languages and tools, usable offline.",
-  "website": "https://devdocs.io",
-  "repository": "https://github.com/freeCodeCamp/devdocs",
-  "documentation": null,
-  "categories": [
-    "documentation",
-    "browser-utilities"
+ "$schema_version": "1.0.0",
+ "id": "devdocs",
+ "name": "DevDocs",
+ "description": "Searchable documentation browser covering hundreds of APIs, languages and tools, usable offline.",
+ "website": "https://devdocs.io",
+ "repository": "https://github.com/freeCodeCamp/devdocs",
+ "documentation": null,
+ "categories": [
+  "documentation",
+  "browser-utilities"
+ ],
+ "tags": [],
+ "capabilities": [
+  "search",
+  "offline-use"
+ ],
+ "use_cases": [
+  "learning",
+  "documentation"
+ ],
+ "supported_platforms": [
+  "web"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MPL-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": true,
+ "privacy": {
+  "local_processing": true,
+  "account_required": false,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://devdocs.io",
+   "https://github.com/freeCodeCamp/devdocs"
   ],
-  "tags": [],
-  "capabilities": [
-    "search",
-    "offline-use"
-  ],
-  "use_cases": [
-    "learning",
-    "documentation"
-  ],
-  "supported_platforms": [
-    "web"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MPL-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": true,
-  "privacy": {
-    "local_processing": true,
-    "account_required": false,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://devdocs.io",
-      "https://github.com/freeCodeCamp/devdocs"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 5 claims quoted from official sources; see data/evidence/devdocs.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/devdocs.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 5/5 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/devdocs.json"
 }

@@ -88,5 +88,43 @@
    "integrations.api",
    "integrations.cli"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.min.io/pricing",
+    "quote": "ructure. one-click health diagnostics for aistor, kubernetes, linux, network drive, cpu and memory. performance tests, inspect and"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/minio/minio",
+    "quote": "license=AGPL-3.0 repository=https://github.com/minio/minio"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/minio/minio",
+    "quote": "license=AGPL-3.0 repository=https://github.com/minio/minio"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.api",
+   "integrations.cli"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 3,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

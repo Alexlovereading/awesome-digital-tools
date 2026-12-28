@@ -36,7 +36,7 @@
  "claims_unsupported": [
   "integrations.mcp"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -57,7 +57,7 @@
    {
     "claim": "integrations.mcp",
     "supported": true,
-    "quote": "no mcp required) - **mcp** \u2014 registers a context7 mcp server so your agent can call documentation tools natively ## installation >",
+    "quote": "no mcp required) - **mcp** — registers a context7 mcp server so your agent can call documentation tools natively ## installation >",
     "source": "https://raw.githubusercontent.com/upstash/context7/HEAD/README.md",
     "kind": "quote"
    },
@@ -77,5 +77,54 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://context7.com",
+    "quote": "r and other agents copy prompt copied install get api key star on github explore all libraries. find exactly what you need. pow"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://context7.com",
+    "quote": "ocs.blender.org/api/current 60.0 27k 3 days codex cli /openai/codex 72.8 4.3k 12 hours claude code code.claude.com/docs 80."
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/upstash/context7/HEAD/README.md",
+    "quote": "no mcp required) - **mcp** — registers a context7 mcp server so your agent can call documentation tools natively ## installation >"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/upstash/context7/HEAD/README.md",
+    "quote": "//www.npmjs.com/package/@upstash/context7-mcp) [![mit licensed](https://img.shields.io/npm/l/%40upstash%2fcontext7-mcp)](./"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/upstash/context7",
+    "quote": "license=MIT repository=https://github.com/upstash/context7"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

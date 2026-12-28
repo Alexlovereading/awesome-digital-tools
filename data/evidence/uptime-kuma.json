@@ -43,7 +43,7 @@
  "claims_unsupported": [
   "no_signup"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -75,5 +75,40 @@
   "nulled": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://uptime.kuma.pet",
+    "quote": "uptime kuma - official website uptime kuma a self-hosted monitoring tool live demo docs docker run -d --restart=always -p 3001"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/louislam/uptime-kuma",
+    "quote": "license=MIT repository=https://github.com/louislam/uptime-kuma"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/louislam/uptime-kuma",
+    "quote": "license=MIT repository=https://github.com/louislam/uptime-kuma"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

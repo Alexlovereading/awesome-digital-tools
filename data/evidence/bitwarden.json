@@ -73,5 +73,35 @@
    "integrations.api",
    "pricing.open_source"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/bitwarden/clients",
+    "quote": "client apps (web, browser extension, desktop, and cli). angular bitwarden browser-extension chrome cli desktop electron fir"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://bitwarden.com",
+    "quote": "comparison security and trust security compliance open source bug bounty program open source security summit bitwarden security whi"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.api"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 2,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 1
+  }
  }
 }

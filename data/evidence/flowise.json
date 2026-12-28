@@ -48,14 +48,14 @@
   "self_hosted",
   "integrations.api"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
    {
     "claim": "self_hosted",
     "supported": true,
-    "quote": "iables) - [\ud83d\udcd6 documentation](#-documentation) - [\ud83c\udf10 self host](#-self-host) - [\u2601\ufe0f flowise cloud](#\ufe0f-flowise-cloud) - [\ud83d\ude4b support](#-",
+    "quote": "iables) - [📖 documentation](#-documentation) - [🌐 self host](#-self-host) - [☁️ flowise cloud](#️-flowise-cloud) - [🙋 support](#-",
     "source": "https://raw.githubusercontent.com/FlowiseAI/Flowise/HEAD/README.md",
     "kind": "quote"
    },
@@ -82,5 +82,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/FlowiseAI/Flowise/HEAD/README.md",
+    "quote": "iables) - [📖 documentation](#-documentation) - [🌐 self host](#-self-host) - [☁️ flowise cloud](#️-flowise-cloud) - [🙋 support](#-"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/FlowiseAI/Flowise/HEAD/README.md",
+    "quote": "- `api-documentation`: auto-generated swagger-ui api docs from express ### prerequisite - install [pnpm](https://pnpm.io/instal"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/FlowiseAI/Flowise/HEAD/README.md",
+    "quote": "oyment/hugging-face) - [elestio](https://elest.io/open-source/flowiseai) [![deploy on elestio](https://elest.io/images/logos/deploy"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/FlowiseAI/Flowise",
+    "quote": "license=Apache-2.0 repository=https://github.com/FlowiseAI/Flowise"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

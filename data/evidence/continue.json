@@ -80,5 +80,45 @@
   "unsupported": [
    "integrations.api"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/continuedev/continue/HEAD/README.md",
+    "quote": "sers._ continue is a coding agent available as a [cli](#cli), [vs code extension](#vs-code), and [jetbrains plugin](#jetbra"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/continuedev/continue",
+    "quote": "license=Apache-2.0 repository=https://github.com/continuedev/continue"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/continuedev/continue",
+    "quote": "license=Apache-2.0 repository=https://github.com/continuedev/continue"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.api",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 3,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

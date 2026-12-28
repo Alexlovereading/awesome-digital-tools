@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "just",
-  "name": "just",
-  "description": "Command runner that saves project recipes in a Justfile and runs them with tab completion.",
-  "website": "https://just.systems",
-  "repository": "https://github.com/casey/just",
-  "documentation": null,
-  "categories": [
-    "cli-tools",
-    "developer-productivity"
+ "$schema_version": "1.0.0",
+ "id": "just",
+ "name": "just",
+ "description": "Command runner that saves project recipes in a Justfile and runs them with tab completion.",
+ "website": "https://just.systems",
+ "repository": "https://github.com/casey/just",
+ "documentation": null,
+ "categories": [
+  "cli-tools",
+  "developer-productivity"
+ ],
+ "tags": [],
+ "capabilities": [
+  "cli-access",
+  "ci-cd"
+ ],
+ "use_cases": [
+  "automation"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "CC0-1.0",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "make"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://just.systems",
+   "https://github.com/casey/just"
   ],
-  "tags": [],
-  "capabilities": [
-    "cli-access",
-    "ci-cd"
-  ],
-  "use_cases": [
-    "automation"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "CC0-1.0",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "make"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://just.systems",
-      "https://github.com/casey/just"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 5 claims quoted from official sources; see data/evidence/just.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/just.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 4/5 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/just.json"
 }

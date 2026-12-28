@@ -81,5 +81,42 @@
   "unsupported": [
    "privacy.local_processing"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/PrivateBin/PrivateBin",
+    "quote": "one-time paste pastebin php security self-destroy self-hosted self-hosting"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/PrivateBin/PrivateBin",
+    "quote": "license=Apache-2.0 repository=https://github.com/PrivateBin/PrivateBin"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/PrivateBin/PrivateBin",
+    "quote": "license=Apache-2.0 repository=https://github.com/PrivateBin/PrivateBin"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

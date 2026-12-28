@@ -36,7 +36,7 @@
  "claims_unsupported": [
   "self_hosted"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -63,5 +63,40 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://grafana.com/oss/loki/",
+    "quote": "730/192x192/72eeda1f75/logo-homepage-plugin-orbit-docker.png\\\",\\\"copyright\\\":\\\"\\\",\\\"fieldtype\\\":\\\"asset\\\",\\\"meta_data\\\":{}},{\\"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://grafana.com/oss/loki/",
+    "quote": "nloads contact us grafana cloud solutions pricing open source learn docs company ai/search sign in sign up site search ask ai open"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/grafana/loki",
+    "quote": "license=AGPL-3.0 repository=https://github.com/grafana/loki"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

@@ -28,7 +28,7 @@
    "openai"
   ],
   "homepage": "https://openhands.dev",
-  "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+  "description": "🙌 OpenHands: AI-Driven Development",
   "is_template": false,
   "language": "TypeScript"
  },
@@ -41,7 +41,7 @@
   "self_hosted",
   "integrations.cli"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -69,7 +69,7 @@
    {
     "claim": "pricing.open_source",
     "supported": true,
-    "quote": "openhands | open source ai coding agent platform product \u25be enterprise pricing community resou",
+    "quote": "openhands | open source ai coding agent platform product ▾ enterprise pricing community resou",
     "source": "https://www.openhands.dev/",
     "kind": "quote"
    },
@@ -82,5 +82,54 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.openhands.dev/",
+    "quote": "table, extensible foundation you can run locally, self-host, and carry into production without rebuilding around a proprietary pl"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/OpenHands/OpenHands/HEAD/README.md",
+    "quote": "agent_canvas_allow_lan_session_key` and enter the api key in the ui. set `local_backend_api_key` to a strong value, or retrieve"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.openhands.dev/",
+    "quote": "ne agent or model. use claude code, codex, gemini cli, openhands, or your own stack. openhands runs both closed models and"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.openhands.dev/",
+    "quote": "openhands | open source ai coding agent platform product ▾ enterprise pricing community resou"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/OpenHands/OpenHands",
+    "quote": "license=MIT repository=https://github.com/OpenHands/OpenHands"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

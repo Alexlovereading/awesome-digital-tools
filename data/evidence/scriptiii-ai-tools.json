@@ -32,7 +32,7 @@
    {
     "claim": "pricing.free",
     "supported": true,
-    "quote": "ectors with hybrid search and filtering. coding \u00b7 free \u00b7 \u25b2 1 \u25b2 1 2 v vllm high-throughput, memory-efficient inference and se",
+    "quote": "ectors with hybrid search and filtering. coding · free · ▲ 1 ▲ 1 2 v vllm high-throughput, memory-efficient inference and se",
     "source": "https://aitools.scriptiii.com",
     "kind": "quote"
    },
@@ -47,5 +47,35 @@
   "unsupported": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://aitools.scriptiii.com",
+    "quote": "ectors with hybrid search and filtering. coding · free · ▲ 1 ▲ 1 2 v vllm high-throughput, memory-efficient inference and se"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": null,
+    "quote": "license=Proprietary repository=None"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 2,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

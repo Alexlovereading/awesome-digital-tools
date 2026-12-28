@@ -39,7 +39,7 @@
  "claims_unsupported": [
   "self_hosted"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -53,7 +53,7 @@
    {
     "claim": "integrations.cli",
     "supported": true,
-    "quote": "and better manage your instances with a powerful cli. di\u2026 digitalocean digitalocean offers a managed database service for",
+    "quote": "and better manage your instances with a powerful cli. di… digitalocean digitalocean offers a managed database service for",
     "source": "https://valkey.io",
     "kind": "quote"
    },
@@ -73,5 +73,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://valkey.io",
+    "quote": "te. migrate freely between redis and valkey, from self-hosted to cloud, or vice versa. run it self-hosted , including fully air-gap"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://valkey.io",
+    "quote": "and better manage your instances with a powerful cli. di… digitalocean digitalocean offers a managed database service for"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://valkey.io",
+    "quote": "icipants planet try valkey github fast. reliable. open source, forever. valkey is an open source (bsd) high-performance key/value d"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/valkey-io/valkey",
+    "quote": "license=BSD-3-Clause repository=https://github.com/valkey-io/valkey"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

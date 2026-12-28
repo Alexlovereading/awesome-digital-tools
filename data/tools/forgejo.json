@@ -1,78 +1,78 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "forgejo",
-  "name": "Forgejo",
-  "description": "Self-hosted Git forge governed by a non-profit, with issues, pull requests and a built-in CI runner.",
-  "website": "https://forgejo.org",
-  "repository": null,
-  "documentation": null,
-  "categories": [
-    "git-utilities",
-    "self-hosted",
-    "devops"
-  ],
-  "tags": [],
-  "capabilities": [
-    "self-hosting",
-    "ci-cd",
-    "diffing"
-  ],
-  "use_cases": [
-    "collaboration",
-    "self-hosting"
-  ],
-  "supported_platforms": [
-    "self-hosted",
-    "docker",
-    "linux",
-    "web"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "Development happens on Codeberg rather than GitHub, so GitHub-hosted tooling needs the mirror."
-    ]
-  },
-  "open_source": null,
-  "license": null,
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "github"
-  ],
+ "$schema_version": "1.0.0",
+ "id": "forgejo",
+ "name": "Forgejo",
+ "description": "Self-hosted Git forge governed by a non-profit, with issues, pull requests and a built-in CI runner.",
+ "website": "https://forgejo.org",
+ "repository": null,
+ "documentation": null,
+ "categories": [
+  "git-utilities",
+  "self-hosted",
+  "devops"
+ ],
+ "tags": [],
+ "capabilities": [
+  "self-hosting",
+  "ci-cd",
+  "diffing"
+ ],
+ "use_cases": [
+  "collaboration",
+  "self-hosting"
+ ],
+ "supported_platforms": [
+  "self-hosted",
+  "docker",
+  "linux",
+  "web"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "Development happens on Codeberg rather than GitHub, so GitHub-hosted tooling needs the mirror."
+   "Development happens on Codeberg rather than GitHub, so GitHub-hosted tooling needs the mirror."
+  ]
+ },
+ "open_source": null,
+ "license": null,
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "github"
+ ],
+ "limitations": [
+  "Development happens on Codeberg rather than GitHub, so GitHub-hosted tooling needs the mirror."
+ ],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://forgejo.org"
   ],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://forgejo.org"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 1/4; unconfirmed: integrations.api, integrations.cli, pricing.open_source"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/forgejo.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 2/4 claims backed; unconfirmed: integrations.api, integrations.cli"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/forgejo.json"
 }

@@ -1,68 +1,68 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "bun",
-  "name": "Bun",
-  "description": "JavaScript runtime, bundler, test runner and package manager in one binary.",
-  "website": "https://bun.sh",
-  "repository": "https://github.com/oven-sh/bun",
-  "documentation": null,
-  "categories": [
-    "developer-tools",
-    "package-management"
+ "$schema_version": "1.0.0",
+ "id": "bun",
+ "name": "Bun",
+ "description": "JavaScript runtime, bundler, test runner and package manager in one binary.",
+ "website": "https://bun.sh",
+ "repository": "https://github.com/oven-sh/bun",
+ "documentation": null,
+ "categories": [
+  "developer-tools",
+  "package-management"
+ ],
+ "tags": [],
+ "capabilities": [
+  "cli-access",
+  "ci-cd"
+ ],
+ "use_cases": [
+  "deployment"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": null,
+ "license": null,
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://bun.sh",
+   "https://github.com/oven-sh/bun"
   ],
-  "tags": [],
-  "capabilities": [
-    "cli-access",
-    "ci-cd"
-  ],
-  "use_cases": [
-    "deployment"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": null,
-  "license": null,
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://bun.sh",
-      "https://github.com/oven-sh/bun"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; 97603 stars, last push 2026-12-28"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

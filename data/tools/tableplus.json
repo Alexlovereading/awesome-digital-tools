@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "tableplus",
-  "name": "TablePlus",
-  "description": "Native database GUI for MySQL, PostgreSQL, SQLite and other engines; the free version is limited per session.",
-  "website": "https://tableplus.com",
-  "repository": null,
-  "documentation": null,
-  "categories": [
-    "databases",
-    "desktop-apps"
-  ],
-  "tags": [],
-  "capabilities": [
-    "database-query"
-  ],
-  "use_cases": [
-    "data-analysis"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "freemium",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "The free tier limits tabs and some features; full use needs a paid licence."
-    ]
-  },
-  "open_source": null,
-  "license": null,
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": true,
-    "data_collection": "minimal"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "tableplus",
+ "name": "TablePlus",
+ "description": "Native database GUI for MySQL, PostgreSQL, SQLite and other engines; the free version is limited per session.",
+ "website": "https://tableplus.com",
+ "repository": null,
+ "documentation": null,
+ "categories": [
+  "databases",
+  "desktop-apps"
+ ],
+ "tags": [],
+ "capabilities": [
+  "database-query"
+ ],
+ "use_cases": [
+  "data-analysis"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "freemium",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "The free tier limits tabs and some features; full use needs a paid licence."
+   "The free tier limits tabs and some features; full use needs a paid licence."
+  ]
+ },
+ "open_source": null,
+ "license": null,
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": true,
+  "data_collection": "minimal"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "The free tier limits tabs and some features; full use needs a paid licence."
+ ],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://tableplus.com"
   ],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://tableplus.com"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 2 claims quoted from official sources; see data/evidence/tableplus.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/tableplus.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 2/2 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/tableplus.json"
 }

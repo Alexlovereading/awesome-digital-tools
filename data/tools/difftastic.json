@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "difftastic",
-  "name": "difftastic",
-  "description": "Structural diff that compares code by syntax tree rather than line by line.",
-  "website": "https://difftastic.wilfred.me.uk",
-  "repository": "https://github.com/Wilfred/difftastic",
-  "documentation": null,
-  "categories": [
-    "git-utilities",
-    "cli-tools"
+ "$schema_version": "1.0.0",
+ "id": "difftastic",
+ "name": "difftastic",
+ "description": "Structural diff that compares code by syntax tree rather than line by line.",
+ "website": "https://difftastic.wilfred.me.uk",
+ "repository": "https://github.com/Wilfred/difftastic",
+ "documentation": null,
+ "categories": [
+  "git-utilities",
+  "cli-tools"
+ ],
+ "tags": [],
+ "capabilities": [
+  "diffing",
+  "cli-access"
+ ],
+ "use_cases": [
+  "code-review"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://difftastic.wilfred.me.uk",
+   "https://github.com/Wilfred/difftastic"
   ],
-  "tags": [],
-  "capabilities": [
-    "diffing",
-    "cli-access"
-  ],
-  "use_cases": [
-    "code-review"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://difftastic.wilfred.me.uk",
-      "https://github.com/Wilfred/difftastic"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 5 claims quoted from official sources; see data/evidence/difftastic.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/difftastic.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 4/5 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/difftastic.json"
 }

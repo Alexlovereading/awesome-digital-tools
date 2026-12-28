@@ -84,5 +84,44 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://curl.se",
+    "quote": "rl tests overview vulnerability disclosure policy command line tool and library for transferring data with urls top sponsors commerc"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://curl.se",
+    "quote": "de, bold headers who makes curl? curl is free and open source software and exists thanks to thousands of contributors and our aweso"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

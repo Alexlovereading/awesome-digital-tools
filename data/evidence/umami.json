@@ -5,7 +5,7 @@
   "url": "https://umami.is",
   "status": 200,
   "final_url": "https://umami.is",
-  "title": "Umami \u2013 Open-Source Web and Product Analytics",
+  "title": "Umami – Open-Source Web and Product Analytics",
   "error": "",
   "elapsed_ms": 97
  },
@@ -40,7 +40,7 @@
   "self_hosted",
   "integrations.api"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -61,7 +61,7 @@
    {
     "claim": "pricing.open_source",
     "supported": true,
-    "quote": "umami \u2013 open-source web and product analytics umami product use cases resources docs pric",
+    "quote": "umami – open-source web and product analytics umami product use cases resources docs pric",
     "source": "https://umami.is",
     "kind": "quote"
    },
@@ -74,5 +74,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://umami.is",
+    "quote": "hosting your website umami cloud managed database self-hosted run the open-source app on your own servers. choose where your data l"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://umami.is",
+    "quote": "ases compare cloud resources documentation guides api reference release notes open source company community blog contact legal securi"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://umami.is",
+    "quote": "umami – open-source web and product analytics umami product use cases resources docs pric"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/umami-software/umami",
+    "quote": "license=MIT repository=https://github.com/umami-software/umami"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

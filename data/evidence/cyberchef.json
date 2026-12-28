@@ -82,5 +82,49 @@
   "unsupported": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://gchq.github.io/CyberChef/",
+    "quote": "py the recipe configuration and save it somewhere offline for later use, or use your browser's local storage. deep link: the ea"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://gchq.github.io/CyberChef/",
+    "quote": "ithub.io/cyberchef if accessible. the network tab in your browser's developer console (f12) can be used to inspect the network requests"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/gchq/CyberChef",
+    "quote": "license=Apache-2.0 repository=https://github.com/gchq/CyberChef"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/gchq/CyberChef",
+    "quote": "license=Apache-2.0 repository=https://github.com/gchq/CyberChef"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

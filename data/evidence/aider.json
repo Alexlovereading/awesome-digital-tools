@@ -1,47 +1,89 @@
 {
-  "id": "aider",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://aider.chat",
-    "status": 200,
-    "final_url": "https://aider.chat",
-    "title": "Aider - AI Pair Programming in Your Terminal",
-    "error": "",
-    "elapsed_ms": 104
-  },
-  "github": {
-    "full_name": "Aider-AI/aider",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 50632,
-    "pushed_at": "2026-05-22",
-    "topics": [
-      "anthropic",
-      "chatgpt",
-      "claude-3",
-      "cli",
-      "command-line",
-      "gemini",
-      "gpt-3",
-      "gpt-35-turbo",
-      "gpt-4",
-      "gpt-4o",
-      "llama",
-      "openai",
-      "sonnet"
-    ],
-    "homepage": "https://aider.chat/",
-    "description": "aider is AI pair programming in your terminal",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "privacy.local_processing"
+ "id": "aider",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://aider.chat",
+  "status": 200,
+  "final_url": "https://aider.chat",
+  "title": "Aider - AI Pair Programming in Your Terminal",
+  "error": "",
+  "elapsed_ms": 104
+ },
+ "github": {
+  "full_name": "Aider-AI/aider",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 50632,
+  "pushed_at": "2026-05-22",
+  "topics": [
+   "anthropic",
+   "chatgpt",
+   "claude-3",
+   "cli",
+   "command-line",
+   "gemini",
+   "gpt-3",
+   "gpt-35-turbo",
+   "gpt-4",
+   "gpt-4o",
+   "llama",
+   "openai",
+   "sonnet"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://aider.chat/",
+  "description": "aider is AI pair programming in your terminal",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/Aider-AI/aider/HEAD/README.md",
+    "quote": "eet/status/1910809356381413593) - *\"the best free open source ai coding assistant.\"* — [indydevdan on youtube](https://youtu.be/yal"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/Aider-AI/aider/HEAD/README.md",
+    "quote": "eet/status/1910809356381413593) - *\"the best free open source ai coding assistant.\"* — [indydevdan on youtube](https://youtu.be/yal"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

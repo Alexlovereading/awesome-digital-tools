@@ -1,70 +1,70 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "prometheus",
-  "name": "Prometheus",
-  "description": "Metrics database and alerting system that scrapes endpoints and queries with PromQL.",
-  "website": "https://prometheus.io",
-  "repository": "https://github.com/prometheus/prometheus",
-  "documentation": null,
-  "categories": [
-    "monitoring",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "prometheus",
+ "name": "Prometheus",
+ "description": "Metrics database and alerting system that scrapes endpoints and queries with PromQL.",
+ "website": "https://prometheus.io",
+ "repository": "https://github.com/prometheus/prometheus",
+ "documentation": null,
+ "categories": [
+  "monitoring",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "monitoring",
+  "alerting",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "monitoring"
+ ],
+ "supported_platforms": [
+  "linux",
+  "docker",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://prometheus.io",
+   "https://github.com/prometheus/prometheus"
   ],
-  "tags": [],
-  "capabilities": [
-    "monitoring",
-    "alerting",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "monitoring"
-  ],
-  "supported_platforms": [
-    "linux",
-    "docker",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://prometheus.io",
-      "https://github.com/prometheus/prometheus"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 4/5; unconfirmed: integrations.cli"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/prometheus.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 4/5 claims backed; unconfirmed: integrations.cli"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/prometheus.json"
 }

@@ -51,7 +51,7 @@
  "claims_unsupported": [
   "self_hosted"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -65,7 +65,7 @@
    {
     "claim": "integrations.api",
     "supported": true,
-    "quote": "vailable \u2013 not available \u2013 not available included api key restrictions you can lock one key to the formats and endpoints you ch",
+    "quote": "vailable – not available – not available included api key restrictions you can lock one key to the formats and endpoints you ch",
     "source": "https://www.firecrawl.dev/pricing",
     "kind": "quote"
    },
@@ -92,5 +92,54 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.firecrawl.dev/pricing",
+    "quote": ".\" mirza @b1rkh0ff \"i've no idea why people don't self-host firecrawl . there's no crawl job i haven't done with it.\" steven tey"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.firecrawl.dev/pricing",
+    "quote": "vailable – not available – not available included api key restrictions you can lock one key to the formats and endpoints you ch"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.firecrawl.dev/",
+    "quote": "cursor windsurf openai gemini $ npx -y firecrawl-cli@latest init --all --browser one command gives cursor, claude code, wi"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.firecrawl.dev/",
+    "quote": "ndria , our library of everything else. it&#x27;s open source. start for free connect firecrawl search scrape map crawl search [ .j"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/firecrawl/firecrawl",
+    "quote": "license=AGPL-3.0 repository=https://github.com/firecrawl/firecrawl"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

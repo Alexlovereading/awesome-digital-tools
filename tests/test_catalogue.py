@@ -74,6 +74,34 @@ class TestIssueFormRegression(unittest.TestCase):
         self.assertNotIn("self_hosted", " ".join(problems))
 
 
+class TestVerificationIntegrity(unittest.TestCase):
+    def test_verified_listings_have_no_structural_only_claims(self):
+        root = Path(__file__).resolve().parent.parent
+        for p in sorted((root / "data" / "tools").glob("*.json")):
+            t = json.loads(p.read_text())
+            if t["verification"]["status"] != "verified":
+                continue
+            ev = json.loads((root / "data" / "evidence" / f"{t['id']}.json").read_text())
+            p3 = ev.get("verification_pass_3") or {}
+            self.assertEqual(p3.get("unconfirmed"), [], t["id"])
+            covered = {c["claim"] for c in p3.get("claims", []) if c.get("kind") in ("quote", "metadata", "pass1_text")}
+            for needed in p3.get("structural_claims_not_counted", []):
+                self.fail(f"{t['id']} is verified but {needed} relies on structural inference")
+
+    def test_no_listing_verified_on_structural_support_only(self):
+        root = Path(__file__).resolve().parent.parent
+        for p in sorted((root / "data" / "tools").glob("*.json")):
+            t = json.loads(p.read_text())
+            ev = json.loads((root / "data" / "evidence" / f"{t['id']}.json").read_text())
+            p2 = ev.get("verification_pass_2") or {}
+            structural = {c["claim"] for c in p2.get("claims", []) if c.get("kind") == "structural"}
+            if t["verification"]["status"] == "verified":
+                p3 = ev.get("verification_pass_3") or {}
+                quoted = {c["claim"] for c in p3.get("claims", []) if c.get("kind") in ("quote", "metadata", "pass1_text")}
+                # any claim that was ever structural-only must now have quote/metadata support
+                self.assertTrue(structural <= quoted | set(), f"{t['id']}: {structural - quoted}")
+
+
 class TestSchemaFile(unittest.TestCase):
     def test_schema_is_valid_json_schema(self):
         import jsonschema

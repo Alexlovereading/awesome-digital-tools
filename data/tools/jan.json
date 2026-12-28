@@ -1,72 +1,72 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "jan",
-  "name": "Jan",
-  "description": "Desktop chat application that runs local models offline and can connect to OpenAI-compatible endpoints.",
-  "website": "https://jan.ai",
-  "repository": "https://github.com/janhq/jan",
-  "documentation": null,
-  "categories": [
-    "local-ai",
-    "desktop-apps"
+ "$schema_version": "1.0.0",
+ "id": "jan",
+ "name": "Jan",
+ "description": "Desktop chat application that runs local models offline and can connect to OpenAI-compatible endpoints.",
+ "website": "https://jan.ai",
+ "repository": "https://github.com/janhq/jan",
+ "documentation": null,
+ "categories": [
+  "local-ai",
+  "desktop-apps"
+ ],
+ "tags": [],
+ "capabilities": [
+  "chat",
+  "local-processing",
+  "offline-use"
+ ],
+ "use_cases": [
+  "agent-orchestration"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": null,
+ "license": null,
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": true,
+ "privacy": {
+  "local_processing": true,
+  "account_required": false,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "chatgpt desktop"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://jan.ai",
+   "https://github.com/janhq/jan"
   ],
-  "tags": [],
-  "capabilities": [
-    "chat",
-    "local-processing",
-    "offline-use"
-  ],
-  "use_cases": [
-    "agent-orchestration"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": null,
-  "license": null,
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": true,
-  "privacy": {
-    "local_processing": true,
-    "account_required": false,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "chatgpt desktop"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://jan.ai",
-      "https://github.com/janhq/jan"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/jan.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/jan.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 3/4 claims backed; unconfirmed: no_signup"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/jan.json"
 }

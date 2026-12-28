@@ -1,68 +1,68 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "graphiti",
-  "name": "Graphiti",
-  "description": "Temporal knowledge-graph framework for agents that tracks how facts change over time.",
-  "website": "https://help.getzep.com/graphiti",
-  "repository": "https://github.com/getzep/graphiti",
-  "documentation": null,
-  "categories": [
-    "agent-memory",
-    "vector-databases"
+ "$schema_version": "1.0.0",
+ "id": "graphiti",
+ "name": "Graphiti",
+ "description": "Temporal knowledge-graph framework for agents that tracks how facts change over time.",
+ "website": "https://help.getzep.com/graphiti",
+ "repository": "https://github.com/getzep/graphiti",
+ "documentation": null,
+ "categories": [
+  "agent-memory",
+  "vector-databases"
+ ],
+ "tags": [],
+ "capabilities": [
+  "vector-search"
+ ],
+ "use_cases": [
+  "memory-management"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://help.getzep.com/graphiti",
+   "https://github.com/getzep/graphiti"
   ],
-  "tags": [],
-  "capabilities": [
-    "vector-search"
-  ],
-  "use_cases": [
-    "memory-management"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://help.getzep.com/graphiti",
-      "https://github.com/getzep/graphiti"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/graphiti.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/graphiti.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/graphiti.json"
 }

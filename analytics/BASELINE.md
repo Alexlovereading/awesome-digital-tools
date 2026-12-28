@@ -13,13 +13,14 @@ This file separates three things that are easy to confuse:
 | Metric | Value | Source |
 |---|---|---|
 | Listings reviewed | 204 | `data/tools/*.json` |
-| Listings `verified` | 148 | `verification.status` |
-| Listings `maintainer_submitted` | 56 | same |
+| Listings `verified` | 113 (pass 3; structural inference excluded) | `verification.status` |
+| Listings `maintainer_submitted` | 91 | same |
 | Unverified candidates held back | 1 (`screaming-frog`, site returns 403 to bots) | `data/candidates/` |
 | Archived upstream projects, labelled | 5 | `status: unmaintained` |
 | Categories defined / with a page | 94 / 63 | `data/categories.json`, `categories/` |
 | Site pages built | 294 (+404) | `scripts/build_site.py` |
-| Tests | 102, all passing (1 skipped) | `python3 -m unittest discover -s tests` |
+| Unconfirmed claims listed | 138 across 91 listings | `verification_pass_3.unconfirmed` |
+| Tests | 128, all passing (1 skipped outside .venv) | `python3 -m unittest discover -s tests` |
 | Research repos measured | 23, plus 20 low-star active, plus 10 search queries | `research/raw/` |
 
 ## 1b. First real GitHub measurement (2026-12-28)

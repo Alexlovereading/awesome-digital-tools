@@ -80,5 +80,45 @@
   "unsupported": [
    "integrations.cli"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/pytest-dev/pytest",
+    "quote": "license=MIT repository=https://github.com/pytest-dev/pytest"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/pytest-dev/pytest",
+    "quote": "license=MIT repository=https://github.com/pytest-dev/pytest"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.cli",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 3,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

@@ -1,40 +1,89 @@
 {
-  "id": "mkdocs",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.mkdocs.org",
-    "status": 200,
-    "final_url": "https://www.mkdocs.org",
-    "title": "MkDocs",
-    "error": "",
-    "elapsed_ms": 226
-  },
-  "github": {
-    "full_name": "mkdocs/mkdocs",
-    "license": "BSD-2-Clause",
-    "license_raw": "BSD 2-Clause \"Simplified\" License",
-    "archived": false,
-    "stars": 22618,
-    "pushed_at": "2025-10-20",
-    "topics": [
-      "documentation",
-      "markdown",
-      "mkdocs",
-      "python",
-      "static-site-generator"
-    ],
-    "homepage": "https://www.mkdocs.org",
-    "description": "Project documentation with Markdown.",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "mkdocs",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.mkdocs.org",
+  "status": 200,
+  "final_url": "https://www.mkdocs.org",
+  "title": "MkDocs",
+  "error": "",
+  "elapsed_ms": 226
+ },
+ "github": {
+  "full_name": "mkdocs/mkdocs",
+  "license": "BSD-2-Clause",
+  "license_raw": "BSD 2-Clause \"Simplified\" License",
+  "archived": false,
+  "stars": 22618,
+  "pushed_at": "2025-10-20",
+  "topics": [
+   "documentation",
+   "markdown",
+   "mkdocs",
+   "python",
+   "static-site-generator"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://www.mkdocs.org",
+  "description": "Project documentation with Markdown.",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/mkdocs/mkdocs/HEAD/README.md",
+    "quote": "n, contributions from developers and users in the open source community. please see the [contributing guide] for information on how"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/mkdocs/mkdocs/HEAD/README.md",
+    "quote": "n, contributions from developers and users in the open source community. please see the [contributing guide] for information on how"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

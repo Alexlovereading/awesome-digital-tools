@@ -42,7 +42,7 @@
  "claims_unsupported": [
   "no_signup"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -74,5 +74,40 @@
   "nulled": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://dozzle.dev",
+    "quote": "ibutors 0 mit licensed single binary, no database self-hosted, your logs stay on your network sign in with github or oidc v11.6.7 r"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/amir20/dozzle",
+    "quote": "license=MIT repository=https://github.com/amir20/dozzle"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/amir20/dozzle",
+    "quote": "license=MIT repository=https://github.com/amir20/dozzle"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

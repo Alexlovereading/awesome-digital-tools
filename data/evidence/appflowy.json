@@ -85,5 +85,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://appflowy.com/",
+    "quote": "hitecture centralised admin panel on-prem, cloud, air-gapped run appflowy on your infrastructure, in your cloud, or in a fully air"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://appflowy.com/",
+    "quote": "ias traub reviewed on google play one of the best open-source alternatives to notion. it was easy to transfer my data from notion t"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy",
+    "quote": "license=AGPL-3.0 repository=https://github.com/AppFlowy-IO/AppFlowy"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

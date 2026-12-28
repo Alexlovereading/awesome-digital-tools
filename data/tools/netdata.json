@@ -1,70 +1,70 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "netdata",
-  "name": "Netdata",
-  "description": "Real-time monitoring agent with automatic metric discovery and per-second dashboards.",
-  "website": "https://netdata.cloud",
-  "repository": "https://github.com/netdata/netdata",
-  "documentation": null,
-  "categories": [
-    "monitoring",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "netdata",
+ "name": "Netdata",
+ "description": "Real-time monitoring agent with automatic metric discovery and per-second dashboards.",
+ "website": "https://netdata.cloud",
+ "repository": "https://github.com/netdata/netdata",
+ "documentation": null,
+ "categories": [
+  "monitoring",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "monitoring",
+  "alerting",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "monitoring"
+ ],
+ "supported_platforms": [
+  "linux",
+  "docker",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "GPL-3.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": false,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://netdata.cloud",
+   "https://github.com/netdata/netdata"
   ],
-  "tags": [],
-  "capabilities": [
-    "monitoring",
-    "alerting",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "monitoring"
-  ],
-  "supported_platforms": [
-    "linux",
-    "docker",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "GPL-3.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": false,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://netdata.cloud",
-      "https://github.com/netdata/netdata"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 3 claims quoted from official sources; see data/evidence/netdata.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/netdata.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/netdata.json"
 }

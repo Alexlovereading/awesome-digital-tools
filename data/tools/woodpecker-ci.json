@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "woodpecker-ci",
-  "name": "Woodpecker CI",
-  "description": "Container-based continuous integration server that plugs into Gitea, Forgejo and GitHub.",
-  "website": "https://woodpecker-ci.org",
-  "repository": "https://github.com/woodpecker-ci/woodpecker",
-  "documentation": null,
-  "categories": [
-    "ci-cd",
-    "self-hosted",
-    "devops"
+ "$schema_version": "1.0.0",
+ "id": "woodpecker-ci",
+ "name": "Woodpecker CI",
+ "description": "Container-based continuous integration server that plugs into Gitea, Forgejo and GitHub.",
+ "website": "https://woodpecker-ci.org",
+ "repository": "https://github.com/woodpecker-ci/woodpecker",
+ "documentation": null,
+ "categories": [
+  "ci-cd",
+  "self-hosted",
+  "devops"
+ ],
+ "tags": [],
+ "capabilities": [
+  "ci-cd",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "deployment"
+ ],
+ "supported_platforms": [
+  "self-hosted",
+  "docker",
+  "linux"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://woodpecker-ci.org",
+   "https://github.com/woodpecker-ci/woodpecker"
   ],
-  "tags": [],
-  "capabilities": [
-    "ci-cd",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "deployment"
-  ],
-  "supported_platforms": [
-    "self-hosted",
-    "docker",
-    "linux"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://woodpecker-ci.org",
-      "https://github.com/woodpecker-ci/woodpecker"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 8468 stars, last push 2026-12-28"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

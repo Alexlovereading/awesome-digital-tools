@@ -5,7 +5,7 @@
   "url": "https://starlight.astro.build",
   "status": 200,
   "final_url": "https://starlight.astro.build",
-  "title": "Starlight \ud83c\udf1f Build documentation sites with Astro",
+  "title": "Starlight 🌟 Build documentation sites with Astro",
   "error": "",
   "elapsed_ms": 1224
  },
@@ -24,7 +24,7 @@
    "static-site-generator"
   ],
   "homepage": "https://starlight.astro.build",
-  "description": "\ud83c\udf1f Build beautiful, accessible, high-performance documentation websites with Astro",
+  "description": "🌟 Build beautiful, accessible, high-performance documentation websites with Astro",
   "is_template": false,
   "language": "TypeScript"
  },
@@ -82,5 +82,37 @@
    "integrations.cli",
    "privacy.local_processing"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/withastro/starlight",
+    "quote": "license=MIT repository=https://github.com/withastro/starlight"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/withastro/starlight",
+    "quote": "license=MIT repository=https://github.com/withastro/starlight"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup",
+   "integrations.cli",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 2,
+   "unconfirmed": 3,
+   "new_evidence_this_pass": 0
+  }
  }
 }

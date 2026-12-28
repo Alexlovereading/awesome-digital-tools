@@ -1,48 +1,83 @@
 {
-  "id": "swagger-ui",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://swagger.io/tools/swagger-ui/",
-    "status": 200,
-    "final_url": "https://swagger.io/open-source/swagger-ui/",
-    "title": "REST API Documentation Tool | Swagger UI",
-    "error": "",
-    "elapsed_ms": 80
-  },
-  "github": {
-    "full_name": "swagger-api/swagger-ui",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 29130,
-    "pushed_at": "2026-12-24",
-    "topics": [
-      "hacktoberfest",
-      "oas",
-      "open-source",
-      "openapi",
-      "openapi-specification",
-      "openapi3",
-      "openapi31",
-      "openapi32",
-      "rest",
-      "rest-api",
-      "swagger",
-      "swagger-api",
-      "swagger-client",
-      "swagger-oss",
-      "swagger-ui"
-    ],
-    "homepage": "https://swagger.io",
-    "description": "Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API.",
-    "is_template": false,
-    "language": "JavaScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "privacy.local_processing"
+ "id": "swagger-ui",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://swagger.io/tools/swagger-ui/",
+  "status": 200,
+  "final_url": "https://swagger.io/open-source/swagger-ui/",
+  "title": "REST API Documentation Tool | Swagger UI",
+  "error": "",
+  "elapsed_ms": 80
+ },
+ "github": {
+  "full_name": "swagger-api/swagger-ui",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 29130,
+  "pushed_at": "2026-12-24",
+  "topics": [
+   "hacktoberfest",
+   "oas",
+   "open-source",
+   "openapi",
+   "openapi-specification",
+   "openapi3",
+   "openapi31",
+   "openapi32",
+   "rest",
+   "rest-api",
+   "swagger",
+   "swagger-api",
+   "swagger-client",
+   "swagger-oss",
+   "swagger-ui"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://swagger.io",
+  "description": "Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API.",
+  "is_template": false,
+  "language": "JavaScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://swagger.io/open-source/swagger-ui/",
+    "quote": "tributing to the swaggerui swagger ui is just one open source project in the thousands that exist in the swagger ecosystem. the sou"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://swagger.io/open-source/swagger-ui/",
+    "quote": "tributing to the swaggerui swagger ui is just one open source project in the thousands that exist in the swagger ecosystem. the sou"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

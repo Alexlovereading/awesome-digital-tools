@@ -82,5 +82,49 @@
   "unsupported": [
    "integrations.cli"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://prometheus.io",
+    "quote": "he cloud native world, prometheus integrates with kubernetes and other cloud and container managers to continuously discover and m"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/prometheus/prometheus/HEAD/README.md",
+    "quote": "/img.shields.io/endpoint?url=https://clomonitor.io/api/projects/cncf/prometheus/badge)](https://clomonitor.io/projects/cncf/p"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/prometheus/prometheus",
+    "quote": "license=Apache-2.0 repository=https://github.com/prometheus/prometheus"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/prometheus/prometheus",
+    "quote": "license=Apache-2.0 repository=https://github.com/prometheus/prometheus"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.cli"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

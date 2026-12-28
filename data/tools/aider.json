@@ -1,74 +1,74 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "aider",
-  "name": "Aider",
-  "description": "Terminal pair-programming tool that edits files in a Git repository and commits changes with model-written messages.",
-  "website": "https://aider.chat",
-  "repository": "https://github.com/Aider-AI/aider",
-  "documentation": null,
-  "categories": [
-    "ai-coding",
-    "cli-tools"
-  ],
-  "tags": [],
-  "capabilities": [
-    "code-generation",
-    "cli-access",
-    "diffing"
-  ],
-  "use_cases": [
-    "code-review",
-    "debugging"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "Requires an API key for a hosted model or a locally served model."
-    ]
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": true,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "aider",
+ "name": "Aider",
+ "description": "Terminal pair-programming tool that edits files in a Git repository and commits changes with model-written messages.",
+ "website": "https://aider.chat",
+ "repository": "https://github.com/Aider-AI/aider",
+ "documentation": null,
+ "categories": [
+  "ai-coding",
+  "cli-tools"
+ ],
+ "tags": [],
+ "capabilities": [
+  "code-generation",
+  "cli-access",
+  "diffing"
+ ],
+ "use_cases": [
+  "code-review",
+  "debugging"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "Requires an API key for a hosted model or a locally served model."
+   "Requires an API key for a hosted model or a locally served model."
+  ]
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": true,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Requires an API key for a hosted model or a locally served model."
+ ],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://aider.chat",
+   "https://github.com/Aider-AI/aider"
   ],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://aider.chat",
-      "https://github.com/Aider-AI/aider"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 50632 stars, last push 2026-05-22"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

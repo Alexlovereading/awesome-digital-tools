@@ -1,46 +1,81 @@
 {
-  "id": "portainer",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.portainer.io",
-    "status": 200,
-    "final_url": "https://www.portainer.io",
-    "title": "Portainer — One platform, not twelve tools — Portainer",
-    "error": "",
-    "elapsed_ms": 102
-  },
-  "github": {
-    "full_name": "portainer/portainer",
-    "license": "Zlib",
-    "license_raw": "zlib License",
-    "archived": false,
-    "stars": 39083,
-    "pushed_at": "2026-12-23",
-    "topics": [
-      "docker",
-      "docker-compose",
-      "docker-container",
-      "docker-deployment",
-      "docker-image",
-      "docker-swarm",
-      "docker-ui",
-      "dockerfile",
-      "hacktoberfest",
-      "kubernetes",
-      "moby",
-      "portainer",
-      "ui"
-    ],
-    "homepage": "https://www.portainer.io",
-    "description": "Making Docker and Kubernetes management easy.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "portainer",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.portainer.io",
+  "status": 200,
+  "final_url": "https://www.portainer.io",
+  "title": "Portainer — One platform, not twelve tools — Portainer",
+  "error": "",
+  "elapsed_ms": 102
+ },
+ "github": {
+  "full_name": "portainer/portainer",
+  "license": "Zlib",
+  "license_raw": "zlib License",
+  "archived": false,
+  "stars": 39083,
+  "pushed_at": "2026-12-23",
+  "topics": [
+   "docker",
+   "docker-compose",
+   "docker-container",
+   "docker-deployment",
+   "docker-image",
+   "docker-swarm",
+   "docker-ui",
+   "dockerfile",
+   "hacktoberfest",
+   "kubernetes",
+   "moby",
+   "portainer",
+   "ui"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://www.portainer.io",
+  "description": "Making Docker and Kubernetes management easy.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://portainer.io",
+    "quote": "are the alternative to it. you can assemble sixty open-source projects into a platform. teams do it every day. they spend eighteen"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://portainer.io",
+    "quote": "are the alternative to it. you can assemble sixty open-source projects into a platform. teams do it every day. they spend eighteen"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

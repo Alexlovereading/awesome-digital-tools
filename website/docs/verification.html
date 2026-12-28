@@ -23,53 +23,43 @@
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 2, "name": "Docs", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 3, "name": "What verified means", "item": "https://zer-0ne.github.io/awesome-digital-tools/docs/verification.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://zer-0ne.github.io/awesome-digital-tools/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https://zer-0ne.github.io/awesome-digital-tools/"},{"@type":"ListItem","position":3,"name":"What verified means","item":"https://zer-0ne.github.io/awesome-digital-tools/docs/verification.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
-    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
-  </div>
-  <div class="wrap">
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li></ul></nav>
+    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
+    <details class="mobile-menu" id="mobile-menu">
+      <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li><li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
+    </details>
   </div>
 </header>
 <main id="main">
   <div class="wrap">
   <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li><a href="../docs/">Docs</a></li><li aria-current="page">What verified means</li></ol></nav>
   <article class="prose"><h1>What verified means</h1>
-<p>The word is used in one specific way here, and the field is deliberately narrow.</p>
-<table><thead><tr><th><code>verification.status</code></th><th>What it claims</th><th>What it does not claim</th></tr></thead><tbody><tr><td><code>verified</code></td><td>A maintainer read the official sources listed in <code>verification.sources</code> on <code>last_checked</code> and confirmed <strong>every value shown in the listing</strong></td><td>That the tool is good, safe, actively developed, or that its own marketing is true</td></tr><tr><td><code>maintainer_submitted</code></td><td>The values come from the vendor&#x27;s own material (or the submitter&#x27;s notes) and were <strong>not</strong> independently confirmed</td><td>Nothing beyond &quot;this is what they say&quot;</td></tr><tr><td><code>stale</code></td><td>It was verified, but <code>last_checked</code> is older than 180 days</td><td>Nothing current</td></tr><tr><td><code>unverified</code></td><td>A candidate that has not been checked. Kept in <code>data/candidates/</code>, never published</td><td>—</td></tr></tbody></table>
-<h2>A 200 response is not verification</h2>
-<p>An availability check proves the page loads. That is recorded separately, in <code>data/evidence/&lt;id&gt;.json</code> (<code>website.status</code>, <code>website.final_url</code>), and it does <strong>not</strong> change <code>verification.status</code>. A site can return 200 while the price, the licence and the feature list on it are all different from what a directory says.</p>
-<h2><code>null</code> is not <code>false</code></h2>
-<p>Every boolean can be <code>true</code>, <code>false</code> or <code>null</code>. <code>null</code> means <strong>we did not verify it</strong>. <code>false</code> is stored only when a source says so. So:</p>
-<ul><li><code>&quot;self_hosted&quot;: null</code> — we do not know whether it can be self-hosted.</li><li><code>&quot;self_hosted&quot;: false</code> — the vendor&#x27;s own material says it cannot.</li><li><code>&quot;no_signup&quot;: true</code> — the primary use path needs no account.</li></ul>
-<p>This is why the schema allows <code>null</code> everywhere and why the site prints &quot;unknown&quot; rather than blank.</p>
-<h2>What the validator enforces</h2>
-<ul><li><code>verified</code> requires <code>last_checked</code>; if that date is more than 180 days old, the status must be changed</li></ul>
-<p>to <code>stale</code> (the validator fails the build otherwise).</p>
-<ul><li><code>maintainer_submitted</code> requires <code>submitted_by</code>.</li><li><code>verified</code> should have <code>checked_by</code> set (a warning, not an error, so the build does not break on a</li></ul>
-<p>recovered stale entry).</p>
-<ul><li>At least one <code>https://</code> source is required for every listing, and private IPs, URL shorteners and</li></ul>
-<p>non-HTTPS links are rejected.</p>
-<h2>The 180-day rule</h2>
-<p><code>verification.last_checked</code> older than 180 days is stale. A scheduled workflow flags stale entries and opens an issue listing them. The listing stays visible, labelled stale, until someone re-checks it. Silently deleting a tool because nobody re-checked it would make the catalogue worse, not better.</p>
-<h2>How to move an entry from <code>maintainer_submitted</code> to <code>verified</code></h2>
-<ol><li>Open the first source URL. Check pricing model, licence, and the flags that are <code>true</code> or <code>false</code>.</li><li>Fix anything that is wrong. Set <code>null</code> for anything you could not confirm.</li><li>Set <code>verification.last_checked</code> to today, <code>updated_at</code> to today.</li><li>Set <code>verification.status</code> to <code>verified</code>, <code>verification.checked_by</code> to your handle.</li><li>Write what you actually saw in <code>verification.notes</code> — one line is enough, e.g.</li></ol>
-<p>&quot;pricing page lists free tier + $9/mo team plan; repo MIT; self-host via docker confirmed&quot;.</p>
-<ol><li>Run <code>python3 scripts/validate.py --entry data/tools/&lt;id&gt;.json</code>.</li></ol>
-<h2>What the initial pass actually confirmed</h2>
-<p>From <code>docs/METHODOLOGY.md</code>:</p>
-<ul><li>licence — from the GitHub API, or from the repository <code>LICENSE</code> file when GitHub&#x27;s detector returned</li></ul>
-<p>&quot;Other&quot;, or from the vendor page for a handful of non-GitHub projects;</p>
-<ul><li>identity and availability — official homepage fetched; status and title recorded;</li><li>explicit flags — matched against the fetched page text, with the unmatched ones recorded in</li></ul>
-<p><code>data/evidence/&lt;id&gt;.json</code> → <code>claims_unsupported</code>;</p>
-<ul><li>148 of 204 listings have every non-null claim supported and are marked <code>verified</code>; 56 are</li></ul>
-<p><code>maintainer_submitted</code> with the gaps recorded per entry (<code>data/evidence/&lt;id&gt;.json</code>).</p></article>
+<p>A listing carries one verification status and a date. The status describes <strong>how much of the record is backed by official evidence</strong>, not how good the product is.</p>
+<table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td><code>verified</code></td><td><strong>Every non-null claim</strong> in the listing (flags, integrations, pricing model, open-source flag) has supporting evidence of kind <code>quote</code> (a passage from the vendor&#x27;s official site, docs or README), <code>metadata</code> (a fact read from repository metadata, e.g. the licence file), or <code>pass1_text</code> (a keyword match on the fetched official homepage from the first pass).</td></tr><tr><td><code>maintainer_submitted</code></td><td>At least one non-null claim could not be backed by official text or metadata. The unconfirmed claims are listed in <code>data/evidence/&lt;id&gt;.json</code> → <code>verification_pass_3.unconfirmed</code>.</td></tr><tr><td><code>unverified</code></td><td>Candidate only (<code>data/candidates/</code>), never published.</td></tr><tr><td><code>stale</code></td><td>Was <code>verified</code>, but <code>last_checked</code> is older than 180 days. The validator rejects a stale date on a <code>verified</code> record.</td></tr></tbody></table>
+<h2>What does <em>not</em> count (changed in verification pass 3, 2026-12-28)</h2>
+<p>Pass 2 also accepted a third kind of support: <code>structural</code>, an inference from the product&#x27;s distribution model — e.g. &quot;an installed desktop application therefore needs no signup&quot;. Those are reasoned guesses, not observations. <strong>Pass 3 excludes them</strong>: a claim supported only structurally is treated as unconfirmed and the listing drops to <code>maintainer_submitted</code>.</p>
+<p>Before pass 3, 148 listings were <code>verified</code>, of which 102 supporting claims were structural. After pass 3 the catalogue has <strong>113 <code>verified</code></strong> and <strong>91 <code>maintainer_submitted</code></strong>; the 4 listings mentioned in the independent audit (<code>activepieces</code>, <code>authentik</code>, <code>baserow</code>, <code>formbricks</code>) now carry a quoted open-source/licence claim instead of the missing one.</p>
+<h2>Field-level levels</h2>
+<p><code>data/evidence/&lt;id&gt;.json → verification_pass_3.claims[]</code> records, per claim: <code>{claim, supported, kind, source, quote}</code> with <code>kind</code> in <code>quote | metadata | pass1_text</code>. The <code>unconfirmed</code> array lists claims with no acceptable evidence. Nothing is deleted when a claim fails: <code>unknown</code>/<code>null</code> stays unknown, and a false value is only stored when a source says so.</p>
+<h2>What was actually checked in pass 3</h2>
+<ul><li>Licence/open-source: GitHub metadata or a quoted <code>LICENSE</code>/README line.</li><li>Pricing model: quoted from the homepage, pricing page or README; <code>pricing.price</code> remains <code>null</code></li></ul>
+<p>everywhere (prices change monthly and were not read one by one).</p>
+<ul><li>Flags (self-hosted, no signup, offline, local processing) and integrations (API, CLI, MCP): a fresh</li></ul>
+<p>quote search over the official website and README using the pass-2 keyword rules.</p>
+<ul><li>Nothing was marked verified because a URL returned HTTP 200. HTTP status is stored separately as</li></ul>
+<p><code>website.status</code> in the evidence file.</p>
+<h2>Known limits</h2>
+<ul><li>A quote is <strong>documentation evidence</strong>, not hands-on testing: we did not install each tool.</li><li>Keyword matching can miss a claim that the vendor words differently; that only causes a</li></ul>
+<p>conservative <code>maintainer_submitted</code>, never a false <code>verified</code>.</p>
+<ul><li>Claims are matched against the text that existed on 2026-12-28.</li><li><code>verification.checked_by</code> is <code>verification-pass-3</code> for machine-supported listings; a human</li></ul>
+<p>maintainer pass is still welcome and can upgrade a listing with a manual note.</p></article>
   </div>
 </main>
 <footer class="site-footer">

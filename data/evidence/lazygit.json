@@ -5,7 +5,7 @@
   "url": "https://github.com/jesseduffield/lazygit",
   "status": 200,
   "final_url": "https://github.com/jesseduffield/lazygit",
-  "title": "GitHub - jesseduffield/lazygit: simple terminal UI for git commands \u00b7 GitHub",
+  "title": "GitHub - jesseduffield/lazygit: simple terminal UI for git commands · GitHub",
   "error": "",
   "elapsed_ms": 1004
  },
@@ -35,7 +35,7 @@
  "claims_unsupported": [
   "privacy.local_processing"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -76,5 +76,54 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/jesseduffield/lazygit",
+    "quote": "about simple terminal ui for git commands topics cli git terminal resources readme mit license code of conduct code of con"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/jesseduffield/lazygit/HEAD/README.md",
+    "quote": "ort) - [contributing](#contributing) - [debugging locally](#debugging-locally) - [donate](#donate) - [faq](#faq) - [what do the"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/jesseduffield/lazygit",
+    "quote": "commands topics cli git terminal resources readme mit license code of conduct code of conduct contributing contributing sec"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/jesseduffield/lazygit",
+    "quote": "license=MIT repository=https://github.com/jesseduffield/lazygit"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

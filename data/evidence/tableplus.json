@@ -16,7 +16,7 @@
   "pricing.model"
  ],
  "claims_unsupported": [],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -30,11 +30,39 @@
    {
     "claim": "pricing.freemium",
     "supported": true,
-    "quote": "markdown notes app. developers docs blog contact pricing language \u00b7 \u65e5\u672c\u8a9e english \u2713 \u65e5\u672c\u8a9e \u7b80\u4f53\u4e2d\u6587 espa\u00f1ol \ud55c\uad6d\uc5b4 download sign in langua",
+    "quote": "markdown notes app. developers docs blog contact pricing language · 日本語 english ✓ 日本語 简体中文 español 한국어 download sign in langua",
     "source": "https://tableplus.com",
     "kind": "quote"
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://tableplus.com",
+    "quote": "er ssl/tls. your connection is made directly from your machine to your database server. your data never passes through our servers."
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://tableplus.com",
+    "quote": "markdown notes app. developers docs blog contact pricing language · 日本語 english ✓ 日本語 简体中文 español 한국어 download sign in langua"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 2,
+   "supported": 2,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

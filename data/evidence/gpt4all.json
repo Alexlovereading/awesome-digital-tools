@@ -35,7 +35,7 @@
  "claims_unsupported": [
   "integrations.cli"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -63,14 +63,14 @@
    {
     "claim": "privacy.local_processing",
     "supported": true,
-    "quote": "on your device\u2014no cloud required, no data leaves your machine. about gpt4all designed for developers, teams, and ai power-users, gp",
+    "quote": "on your device—no cloud required, no data leaves your machine. about gpt4all designed for developers, teams, and ai power-users, gp",
     "source": "https://www.nomic.ai/gpt4all",
     "kind": "quote"
    },
    {
     "claim": "pricing.open_source",
     "supported": true,
-    "quote": "velopers, teams, and ai power-users, gpt4all runs open-source language models on windows, macos, and linux\u2014with full customization,",
+    "quote": "velopers, teams, and ai power-users, gpt4all runs open-source language models on windows, macos, and linux—with full customization,",
     "source": "https://www.nomic.ai/gpt4all",
     "kind": "quote"
    },
@@ -83,5 +83,61 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/nomic-ai/gpt4all/HEAD/README.md",
+    "quote": "port for q4\\_0 and q4\\_1 quantizations in gguf. - offline build support for running old versions of the gpt4all local llm chat"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/nomic-ai/gpt4all/HEAD/README.md",
+    "quote": "lms accessible and efficient **for all**. ```bash pip install gpt4all ``` ```python from gpt4all import gpt4all model = gpt4all(\"me"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.nomic.ai/gpt4all",
+    "quote": "on your device—no cloud required, no data leaves your machine. about gpt4all designed for developers, teams, and ai power-users, gp"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.nomic.ai/gpt4all",
+    "quote": "velopers, teams, and ai power-users, gpt4all runs open-source language models on windows, macos, and linux—with full customization,"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/nomic-ai/gpt4all",
+    "quote": "license=MIT repository=https://github.com/nomic-ai/gpt4all"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 6,
+   "supported": 6,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

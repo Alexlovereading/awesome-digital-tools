@@ -1,67 +1,67 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "langgraph",
-  "name": "LangGraph",
-  "description": "Library for building stateful, multi-step agents as graphs with checkpointing and human-in-the-loop steps.",
-  "website": "https://langchain.com/langgraph",
-  "repository": "https://github.com/langchain-ai/langgraph",
-  "documentation": null,
-  "categories": [
-    "agent-orchestration",
-    "agent-frameworks"
+ "$schema_version": "1.0.0",
+ "id": "langgraph",
+ "name": "LangGraph",
+ "description": "Library for building stateful, multi-step agents as graphs with checkpointing and human-in-the-loop steps.",
+ "website": "https://langchain.com/langgraph",
+ "repository": "https://github.com/langchain-ai/langgraph",
+ "documentation": null,
+ "categories": [
+  "agent-orchestration",
+  "agent-frameworks"
+ ],
+ "tags": [],
+ "capabilities": [
+  "workflow-automation"
+ ],
+ "use_cases": [
+  "agent-orchestration"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://langchain.com/langgraph",
+   "https://github.com/langchain-ai/langgraph"
   ],
-  "tags": [],
-  "capabilities": [
-    "workflow-automation"
-  ],
-  "use_cases": [
-    "agent-orchestration"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://langchain.com/langgraph",
-      "https://github.com/langchain-ai/langgraph"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence MIT from GitHub API; 46895 stars, last push 2026-12-27"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

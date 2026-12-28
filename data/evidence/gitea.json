@@ -1,56 +1,112 @@
 {
-  "id": "gitea",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://about.gitea.com",
-    "status": 200,
-    "final_url": "https://about.gitea.com",
-    "title": "Gitea Official Website",
-    "error": "",
-    "elapsed_ms": 219
-  },
-  "github": {
-    "full_name": "go-gitea/gitea",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 59892,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "bitbucket",
-      "cicd",
-      "devops",
-      "docker-registry-v2",
-      "git",
-      "git-gui",
-      "git-lfs",
-      "git-server",
-      "gitea",
-      "github",
-      "github-actions",
-      "gitlab",
-      "go",
-      "golang",
-      "hacktoberfest",
-      "maven-server",
-      "npm-registry",
-      "self-hosted",
-      "typescript",
-      "vue"
-    ],
-    "homepage": "https://gitea.com",
-    "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted",
-    "integrations.api",
-    "integrations.cli",
-    "no_signup"
+ "id": "gitea",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://about.gitea.com",
+  "status": 200,
+  "final_url": "https://about.gitea.com",
+  "title": "Gitea Official Website",
+  "error": "",
+  "elapsed_ms": 219
+ },
+ "github": {
+  "full_name": "go-gitea/gitea",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 59892,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "bitbucket",
+   "cicd",
+   "devops",
+   "docker-registry-v2",
+   "git",
+   "git-gui",
+   "git-lfs",
+   "git-server",
+   "gitea",
+   "github",
+   "github-actions",
+   "gitlab",
+   "go",
+   "golang",
+   "hacktoberfest",
+   "maven-server",
+   "npm-registry",
+   "self-hosted",
+   "typescript",
+   "vue"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://gitea.com",
+  "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted",
+  "integrations.api",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://about.gitea.com",
+    "quote": "sso, audit logs, and sla support gitea the free, open-source self-hosted git platform gitea runner self-hosted runner for gitea ac"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://about.gitea.com",
+    "quote": "sso, audit logs, and sla support gitea the free, open-source self-hosted git platform gitea runner self-hosted runner for gitea ac"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 6,
+   "supported": 6,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

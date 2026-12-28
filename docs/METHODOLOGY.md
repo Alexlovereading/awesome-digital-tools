@@ -27,11 +27,12 @@ One JSON file at `data/tools/<id>.json`. Everything else — `CATALOG.md`, categ
    with keyword evidence. A claim with no supporting evidence is listed in
    `claims_unsupported` for that entry.
 5. **Status assignment.**
-   - `verified` — the site answered, the repository metadata answered, and **every** claim was supported
-     by evidence. A first pass reached 60; a second verification pass re-checked the remaining
-     partials against the same evidence files and brought the total to **148**.
-   - `maintainer_submitted` — one or more claims could not be machine-confirmed from the fetched pages.
-     56 listings after the second pass. Their pages say so.
+   - `verified` — every non-null claim has evidence of kind `quote` (official text), `metadata`
+     (licence/repository facts) or `pass1_text` (first-pass homepage keyword match). Structural
+     inference from a distribution model is **not** accepted after pass 3. Current count: **113**.
+   - `maintainer_submitted` — one or more claims could not be backed by official text or metadata.
+     **91** listings. The unconfirmed claims are listed per entry in
+     `data/evidence/<id>.json → verification_pass_3.unconfirmed`.
    - `unverified` — no usable official page. 1 candidate (Screaming Frog returns HTTP 403 to automated
      clients), kept in `data/candidates/` and not published.
    - `unmaintained` — the repository is archived. 5 listings (MinIO, Flowise, File Browser, AutoGen,
@@ -54,7 +55,7 @@ One JSON file at `data/tools/<id>.json`. Everything else — `CATALOG.md`, categ
 ## Known limits of the initial pass
 
 - **Breadth over depth.** 204 listings got a real check of identity, licence and explicit flags; none got
-  a human reading of every pricing page. That is why 56 are still labelled `maintainer_submitted` and the
+  a human reading of every pricing page. That is why 91 are still labelled `maintainer_submitted` and the
   number of `verified` entries is reported honestly rather than inflated.
 - **English only.** Descriptions are English. The taxonomy is English.
 - **Pricing detail is thin on purpose.** `pricing.price` is null throughout. Free-plan availability is

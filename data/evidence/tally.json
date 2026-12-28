@@ -24,7 +24,7 @@
    {
     "claim": "no_signup",
     "supported": true,
-    "quote": "ilder you\u2019ve been looking for. create a free form no signup required powering 2,500,000+ teams at the world\u2019s best companies a fo",
+    "quote": "ilder you’ve been looking for. create a free form no signup required powering 2,500,000+ teams at the world’s best companies a fo",
     "source": "https://tally.so",
     "kind": "quote"
    },
@@ -53,5 +53,42 @@
   "unsupported": [
    "privacy.local_processing"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://tally.so",
+    "quote": "ilder you’ve been looking for. create a free form no signup required powering 2,500,000+ teams at the world’s best companies a fo"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://tally.so",
+    "quote": "g2 resources join the community referral program api docs mcp server fair use policy gdpr terms and privacy compare typeform al"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://tally.so",
+    "quote": "forms for free | unlimited forms and submissions pricing log in sign up create form the simplest way to create forms say goodb"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

@@ -19,7 +19,7 @@
  "claims_unsupported": [
   "pricing.model"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -33,7 +33,7 @@
    {
     "claim": "privacy.local_processing",
     "supported": true,
-    "quote": "gnatures. jpg to png \u2197 lossless format conversion in your browser. png to jpg \u2197 flatten transparency to solid background. webp to jpg \u2197",
+    "quote": "gnatures. jpg to png ↗ lossless format conversion in your browser. png to jpg ↗ flatten transparency to solid background. webp to jpg ↗",
     "source": "https://scriptiii.com",
     "kind": "quote"
    },
@@ -53,5 +53,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://scriptiii.com",
+    "quote": "o i need an account or subscription? no. there is no sign-up, no paywall, and no watermark on any tool. do my files leave my devic"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://scriptiii.com",
+    "quote": "gnatures. jpg to png ↗ lossless format conversion in your browser. png to jpg ↗ flatten transparency to solid background. webp to jpg ↗"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://scriptiii.com",
+    "quote": "r device with no file transfer or cloud queue. 03 free and watermark-free no account, fees, paywalls, watermarks or deceptiv"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": null,
+    "quote": "license=Proprietary repository=None"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

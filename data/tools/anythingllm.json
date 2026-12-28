@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "anythingllm",
-  "name": "AnythingLLM",
-  "description": "All-in-one desktop and server app for chatting with documents, with workspace isolation and multiple model providers.",
-  "website": "https://anythingllm.com",
-  "repository": "https://github.com/Mintplex-Labs/anything-llm",
-  "documentation": null,
-  "categories": [
-    "rag-tools",
-    "ai-assistants"
+ "$schema_version": "1.0.0",
+ "id": "anythingllm",
+ "name": "AnythingLLM",
+ "description": "All-in-one desktop and server app for chatting with documents, with workspace isolation and multiple model providers.",
+ "website": "https://anythingllm.com",
+ "repository": "https://github.com/Mintplex-Labs/anything-llm",
+ "documentation": null,
+ "categories": [
+  "rag-tools",
+  "ai-assistants"
+ ],
+ "tags": [],
+ "capabilities": [
+  "chat",
+  "vector-search",
+  "local-processing"
+ ],
+ "use_cases": [
+  "agent-orchestration",
+  "research"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows",
+  "docker"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": true,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://anythingllm.com",
+   "https://github.com/Mintplex-Labs/anything-llm"
   ],
-  "tags": [],
-  "capabilities": [
-    "chat",
-    "vector-search",
-    "local-processing"
-  ],
-  "use_cases": [
-    "agent-orchestration",
-    "research"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows",
-    "docker"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": true,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://anythingllm.com",
-      "https://github.com/Mintplex-Labs/anything-llm"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence MIT from GitHub API; 69710 stars, last push 2026-12-24"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 6/6 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

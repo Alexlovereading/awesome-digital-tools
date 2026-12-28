@@ -18,7 +18,7 @@
   "pushed_at": "2026-12-28",
   "topics": [],
   "homepage": "https://just.systems",
-  "description": "\ud83e\udd16 Just a command runner",
+  "description": "🤖 Just a command runner",
   "is_template": false,
   "language": "Rust"
  },
@@ -72,5 +72,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/casey/just/HEAD/README.md",
+    "quote": "with their source context. - recipes can accept [command line arguments](#recipe-parameters), including [flags and options](#recipe"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/casey/just",
+    "quote": "license=CC0-1.0 repository=https://github.com/casey/just"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/casey/just",
+    "quote": "license=CC0-1.0 repository=https://github.com/casey/just"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

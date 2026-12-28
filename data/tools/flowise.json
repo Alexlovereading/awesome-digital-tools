@@ -1,73 +1,73 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "flowise",
-  "name": "Flowise",
-  "description": "Drag-and-drop builder for LLM chains and agents, packaged as a Node application with an API.",
-  "website": "https://flowiseai.com",
-  "repository": "https://github.com/FlowiseAI/Flowise",
-  "documentation": null,
-  "categories": [
-    "ai-automation",
-    "agent-frameworks"
-  ],
-  "tags": [],
-  "capabilities": [
-    "workflow-automation"
-  ],
-  "use_cases": [
-    "agent-orchestration"
-  ],
-  "supported_platforms": [
-    "docker",
-    "self-hosted",
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "The repository is archived, so the project no longer accepts changes."
-    ]
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "flowise",
+ "name": "Flowise",
+ "description": "Drag-and-drop builder for LLM chains and agents, packaged as a Node application with an API.",
+ "website": "https://flowiseai.com",
+ "repository": "https://github.com/FlowiseAI/Flowise",
+ "documentation": null,
+ "categories": [
+  "ai-automation",
+  "agent-frameworks"
+ ],
+ "tags": [],
+ "capabilities": [
+  "workflow-automation"
+ ],
+ "use_cases": [
+  "agent-orchestration"
+ ],
+ "supported_platforms": [
+  "docker",
+  "self-hosted",
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "The repository is archived, so the project no longer accepts changes."
+   "The repository is archived, so the project no longer accepts changes."
+  ]
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "The repository is archived, so the project no longer accepts changes."
+ ],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://github.com/FlowiseAI/Flowise"
   ],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://github.com/FlowiseAI/Flowise"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/flowise.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "unmaintained",
-  "_path": "data/tools/flowise.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "unmaintained",
+ "_path": "data/tools/flowise.json"
 }

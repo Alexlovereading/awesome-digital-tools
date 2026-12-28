@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "pairdrop",
-  "name": "PairDrop",
-  "description": "Browser file transfer over WebRTC, with device pairing on the local network and optional room passwords.",
-  "website": "https://pairdrop.net",
-  "repository": "https://github.com/schlagmichdoch/PairDrop",
-  "documentation": null,
-  "categories": [
-    "file-sharing",
-    "browser-utilities"
+ "$schema_version": "1.0.0",
+ "id": "pairdrop",
+ "name": "PairDrop",
+ "description": "Browser file transfer over WebRTC, with device pairing on the local network and optional room passwords.",
+ "website": "https://pairdrop.net",
+ "repository": "https://github.com/schlagmichdoch/PairDrop",
+ "documentation": null,
+ "categories": [
+  "file-sharing",
+  "browser-utilities"
+ ],
+ "tags": [],
+ "capabilities": [
+  "file-sharing",
+  "local-processing"
+ ],
+ "use_cases": [
+  "file-sharing"
+ ],
+ "supported_platforms": [
+  "web"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "GPL-3.0",
+ "self_hosted": true,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": false,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "airdrop"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://pairdrop.net",
+   "https://github.com/schlagmichdoch/PairDrop"
   ],
-  "tags": [],
-  "capabilities": [
-    "file-sharing",
-    "local-processing"
-  ],
-  "use_cases": [
-    "file-sharing"
-  ],
-  "supported_platforms": [
-    "web"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "GPL-3.0",
-  "self_hosted": true,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": false,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "airdrop"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://pairdrop.net",
-      "https://github.com/schlagmichdoch/PairDrop"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 4/5; unconfirmed: privacy.local_processing"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/pairdrop.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 4/5 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/pairdrop.json"
 }

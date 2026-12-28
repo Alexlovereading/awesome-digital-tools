@@ -1,70 +1,70 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "qdrant",
-  "name": "Qdrant",
-  "description": "Vector database written in Rust with payload filtering, a REST and gRPC API, and a managed cloud option.",
-  "website": "https://qdrant.tech",
-  "repository": "https://github.com/qdrant/qdrant",
-  "documentation": null,
-  "categories": [
-    "vector-databases",
-    "rag-tools"
+ "$schema_version": "1.0.0",
+ "id": "qdrant",
+ "name": "Qdrant",
+ "description": "Vector database written in Rust with payload filtering, a REST and gRPC API, and a managed cloud option.",
+ "website": "https://qdrant.tech",
+ "repository": "https://github.com/qdrant/qdrant",
+ "documentation": null,
+ "categories": [
+  "vector-databases",
+  "rag-tools"
+ ],
+ "tags": [],
+ "capabilities": [
+  "vector-search",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "agent-orchestration",
+  "research"
+ ],
+ "supported_platforms": [
+  "docker",
+  "linux",
+  "self-hosted",
+  "web"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://qdrant.tech",
+   "https://github.com/qdrant/qdrant"
   ],
-  "tags": [],
-  "capabilities": [
-    "vector-search",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "agent-orchestration",
-    "research"
-  ],
-  "supported_platforms": [
-    "docker",
-    "linux",
-    "self-hosted",
-    "web"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://qdrant.tech",
-      "https://github.com/qdrant/qdrant"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 36207 stars, last push 2026-12-27"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

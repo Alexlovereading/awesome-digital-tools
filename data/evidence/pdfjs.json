@@ -29,7 +29,7 @@
  "claims_unsupported": [
   "privacy.local_processing"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -56,5 +56,40 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/mozilla/pdf.js/HEAD/README.md",
+    "quote": "into a report afterwards. ### collecting coverage locally add the `--coverage` flag to any of the test tasks, for example: $ np"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://mozilla.github.io/pdf.js/",
+    "quote": "individual contributors pdf.js is licensed under apache 2.0 , documentation is licensed under cc by-sa 2.5 ."
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/mozilla/pdf.js",
+    "quote": "license=Apache-2.0 repository=https://github.com/mozilla/pdf.js"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

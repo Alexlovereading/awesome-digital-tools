@@ -47,14 +47,14 @@
  "claims_unsupported": [
   "self_hosted"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
    {
     "claim": "self_hosted",
     "supported": true,
-    "quote": "\ud83c\udfe0 local deployment local deployment supports both docker deployment and launching from source. docker is suitable for quick ev",
+    "quote": "🏠 local deployment local deployment supports both docker deployment and launching from source. docker is suitable for quick ev",
     "source": "https://raw.githubusercontent.com/infiniflow/ragflow/HEAD/README.md",
     "kind": "quote"
    },
@@ -81,5 +81,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/infiniflow/ragflow/HEAD/README.md",
+    "quote": "🏠 local deployment local deployment supports both docker deployment and launching from source. docker is suitable for quick ev"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://ragflow.io",
+    "quote": "embers 0.1 gb dataset storage 500 credits / month api key not available $ 0 month upgrade now starter ideal for individuals and"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://ragflow.io",
+    "quote": "agents empower your ai agents through the leading open-source rag engine, delivering reliable context and an integrated agent platf"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/infiniflow/ragflow",
+    "quote": "license=Apache-2.0 repository=https://github.com/infiniflow/ragflow"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

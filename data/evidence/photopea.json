@@ -48,5 +48,29 @@
    "no_signup",
    "pricing.freemium"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.photopea.com/",
+    "quote": "ls in a free online photo editor that works right in your browser. no downloads, no hassle. start using photopea fully local there are"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup",
+   "pricing.freemium"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 1,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

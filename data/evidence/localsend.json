@@ -1,39 +1,88 @@
 {
-  "id": "localsend",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://localsend.org",
-    "status": 200,
-    "final_url": "https://localsend.org",
-    "title": "LocalSend: Share files to nearby devices",
-    "error": "",
-    "elapsed_ms": 62
-  },
-  "github": {
-    "full_name": "localsend/localsend",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 106804,
-    "pushed_at": "2026-12-25",
-    "topics": [
-      "dart",
-      "file-sharing",
-      "flutter",
-      "flutter-apps"
-    ],
-    "homepage": "https://localsend.org",
-    "description": "An open-source cross-platform alternative to AirDrop",
-    "is_template": false,
-    "language": "Dart"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+ "id": "localsend",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://localsend.org",
+  "status": 200,
+  "final_url": "https://localsend.org",
+  "title": "LocalSend: Share files to nearby devices",
+  "error": "",
+  "elapsed_ms": 62
+ },
+ "github": {
+  "full_name": "localsend/localsend",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 106804,
+  "pushed_at": "2026-12-25",
+  "topics": [
+   "dart",
+   "file-sharing",
+   "flutter",
+   "flutter-apps"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://localsend.org",
+  "description": "An open-source cross-platform alternative to AirDrop",
+  "is_template": false,
+  "language": "Dart"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://localsend.org",
+    "quote": "files without the cloud. fast, private, offline. open source and cross-platform file sharing for everyone. download web 100k+ gith"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://localsend.org",
+    "quote": "files without the cloud. fast, private, offline. open source and cross-platform file sharing for everyone. download web 100k+ gith"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

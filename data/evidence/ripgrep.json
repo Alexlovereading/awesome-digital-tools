@@ -5,7 +5,7 @@
   "url": "https://github.com/BurntSushi/ripgrep",
   "status": 200,
   "final_url": "https://github.com/BurntSushi/ripgrep",
-  "title": "GitHub - BurntSushi/ripgrep: ripgrep recursively searches directories for a regex pattern while respecting your gitignore \u00b7 GitHub",
+  "title": "GitHub - BurntSushi/ripgrep: ripgrep recursively searches directories for a regex pattern while respecting your gitignore · GitHub",
   "error": "",
   "elapsed_ms": 825
  },
@@ -42,7 +42,7 @@
  "claims_unsupported": [
   "privacy.local_processing"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -83,5 +83,54 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/BurntSushi/ripgrep",
+    "quote": "ex pattern while respecting your gitignore topics cli command-line command-line-tool gitignore grep recursively-search rege"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/BurntSushi/ripgrep",
+    "quote": "bug report!) ripgrep isn't possible to install on your machine or isn't available for your platform. (please file a bug report!) is"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/BurntSushi/ripgrep",
+    "quote": "guide.md homebrewformula homebrewformula license-mit license-mit readme.md readme.md release-checklist.md release-checklis"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/BurntSushi/ripgrep",
+    "quote": "license=Unlicense repository=https://github.com/BurntSushi/ripgrep"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

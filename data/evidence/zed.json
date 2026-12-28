@@ -5,7 +5,7 @@
   "url": "https://zed.dev",
   "status": 200,
   "final_url": "https://zed.dev",
-  "title": "Zed \u2014 Your last next editor",
+  "title": "Zed — Your last next editor",
   "error": "",
   "elapsed_ms": 93
  },
@@ -23,7 +23,7 @@
    "zed"
   ],
   "homepage": "https://zed.dev",
-  "description": "Code at the speed of thought \u2013 Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+  "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
   "is_template": false,
   "language": "Rust"
  },
@@ -60,5 +60,32 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://zed.dev",
+    "quote": "5 rust zed est 2021 the world&#x27;s fastest ide. open source. download z zed overview pinned trace dropped keystrokes in gpui inpu"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup",
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 3,
+   "supported": 1,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

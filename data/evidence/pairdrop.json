@@ -52,7 +52,7 @@
    {
     "claim": "no_signup",
     "supported": true,
-    "quote": "irdrop | transfer files cross-platform. no setup, no signup. in room iaiai \u0627\u0644\u0639\u0631\u0628\u064a\u0629 - (arabic) az\u0259rbaycan dili - (azerbaijani) \u0431\u0435\u043b",
+    "quote": "irdrop | transfer files cross-platform. no setup, no signup. in room iaiai العربية - (arabic) azərbaycan dili - (azerbaijani) бел",
     "source": "https://pairdrop.net",
     "kind": "quote"
    },
@@ -81,5 +81,49 @@
   "unsupported": [
    "privacy.local_processing"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/schlagmichdoch/PairDrop/HEAD/README.md",
+    "quote": "k [faq](docs/faq.md) [host your own instance with docker or node.js](docs/host-your-own.md). ## support pairdrop is libre, and"
+   },
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://pairdrop.net",
+    "quote": "irdrop | transfer files cross-platform. no setup, no signup. in room iaiai العربية - (arabic) azərbaycan dili - (azerbaijani) бел"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/schlagmichdoch/PairDrop",
+    "quote": "license=GPL-3.0 repository=https://github.com/schlagmichdoch/PairDrop"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/schlagmichdoch/PairDrop",
+    "quote": "license=GPL-3.0 repository=https://github.com/schlagmichdoch/PairDrop"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

@@ -1,37 +1,72 @@
 {
-  "id": "act",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/nektos/act",
-    "status": 200,
-    "final_url": "https://github.com/nektos/act",
-    "title": "GitHub - nektos/act: Run your GitHub Actions locally 🚀 · GitHub",
-    "error": "",
-    "elapsed_ms": 766
-  },
-  "github": {
-    "full_name": "nektos/act",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 73041,
-    "pushed_at": "2026-12-21",
-    "topics": [
-      "ci",
-      "devops",
-      "github-actions",
-      "golang"
-    ],
-    "homepage": "https://nektosact.com",
-    "description": "Run your GitHub Actions locally 🚀",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli"
+ "id": "act",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/nektos/act",
+  "status": 200,
+  "final_url": "https://github.com/nektos/act",
+  "title": "GitHub - nektos/act: Run your GitHub Actions locally 🚀 · GitHub",
+  "error": "",
+  "elapsed_ms": 766
+ },
+ "github": {
+  "full_name": "nektos/act",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 73041,
+  "pushed_at": "2026-12-21",
+  "topics": [
+   "ci",
+   "devops",
+   "github-actions",
+   "golang"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://nektosact.com",
+  "description": "Run your GitHub Actions locally 🚀",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/nektos/act",
+    "quote": "ci devops github-actions golang resources readme mit license contributing contributing security policy security policy act"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/nektos/act",
+    "quote": "devops github-actions golang resources readme mit license contributing contributing security policy security policy activity cu"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

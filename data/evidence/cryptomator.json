@@ -1,42 +1,84 @@
 {
-  "id": "cryptomator",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://cryptomator.org",
-    "status": 200,
-    "final_url": "https://cryptomator.org",
-    "title": "Cryptomator - Free &amp; Open-Source Cloud Storage Encryption",
-    "error": "",
-    "elapsed_ms": 295
-  },
-  "github": {
-    "full_name": "cryptomator/cryptomator",
-    "license": "GPL-3.0",
-    "license_raw": "GNU General Public License v3.0",
-    "archived": false,
-    "stars": 16788,
-    "pushed_at": "2026-12-23",
-    "topics": [
-      "cloud-storage",
-      "crypto",
-      "cryptography",
-      "cryptomator",
-      "encryption",
-      "java",
-      "privacy",
-      "security"
-    ],
-    "homepage": "https://cryptomator.org",
-    "description": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
-    "is_template": false,
-    "language": "Java"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "cryptomator",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://cryptomator.org",
+  "status": 200,
+  "final_url": "https://cryptomator.org",
+  "title": "Cryptomator - Free &amp; Open-Source Cloud Storage Encryption",
+  "error": "",
+  "elapsed_ms": 295
+ },
+ "github": {
+  "full_name": "cryptomator/cryptomator",
+  "license": "GPL-3.0",
+  "license_raw": "GNU General Public License v3.0",
+  "archived": false,
+  "stars": 16788,
+  "pushed_at": "2026-12-23",
+  "topics": [
+   "cloud-storage",
+   "crypto",
+   "cryptography",
+   "cryptomator",
+   "encryption",
+   "java",
+   "privacy",
+   "security"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://cryptomator.org",
+  "description": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
+  "is_template": false,
+  "language": "Java"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://cryptomator.org",
+    "quote": "cryptomator - free and open-source cloud storage encryption 🎄 december sale: 50%* off cryptomator – unti"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://cryptomator.org",
+    "quote": "cryptomator - free and open-source cloud storage encryption 🎄 december sale: 50%* off cryptomator – unti"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

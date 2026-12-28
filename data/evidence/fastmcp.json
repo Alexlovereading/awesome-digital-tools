@@ -1,44 +1,93 @@
 {
-  "id": "fastmcp",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://gofastmcp.com",
-    "status": 200,
-    "final_url": "https://gofastmcp.com",
-    "title": "FastMCP: The framework for MCP",
-    "error": "",
-    "elapsed_ms": 263
-  },
-  "github": {
-    "full_name": "PrefectHQ/fastmcp",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 29151,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "agents",
-      "fastmcp",
-      "llms",
-      "mcp",
-      "mcp-clients",
-      "mcp-servers",
-      "mcp-tools",
-      "model-context-protocol",
-      "python"
-    ],
-    "homepage": "https://gofastmcp.com",
-    "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.mcp",
-    "integrations.cli",
-    "privacy.local_processing"
+ "id": "fastmcp",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://gofastmcp.com",
+  "status": 200,
+  "final_url": "https://gofastmcp.com",
+  "title": "FastMCP: The framework for MCP",
+  "error": "",
+  "elapsed_ms": 263
+ },
+ "github": {
+  "full_name": "PrefectHQ/fastmcp",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 29151,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "agents",
+   "fastmcp",
+   "llms",
+   "mcp",
+   "mcp-clients",
+   "mcp-servers",
+   "mcp-tools",
+   "model-context-protocol",
+   "python"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://gofastmcp.com",
+  "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.mcp",
+  "integrations.cli",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://gofastmcp.com",
+    "quote": "istry remix servers prefect about prefect prefect open source prefect blog security © 2026 prefect technologies, inc. fastmcp is ap"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://gofastmcp.com",
+    "quote": "istry remix servers prefect about prefect prefect open source prefect blog security © 2026 prefect technologies, inc. fastmcp is ap"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

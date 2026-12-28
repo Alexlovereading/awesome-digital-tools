@@ -1,73 +1,73 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "watchtower",
-  "name": "Watchtower",
-  "description": "Background process that watches Docker images and restarts containers when a new image is published.",
-  "website": "https://containrrr.dev/watchtower",
-  "repository": "https://github.com/containrrr/watchtower",
-  "documentation": null,
-  "categories": [
-    "containers",
-    "self-hosted"
-  ],
-  "tags": [],
-  "capabilities": [
-    "container-management"
-  ],
-  "use_cases": [
-    "deployment"
-  ],
-  "supported_platforms": [
-    "docker",
-    "linux",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "Automatically updating running containers can break a deployment; pin images or use it deliberately.",
-      "The repository is archived, so the project no longer accepts changes."
-    ]
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "watchtower",
+ "name": "Watchtower",
+ "description": "Background process that watches Docker images and restarts containers when a new image is published.",
+ "website": "https://containrrr.dev/watchtower",
+ "repository": "https://github.com/containrrr/watchtower",
+ "documentation": null,
+ "categories": [
+  "containers",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "container-management"
+ ],
+ "use_cases": [
+  "deployment"
+ ],
+ "supported_platforms": [
+  "docker",
+  "linux",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "Automatically updating running containers can break a deployment; pin images or use it deliberately.",
-    "The repository is archived, so the project no longer accepts changes."
+   "Automatically updating running containers can break a deployment; pin images or use it deliberately.",
+   "The repository is archived, so the project no longer accepts changes."
+  ]
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Automatically updating running containers can break a deployment; pin images or use it deliberately.",
+  "The repository is archived, so the project no longer accepts changes."
+ ],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://containrrr.dev/watchtower",
+   "https://github.com/containrrr/watchtower"
   ],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://containrrr.dev/watchtower",
-      "https://github.com/containrrr/watchtower"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 24543 stars, last push 2025-12-17; repo archived"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "unmaintained"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "unmaintained"
 }

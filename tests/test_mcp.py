@@ -114,9 +114,63 @@ class TestMCPServer(unittest.TestCase):
         self.assertEqual(one["total"], two["total"])
         self.assertFalse(set(r["id"] for r in one["results"]) & set(r["id"] for r in two["results"]))
 
-    def test_limit_is_capped(self):
-        data = self.client.call("search_tools", {"query": "", "limit": 5000})[1]
+    def test_limit_is_validated_not_clamped(self):
+        self.assertTrue(self.client.call("search_tools", {"query": "", "limit": 5000})[0])
+        self.assertTrue(self.client.call("search_tools", {"query": "", "limit": 0})[0])
+        self.assertTrue(self.client.call("search_tools", {"query": "", "limit": -1})[0])
+        self.assertTrue(self.client.call("search_tools", {"query": "", "limit": "10"})[0])
+        self.assertTrue(self.client.call("search_tools", {"query": "", "limit": True})[0])
+        self.assertTrue(self.client.call("search_tools", {"query": "", "offset": -5})[0])
+        self.assertTrue(self.client.call("search_tools", {"query": "", "offset": 1.5})[0])
+        self.assertTrue(self.client.call("search_tools", {"query": 42})[0])
+        ok, data = self.client.call("search_tools", {"query": "", "limit": 50})
+        self.assertFalse(ok)
         self.assertLessEqual(data["limit"], 50)
+
+    def test_invalid_filter_values_are_errors(self):
+        ok, payload = self.client.call("search_tools", {"query": "pdf", "flag": "bogus"})
+        self.assertTrue(ok)
+        self.assertEqual(payload["error"], "invalid_args")
+        ok, payload = self.client.call("search_tools", {"query": "pdf", "category": "not-a-category"})
+        self.assertTrue(ok)
+        self.assertEqual(payload["error"], "invalid_args")
+        ok, payload = self.client.call("search_tools", {"query": "pdf", "pricing": "weird"})
+        self.assertTrue(ok)
+        self.assertEqual(payload["error"], "invalid_args")
+        ok, payload = self.client.call("search_tools", {"query": "x" * 500})
+        self.assertEqual(payload["error"], "invalid_args")
+
+    def test_missing_id_and_bad_compare_args(self):
+        ok, payload = self.client.call("get_tool", {})
+        self.assertEqual(payload["error"], "invalid_args")
+        ok, payload = self.client.call("get_tool_sources", {})
+        self.assertEqual(payload["error"], "invalid_args")
+        for bad in ({}, {"ids": "bruno,hoppscotch"}, {"ids": ["bruno"]}, {"ids": ["bruno", 3]},
+                    {"ids": ["bruno", "hoppscotch", "x", "y", "z", "w"]}, {"ids": ["bruno", "nope"]}):
+            ok, payload = self.client.call("compare_tools", bad)
+            self.assertTrue(ok, bad)
+            self.assertIn(payload["error"], ("invalid_args", "not_found"), bad)
+
+    def test_no_raw_exception_text_is_returned(self):
+        for name, args in (("search_tools", {"limit": "many"}), ("get_tool", {"id": 7}),
+                           ("search_by_capability", {"capability": 9})):
+            ok, payload = self.client.call(name, args)
+            text = json.dumps(payload)
+            self.assertNotIn("ValueError", text)
+            self.assertNotIn("Traceback", text)
+            self.assertEqual(payload.get("error"), "invalid_args")
+
+    def test_malformed_arguments_type(self):
+        r = self.client.request("tools/call", {"name": "search_tools", "arguments": ["not", "an", "object"]})
+        self.assertTrue(r["result"]["isError"])
+        body = json.loads(r["result"]["content"][0]["text"])
+        self.assertEqual(body["error"], "invalid_args")
+
+    def test_unknown_method_and_missing_tool_name(self):
+        r = self.client.request("does/not/exist")
+        self.assertEqual(r["error"]["code"], -32601)
+        r = self.client.request("tools/call", {"arguments": {}})
+        self.assertEqual(r["error"]["code"], -32602)
 
     def test_get_tool_and_missing_tool(self):
         err, t = self.client.call("get_tool", {"id": "bruno"})

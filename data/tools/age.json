@@ -1,69 +1,69 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "age",
-  "name": "age",
-  "description": "Modern file encryption tool and Go library with small explicit keys and no configuration.",
-  "website": "https://age-encryption.org",
-  "repository": "https://github.com/FiloSottile/age",
-  "documentation": null,
-  "categories": [
-    "encryption",
-    "cli-tools"
+ "$schema_version": "1.0.0",
+ "id": "age",
+ "name": "age",
+ "description": "Modern file encryption tool and Go library with small explicit keys and no configuration.",
+ "website": "https://age-encryption.org",
+ "repository": "https://github.com/FiloSottile/age",
+ "documentation": null,
+ "categories": [
+  "encryption",
+  "cli-tools"
+ ],
+ "tags": [],
+ "capabilities": [
+  "encryption",
+  "cli-access"
+ ],
+ "use_cases": [
+  "privacy-protection"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "BSD-3-Clause",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://age-encryption.org",
+   "https://github.com/FiloSottile/age"
   ],
-  "tags": [],
-  "capabilities": [
-    "encryption",
-    "cli-access"
-  ],
-  "use_cases": [
-    "privacy-protection"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "BSD-3-Clause",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://age-encryption.org",
-      "https://github.com/FiloSottile/age"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 5 claims quoted from official sources; see data/evidence/age.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/age.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 5/5 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/age.json"
 }

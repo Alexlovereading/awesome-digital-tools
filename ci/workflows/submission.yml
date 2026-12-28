@@ -1,87 +1,96 @@
 name: issue form to listing
 
 # Turns a "Submit a tool" issue into a validated listing file and a pull request.
-# SECURITY NOTES
-#   * triggers on issues (not pull_request_target), never checks out contributor code;
-#   * the issue body is treated as text: parsed with scripts/issue_to_entry.py, validated,
-#     and only written as JSON;
-#   * artifacts (a JSON file) are committed with the default GITHUB_TOKEN scoped to this repo;
-#   * no secrets beyond the automatic token are used.
+# SECURITY MODEL
+#   * triggers on issues (never pull_request_target) and never checks out contributor code;
+#   * every contributor-controlled value (issue body, author login) is read by
+#     scripts/issue_to_entry.py from the event JSON file (GITHUB_EVENT_PATH) and is never
+#     interpolated into a shell script;
+#   * job "parse" has contents: read and only comments on the issue;
+#   * job "publish" is the only job with contents: write; it re-parses the same event, validates
+#     the catalogue, and pushes a branch + pull request that a maintainer must review.
 on:
   issues:
     types: [opened]
 
-permissions:
-  contents: write
-  issues: write
-  pull-requests: write
+permissions: {}
 
 jobs:
-  build-listing:
+  parse:
     if: contains(github.event.issue.labels.*.name, 'submission')
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --disable-pip-version-check -r requirements-dev.txt
-      - name: Parse the issue form
+      - name: Install the validator dependency
+        run: python -m pip install --disable-pip-version-check -r requirements-dev.txt
+      - name: Parse the issue form (dry run, never writes)
         id: parse
         env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
-          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
-          printf '%s' "$ISSUE_BODY" > /tmp/issue.md
           set +e
-          python3 scripts/issue_to_entry.py --body /tmp/issue.md --author "$ISSUE_AUTHOR" --out data/tools --dry-run > /tmp/result.json
+          python3 scripts/issue_to_entry.py --event "$GITHUB_EVENT_PATH" --out data/tools --dry-run > /tmp/result.json
           rc=$?
           set -e
-          python3 - <<'PY' > /tmp/comment.md
-          import json, pathlib
-          data = json.loads(pathlib.Path('/tmp/result.json').read_text())
-          problems = data.get('problems', [])
-          e = data['entry']
-          if problems:
-              print('### Needs changes before review\n')
-              for p in problems:
-                  print(f'- {p}')
-          else:
-              print('### Ready for review\n')
-              print(f"Parsed as `{e['id']}`: {e['name']} → {', '.join(e['categories'])}.")
-              print('The validator will run on the pull request; a maintainer will review it there.')
-          PY
           echo "rc=$rc" >> "$GITHUB_OUTPUT"
-      - name: Write the listing and validate it
-        if: steps.parse.outputs.rc == '0'
-        run: |
-          printf '%s' "${{ github.event.issue.body }}" > /tmp/issue.md
-          python3 scripts/issue_to_entry.py --body /tmp/issue.md --author "${{ github.event.issue.user.login }}" --out data/tools > /tmp/result.json
-          python3 scripts/validate.py
+          python3 scripts/submission_comment.py --result /tmp/result.json --out /tmp/comment.md
       - name: Comment on the issue
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue comment "${{ github.event.issue.number }}" --body-file /tmp/comment.md || true
-      - name: Open a pull request
-        if: steps.parse.outputs.rc == '0'
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if [ -s /tmp/comment.md ]; then gh issue comment "$ISSUE_NUMBER" --body-file /tmp/comment.md || true; fi
+
+  publish:
+    needs: parse
+    if: needs.parse.outputs.rc == '0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Install the validator dependency
+        run: python -m pip install --disable-pip-version-check -r requirements-dev.txt
+      - name: Write the listing from the event and validate the whole catalogue
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          python3 scripts/issue_to_entry.py --event "$GITHUB_EVENT_PATH" --out data/tools
+          python3 scripts/validate.py
+      - name: Push a review branch and open a pull request
         env:
           GH_TOKEN: ${{ github.token }}
-          ISSUE: ${{ github.event.issue.number }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
+          gh auth setup-git
           git config user.name "awesome-digital-tools bot"
           git config user.email "bot@users.noreply.github.com"
-          BRANCH="submission/issue-${ISSUE}"
+          BRANCH="submission/issue-${ISSUE_NUMBER}"
           git checkout -b "$BRANCH"
           git add data/tools
-          git commit -m "data: add listing from issue #${ISSUE}"
+          git commit -m "data: add listing from issue #${ISSUE_NUMBER}"
           git push origin "$BRANCH"
           gh pr create --base main --head "$BRANCH" \
-            --title "Listing from issue #${ISSUE}" \
-            --body "Automated pull request generated from #${ISSUE}. A maintainer reviews and merges."
+            --title "Listing from issue #${ISSUE_NUMBER}" \
+            --body "Automated pull request generated from #${ISSUE_NUMBER}. A maintainer reviews and merges."
       - name: Label the issue
-        if: steps.parse.outputs.rc == '0'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue edit "${{ github.event.issue.number }}" --add-label "needs-review" || true
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue edit "$ISSUE_NUMBER" --add-label "needs-review" || true

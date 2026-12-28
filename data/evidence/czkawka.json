@@ -5,7 +5,7 @@
   "url": "https://github.com/qarmin/czkawka",
   "status": 200,
   "final_url": "https://github.com/qarmin/czkawka",
-  "title": "GitHub - qarmin/czkawka: Multi functional app to find duplicates, empty folders, similar images etc. \u00b7 GitHub",
+  "title": "GitHub - qarmin/czkawka: Multi functional app to find duplicates, empty folders, similar images etc. · GitHub",
   "error": "",
   "elapsed_ms": 828
  },
@@ -85,5 +85,45 @@
    "offline_support",
    "pricing.open_source"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/qarmin/czkawka",
+    "quote": "nd build dependencies, portable version available cli frontend - for easy automation gui frontend - krokiet, built with the"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/qarmin/czkawka",
+    "quote": "\" in polish) new generation gui frontend, a free, open source and multiplatform app that helps you take control of your disk space."
+   }
+  ],
+  "unconfirmed": [
+   "offline_support",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 3,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 1
+  }
  }
 }

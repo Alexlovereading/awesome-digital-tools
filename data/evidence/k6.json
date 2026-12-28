@@ -1,44 +1,93 @@
 {
-  "id": "k6",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://k6.io",
-    "status": 200,
-    "final_url": "https://k6.io",
-    "title": "Load testing for engineering teams | Grafana k6",
-    "error": "",
-    "elapsed_ms": 482
-  },
-  "github": {
-    "full_name": "grafana/k6",
-    "license": "AGPL-3.0",
-    "license_raw": "GNU Affero General Public License v3.0",
-    "archived": false,
-    "stars": 32635,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "es6",
-      "go",
-      "golang",
-      "hacktoberfest",
-      "javascript",
-      "k6",
-      "load-generator",
-      "load-testing",
-      "performance"
-    ],
-    "homepage": "https://grafana.com/oss/k6/",
-    "description": "A modern load testing tool, using Go and JavaScript",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "k6",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://k6.io",
+  "status": 200,
+  "final_url": "https://k6.io",
+  "title": "Load testing for engineering teams | Grafana k6",
+  "error": "",
+  "elapsed_ms": 482
+ },
+ "github": {
+  "full_name": "grafana/k6",
+  "license": "AGPL-3.0",
+  "license_raw": "GNU Affero General Public License v3.0",
+  "archived": false,
+  "stars": 32635,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "es6",
+   "go",
+   "golang",
+   "hacktoberfest",
+   "javascript",
+   "k6",
+   "load-generator",
+   "load-testing",
+   "performance"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://grafana.com/oss/k6/",
+  "description": "A modern load testing tool, using Go and JavaScript",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://k6.io",
+    "quote": "load testing for engineering teams | grafana k6 open source grafana cloud k6 pricing documentation about blog community testimoni"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://k6.io",
+    "quote": "load testing for engineering teams | grafana k6 open source grafana cloud k6 pricing documentation about blog community testimoni"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

@@ -1,46 +1,95 @@
 {
-  "id": "wiremock",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://wiremock.org",
-    "status": 200,
-    "final_url": "https://www.wiremock.io/?utm_source=wiremock.org&utm_medium=referral&utm_campaign=hp-redirect",
-    "title": "WireMock: Environment Simulation Infrastructure and API Mocking",
-    "error": "",
-    "elapsed_ms": 719
-  },
-  "github": {
-    "full_name": "wiremock/wiremock",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 7486,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "apis",
-      "hacktoberfest",
-      "http",
-      "java",
-      "json",
-      "mock-server",
-      "mocking",
-      "rest",
-      "stubbing",
-      "wiremock",
-      "xml"
-    ],
-    "homepage": "https://wiremock.org/",
-    "description": "A tool for mocking HTTP services",
-    "is_template": false,
-    "language": "Java"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "wiremock",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://wiremock.org",
+  "status": 200,
+  "final_url": "https://www.wiremock.io/?utm_source=wiremock.org&utm_medium=referral&utm_campaign=hp-redirect",
+  "title": "WireMock: Environment Simulation Infrastructure and API Mocking",
+  "error": "",
+  "elapsed_ms": 719
+ },
+ "github": {
+  "full_name": "wiremock/wiremock",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 7486,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "apis",
+   "hacktoberfest",
+   "http",
+   "java",
+   "json",
+   "mock-server",
+   "mocking",
+   "rest",
+   "stubbing",
+   "wiremock",
+   "xml"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://wiremock.org/",
+  "description": "A tool for mocking HTTP services",
+  "is_template": false,
+  "language": "Java"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.wiremock.io/?utm_source=wiremock.org&utm_medium=referral&utm_campaign=hp-redirect",
+    "quote": "runs cloud vs. oss compare wiremock cloud to the open-source wiremock library solutions cleanroom testing for agents a bounded, re"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.wiremock.io/?utm_source=wiremock.org&utm_medium=referral&utm_campaign=hp-redirect",
+    "quote": "runs cloud vs. oss compare wiremock cloud to the open-source wiremock library solutions cleanroom testing for agents a bounded, re"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

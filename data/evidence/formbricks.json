@@ -1,52 +1,94 @@
 {
-  "id": "formbricks",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://formbricks.com",
-    "status": 200,
-    "final_url": "https://formbricks.com",
-    "title": "Formbricks Experience Suite: own your experience data",
-    "error": "",
-    "elapsed_ms": 688
-  },
-  "github": {
-    "full_name": "formbricks/formbricks",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 13458,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "experience-management",
-      "form",
-      "forms",
-      "nextjs",
-      "open-source",
-      "react",
-      "reactjs",
-      "survey",
-      "survey-analysis",
-      "survey-data",
-      "survey-form",
-      "surveys",
-      "tailwindcss",
-      "turborepo",
-      "typeform",
-      "typescript",
-      "xm"
-    ],
-    "homepage": "https://formbricks.com",
-    "description": "The Open Source Qualtrics Alternative",
-    "is_template": false,
-    "language": "TypeScript",
-    "license_file": "AGPL-3.0",
-    "license_file_marker": "LICENSE: GNU AFFERO GENERAL PUBLIC LICENSE"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "self_hosted",
-    "integrations.api"
+ "id": "formbricks",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://formbricks.com",
+  "status": 200,
+  "final_url": "https://formbricks.com",
+  "title": "Formbricks Experience Suite: own your experience data",
+  "error": "",
+  "elapsed_ms": 688
+ },
+ "github": {
+  "full_name": "formbricks/formbricks",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 13458,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "experience-management",
+   "form",
+   "forms",
+   "nextjs",
+   "open-source",
+   "react",
+   "reactjs",
+   "survey",
+   "survey-analysis",
+   "survey-data",
+   "survey-form",
+   "surveys",
+   "tailwindcss",
+   "turborepo",
+   "typeform",
+   "typescript",
+   "xm"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://formbricks.com",
+  "description": "The Open Source Qualtrics Alternative",
+  "is_template": false,
+  "language": "TypeScript",
+  "license_file": "AGPL-3.0",
+  "license_file_marker": "LICENSE: GNU AFFERO GENERAL PUBLIC LICENSE"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "self_hosted",
+  "integrations.api"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://formbricks.com",
+    "quote": "ct: experience suite open menu solutions platform open source pricing about get a trial license talk to us we&#x27;re hiring : remo"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://formbricks.com",
+    "quote": "ct: experience suite open menu solutions platform open source pricing about get a trial license talk to us we&#x27;re hiring : remo"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

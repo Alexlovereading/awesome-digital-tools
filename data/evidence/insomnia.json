@@ -1,45 +1,94 @@
 {
-  "id": "insomnia",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://insomnia.rest",
-    "status": 200,
-    "final_url": "https://insomnia.rest",
-    "title": "The Collaborative API Development Platform - Insomnia",
-    "error": "",
-    "elapsed_ms": 123
-  },
-  "github": {
-    "full_name": "Kong/insomnia",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 40240,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "api",
-      "api-client",
-      "api-design",
-      "curl",
-      "electron-app",
-      "graphql",
-      "grpc",
-      "http-client",
-      "rest-api",
-      "websockets"
-    ],
-    "homepage": "https://insomnia.rest",
-    "description": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "insomnia",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://insomnia.rest",
+  "status": 200,
+  "final_url": "https://insomnia.rest",
+  "title": "The Collaborative API Development Platform - Insomnia",
+  "error": "",
+  "elapsed_ms": 123
+ },
+ "github": {
+  "full_name": "Kong/insomnia",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 40240,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "api",
+   "api-client",
+   "api-design",
+   "curl",
+   "electron-app",
+   "graphql",
+   "grpc",
+   "http-client",
+   "rest-api",
+   "websockets"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://insomnia.rest",
+  "description": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://insomnia.rest",
+    "quote": "ies, and seamless local, git, or cloud workflows. open-source and free tier: git sync for 3 native git/filesystem cli mcp clients u"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://insomnia.rest",
+    "quote": "ies, and seamless local, git, or cloud workflows. open-source and free tier: git sync for 3 native git/filesystem cli mcp clients u"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

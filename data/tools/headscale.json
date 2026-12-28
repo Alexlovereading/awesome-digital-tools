@@ -1,72 +1,72 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "headscale",
-  "name": "Headscale",
-  "description": "Self-hosted implementation of the Tailscale control server for mesh VPN coordination.",
-  "website": "https://headscale.net",
-  "repository": "https://github.com/juanfont/headscale",
-  "documentation": null,
-  "categories": [
-    "networking",
-    "self-hosted",
-    "privacy-utilities"
+ "$schema_version": "1.0.0",
+ "id": "headscale",
+ "name": "Headscale",
+ "description": "Self-hosted implementation of the Tailscale control server for mesh VPN coordination.",
+ "website": "https://headscale.net",
+ "repository": "https://github.com/juanfont/headscale",
+ "documentation": null,
+ "categories": [
+  "networking",
+  "self-hosted",
+  "privacy-utilities"
+ ],
+ "tags": [],
+ "capabilities": [
+  "self-hosting",
+  "encryption"
+ ],
+ "use_cases": [
+  "self-hosting"
+ ],
+ "supported_platforms": [
+  "self-hosted",
+  "linux",
+  "docker"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "BSD-3-Clause",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "tailscale"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://headscale.net",
+   "https://github.com/juanfont/headscale"
   ],
-  "tags": [],
-  "capabilities": [
-    "self-hosting",
-    "encryption"
-  ],
-  "use_cases": [
-    "self-hosting"
-  ],
-  "supported_platforms": [
-    "self-hosted",
-    "linux",
-    "docker"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "BSD-3-Clause",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "tailscale"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://headscale.net",
-      "https://github.com/juanfont/headscale"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 3 claims quoted from official sources; see data/evidence/headscale.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/headscale.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/headscale.json"
 }

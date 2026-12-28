@@ -1,70 +1,70 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "casaos",
-  "name": "CasaOS",
-  "description": "Web dashboard for a home server that installs and manages Docker apps from an app store.",
-  "website": "https://casaos.io",
-  "repository": "https://github.com/IceWhaleTech/CasaOS",
-  "documentation": null,
-  "categories": [
-    "self-hosted",
-    "desktop-apps"
+ "$schema_version": "1.0.0",
+ "id": "casaos",
+ "name": "CasaOS",
+ "description": "Web dashboard for a home server that installs and manages Docker apps from an app store.",
+ "website": "https://casaos.io",
+ "repository": "https://github.com/IceWhaleTech/CasaOS",
+ "documentation": null,
+ "categories": [
+  "self-hosted",
+  "desktop-apps"
+ ],
+ "tags": [],
+ "capabilities": [
+  "self-hosting",
+  "container-management"
+ ],
+ "use_cases": [
+  "self-hosting"
+ ],
+ "supported_platforms": [
+  "self-hosted",
+  "linux",
+  "docker"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "umbrel"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://casaos.io",
+   "https://github.com/IceWhaleTech/CasaOS"
   ],
-  "tags": [],
-  "capabilities": [
-    "self-hosting",
-    "container-management"
-  ],
-  "use_cases": [
-    "self-hosting"
-  ],
-  "supported_platforms": [
-    "self-hosted",
-    "linux",
-    "docker"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "umbrel"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://casaos.io",
-      "https://github.com/IceWhaleTech/CasaOS"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 37934 stars, last push 2026-11-17"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

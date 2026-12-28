@@ -5,7 +5,7 @@
   "url": "https://public-apis.io",
   "status": 200,
   "final_url": "https://public-apis.io",
-  "title": "Public APIs \u2014 A Directory of Free Public &amp; Open Rest APIs",
+  "title": "Public APIs — A Directory of Free Public &amp; Open Rest APIs",
   "error": "",
   "elapsed_ms": 511
  },
@@ -43,7 +43,7 @@
  "claims_unsupported": [
   "no_signup"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -70,5 +70,40 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/public-apis/public-apis/HEAD/README.md",
+    "quote": "e&utm_campaign=public-apis): call them right now, no sign-up * [live status](https://publicapis.lol/status?utm_source=github&utm_m"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/public-apis/public-apis/HEAD/README.md",
+    "quote": ") | | [waitlyze](https://waitlyze.com/docs/mcp) | open-source waitlist platform: launch pages, referral fraud checks, analytics and"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/public-apis/public-apis",
+    "quote": "license=MIT repository=https://github.com/public-apis/public-apis"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

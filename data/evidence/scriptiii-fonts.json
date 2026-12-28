@@ -5,7 +5,7 @@
   "url": "https://fonts.scriptiii.com",
   "status": 200,
   "final_url": "https://fonts.scriptiii.com",
-  "title": "Fancy Text Generator \u2014 Scriptiii Fonts Studio",
+  "title": "Fancy Text Generator — Scriptiii Fonts Studio",
   "error": "",
   "elapsed_ms": 88
  },
@@ -19,28 +19,28 @@
  "claims_unsupported": [
   "no_signup"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
    {
     "claim": "no_signup",
     "supported": true,
-    "quote": "with care by scriptiii \u00a9 2026 private by design. no login. no backend. just words. \u2733",
+    "quote": "with care by scriptiii © 2026 private by design. no login. no backend. just words. ✳",
     "source": "https://fonts.scriptiii.com",
     "kind": "quote"
    },
    {
     "claim": "privacy.local_processing",
     "supported": true,
-    "quote": "ntly. your text edit anything make your own magic never leaves your browser 19 / 600 need a little inspiration? stay a little wild \u2197",
+    "quote": "ntly. your text edit anything make your own magic never leaves your browser 19 / 600 need a little inspiration? stay a little wild ↗",
     "source": "https://fonts.scriptiii.com",
     "kind": "quote"
    },
    {
     "claim": "pricing.free",
     "supported": true,
-    "quote": "anywhere. 248 live styles stays on your device \u2733 free, always \ud835\udd5e\ud835\udd52\ud835\udd5c\ud835\udd56 \ud835\udd5a\ud835\udd65 extra ordinary \u2733 \ud835\udcf1\ud835\udcee\ud835\udcf5\ud835\udcf5\ud835\udcf8 . abc \u2192 \ud835\udc9c\u212c\ud835\udc9e 01. type experimen",
+    "quote": "anywhere. 248 live styles stays on your device ✳ free, always 𝕞𝕒𝕜𝕖 𝕚𝕥 extra ordinary ✳ 𝓱𝓮𝓵𝓵𝓸 . abc → 𝒜ℬ𝒞 01. type experimen",
     "source": "https://fonts.scriptiii.com",
     "kind": "quote"
    },
@@ -53,5 +53,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://fonts.scriptiii.com",
+    "quote": "with care by scriptiii © 2026 private by design. no login. no backend. just words. ✳"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://fonts.scriptiii.com",
+    "quote": "ntly. your text edit anything make your own magic never leaves your browser 19 / 600 need a little inspiration? stay a little wild ↗"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://fonts.scriptiii.com",
+    "quote": "anywhere. 248 live styles stays on your device ✳ free, always 𝕞𝕒𝕜𝕖 𝕚𝕥 extra ordinary ✳ 𝓱𝓮𝓵𝓵𝓸 . abc → 𝒜ℬ𝒞 01. type experimen"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": null,
+    "quote": "license=Proprietary repository=None"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

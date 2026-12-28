@@ -42,7 +42,7 @@
   "no_signup",
   "privacy.local_processing"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -88,5 +88,54 @@
   "nulled": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/freeCodeCamp/devdocs/HEAD/README.md",
+    "quote": "-date and works offline out-of-the-box. ### using docker (recommended) the easiest way to run devdocs locally is using docker:"
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://devdocs.io",
+    "quote": "vascript to run. clear search devdocs preferences offline data changelog guide about report a bug back apply docs settings"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/freeCodeCamp/devdocs/HEAD/README.md",
+    "quote": "e scope of the project. ## app the web app is all client-side javascript, powered by a small [sinatra](http://www.sinatrarb.com)/[s"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/freeCodeCamp/devdocs",
+    "quote": "license=MPL-2.0 repository=https://github.com/freeCodeCamp/devdocs"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/freeCodeCamp/devdocs",
+    "quote": "license=MPL-2.0 repository=https://github.com/freeCodeCamp/devdocs"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

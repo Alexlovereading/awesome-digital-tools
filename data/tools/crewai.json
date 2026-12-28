@@ -1,68 +1,68 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "crewai",
-  "name": "CrewAI",
-  "description": "Framework that organises role-playing agents into crews and flows, independent of language-model frameworks.",
-  "website": "https://crewai.com",
-  "repository": "https://github.com/crewAIInc/crewAI",
-  "documentation": null,
-  "categories": [
-    "agent-frameworks",
-    "agent-orchestration"
+ "$schema_version": "1.0.0",
+ "id": "crewai",
+ "name": "CrewAI",
+ "description": "Framework that organises role-playing agents into crews and flows, independent of language-model frameworks.",
+ "website": "https://crewai.com",
+ "repository": "https://github.com/crewAIInc/crewAI",
+ "documentation": null,
+ "categories": [
+  "agent-frameworks",
+  "agent-orchestration"
+ ],
+ "tags": [],
+ "capabilities": [
+  "workflow-automation"
+ ],
+ "use_cases": [
+  "agent-orchestration"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": null,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://crewai.com",
+   "https://github.com/crewAIInc/crewAI"
   ],
-  "tags": [],
-  "capabilities": [
-    "workflow-automation"
-  ],
-  "use_cases": [
-    "agent-orchestration"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": null,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://crewai.com",
-      "https://github.com/crewAIInc/crewAI"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 3 claims quoted from official sources; see data/evidence/crewai.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/crewai.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 2/3 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/crewai.json"
 }

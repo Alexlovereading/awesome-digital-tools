@@ -5,7 +5,7 @@
   "url": "https://github.com/extrawurst/gitui",
   "status": 200,
   "final_url": "https://github.com/gitui-org/gitui",
-  "title": "GitHub - gitui-org/gitui: Blazing \ud83d\udca5 fast terminal-ui for git written in rust \ud83e\udd80 \u00b7 GitHub",
+  "title": "GitHub - gitui-org/gitui: Blazing 💥 fast terminal-ui for git written in rust 🦀 · GitHub",
   "error": "",
   "elapsed_ms": 1261
  },
@@ -28,7 +28,7 @@
    "tui"
   ],
   "homepage": "",
-  "description": "Blazing \ud83d\udca5 fast terminal-ui for git written in rust \ud83e\udd80",
+  "description": "Blazing 💥 fast terminal-ui for git written in rust 🦀",
   "is_template": false,
   "language": "Rust"
  },
@@ -55,7 +55,7 @@
    {
     "claim": "integrations.cli",
     "supported": true,
-    "quote": "al-ui for git written in rust \ud83e\udd80 topics async bash command-line-interface command-line-tool git hacktoberfest rust terminal tui resou",
+    "quote": "al-ui for git written in rust 🦀 topics async bash command-line-interface command-line-tool git hacktoberfest rust terminal tui resou",
     "source": "https://github.com/gitui-org/gitui",
     "kind": "quote"
    },
@@ -82,5 +82,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/gitui-org/gitui",
+    "quote": "al-ui for git written in rust 🦀 topics async bash command-line-interface command-line-tool git hacktoberfest rust terminal tui resou"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/gitui-org/gitui",
+    "quote": "hacktoberfest rust terminal tui resources readme mit license contributing contributing activity custom properties stars 22"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/gitui-org/gitui",
+    "quote": "license=MIT repository=https://github.com/gitui-org/gitui"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

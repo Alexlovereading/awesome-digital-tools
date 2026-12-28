@@ -5,7 +5,7 @@
   "url": "https://forgejo.org",
   "status": 200,
   "final_url": "https://forgejo.org",
-  "title": "Forgejo \u2013 Beyond coding. We forge.",
+  "title": "Forgejo – Beyond coding. We forge.",
   "error": "",
   "elapsed_ms": 489
  },
@@ -56,5 +56,36 @@
    "integrations.cli",
    "pricing.open_source"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://forgejo.org",
+    "quote": "--> forgejo beyond coding. we forge. forgejo is a self-hosted lightweight software forge. easy to install and low maintenance, it j"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://forgejo.org",
+    "quote": "00% free software forgejo will always be free and open source software . furthermore we exclusively use free software for our own p"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.api",
+   "integrations.cli"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 2,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 1
+  }
  }
 }

@@ -1,75 +1,75 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "coolify",
-  "name": "Coolify",
-  "description": "Self-hosted platform for deploying applications, databases and static sites onto your own servers with Git-based deploys.",
-  "website": "https://coolify.io",
-  "repository": "https://github.com/coollabsio/coolify",
-  "documentation": null,
-  "categories": [
-    "hosting",
-    "self-hosted",
-    "devops"
+ "$schema_version": "1.0.0",
+ "id": "coolify",
+ "name": "Coolify",
+ "description": "Self-hosted platform for deploying applications, databases and static sites onto your own servers with Git-based deploys.",
+ "website": "https://coolify.io",
+ "repository": "https://github.com/coollabsio/coolify",
+ "documentation": null,
+ "categories": [
+  "hosting",
+  "self-hosted",
+  "devops"
+ ],
+ "tags": [],
+ "capabilities": [
+  "deployment",
+  "self-hosting",
+  "container-management"
+ ],
+ "use_cases": [
+  "deployment",
+  "self-hosting"
+ ],
+ "supported_platforms": [
+  "self-hosted",
+  "docker",
+  "linux"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": false,
+  "data_collection": "minimal"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "heroku",
+  "vercel"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://coolify.io",
+   "https://github.com/coollabsio/coolify"
   ],
-  "tags": [],
-  "capabilities": [
-    "deployment",
-    "self-hosting",
-    "container-management"
-  ],
-  "use_cases": [
-    "deployment",
-    "self-hosting"
-  ],
-  "supported_platforms": [
-    "self-hosted",
-    "docker",
-    "linux"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": false,
-    "data_collection": "minimal"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "heroku",
-    "vercel"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://coolify.io",
-      "https://github.com/coollabsio/coolify"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/coolify.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/coolify.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/coolify.json"
 }

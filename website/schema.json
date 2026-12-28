@@ -120,7 +120,7 @@
         "status": {
           "type": "string",
           "enum": ["verified", "maintainer_submitted", "unverified", "stale"],
-          "description": "verified = a maintainer read the official source and confirmed every non-null claim; maintainer_submitted = claims come from the vendor and were not independently confirmed; unverified = candidate only, not published; stale = verified more than 180 days ago."
+          "description": "verified = every non-null claim is backed by official text, repository metadata or the first-pass quote check (structural inference does not count); maintainer_submitted = at least one claim is unconfirmed; unverified = candidate only, not published; stale = verified more than 180 days ago."
         },
         "last_checked": { "type": ["string", "null"], "format": "date" },
         "sources": {

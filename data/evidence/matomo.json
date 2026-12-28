@@ -1,49 +1,91 @@
 {
-  "id": "matomo",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://matomo.org",
-    "status": 200,
-    "final_url": "https://matomo.org",
-    "title": "Privacy-first analytics you can trust - Analytics Platform - Matomo",
-    "error": "",
-    "elapsed_ms": 213
-  },
-  "github": {
-    "full_name": "matomo-org/matomo",
-    "license": "GPL-3.0",
-    "license_raw": "GNU General Public License v3.0",
-    "archived": false,
-    "stars": 22134,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "analytics",
-      "growth",
-      "hacktoberfest",
-      "intranet",
-      "log",
-      "marketing",
-      "matomo",
-      "mobile",
-      "mysql",
-      "php",
-      "piwik",
-      "privacy",
-      "security",
-      "web-analytics",
-      "website"
-    ],
-    "homepage": "https://matomo.org/",
-    "description": "Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️  – Pull Requests welcome! ",
-    "is_template": false,
-    "language": "PHP"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted",
-    "integrations.api"
+ "id": "matomo",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://matomo.org",
+  "status": 200,
+  "final_url": "https://matomo.org",
+  "title": "Privacy-first analytics you can trust - Analytics Platform - Matomo",
+  "error": "",
+  "elapsed_ms": 213
+ },
+ "github": {
+  "full_name": "matomo-org/matomo",
+  "license": "GPL-3.0",
+  "license_raw": "GNU General Public License v3.0",
+  "archived": false,
+  "stars": 22134,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "analytics",
+   "growth",
+   "hacktoberfest",
+   "intranet",
+   "log",
+   "marketing",
+   "matomo",
+   "mobile",
+   "mysql",
+   "php",
+   "piwik",
+   "privacy",
+   "security",
+   "web-analytics",
+   "website"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://matomo.org/",
+  "description": "Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️  – Pull Requests welcome! ",
+  "is_template": false,
+  "language": "PHP"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted",
+  "integrations.api"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://matomo.org",
+    "quote": "hy matomo? 100% data ownership privacy protection open source flexibility no data sampling gdpr google analytics alternative all fe"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://matomo.org",
+    "quote": "hy matomo? 100% data ownership privacy protection open source flexibility no data sampling gdpr google analytics alternative all fe"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

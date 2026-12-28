@@ -1,70 +1,70 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "yq",
-  "name": "yq",
-  "description": "Command-line YAML, JSON and XML processor with jq-style syntax.",
-  "website": "https://mikefarah.gitbook.io/yq",
-  "repository": "https://github.com/mikefarah/yq",
-  "documentation": null,
-  "categories": [
-    "cli-tools",
-    "data-processing"
+ "$schema_version": "1.0.0",
+ "id": "yq",
+ "name": "yq",
+ "description": "Command-line YAML, JSON and XML processor with jq-style syntax.",
+ "website": "https://mikefarah.gitbook.io/yq",
+ "repository": "https://github.com/mikefarah/yq",
+ "documentation": null,
+ "categories": [
+  "cli-tools",
+  "data-processing"
+ ],
+ "tags": [],
+ "capabilities": [
+  "file-conversion",
+  "cli-access"
+ ],
+ "use_cases": [
+  "data-cleaning",
+  "deployment"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://mikefarah.gitbook.io/yq",
+   "https://github.com/mikefarah/yq"
   ],
-  "tags": [],
-  "capabilities": [
-    "file-conversion",
-    "cli-access"
-  ],
-  "use_cases": [
-    "data-cleaning",
-    "deployment"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://mikefarah.gitbook.io/yq",
-      "https://github.com/mikefarah/yq"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 5 claims quoted from official sources; see data/evidence/yq.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/yq.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 4/5 claims backed; unconfirmed: privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/yq.json"
 }

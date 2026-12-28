@@ -1,45 +1,56 @@
 # Performance and scalability
 
-Measured on the build machine (2 vCPU ARM64, Python 3.14) on 2026-12-28 with
-`python3 scripts/benchmark.py`. Each size uses a throwaway `ADT_ROOT`: real schema, taxonomy,
-docs and collection definitions plus N generated listings (unique ids and URLs, descriptions
-recycled from real entries with a suffix so they stay unique). Nothing synthetic is committed.
-Raw result: `reports/benchmark.json` · table: `reports/benchmark.md`.
+Measured 2026-12-28 on the build machine (2 vCPU Neoverse-N1 ARM64, 11 GB RAM, Python 3.14.9) with
+`python3 scripts/benchmark.py --sizes 1000,10000,50000`. Each size runs the **complete pipeline**
+(validate → export → generate → build site) in a throwaway `ADT_ROOT` with N generated listings.
+Nothing synthetic is committed. Raw: `reports/benchmark.json`.
 
-| Tools | validate | export | generate | build site | pages | site size | exports | MCP median | MCP p95 | validate RSS |
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1,000 | 1.44s | 0.22s | 0.22s | 0.52s | 1,119 | 22.3 MB | 3.8 MB | 3.8 ms | 3.9 ms | 36.8 MB |
-| 10,000 | 13.14s | 2.33s | 1.95s | 7.53s | 10,244 | 215.3 MB | 37.6 MB | 33.8 ms | 38.5 ms | 121.8 MB |
-| 50,000 | 73.99s | 10.68s | 49.60s | not run | — | — | 188.0 MB | 173.8 ms | 184.5 ms | 478.5 MB |
+| Tools | validate | export | generate | build site | pages | site size | exports | MCP median | MCP p95 | validate RSS | site RSS | exit codes |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|:--|
+| 1,000 | 1.45 s | 0.38 s | 0.31 s | 0.70 s | 1,119 | 18.8 MB | 3.6 MB | 3.9 ms | 4.2 ms | 38.5 MB | 69.8 MB | 0/0/0/0 |
+| 10,000 | 13.82 s | 2.75 s | 1.98 s | 5.94 s | 10,244 | 178.7 MB | 35.7 MB | 34.4 ms | 36.7 ms | 122.5 MB | 399.5 MB | 0/0/0/0 |
+| 50,000 | 68.88 s | 54.56 s | 10.00 s | 54.49 s | 50,800 | 907.6 MB | 178.8 MB | 180.6 ms | 186.0 ms | 475.4 MB | 1,879.7 MB | 0/0/0/0 |
 
-The 50,000-tool row skips the site build on purpose: 50k HTML pages in a temporary directory is a
-multi-gigabyte tree with no added information. Site time scales linearly (0.52 s → 7.53 s for
-10x), so the extrapolation is ~38 s, not a measurement.
+Complete 50k pipeline: **≈188 s** wall, all four steps exit 0 (previous audit: the 50k site build was
+never part of the benchmark and, when run by the auditor, exited 1 because `llms.txt` had not been
+generated).
 
-## Bottlenecks found and fixed
+## What changed in the remediation
 
-| Problem | Effect | Fix |
-|---|---|---|
-| `overlapping_names()` compared every pair of listings | O(n²): validation at 10k took **63 s** and most of it was this loop | Bucket names by first/last four characters; substring matches almost always share a bucket. 10k validation: **63 s → 13 s**. Output compared with the naive version on the live catalogue (same 15 warnings). |
-| `schema_errors()` built a new `Draft202012Validator` for every entry | 10k entries re-parsed the schema 10k times | One cached validator (`get_validator()`). |
-| Synthetic benchmark URLs shared one domain | Validation correctly failed on duplicate domains, masking timings | Benchmark now gives each listing a unique domain. |
+| Change | Effect |
+|---|---|
+| `build_site.py` calls `generate.main()` if `llms.txt`/`llms-full.txt` are missing | the isolated 50k build now completes (exit 0); no manual step ordering |
+| Validation gate in `export.py`, `generate.py`, `build_site.py` with a **content-fingerprint stamp** (`exports/.validated.json`) | fail-closed on invalid data without validating three times: 50k validate once (69 s), the other steps reuse the stamp. Export at 50k rose to 54.6 s mainly because it now writes validated output atomically (11 files, ~0.7 GB with the website copies) |
+| `row_html` no longer embeds `data-search`/`data-*` copies of every description | tool/listing HTML shrinks; search payload moved out of HTML |
+| Compact `website/search-index.json` (only fields the filter uses) | 33% of `catalog.json` at 204 tools (115 KB vs 350 KB); at 50k ≈ 60 MB instead of 180 MB for the browser filter |
+| Related tools per page: 5 → 3; compact JSON-LD separators | smaller per-page HTML |
+| 50k site size | 907.6 MB (was 911.6 MB with pre-remediation HTML; the earlier "not run" failure is fixed) |
 
-## What the numbers mean
+## The 500 MB target at 50k
 
-- **10,000 listings**: full validate + export + generate + site build is ~25 s on 2 vCPUs, under
-  500 MB peak for the largest step (site build at 10k: 454 MB observed in the earlier run). That
-  fits comfortably in GitHub Actions' default runners.
-- **Search**: the MCP server loads `exports/tools.json` once (33 MB at 10k, 188 MB at 50k) and does
-  a linear scan. 34 ms median at 10k, 174 ms at 50k. Linear, no index — acceptable for a local
-  stdio tool, and noted as the first thing to change if 50k+ becomes real.
-- **Site size** is dominated by per-tool HTML (about 21 KB per page including the list markup on
-  category pages). GitHub Pages serves 1 GB per site; 10k tools is ~215 MB, 50k would need the
-  paginated build to be split or the tool pages trimmed.
-- **Pagination**: the tools index is split at 72 per page; at 10k that is 139 list pages, all
-  static, each linking prev/next.
+**Not reached: the complete 50k site is 907.6 MB** (50,800 pages, ~18.7 KB each) with peak build RSS
+1.88 GB. Reaching 500 MB would require dropping the per-tool pages or their structured data, which
+the brief rules out ("preserve crawlable, useful individual listing pages"). Facts:
 
-## Not measured
+- GitHub Pages has a ~1 GB published-site limit; 50k listings leaves ~10% headroom, so **the
+  practical ceiling on GitHub Pages is ~50,000 listings**, and 10k (179 MB) is comfortable.
+- Further reduction without quality loss would need a different host (Cloudflare Pages has no 1 GB
+  site limit) or splitting tool pages per category, which breaks stable `/tools/<id>.html` URLs.
+- Recommended scaling past ~25k: keep the dataset (JSON/JSONL/CSV + search index) on Pages, move
+  individual tool pages behind a host with no 1 GB cap, or shard the catalogue into per-category
+  sub-sites.
 
-- Real-world latency through GitHub Pages CDN (nothing deployed while the repository is private).
-- Incremental builds: every script rewrites its whole output. At 204 listings this is fast enough;
-  at 10k the site build is 7.5 s, so incremental rebuilding is not yet worth the complexity.
+## Bottlenecks
+
+- **Validation at 50k: 69 s** — dominated by `jsonschema` per-entry checks (~1.3 ms each). Fine for
+  CI; the stamp avoids repeating it.
+- **Site build at 50k: 54 s, 1.9 GB RSS** — 50k file writes dominate; memory is page HTML held per
+  page, not the whole site.
+- **Export at 50k: 55 s** — serialising and atomically writing ~0.7 GB. It is the next thing to
+  optimise (stream JSONL directly to disk instead of building it in memory).
+- **MCP search: 35 ms median at 10k, 181 ms at 50k** — linear scan, no index. Acceptable locally;
+  the first thing to index past 50k.
+- **Cold start** of the MCP server: ~51 ms (spawn + tools/list).
+
+Not measured: real latency through GitHub Pages (nothing deployed); incremental rebuilds (every
+script rewrites its whole output; the stamp skips validation, not serialisation).

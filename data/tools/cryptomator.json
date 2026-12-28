@@ -1,72 +1,72 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "cryptomator",
-  "name": "Cryptomator",
-  "description": "Client-side encryption for cloud storage folders, available on desktop and mobile.",
-  "website": "https://cryptomator.org",
-  "repository": "https://github.com/cryptomator/cryptomator",
-  "documentation": null,
-  "categories": [
-    "encryption",
-    "desktop-apps",
-    "mobile-apps"
+ "$schema_version": "1.0.0",
+ "id": "cryptomator",
+ "name": "Cryptomator",
+ "description": "Client-side encryption for cloud storage folders, available on desktop and mobile.",
+ "website": "https://cryptomator.org",
+ "repository": "https://github.com/cryptomator/cryptomator",
+ "documentation": null,
+ "categories": [
+  "encryption",
+  "desktop-apps",
+  "mobile-apps"
+ ],
+ "tags": [],
+ "capabilities": [
+  "encryption",
+  "local-processing"
+ ],
+ "use_cases": [
+  "privacy-protection",
+  "backup"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows",
+  "android",
+  "ios"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "GPL-3.0",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": false,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://cryptomator.org",
+   "https://github.com/cryptomator/cryptomator"
   ],
-  "tags": [],
-  "capabilities": [
-    "encryption",
-    "local-processing"
-  ],
-  "use_cases": [
-    "privacy-protection",
-    "backup"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows",
-    "android",
-    "ios"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "GPL-3.0",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": false,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://cryptomator.org",
-      "https://github.com/cryptomator/cryptomator"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence GPL-3.0 from GitHub API; 16788 stars, last push 2026-12-23"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

@@ -1,74 +1,74 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "supabase",
-  "name": "Supabase",
-  "description": "Postgres-based backend platform with authentication, storage, realtime subscriptions and edge functions.",
-  "website": "https://supabase.com",
-  "repository": "https://github.com/supabase/supabase",
-  "documentation": null,
-  "categories": [
-    "databases",
-    "hosting",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "supabase",
+ "name": "Supabase",
+ "description": "Postgres-based backend platform with authentication, storage, realtime subscriptions and edge functions.",
+ "website": "https://supabase.com",
+ "repository": "https://github.com/supabase/supabase",
+ "documentation": null,
+ "categories": [
+  "databases",
+  "hosting",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "database-query",
+  "authentication",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "deployment"
+ ],
+ "supported_platforms": [
+  "web",
+  "docker",
+  "self-hosted",
+  "api"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": true,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "firebase"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://supabase.com",
+   "https://github.com/supabase/supabase"
   ],
-  "tags": [],
-  "capabilities": [
-    "database-query",
-    "authentication",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "deployment"
-  ],
-  "supported_platforms": [
-    "web",
-    "docker",
-    "self-hosted",
-    "api"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": true,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "firebase"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://supabase.com",
-      "https://github.com/supabase/supabase"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 5 claims quoted from official sources; see data/evidence/supabase.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/supabase.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 5/5 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/supabase.json"
 }

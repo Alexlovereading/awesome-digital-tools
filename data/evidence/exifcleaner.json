@@ -5,7 +5,7 @@
   "url": "https://exifcleaner.com",
   "status": 200,
   "final_url": "https://exifcleaner.com",
-  "title": "ExifCleaner \u2014 Metadata, removed.",
+  "title": "ExifCleaner — Metadata, removed.",
   "error": "",
   "elapsed_ms": 769
  },
@@ -95,5 +95,40 @@
   "unsupported": [
    "offline_support"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/szTheory/exifcleaner",
+    "quote": "license=MIT repository=https://github.com/szTheory/exifcleaner"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/szTheory/exifcleaner",
+    "quote": "license=MIT repository=https://github.com/szTheory/exifcleaner"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup",
+   "offline_support",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup",
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 2,
+   "unconfirmed": 3,
+   "new_evidence_this_pass": 0
+  }
  }
 }

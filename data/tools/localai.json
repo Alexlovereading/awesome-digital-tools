@@ -1,70 +1,70 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "localai",
-  "name": "LocalAI",
-  "description": "Drop-in OpenAI-compatible API server for local models covering text, images, audio and embeddings.",
-  "website": "https://localai.io",
-  "repository": "https://github.com/mudler/LocalAI",
-  "documentation": null,
-  "categories": [
-    "local-ai",
-    "llm-infrastructure"
+ "$schema_version": "1.0.0",
+ "id": "localai",
+ "name": "LocalAI",
+ "description": "Drop-in OpenAI-compatible API server for local models covering text, images, audio and embeddings.",
+ "website": "https://localai.io",
+ "repository": "https://github.com/mudler/LocalAI",
+ "documentation": null,
+ "categories": [
+  "local-ai",
+  "llm-infrastructure"
+ ],
+ "tags": [],
+ "capabilities": [
+  "local-processing",
+  "self-hosting",
+  "chat"
+ ],
+ "use_cases": [
+  "agent-orchestration"
+ ],
+ "supported_platforms": [
+  "docker",
+  "linux",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://localai.io",
+   "https://github.com/mudler/LocalAI"
   ],
-  "tags": [],
-  "capabilities": [
-    "local-processing",
-    "self-hosting",
-    "chat"
-  ],
-  "use_cases": [
-    "agent-orchestration"
-  ],
-  "supported_platforms": [
-    "docker",
-    "linux",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://localai.io",
-      "https://github.com/mudler/LocalAI"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 5 claims quoted from official sources; see data/evidence/localai.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/localai.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 5/5 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/localai.json"
 }

@@ -79,5 +79,42 @@
   "unsupported": [
    "privacy.local_processing"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/CorentinTh/it-tools/HEAD/README.md",
+    "quote": "ub.com/corentinth/it-tools/issues/new/choose)! ## self host self host solutions for your homelab **from docker hub:** ```sh docke"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/CorentinTh/it-tools",
+    "quote": "license=GPL-3.0 repository=https://github.com/CorentinTh/it-tools"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/CorentinTh/it-tools",
+    "quote": "license=GPL-3.0 repository=https://github.com/CorentinTh/it-tools"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

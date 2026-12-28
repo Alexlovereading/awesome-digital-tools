@@ -50,7 +50,7 @@
  "claims_unsupported": [
   "no_signup"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -96,5 +96,54 @@
   "nulled": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://localai.io",
+    "quote": "ith one command . install a server with a script, docker or kubernetes, or use the desktop app. backends download the first ti"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://localai.io",
+    "quote": "eech, images, video and music. try the api &rarr; api docs &rarr; python copy 1 from openai import openai 2 client = openai( bas"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://localai.io",
+    "quote": "for you image model engine picked for you builds your machine can run are ranked first. everything new . projects files, notes and"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/mudler/LocalAI",
+    "quote": "license=MIT repository=https://github.com/mudler/LocalAI"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/mudler/LocalAI",
+    "quote": "license=MIT repository=https://github.com/mudler/LocalAI"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

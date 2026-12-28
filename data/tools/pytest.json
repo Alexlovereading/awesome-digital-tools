@@ -1,66 +1,66 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "pytest",
-  "name": "pytest",
-  "description": "Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem.",
-  "website": "https://pytest.org",
-  "repository": "https://github.com/pytest-dev/pytest",
-  "documentation": null,
-  "categories": [
-    "testing",
-    "developer-tools"
+ "$schema_version": "1.0.0",
+ "id": "pytest",
+ "name": "pytest",
+ "description": "Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem.",
+ "website": "https://pytest.org",
+ "repository": "https://github.com/pytest-dev/pytest",
+ "documentation": null,
+ "categories": [
+  "testing",
+  "developer-tools"
+ ],
+ "tags": [],
+ "capabilities": [],
+ "use_cases": [
+  "testing"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": null,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://pytest.org",
+   "https://github.com/pytest-dev/pytest"
   ],
-  "tags": [],
-  "capabilities": [],
-  "use_cases": [
-    "testing"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": null,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://pytest.org",
-      "https://github.com/pytest-dev/pytest"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 4/5; unconfirmed: integrations.cli"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/pytest.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 3/5 claims backed; unconfirmed: integrations.cli, privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/pytest.json"
 }

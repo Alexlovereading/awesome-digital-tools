@@ -1,72 +1,72 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "formbricks",
-  "name": "Formbricks",
-  "description": "Survey and experience-management platform with in-app micro-surveys, link surveys and an API.",
-  "website": "https://formbricks.com",
-  "repository": "https://github.com/formbricks/formbricks",
-  "documentation": null,
-  "categories": [
-    "customer-support",
-    "marketing",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "formbricks",
+ "name": "Formbricks",
+ "description": "Survey and experience-management platform with in-app micro-surveys, link surveys and an API.",
+ "website": "https://formbricks.com",
+ "repository": "https://github.com/formbricks/formbricks",
+ "documentation": null,
+ "categories": [
+  "customer-support",
+  "marketing",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "self-hosting"
+ ],
+ "use_cases": [
+  "customer-support",
+  "analytics"
+ ],
+ "supported_platforms": [
+  "web",
+  "docker",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "AGPL-3.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "typeform",
+  "surveymonkey"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://formbricks.com",
+   "https://github.com/formbricks/formbricks"
   ],
-  "tags": [],
-  "capabilities": [
-    "self-hosting"
-  ],
-  "use_cases": [
-    "customer-support",
-    "analytics"
-  ],
-  "supported_platforms": [
-    "web",
-    "docker",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "AGPL-3.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "typeform",
-    "surveymonkey"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://formbricks.com",
-      "https://github.com/formbricks/formbricks"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence AGPL-3.0 read from the repository LICENSE file; 13458 stars, last push 2026-12-28"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

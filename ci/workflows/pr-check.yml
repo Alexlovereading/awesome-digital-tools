@@ -1,8 +1,12 @@
 name: submission check
 
-# Runs on pull requests that touch data/. Validates only the files the PR changed,
-# and posts the findings as a PR comment. Never executes contributor-supplied code:
-# the workflow only reads JSON and runs our own scripts.
+# Runs on pull requests that touch data/, collections/ or comparisons/.
+# SECURITY MODEL
+#   * no pull_request_target, no contributor checkout of code;
+#   * git is asked for NUL-delimited paths; scripts/pr_check.py -- a Python allowlist/validator --
+#     reads them, so spaces, quotes and shell metacharacters in filenames are just data;
+#   * only data/tools/<id>.json and data/evidence/<id>.json are accepted; a pull request that mixes
+#     listing data with any other path is rejected so infrastructure changes get their own review.
 on:
   pull_request:
     paths:
@@ -26,47 +30,21 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install --disable-pip-version-check -r requirements-dev.txt
-      - name: Collect changed data files
-        id: changed
+      - name: Collect changed files as NUL-delimited paths
+        env:
+          BASE_REF: ${{ github.base_ref }}
         run: |
-          git fetch --no-tags origin "+refs/heads/${{ github.base_ref }}:refs/remotes/origin/${{ github.base_ref }}"
-          CHANGED=$(git diff --name-only --diff-filter=ACMR "origin/${{ github.base_ref }}...HEAD" -- 'data/tools/*.json' | tr '\n' ' ')
-          echo "files=$CHANGED" >> "$GITHUB_OUTPUT"
-          if [ -z "$CHANGED" ]; then echo "none=true" >> "$GITHUB_OUTPUT"; else echo "none=false" >> "$GITHUB_OUTPUT"; fi
-      - name: Guard — a data-only PR must not touch infrastructure
+          git fetch --no-tags origin "+refs/heads/${BASE_REF}:refs/remotes/origin/${BASE_REF}"
+          git diff -z --name-only --diff-filter=ACMR "origin/${BASE_REF}...HEAD" > /tmp/changed.z
+          git diff -z --name-only "origin/${BASE_REF}...HEAD" > /tmp/all-changed.z
+      - name: Validate listing data only
         run: |
-          INFRA=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD" | grep -E '^(scripts/|schema/|tests/|\.github/|ci/)' || true)
-          if [ -n "$INFRA" ] && [ "${{ steps.changed.outputs.none }}" = "false" ]; then
-            echo "::error::This PR changes listings and infrastructure together. Split it: listing data is reviewed on its own."
-            echo "$INFRA"
-            exit 1
-          fi
-      - name: Validate changed listings
-        if: steps.changed.outputs.none == 'false'
-        run: |
-          fail=0
-          : > /tmp/validate.log
-          for f in ${{ steps.changed.outputs.files }}; do
-            echo "== $f" | tee -a /tmp/validate.log
-            python3 scripts/validate.py --entry "$f" 2>&1 | tee -a /tmp/validate.log || fail=1
-          done
-          exit $fail
+          python3 scripts/pr_check.py --changed /tmp/changed.z --all-changed /tmp/all-changed.z \
+            --log /tmp/validate.log --comment /tmp/comment.md
       - name: Comment the findings on the pull request
         if: always() && github.event.pull_request.head.repo.full_name == github.repository
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          {
-            echo "### Listing check"
-            echo ""
-            echo '```'
-            head -60 /tmp/validate.log 2>/dev/null || echo "(no listing files changed)"
-            echo '```'
-            echo ""
-            echo "Run the same check locally: \`python3 scripts/validate.py --entry <file>\`"
-          } > /tmp/comment.md
-          gh pr comment "${{ github.event.pull_request.number }}" --body-file /tmp/comment.md || true
-      - name: Report
-        if: always()
-        run: |
-          echo "Changed data files: ${{ steps.changed.outputs.files || 'none' }}"
+          if [ -s /tmp/comment.md ]; then gh pr comment "$PR_NUMBER" --body-file /tmp/comment.md || true; fi

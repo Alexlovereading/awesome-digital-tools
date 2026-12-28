@@ -45,7 +45,7 @@ def main() -> int:
             page = ctx.new_page()
             page.goto(BASE + "/", wait_until="networkidle")
             before = page.get_attribute("html", "data-theme")
-            page.click("#theme-toggle")
+            page.click(".js-theme-toggle")
             after = page.get_attribute("html", "data-theme")
             out["checks"]["theme_toggle"] = bool(before != after and after)
             ctx.close()

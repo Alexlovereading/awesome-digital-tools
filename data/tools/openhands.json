@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "openhands",
-  "name": "OpenHands",
-  "description": "Open-source software engineering agent that runs in a sandboxed container with a browser, shell and editor.",
-  "website": "https://all-hands.dev",
-  "repository": "https://github.com/OpenHands/OpenHands",
-  "documentation": null,
-  "categories": [
-    "ai-agents",
-    "ai-coding"
+ "$schema_version": "1.0.0",
+ "id": "openhands",
+ "name": "OpenHands",
+ "description": "Open-source software engineering agent that runs in a sandboxed container with a browser, shell and editor.",
+ "website": "https://all-hands.dev",
+ "repository": "https://github.com/OpenHands/OpenHands",
+ "documentation": null,
+ "categories": [
+  "ai-agents",
+  "ai-coding"
+ ],
+ "tags": [],
+ "capabilities": [
+  "code-generation",
+  "browser-automation",
+  "container-management"
+ ],
+ "use_cases": [
+  "code-review",
+  "debugging"
+ ],
+ "supported_platforms": [
+  "docker",
+  "linux",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://all-hands.dev",
+   "https://github.com/All-Hands-AI/OpenHands"
   ],
-  "tags": [],
-  "capabilities": [
-    "code-generation",
-    "browser-automation",
-    "container-management"
-  ],
-  "use_cases": [
-    "code-review",
-    "debugging"
-  ],
-  "supported_platforms": [
-    "docker",
-    "linux",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://all-hands.dev",
-      "https://github.com/All-Hands-AI/OpenHands"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 5 claims quoted from official sources; see data/evidence/openhands.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/openhands.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 5/5 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/openhands.json"
 }

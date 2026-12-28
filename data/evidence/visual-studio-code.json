@@ -1,40 +1,89 @@
 {
-  "id": "visual-studio-code",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://code.visualstudio.com",
-    "status": 200,
-    "final_url": "https://code.visualstudio.com",
-    "title": "Visual Studio Code - Build what comes next",
-    "error": "",
-    "elapsed_ms": 775
-  },
-  "github": {
-    "full_name": "microsoft/vscode",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 194787,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "editor",
-      "electron",
-      "microsoft",
-      "typescript",
-      "visual-studio-code"
-    ],
-    "homepage": "https://code.visualstudio.com",
-    "description": "Visual Studio Code",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "visual-studio-code",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://code.visualstudio.com",
+  "status": 200,
+  "final_url": "https://code.visualstudio.com",
+  "title": "Visual Studio Code - Build what comes next",
+  "error": "",
+  "elapsed_ms": 775
+ },
+ "github": {
+  "full_name": "microsoft/vscode",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 194787,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "editor",
+   "electron",
+   "microsoft",
+   "typescript",
+   "visual-studio-code"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://code.visualstudio.com",
+  "description": "Visual Studio Code",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://code.visualstudio.com",
+    "quote": "codex. learn more about models and harnesses the open source platform to write code by hand or out loud , run it in the terminal ,"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://code.visualstudio.com",
+    "quote": "codex. learn more about models and harnesses the open source platform to write code by hand or out loud , run it in the terminal ,"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

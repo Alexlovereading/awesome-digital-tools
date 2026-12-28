@@ -73,5 +73,44 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/janhq/jan",
+    "quote": "open source alternative to chatgpt that runs 100% offline on your computer. chatgpt gpt llamacpp llm localai open-source self-h"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.jan.ai/",
+    "quote": "tice**.\\n\\n### security\\n\\n- **links in chat open in your browser.** links in model replies, tool results, model cards and release note"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.jan.ai/",
+    "quote": "jan - open-source chatgpt replacement jan jan jan desktop jan agent research docs compa"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup"
+  ],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

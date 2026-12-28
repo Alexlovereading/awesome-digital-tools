@@ -68,5 +68,35 @@
   "unsupported": [
    "integrations.api"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/renovatebot/renovate",
+    "quote": "license=AGPL-3.0 repository=https://github.com/renovatebot/renovate"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/renovatebot/renovate",
+    "quote": "license=AGPL-3.0 repository=https://github.com/renovatebot/renovate"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.api"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 2,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

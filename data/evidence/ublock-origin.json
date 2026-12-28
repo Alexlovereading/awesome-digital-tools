@@ -74,5 +74,42 @@
   "unsupported": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://ublockorigin.com",
+    "quote": "nner ads, advertising scripts, and many video ads in your browser. blocking depends on the website and current filters; no ad blocker c"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/gorhill/uBlock",
+    "quote": "license=GPL-3.0 repository=https://github.com/gorhill/uBlock"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/gorhill/uBlock",
+    "quote": "license=GPL-3.0 repository=https://github.com/gorhill/uBlock"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

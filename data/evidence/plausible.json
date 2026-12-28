@@ -58,7 +58,7 @@
    {
     "claim": "self_hosted",
     "supported": true,
-    "quote": "-google-analytics). available in managed cloud or self-hosted community edition. - \ud83d\udd10 [privacy-focused](https://plausible.io/privacy",
+    "quote": "-google-analytics). available in managed cloud or self-hosted community edition. - 🔐 [privacy-focused](https://plausible.io/privacy",
     "source": "https://raw.githubusercontent.com/plausible/analytics/HEAD/README.md",
     "kind": "quote"
    },
@@ -87,5 +87,42 @@
   "unsupported": [
    "integrations.api"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/plausible/analytics/HEAD/README.md",
+    "quote": "-google-analytics). available in managed cloud or self-hosted community edition. - 🔐 [privacy-focused](https://plausible.io/privacy"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/plausible/analytics",
+    "quote": "license=AGPL-3.0 repository=https://github.com/plausible/analytics"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/plausible/analytics",
+    "quote": "license=AGPL-3.0 repository=https://github.com/plausible/analytics"
+   }
+  ],
+  "unconfirmed": [
+   "integrations.api"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

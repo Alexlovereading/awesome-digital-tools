@@ -91,5 +91,52 @@
   "unsupported": [
    "offline_support"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/micro-editor/micro/HEAD/README.md",
+    "quote": "ou can install micro using homebrew on mac: ```sh brew install micro ``` **note for mac:** all micro keybindings use the control or"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/micro-editor/micro",
+    "quote": "license=MIT repository=https://github.com/micro-editor/micro"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/micro-editor/micro",
+    "quote": "license=MIT repository=https://github.com/micro-editor/micro"
+   }
+  ],
+  "unconfirmed": [
+   "offline_support",
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 6,
+   "supported": 4,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 0
+  }
  }
 }

@@ -1,73 +1,73 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "scriptiii",
-  "name": "Scriptiii",
-  "description": "Browser-based utility suite of 204 tools for images, PDFs, lookups, calculators and developer formats, with processing done in the tab and no accounts.",
-  "website": "https://scriptiii.com",
-  "repository": null,
-  "documentation": null,
-  "categories": [
-    "browser-utilities",
-    "file-converters"
-  ],
-  "tags": [],
-  "capabilities": [
-    "local-processing",
-    "file-conversion",
-    "compression",
-    "text-generation"
-  ],
-  "use_cases": [
-    "file-conversion",
-    "automation"
-  ],
-  "supported_platforms": [
-    "web"
-  ],
-  "pricing": {
-    "model": "free",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "Maintained by the author of this directory; browser-only, so very large files depend on device memory."
-    ]
-  },
-  "open_source": false,
-  "license": "Proprietary",
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": true,
-    "account_required": false,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "scriptiii",
+ "name": "Scriptiii",
+ "description": "Browser-based utility suite of 204 tools for images, PDFs, lookups, calculators and developer formats, with processing done in the tab and no accounts.",
+ "website": "https://scriptiii.com",
+ "repository": null,
+ "documentation": null,
+ "categories": [
+  "browser-utilities",
+  "file-converters"
+ ],
+ "tags": [],
+ "capabilities": [
+  "local-processing",
+  "file-conversion",
+  "compression",
+  "text-generation"
+ ],
+ "use_cases": [
+  "file-conversion",
+  "automation"
+ ],
+ "supported_platforms": [
+  "web"
+ ],
+ "pricing": {
+  "model": "free",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "Maintained by the author of this directory; browser-only, so very large files depend on device memory."
+   "Maintained by the author of this directory; browser-only, so very large files depend on device memory."
+  ]
+ },
+ "open_source": false,
+ "license": "Proprietary",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": true,
+  "account_required": false,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Maintained by the author of this directory; browser-only, so very large files depend on device memory."
+ ],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://scriptiii.com"
   ],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://scriptiii.com"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/scriptiii.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": true,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/scriptiii.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": true,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/scriptiii.json"
 }

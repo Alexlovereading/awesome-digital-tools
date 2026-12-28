@@ -47,5 +47,22 @@
    "privacy.local_processing",
    "pricing.free"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [],
+  "unconfirmed": [
+   "integrations.api",
+   "privacy.local_processing",
+   "pricing.free"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 0,
+   "unconfirmed": 3,
+   "new_evidence_this_pass": 0
+  }
  }
 }

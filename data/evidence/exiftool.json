@@ -1,43 +1,92 @@
 {
-  "id": "exiftool",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://exiftool.org",
-    "status": 200,
-    "final_url": "https://exiftool.org",
-    "title": "ExifTool by Phil Harvey",
-    "error": "",
-    "elapsed_ms": 1711
-  },
-  "github": {
-    "full_name": "exiftool/exiftool",
-    "license": "GPL-3.0",
-    "license_raw": "GNU General Public License v3.0",
-    "archived": false,
-    "stars": 5492,
-    "pushed_at": "2026-12-24",
-    "topics": [
-      "api",
-      "cli",
-      "exif",
-      "image-metadata",
-      "iptc",
-      "metadata",
-      "perl",
-      "xmp"
-    ],
-    "homepage": "https://exiftool.org/",
-    "description": "ExifTool meta information reader/writer",
-    "is_template": false,
-    "language": "Perl"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "exiftool",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://exiftool.org",
+  "status": 200,
+  "final_url": "https://exiftool.org",
+  "title": "ExifTool by Phil Harvey",
+  "error": "",
+  "elapsed_ms": 1711
+ },
+ "github": {
+  "full_name": "exiftool/exiftool",
+  "license": "GPL-3.0",
+  "license_raw": "GNU General Public License v3.0",
+  "archived": false,
+  "stars": 5492,
+  "pushed_at": "2026-12-24",
+  "topics": [
+   "api",
+   "cli",
+   "exif",
+   "image-metadata",
+   "iptc",
+   "metadata",
+   "perl",
+   "xmp"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://exiftool.org/",
+  "description": "ExifTool meta information reader/writer",
+  "is_template": false,
+  "language": "Perl"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://exiftool.org",
+    "quote": "nd changing geo data of image files geotagninja : open-source geotagger for windows exifmixer : gui extension for the exiftool comm"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://exiftool.org",
+    "quote": "nd changing geo data of image files geotagninja : open-source geotagger for windows exifmixer : gui extension for the exiftool comm"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

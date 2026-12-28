@@ -1,242 +1,152 @@
-# Final report — Awesome Digital Tools
+# Final report — Awesome Digital Tools (post-remediation)
 
-**Report date:** 2026-12-28 · **State:** private repository, public deployment disabled, nothing
-published or submitted anywhere. One approval is requested at the end.
+**Report date:** 2026-12-28 · **State:** private repository, Pages disabled, nothing published.
+Tested source revision: baseline `a724006` plus the remediation commits on `main` (run
+`git log --oneline a724006..HEAD`); the final pushed SHA is reported in the accompanying message so
+this file does not have to name its own commit.
 
 | | |
 |---|---|
 | Repository | https://github.com/Zer-0ne/awesome-digital-tools |
 | Visibility | **PRIVATE** (`private: true`, `has_pages: false`) |
 | Default branch | `main` |
-| Final commit | `94611db` (`main`); only documentation commits follow the commit named here — `git log -1` is authoritative |
-| Repository ZIP | `../awesome-digital-tools-main.zip` (also `dist/`, git-ignored — see "Artifacts") |
 | Local preview | `python3 -m http.server 8000 --directory website` → http://localhost:8000/ |
-| Licence | code MIT · catalogue data CC0-1.0 |
+| Licence | code MIT · data CC0-1.0 |
 
----
+## 1. What changed since the independent audit
 
-## 1. What this is
+| Audit finding | Resolution | Regression evidence |
+|---|---|---|
+| SEC-1 HIGH: issue body interpolated into shell (`submission.yml:59-60`) | `--event` mode reads `GITHUB_EVENT_PATH` in Python; no `${{ }}` in any `run:`; `parse` job is `contents: read`, `publish` job alone has `contents: write` | `tests/test_remediation.py::TestWorkflowHardening` (scans every run block), `TestIssueEventParsing` |
+| SEC-2: unquoted changed-file list in `pr-check.yml` | `git diff -z` + `scripts/pr_check.py` allowlist (only `data/tools|evidence/<id>.json`), traversal/odd names rejected as data, mixed infra PR rejected | `TestPrCheckPaths` (includes `x;touch pwned;.json`, `$(touch pwned).json`, `../`) |
+| SEC-3: persisted checkout credentials / write on issue trigger | `persist-credentials: false` on every checkout in all six workflows; `permissions: {}` top-level, per-job grants; `gh auth setup-git` only in the publish step | `test_every_checkout_drops_persisted_credentials`, `test_submission_workflow_separates_privileges` |
+| SEC-4: export bypass (invalid data reached exports/MCP) | validation gate on `export.py`, `generate.py`, `build_site.py`; atomic writes; validation stamp (`exports/.validated.json`); MCP refuses unvalidated/tampered exports; compact `search-index.json` goes through the same export | `TestExportGate`, `TestMcpRefusesUnvalidatedExport` |
+| Verification: structural inference counted as verified | pass 3 (`scripts/verify_pass3.py`): 102 structural claims no longer count; 113 `verified`, 91 `maintainer_submitted`, 138 unconfirmed claims listed per listing; the 4 named listings now carry quote evidence for open-source | live tests in `test_catalogue.py` / `test_remediation.py` |
+| No mobile theme toggle | mobile panel has its own toggle (`js-theme-toggle`) | 390 px probe: visible, switches theme |
+| Mobile nav required JS | `<details>`/`<summary>` menu; Escape + outside-click as enhancement | JS-disabled probe: menu opens |
+| Touch targets < 24 px | `.more`, category links, panel links, mobile nav rows 44 px; `.btn` 44 px; pagination 40 px | touch probe: 0 undersized |
+| Incorrect no-JS claims | docs + page copy corrected: listing and pagination are HTML, **filters need JS** | no-JS probe: `?q=pdf` shows 204 tools |
+| MCP input handling (raw `ValueError`, silent invalid flag/category) | strict int/str/enum validation with explicit `invalid_args`, generic errors, no exception text | 5 new MCP tests |
+| 50k site build exited 1 (`llms.txt` missing) | `build_site.ensure_llms()` runs `generate.main()` when absent | 50k benchmark now exit 0 |
+| Coverage 19% | subprocess tracing (`.coveragerc` + `COVERAGE_PROCESS_START`); **81%** total | `TEST_REPORT.md` |
+| No real MCP client | official MCP SDK 2.4.1 client run | `evidence/mcp_sdk_client.json` |
+| Docs contradicted behaviour | all reported contradictions fixed; evidence files exist | this report, `TEST_REPORT.md` |
 
-A curated, machine-readable directory of 204 digital tools — open-source software, developer
-utilities, AI agents, MCP servers, public APIs, self-hosted apps and SaaS. One JSON file per tool
-is the source of truth; the Markdown, JSON, JSONL, CSV, HTML site, `llms.txt` and MCP server are all
-generated from it. Every factual field is either backed by a listed source with a check date, or
-`null` meaning unknown.
+## 2. Acceptance matrix (40 criteria, audited baseline → now)
 
-- `data/tools/*.json` — 204 listings · `data/evidence/*.json` — 204 evidence files
-- `data/candidates/` — 1 unverified candidate, excluded from every output
-- 94 categories (8 groups) in `data/categories.json`; 72 in use; 63 category pages (≥3 listings each)
-- 5 collections, 4 comparisons, 1 embeddable widget, 14-tool read-only MCP server
+| # | Criterion | Before | Now | Evidence |
+|---|---|---|---|---|
+| 1 | Repository exists, correct owner | PASS | PASS | API |
+| 2 | Repository private | PASS | PASS | API |
+| 3 | README complete | PASS | PASS | generated |
+| 4 | Description + topics | PASS | PASS | API, 20 topics |
+| 5 | Licensing documented | PASS | PASS | LICENSE / DATA_LICENSE |
+| 6 | Real, sourced listings | PASS | PASS | 204 listings, 205 evidence |
+| 7 | Unverified separated | PASS | PASS | 1 candidate |
+| 8 | Submission workflow on GitHub | BLOCKED | **BLOCKED** | staged, 0 runs (B-12) |
+| 9 | JSON Schema validation | PASS | PASS | 0 errors |
+| 10 | Duplicate detection | PASS | PASS | tests |
+| 11 | Generated catalogues consistent | PASS | PASS | sha256 exports == site copies |
+| 12 | Static site builds | PASS | PASS | 294 + 404 |
+| 13 | Responsive 320–2560 | PASS | PASS | 143 combos, 0 overflow |
+| 14 | Accessible (automated) | PASS | PASS | axe 0 / 34 |
+| 15 | Accessibility claims accurate | FAIL | **PASS** | see §1 |
+| 16 | Search/filter/pagination | PARTIAL | **PASS** (JS filter; HTML list + pagination; copy says so) | UI audit |
+| 17 | Category/collection/comparison pages | PASS | PASS | 63 + 5 + 4 |
+| 18 | MCP works locally | PASS | PASS | 21 tests |
+| 19 | External MCP client | NOT TESTED | **PASS** | SDK 2.4.1 |
+| 20 | MCP input validation | PARTIAL | **PASS** | strict args |
+| 21 | Security tests | PASS | PASS | 41 security/remediation tests |
+| 22 | Workflow security | FAIL | **PASS** | SEC-1..3 fixed |
+| 23 | Automated tests | PASS | PASS | 128 |
+| 24 | Actions installed/executed | BLOCKED | **BLOCKED** | B-12 |
+| 25 | Branch protection | BLOCKED | **BLOCKED** | B-13 |
+| 26 | Public deployment disabled | PASS | PASS | `has_pages:false` |
+| 27 | No secrets | PASS | PASS (tree) / NOTE history | scans |
+| 28 | No external promotion | PASS | PASS | — |
+| 29 | SEO technical | PASS | PASS | 0 findings |
+| 30 | SEO content depth | PARTIAL | PARTIAL | 204 no docs link, 33 no licence |
+| 31 | llms/AGENTS/datasets | PASS | PASS | synced |
+| 32 | Search Console / IndexNow | BLOCKED | **BLOCKED** | prepared only |
+| 33 | Benchmarks 1k/10k/50k | PASS | PASS | complete pipeline |
+| 34 | 50k vs Pages limit | FAIL risk | PARTIAL | 907.6 MB, ~1 GB limit |
+| 35 | Chromium + Firefox | PASS | PASS | re-run |
+| 36 | WebKit | NOT TESTED | **NOT TESTED** | B-14 |
+| 37 | Coverage | PASS 19% | PASS **81%** | `coverage` |
+| 38 | Docs accurate | PARTIAL | **PASS** | corrected |
+| 39 | Registry metadata | PASS (prepared) | PASS (prepared) | `server.json` |
+| 40 | Launch checklist | PASS | PASS | `LAUNCH_CHECKLIST.md` |
 
-## 2. Status of every acceptance criterion
+Totals: before PASS 27 / PARTIAL 4 / FAIL 3 / BLOCKED 4 / NT 2 → **now PASS 33 · PARTIAL 2 · FAIL 0 · BLOCKED 4 · NOT TESTED 1**.
 
-Marked from evidence in this repository. `PASS` = verified by a test or tool output quoted below.
-
-| # | Criterion | Status | Evidence |
-|---|---|---|---|
-| 1 | Repository exists under the right account | PASS | `Zer-0ne/awesome-digital-tools`, owner confirmed against `/user` |
-| 2 | Repository is private | PASS | API `private: true`, `has_pages: false` |
-| 3 | README complete and professional | PASS | generated, 1,319 words; section test in `tests/test_site.py` |
-| 4 | Description and topics configured | PASS | description + 20 topics set via API |
-| 5 | Licensing documented | PASS | `LICENSE` (MIT), `DATA_LICENSE` (CC0-1.0), README licence section |
-| 6 | Real, supported listings | PASS | 204 listings with evidence files |
-| 7 | Unverified listings separated | PASS | 1 in `data/candidates/`, excluded by `published_tools()` |
-| 8 | Contribution workflow functional | PARTIAL | forms + parser + `submission.yml` written; parser covered by tests; the workflow has never run on GitHub (B-12) |
-| 9 | JSON Schema validation passes | PASS | `scripts/validate.py` → 0 errors |
-| 10 | Duplicate detection works | PASS | name/domain/repo/description tests + lifecycle duplicate case |
-| 11 | Generated catalogues consistent | PASS | drift check in `validate.yml`; export↔data tests |
-| 12 | Static website builds | PASS | 294 pages + 404, 5.7 MB |
-| 13 | Website responsive and accessible | PASS (automated) | axe 0 violations/34 renders; 0 overflow/84 combos; CLS 0.0004; **no screen-reader pass** |
-| 14 | Search and filtering work | PASS | static `?q=` form + client filter over `catalog.json`; exercised in Chromium + Firefox |
-| 15 | MCP server works locally | PASS | 16 tests, 14/14 tools smoke-tested |
-| 16 | Security checks pass or limits documented | PASS | `docs/SECURITY_AUDIT.md` |
-| 17 | Automated tests pass | PASS | **102 tests, 1 skipped** (PyYAML outside venv) |
-| 18 | GitHub Actions configured and tested where possible | **BLOCKED** | 6 workflows written, YAML-valid, SHA-pinned, staged in `ci/workflows/`; token lacks `workflow` scope → never executed, **no run URLs** |
-| 19 | Public deployment disabled | PASS | `pages.yml` is manual-only and refuses private repos |
-| 20 | No secrets committed | PASS | tree scan test; history scan → one third-party public key ID, redacted |
-| 21 | No external promotion | PASS | nothing posted or submitted |
-| 22 | Launch strategy ready | PASS | `LAUNCH_CHECKLIST.md`, `docs/community/` |
-| 23 | Owner review documentation | PASS | this file + status/test/decisions/blockers ledgers |
-| 24 | Branch protection on `main` | **BLOCKED** | GitHub 403: needs public repo or paid plan (B-13) |
-| 25 | Automatic regeneration after merge | PARTIAL | scripts + drift check ready; not executed on Actions (B-12) |
-| 26 | Benchmarks 1k/10k/50k | PASS | `docs/PERFORMANCE.md` |
-| 27 | Chrome, Firefox, WebKit | PARTIAL | Chromium + Firefox pass; **WebKit NOT TESTED** (B-14) |
-| 28 | SEO / AEO / GEO audit | PASS | `docs/SEO_AUDIT.md` — 0 findings |
-| 29 | MCP registry metadata prepared | PASS (prepared only) | `mcp-server/server.json`, `registry.md`, `glama.json`, `pyproject.toml` |
-| 30 | Search Console / IndexNow prepared | PASS (prepared only) | env-driven meta tags; `scripts/indexnow.py` dry-run default |
-| 31 | Changelog / contributors / digest automation | PASS | three scripts + `docs/digests/2026-W53.md` |
-| 32 | Embeddable widget | PASS | `website/assets/widget.js`, `/embed.html` |
-| 33 | Issue forms and templates valid | PASS | 6 forms + config YAML; parser tested against the real form labels |
-
-**Summary:** 25 PASS · 4 PARTIAL · 2 BLOCKED · 1 not tested (WebKit). No FAIL.
-
-## 3. Catalogue
+## 3. Catalogue after verification pass 3
 
 | Metric | Value |
 |---|---:|
-| Reviewed listings | 204 |
-| `verified` (every non-null claim backed by sources) | 148 |
-| `maintainer_submitted` (vendor material only) | 56 |
-| Held-back candidates | 1 (`screaming-frog`, site returns 403 to bots) |
-| `unmaintained` (archived upstream repo, kept with a warning) | 5 |
-| Open source / self-hostable / free to use | 166 / 71 / 195 |
-| MCP-capable | 5 |
-| Categories defined / in use / with a page | 94 / 72 / 63 |
-| Listings with `license: null` | 33 |
-| Listings with `documentation: null` | 204 |
+| Published listings | 204 |
+| `verified` (quote / metadata / pass1 text only) | **113** |
+| `maintainer_submitted` | **91** |
+| Unconfirmed claims | **138**: privacy.local_processing 58, no_signup 30, offline_support 15, integrations.api 14, integrations.cli 13, self_hosted 3, pricing.free 2, pricing.freemium 2, pricing.open_source 1 |
+| Held-back candidates / unmaintained | 1 / 5 |
+| Owner-affiliated | 4 (3 verified, 1 maintainer_submitted; `maintainer_affiliation: true`) |
+| `license: null` / `documentation: null` / `pricing.price: null` | 33 / 204 / 204 |
+| Structural claims excluded this pass | 102 |
 
-Verification is conservative and documented in `docs/METHODOLOGY.md` and `docs/VERIFICATION.md`.
-Two verification passes upgraded 88 listings; the remaining 56 keep `maintainer_submitted` because a
-machine could not confirm every claim on a marketing page. HTTP 200 is never treated as verification.
-The owner's own products (scriptiii.com, metaryo.scriptiii.com, aitools.scriptiii.com,
-fonts.scriptiii.com) are listed under the same rules with `maintainer_affiliation: true` and no
-ranking preference.
+`verified` means every non-null claim is backed by official text, repository metadata or the
+first-pass quote check; a quote is documentation evidence, not hands-on testing.
 
-## 4. Website
+## 4. Tests, coverage, browsers
 
-```
-$ python3 scripts/seo_audit.py
-seo audit: 294 pages, 0 errors, 0 warnings, 0 notes
-$ python3 scripts/a11y_check.py
-axe-core 4.14.1: 34 page renders, 0 with violations
-$ python3 scripts/screenshot_site.py
-overflow incidents: [] count 0
-tools page CLS after filtering: 0.0004 | result count text: 10 tools
-```
+- **128 tests pass** (1 skipped outside `.venv`: PyYAML test). New: 26 (19 remediation + 5 MCP + 2 catalogue).
+- **Coverage 81%** (scripts + mcp-server, subprocess tracing on): export 99, build_site 92, mcp 89,
+  validate 89, generate 88, issue_to_entry 88, pr_check 88, adt 82, net 73.
+- **Chromium PASS · Firefox PASS · WebKit NOT TESTED** (Playwright: host deps missing, needs root).
+- axe-core 4.14.1: 0 violations / 34 renders. 0 document overflow (143 combos). 0 touch targets < 24 px.
+  CLS 0.0004. 0 console errors.
+- **MCP + official SDK 2.4.1**: initialize (protocol 2025-06-18), tools/list (14), ping, search,
+  get_tool, compare_tools, invalid limit → `invalid_args`, invalid flag → `invalid_args`, unknown id
+  → `not_found`, clean close.
+- **Lifecycle e2e** (local, isolated `ADT_ROOT`): submit → invalid rejected → validate → duplicate
+  fails → exports → markdown/llms → site/feed/sitemap → MCP → changelog. No GitHub-hosted run exists.
 
-- Server-rendered static HTML, no framework, no third-party requests, works with JavaScript disabled;
-  structure check (`scripts/html_check.py`) passes on all 295 pages (it caught an `<em>` inside a code
-  span on `docs/agents.html`, fixed in `md_inline`).
-- Light and dark themes (system default + toggle), mobile-first nav, skip link, breadcrumbs,
-  pagination (72 per page), category pages, 5 collections, 4 comparisons, `/recent.html`,
-  `/contribute.html`, `/data/`, `/embed.html`, `/docs/`.
-- Search/filter: static form; with JS, loads `catalog.json` once and filters the whole catalogue.
-- 1200×630 OG card at `website/assets/og.png`; sitemap, Atom feed, robots.
+## 5. Benchmarks (complete pipeline, all exit 0)
 
-### Screenshots (real, from the last build)
+| Tools | validate | export | generate | build site | pages | site | exports | MCP median | site RSS |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1,000 | 1.45 s | 0.38 s | 0.31 s | 0.70 s | 1,119 | 18.8 MB | 3.6 MB | 3.9 ms | 69.8 MB |
+| 10,000 | 13.82 s | 2.75 s | 1.98 s | 5.94 s | 10,244 | 178.7 MB | 35.7 MB | 34.4 ms | 399.5 MB |
+| 50,000 | 68.88 s | 54.56 s | 10.00 s | 54.49 s | 50,800 | 907.6 MB | 178.8 MB | 180.6 ms | 1,879.7 MB |
 
-| Desktop | Mobile | Dark |
-|---|---|---|
-| `assets/screenshots/home-desktop.png` | `assets/screenshots/home-mobile.png` | `assets/screenshots/home-dark.png` |
-| `assets/screenshots/tools-desktop.png` | `assets/screenshots/tools-mobile.png` | `assets/screenshots/tool-bruno-dark.png` |
-| `assets/screenshots/tool-bruno.png` | `assets/screenshots/category-api-testing.png` | `assets/screenshots/home-wide.png` (2560 px) |
-| `assets/screenshots/comparison-postman.png` | `assets/screenshots/collection-mcp.png` | `assets/screenshots/data.png` |
-| `assets/screenshots/contribute.png` | `assets/screenshots/embed.png` | `assets/screenshots/docs-agents.png` |
+50k complete pipeline ≈ 188 s. The 500 MB site target is **not** met (907.6 MB) without dropping
+per-tool pages; GitHub Pages' ~1 GB cap makes ~50k the practical ceiling. Details and scaling options:
+`docs/PERFORMANCE.md`.
 
-Machine report: `assets/screenshots/report.json` (15 renders, 0 overflow, 0 console errors).
+## 6. MCP, security, SEO
 
-## 5. SEO, AEO and GEO
+- MCP: 14 read-only tools, strict input validation, deterministic order, no write tools, refuses
+  unvalidated exports. Registry metadata prepared (`server.json`, `glama.json`, `pyproject.toml`),
+  nothing published.
+- Security: `docs/SECURITY_AUDIT.md` (incl. remediation table). `pip-audit` clean; tree secret scan 0;
+  history scan: 0 tokens, one public third-party AWS key *ID* (commit `e086d86`, redacted at HEAD; it
+  is an access key ID only, no secret key).
+- SEO/AEO/GEO: `docs/SEO_AUDIT.md` — 294 indexable pages, 0 duplicate/missing titles or descriptions,
+  canonicals correct, 0 broken links, 0 orphan pages, JSON-LD valid and matching visible content,
+  robots.txt allows 6 named AI crawlers, sitemap = indexable set, `llms.txt`/`llms-full.txt` synced.
+  Visibility is **not measured** (nothing deployed): 0 views/clones, 0 stars.
 
-- Unique titles (≤60 chars) and descriptions (50–160) on all 294 pages; canonicals; one H1 per page.
-- JSON-LD actually emitted: WebSite+SearchAction ×1, BreadcrumbList ×293, CollectionPage ×67,
-  ItemList ×55, SoftwareApplication ×204, FAQPage ×9 — all describing visible content.
-- `robots.txt` allows search engines and AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot,
-  PerplexityBot, Google-Extended, Applebot-Extended) and points to the sitemap.
-- `/llms.txt` (index) and `/llms-full.txt` (whole catalogue), `AGENTS.md`, `catalog.json|jsonl|csv`,
-  `schema.json`, `categories.json` at stable site-root URLs.
-- No rankings or citations are claimed; nothing is deployed yet. Full audit: `docs/SEO_AUDIT.md`.
+## 7. Remaining blockers and owner-only actions
 
-## 6. MCP and agent ecosystem
+B-1 approval (visibility, Pages), B-12 `workflow` scope (workflows staged, 0 runs), B-13 branch
+protection (403 private free plan), B-2/3/4 Search Console & registry (need public URL), B-14 WebKit
+deps, B-15 repo Actions hardening setting (owner UI), B-16 50k hosting decision.
+Full table: `BLOCKERS.md`.
 
-- `mcp-server/server.py` — stdio JSON-RPC 2.0, standard library only, 14 read-only tools.
-- Natural-language matching: intent phrases (free / open source / self-hosted / no signup / mcp)
-  become filters and are removed from the ranked terms; stemming; stop-words; exact category boost;
-  deterministic ordering `(-score, name, id)`.
-  `"api testing"` → bruno, hoppscotch, httpie, insomnia, postman; `"pdf metadata remover"` → pdfjs,
-  pdfcpu, qpdf, stirling-pdf; `"self hosted analytics"` → plausible, matomo, posthog, umami.
-- 14/14 tools answered in a smoke run; JSON-RPC shapes validated in tests.
-- Publication metadata prepared, nothing published (official registry is in preview and needs a
-  PyPI package or a public remote; see `mcp-server/registry.md`).
+## 8. Launch request
 
-## 7. Security
-
-`docs/SECURITY_AUDIT.md`. Highlights: `pip-audit` no vulnerabilities; 22 security tests; CSV
-formula-injection neutralised on export; 15 blocked SSRF targets (loopback, private, metadata,
-IPv6); prompt-injection/zero-width/base64 scan on submissions; all output HTML-escaped; CSP `<meta>`
-on every page; workflows SHA-pinned, least privilege, no `pull_request_target`, no contributor code
-executed. Known limits: meta CSP cannot set `frame-ancestors`; DNS-rebinding window in the link
-checker; no external pentest; workflows never ran.
-
-## 8. Performance
-
-| Tools | validate | export | generate | build site | site size | MCP median |
-|---:|---:|---:|---:|---:|---:|---:|
-| 1,000 | 1.44 s | 0.22 s | 0.22 s | 0.52 s | 22.3 MB | 3.8 ms |
-| 10,000 | 13.14 s | 2.33 s | 1.95 s | 7.53 s | 215.3 MB | 33.8 ms |
-| 50,000 | 73.99 s | 10.68 s | 49.60 s | not run | — | 173.8 ms |
-
-Fixed in this pass: O(n²) near-name check (10k validation 63 s → 13 s), validator re-instantiated per
-entry, duplicate-domain bug in the benchmark harness. Details: `docs/PERFORMANCE.md`.
-
-## 9. Competitor research (measured, not estimated)
-
-23 repositories via the GitHub API on 2026-12-28, plus 10 search queries and 20 low-star/active
-projects: `such as sindresorhus/awesome` (559,717 stars), `public-apis/public-apis` (506,746),
-`awesome-selfhosted/awesome-selfhosted` (350,658), `punkpeye/awesome-mcp-servers` (99,668),
-`modelcontextprotocol/servers` (93,258), and the Glama directory at 154,160 MCP servers.
-Findings, white space (structured per-tool data, verification with dates, machine-readable exports,
-MCP access) and sources: `research/COMPETITOR_ANALYSIS.md`, `research/COMPETITIVE_MATRIX.csv`,
-`research/KEYWORD_RESEARCH.md`, `research/GITHUB_DISCOVERY.md`, `research/AI_DISCOVERY.md`,
-`research/GROWTH_OPPORTUNITIES.md`, `research/SOURCES.md`.
-
-## 10. Artifacts, commits, actions
-
-- Repository at `70219a34c377`; full history since 2026-12-28; workflows staged in `ci/workflows/` (B-12).
-- ZIP without `.git`, `.venv`, caches and secrets: see §12.
-- **GitHub Actions run URLs: none.** The six workflows cannot be installed with the current token
-  (`repo` scope only). This is the single largest unverified area.
-
-## 11. Remaining blockers and issues
-
-| ID | Issue | Owner action |
-|---|---|---|
-| B-1 | Public launch, visibility, Pages | **approval** |
-| B-12 | Workflows staged, token lacks `workflow` scope | **yes** — add scope |
-| B-13 | Branch protection needs public repo or paid plan | after B-1 |
-| B-2/3/4 | Search Console, official MCP Registry, Glama | after B-1 (+ PyPI account for B-3) |
-| B-5 | AI citation baseline (120 prompts recorded as `null`) | after B-1 |
-| B-6/7/8 | 1 candidate held, 33 licences unknown, 56 maintainer-submitted | contributor updates |
-| B-14 | WebKit not tested | needs root to install libs, or a macOS runner |
-
-## 12. Local preview and verification commands
-
-```bash
-python3 -m http.server 8000 --directory website      # http://localhost:8000/
-python3 scripts/validate.py                          # 0 errors, 15 warnings
-python3 scripts/export.py && python3 scripts/generate.py && python3 scripts/build_site.py
-python3 scripts/seo_audit.py                         # 294 pages, 0 findings
-python3 scripts/screenshot_site.py                   # needs the server on :8123
-python3 scripts/a11y_check.py                        # needs axe-core at ~/.cache/axe or AXE_PATH
-python3 scripts/cross_browser_check.py
-python3 scripts/benchmark.py --sizes 1000,10000
-python3 -m unittest discover -s tests                # 102 tests
-printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | python3 mcp-server/server.py
-```
-
-## 13. Estimated operating cost
-
-| Item | Cost |
-|---|---|
-| GitHub private repo, Actions minutes, Pages hosting | $0 (free plan; public repo has unlimited Actions for standard runners, Pages 1 GB) |
-| Domain (optional) | only if a custom domain is added |
-| MCP server | runs locally on the user's machine; no hosting |
-| Data pipeline | no database, no paid API, one Python dependency (`jsonschema`, dev + CI only) |
-| Search Console, Bing Webmaster, IndexNow | $0 |
-| PyPI / npm (for the MCP package) | $0 |
-| **Total** | **$0/month** |
-
-## 14. Launch checklist
-
-See `LAUNCH_CHECKLIST.md` — the public steps (visibility, workflow install, Pages, Search Console,
-registry, community posts) are written out there in order and none of them has been executed.
-
-## 15. Owner approval requested
-
-Everything executable without a public launch is done, tested and committed. The next action is a
-public one and needs your explicit approval:
+Everything executable without a public launch is done, tested and committed. The next step is public:
 
 1. make `Zer-0ne/awesome-digital-tools` public,
-2. enable GitHub Pages (workflow-driven, `workflow_dispatch`),
-3. allow the MCP server to be published (PyPI) and listed in the official registry / Glama.
+2. install the workflows (needs `workflow` scope) and enable Pages,
+3. publish the MCP package / list it in the registry after review.
 
-**Nothing will change visibility, deploy, publish or post until you say so.**
+**No visibility change, deploy, publish or post will happen until you approve.**

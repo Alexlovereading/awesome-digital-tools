@@ -5,7 +5,7 @@
   "url": "https://github.com/punkpeye/awesome-mcp-servers",
   "status": 200,
   "final_url": "https://github.com/punkpeye/awesome-mcp-servers",
-  "title": "GitHub - punkpeye/awesome-mcp-servers: A collection of MCP servers. \u00b7 GitHub",
+  "title": "GitHub - punkpeye/awesome-mcp-servers: A collection of MCP servers. · GitHub",
   "error": "",
   "elapsed_ms": 776
  },
@@ -61,5 +61,35 @@
   "unsupported": [
    "no_signup"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/punkpeye/awesome-mcp-servers",
+    "quote": "license=MIT repository=https://github.com/punkpeye/awesome-mcp-servers"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/punkpeye/awesome-mcp-servers",
+    "quote": "license=MIT repository=https://github.com/punkpeye/awesome-mcp-servers"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 2,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

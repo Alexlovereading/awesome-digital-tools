@@ -5,7 +5,7 @@
   "url": "https://github.com/sharkdp/hyperfine",
   "status": 200,
   "final_url": "https://github.com/sharkdp/hyperfine",
-  "title": "GitHub - sharkdp/hyperfine: A command-line benchmarking tool \u00b7 GitHub",
+  "title": "GitHub - sharkdp/hyperfine: A command-line benchmarking tool · GitHub",
   "error": "",
   "elapsed_ms": 859
  },
@@ -79,5 +79,51 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/sharkdp/hyperfine",
+    "quote": "a command-line benchmarking tool topics benchmark cli command-line rust terminal tool resources readme apache-2.0, mit lice"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/sharkdp/hyperfine",
+    "quote": "e rust terminal tool resources readme apache-2.0, mit licenses found cite this repository activity stars 29.6k stars watche"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/sharkdp/hyperfine",
+    "quote": "license=Apache-2.0 repository=https://github.com/sharkdp/hyperfine"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [
+   "privacy.local_processing"
+  ],
+  "totals": {
+   "claims": 5,
+   "supported": 4,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

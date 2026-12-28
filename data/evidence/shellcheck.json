@@ -1,41 +1,90 @@
 {
-  "id": "shellcheck",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.shellcheck.net",
-    "status": 200,
-    "final_url": "https://www.shellcheck.net",
-    "title": "ShellCheck &ndash; shell script analysis tool",
-    "error": "",
-    "elapsed_ms": 744
-  },
-  "github": {
-    "full_name": "koalaman/shellcheck",
-    "license": "GPL-3.0",
-    "license_raw": "GNU General Public License v3.0",
-    "archived": false,
-    "stars": 40617,
-    "pushed_at": "2026-12-09",
-    "topics": [
-      "bash",
-      "developer-tools",
-      "haskell",
-      "linter",
-      "shell",
-      "static-analysis"
-    ],
-    "homepage": "https://www.shellcheck.net",
-    "description": "ShellCheck, a static analysis tool for shell scripts",
-    "is_template": false,
-    "language": "Haskell"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "shellcheck",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.shellcheck.net",
+  "status": 200,
+  "final_url": "https://www.shellcheck.net",
+  "title": "ShellCheck &ndash; shell script analysis tool",
+  "error": "",
+  "elapsed_ms": 744
+ },
+ "github": {
+  "full_name": "koalaman/shellcheck",
+  "license": "GPL-3.0",
+  "license_raw": "GNU General Public License v3.0",
+  "archived": false,
+  "stars": 40617,
+  "pushed_at": "2026-12-09",
+  "topics": [
+   "bash",
+   "developer-tools",
+   "haskell",
+   "linter",
+   "shell",
+   "static-analysis"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://www.shellcheck.net",
+  "description": "ShellCheck, a static analysis tool for shell scripts",
+  "is_template": false,
+  "language": "Haskell"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.shellcheck.net/",
+    "quote": "; cjgibson &#8226; celebian &#8226; llc.org loves open source &#8226; bestkru wiki sitemap"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.shellcheck.net/",
+    "quote": "; cjgibson &#8226; celebian &#8226; llc.org loves open source &#8226; bestkru wiki sitemap"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

@@ -53,5 +53,44 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://lmstudio.ai/pricing",
+    "quote": "cal llms using llama.cpp and mlx state-of-the-art offline voice transcription lm link for up to 5 devices limited web search do"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://lmstudio.ai",
+    "quote": "real time. your voice and audio data is processed locally and never leaves your device. supports multiple languages. natively l"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://lmstudio.ai/pricing",
+    "quote": "ence is us-hosted, with zero data retention (zdr) free $ 0 run local llms on your machine includes: bionic agent run local l"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup"
+  ],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

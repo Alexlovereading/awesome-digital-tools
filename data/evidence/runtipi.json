@@ -1,36 +1,71 @@
 {
-  "id": "runtipi",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://runtipi.io",
-    "status": 200,
-    "final_url": "https://runtipi.io",
-    "title": "Runtipi | Homeserver management made easy",
-    "error": "",
-    "elapsed_ms": 22
-  },
-  "github": {
-    "full_name": "runtipi/runtipi",
-    "license": "GPL-3.0",
-    "license_raw": "GNU General Public License v3.0",
-    "archived": false,
-    "stars": 9789,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "homeserver",
-      "linux",
-      "self-hosted"
-    ],
-    "homepage": "https://www.runtipi.io/",
-    "description": "Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "runtipi",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://runtipi.io",
+  "status": 200,
+  "final_url": "https://runtipi.io",
+  "title": "Runtipi | Homeserver management made easy",
+  "error": "",
+  "elapsed_ms": 22
+ },
+ "github": {
+  "full_name": "runtipi/runtipi",
+  "license": "GPL-3.0",
+  "license_raw": "GNU General Public License v3.0",
+  "archived": false,
+  "stars": 9789,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "homeserver",
+   "linux",
+   "self-hosted"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://www.runtipi.io/",
+  "description": "Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://runtipi.io",
+    "quote": "igurations. runtipi is your all-in-one, free, and open-source solution for managing self-hosted apps with ease. install and update"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://runtipi.io",
+    "quote": "igurations. runtipi is your all-in-one, free, and open-source solution for managing self-hosted apps with ease. install and update"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

@@ -182,17 +182,55 @@ def build_entry(fields: dict[str, str], author: str) -> tuple[dict, list[str]]:
     return entry, problems
 
 
+MAX_BODY_CHARS = 40_000
+
+
+def read_event(event_path: str) -> tuple[str, str]:
+    """Extract the issue body and author login from a GitHub event JSON file.
+
+    Nothing in the event is trusted: values are length-capped, coerced to str and the login is
+    restricted to GitHub's own character set. The file path comes from GITHUB_EVENT_PATH and is
+    read as data; no value from it is ever passed to a shell.
+    """
+    try:
+        event = json.loads(Path(event_path).read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return "", ""
+    issue = event.get("issue") if isinstance(event, dict) else None
+    if not isinstance(issue, dict):
+        return "", ""
+    body = issue.get("body")
+    body = body[:MAX_BODY_CHARS] if isinstance(body, str) else ""
+    user = issue.get("user") or {}
+    login = user.get("login") if isinstance(user, dict) else ""
+    login = re.sub(r"[^A-Za-z0-9-]", "", login)[:39] if isinstance(login, str) else ""
+    return body, login
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--body", required=True, help="path to a file containing the issue body")
+    ap.add_argument("--body", help="path to a file containing the issue body")
+    ap.add_argument("--event", help="GitHub event JSON path (issue.opened): reads issue.body and issue.user.login")
     ap.add_argument("--author", default="", help="GitHub login of the issue author")
     ap.add_argument("--out", default="", help="directory to write the entry into")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
 
-    body = Path(args.body).read_text(encoding="utf-8")
+    if args.event:
+        body, author = read_event(args.event)
+        author = author or args.author
+    elif args.body:
+        body = Path(args.body).read_text(encoding="utf-8")[:MAX_BODY_CHARS]
+        author = args.author
+    else:
+        ap.error("one of --body or --event is required")
+        return 2
+    if len(body) > MAX_BODY_CHARS:
+        print(json.dumps({"problems": [f"Issue body is longer than {MAX_BODY_CHARS} characters."],
+                          "entry": {"id": "", "name": "", "categories": []}}, indent=2))
+        return 1
     fields = parse_issue_body(body)
-    entry, problems = build_entry(fields, args.author)
+    entry, problems = build_entry(fields, author)
 
     print(json.dumps({"problems": problems, "entry": entry}, indent=2, ensure_ascii=False))
     if problems:

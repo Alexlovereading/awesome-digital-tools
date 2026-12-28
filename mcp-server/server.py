@@ -291,16 +291,71 @@ def err(message: str, code: str = "error") -> dict[str, Any]:
     return {"content": [{"type": "text", "text": json.dumps({"error": code, "message": message}, ensure_ascii=False)}], "isError": True}
 
 
+VALID_FLAGS = {"", "free", "open_source", "self_hosted", "no_signup", "api", "mcp"}
+VALID_PRICING = {"", "free", "freemium", "open_source", "paid", "free_trial", "contact_sales", "unknown"}
+
+
+def _int_arg(args: dict[str, Any], key: str, default: int, lo: int, hi: int) -> tuple[int | None, str | None]:
+    """Strict integer argument: rejects bools, strings, floats and out-of-range values."""
+    value = args.get(key, default)
+    if value is None:
+        return default, None
+    if isinstance(value, bool) or not isinstance(value, int):
+        return None, f"'{key}' must be an integer"
+    if value < lo or value > hi:
+        return None, f"'{key}' must be between {lo} and {hi}"
+    return value, None
+
+
+def _str_arg(args: dict[str, Any], key: str) -> tuple[str, str | None]:
+    value = args.get(key, "")
+    if value is None:
+        return "", None
+    if not isinstance(value, str):
+        return "", f"'{key}' must be a string"
+    return value, None
+
+
 def call_tool(cat: Catalog, name: str, args: dict[str, Any]) -> dict[str, Any]:
-    args = args or {}
-    limit = args.get("limit") or DEFAULT_LIMIT
-    offset = args.get("offset") or 0
+    if not isinstance(args, dict):
+        return err("arguments must be an object", "invalid_args")
+    limit, bad = _int_arg(args, "limit", DEFAULT_LIMIT, 1, MAX_LIMIT)
+    if bad:
+        return err(bad, "invalid_args")
+    offset, bad = _int_arg(args, "offset", 0, 0, 1_000_000)
+    if bad:
+        return err(bad, "invalid_args")
+    query, bad = _str_arg(args, "query")
+    if bad:
+        return err(bad, "invalid_args")
+    if len(query) > 200:
+        return err("'query' must be at most 200 characters", "invalid_args")
+    flag, bad = _str_arg(args, "flag")
+    if bad:
+        return err(bad, "invalid_args")
+    if flag not in VALID_FLAGS:
+        return err(f"unknown flag '{flag}'. Allowed: {', '.join(sorted(f for f in VALID_FLAGS if f))}", "invalid_args")
+    pricing, bad = _str_arg(args, "pricing")
+    if bad:
+        return err(bad, "invalid_args")
+    if pricing not in VALID_PRICING:
+        return err(f"unknown pricing model '{pricing}'", "invalid_args")
+    category, bad = _str_arg(args, "category")
+    if bad:
+        return err(bad, "invalid_args")
+    if category and category not in cat.categories:
+        return err(f"unknown category '{category}'", "invalid_args")
 
     if name == "search_tools":
-        return ok(cat.search(args.get("query", ""), args.get("category"), limit, offset, args.get("flag"), args.get("pricing")))
+        return ok(cat.search(query, category or None, limit, offset, flag or None, pricing or None))
     if name == "get_tool":
-        t = cat.by_id.get(str(args.get("id", "")).strip().lower())
-        return ok(t) if t else err(f"unknown tool id '{args.get('id')}'", "not_found")
+        raw_id, bad = _str_arg(args, "id")
+        if bad:
+            return err(bad, "invalid_args")
+        if not raw_id.strip():
+            return err("'id' is required", "invalid_args")
+        t = cat.by_id.get(raw_id.strip().lower())
+        return ok(t) if t else err("unknown tool id", "not_found")
     if name == "list_categories":
         out = []
         for cid, c in cat.categories.items():
@@ -312,11 +367,14 @@ def call_tool(cat: Catalog, name: str, args: dict[str, Any]) -> dict[str, Any]:
         out.sort(key=lambda x: (-x["count"], x["name"]))
         return ok({"total": len(out), "categories": out})
     if name == "search_by_capability":
-        cap = str(args.get("capability", "")).strip().lower()
-        if not cap:
-            return err("capability is required", "invalid_args")
+        cap, bad = _str_arg(args, "capability")
+        if bad:
+            return err(bad, "invalid_args")
+        cap = cap.strip().lower()
+        if not cap or len(cap) > 60:
+            return err("capability is required (max 60 characters)", "invalid_args")
         matches = [t for t in cat.tools if cap in t.get("capabilities", []) or cap in t.get("use_cases", [])]
-        base = cat.search(args.get("query", ""), None, MAX_LIMIT, 0, None, None)["results"] if args.get("query") else None
+        base = cat.search(query, None, MAX_LIMIT, 0, None, None)["results"] if query else None
         if base is not None:
             order = {r["id"]: i for i, r in enumerate(base)}
             matches.sort(key=lambda t: order.get(t["id"], 10**6))
@@ -329,11 +387,16 @@ def call_tool(cat: Catalog, name: str, args: dict[str, Any]) -> dict[str, Any]:
             "find_free_tools": "free", "find_open_source_tools": "open_source", "find_self_hosted_tools": "self_hosted",
             "find_no_signup_tools": "no_signup", "find_api_enabled_tools": "api", "find_mcp_servers": "mcp",
         }[name]
-        return ok(cat.search(args.get("query", ""), None, limit, offset, flag, None))
+        return ok(cat.search(query, None, limit, offset, flag, None))
     if name == "compare_tools":
-        ids = [str(i).strip().lower() for i in (args.get("ids") or [])]
+        raw_ids = args.get("ids")
+        if not isinstance(raw_ids, list) or not all(isinstance(i, str) for i in raw_ids):
+            return err("'ids' must be an array of tool id strings", "invalid_args")
+        ids = list(dict.fromkeys(i.strip().lower() for i in raw_ids if i.strip()))
         if len(ids) < 2 or len(ids) > 5:
             return err("provide between 2 and 5 ids", "invalid_args")
+        if any(len(i) > 60 for i in ids):
+            return err("tool id is too long", "invalid_args")
         missing = [i for i in ids if i not in cat.by_id]
         if missing:
             return err(f"unknown tool id(s): {', '.join(missing)}", "not_found")
@@ -349,9 +412,14 @@ def call_tool(cat: Catalog, name: str, args: dict[str, Any]) -> dict[str, Any]:
             })
         return ok({"compared": len(rows), "tools": rows})
     if name == "get_tool_sources":
-        t = cat.by_id.get(str(args.get("id", "")).strip().lower())
+        raw_id, bad = _str_arg(args, "id")
+        if bad:
+            return err(bad, "invalid_args")
+        if not raw_id.strip():
+            return err("'id' is required", "invalid_args")
+        t = cat.by_id.get(raw_id.strip().lower())
         if not t:
-            return err(f"unknown tool id '{args.get('id')}'", "not_found")
+            return err("unknown tool id", "not_found")
         return ok({"id": t["id"], "name": t["name"], "verification": t["verification"]})
     if name == "get_recently_added_tools":
         ordered = sorted(cat.tools, key=lambda t: (t.get("added_at") or "", t["name"]), reverse=True)
@@ -408,10 +476,13 @@ def handle(cat: Catalog, msg: dict[str, Any]) -> dict[str, Any] | None:
     if method == "tools/call":
         params = msg.get("params") or {}
         name = params.get("name", "")
+        if not isinstance(name, str) or not name:
+            return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": "Invalid params: name is required"}}
         try:
-            result = call_tool(cat, name, params.get("arguments") or {})
-        except Exception as exc:  # noqa: BLE001 - a bad argument must not kill the server
-            result = err(f"{type(exc).__name__}: {exc}", "exception")
+            result = call_tool(cat, name, params.get("arguments") if params.get("arguments") is not None else {})
+        except Exception:  # noqa: BLE001 - a bad argument must not kill the server
+            # never echo exception text: it can contain paths or internal details
+            result = err("the request could not be processed", "internal_error")
         return {"jsonrpc": "2.0", "id": mid, "result": result}
     if method == "resources/list":
         return {"jsonrpc": "2.0", "id": mid, "result": {"resources": []}}
@@ -422,10 +493,35 @@ def handle(cat: Catalog, msg: dict[str, Any]) -> dict[str, Any] | None:
     return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32601, "message": f"Method not found: {method}"}}
 
 
+def export_is_validated() -> tuple[bool, str]:
+    """Refuse to serve a catalogue that was not produced by a validated export.
+
+    export.py writes exports/.validated.json with the sha256 of exports/tools.json. If the stamp
+    is missing or does not match the file on disk, the data is stale or unvalidated.
+    """
+    import hashlib
+    stamp_path = ROOT / "exports" / ".validated.json"
+    try:
+        stamp = json.loads(stamp_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False, "validation stamp missing"
+    want = stamp.get("exports_tools_sha256")
+    if not isinstance(want, str) or not want:
+        return False, "validation stamp has no export hash"
+    have = hashlib.sha256(CATALOG.read_bytes()).hexdigest()
+    if have != want:
+        return False, "exports/tools.json does not match the validation stamp"
+    return True, "ok"
+
+
 def main() -> int:
     if not CATALOG.exists():
         sys.stderr.write(f"catalogue not built: {CATALOG} is missing. Run: python3 scripts/export.py\n")
         return 2
+    ok_valid, why = export_is_validated()
+    if not ok_valid:
+        sys.stderr.write(f"catalogue not validated: {why}. Run: python3 scripts/export.py\n")
+        return 3
     cat = Catalog()
     for line in sys.stdin:
         line = line.strip()

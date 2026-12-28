@@ -1,53 +1,88 @@
 {
-  "id": "langchain",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.langchain.com",
-    "status": 200,
-    "final_url": "https://www.langchain.com",
-    "title": "LangChain: The open agent platform to own your intelligence",
-    "error": "",
-    "elapsed_ms": 286
-  },
-  "github": {
-    "full_name": "langchain-ai/langchain",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 151274,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "agents",
-      "ai",
-      "ai-agents",
-      "anthropic",
-      "chatgpt",
-      "deepagents",
-      "enterprise",
-      "framework",
-      "gemini",
-      "generative-ai",
-      "langchain",
-      "langgraph",
-      "llm",
-      "multiagent",
-      "open-source",
-      "openai",
-      "pydantic",
-      "python",
-      "rag",
-      "typescript"
-    ],
-    "homepage": "https://docs.langchain.com/langchain/",
-    "description": "The agent engineering platform.",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "privacy.local_processing"
+ "id": "langchain",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.langchain.com",
+  "status": 200,
+  "final_url": "https://www.langchain.com",
+  "title": "LangChain: The open agent platform to own your intelligence",
+  "error": "",
+  "elapsed_ms": 286
+ },
+ "github": {
+  "full_name": "langchain-ai/langchain",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 151274,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "agents",
+   "ai",
+   "ai-agents",
+   "anthropic",
+   "chatgpt",
+   "deepagents",
+   "enterprise",
+   "framework",
+   "gemini",
+   "generative-ai",
+   "langchain",
+   "langgraph",
+   "llm",
+   "multiagent",
+   "open-source",
+   "openai",
+   "pydantic",
+   "python",
+   "rag",
+   "typescript"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://docs.langchain.com/langchain/",
+  "description": "The agent engineering platform.",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.langchain.com/",
+    "quote": "governance llm gateway control agent model calls open source agent frameworks deepagents build long-running agents for complex tas"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.langchain.com/",
+    "quote": "governance llm gateway control agent model calls open source agent frameworks deepagents build long-running agents for complex tas"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

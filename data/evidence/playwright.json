@@ -1,50 +1,99 @@
 {
-  "id": "playwright",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://playwright.dev",
-    "status": 200,
-    "final_url": "https://playwright.dev",
-    "title": "Fast and reliable end-to-end testing for modern web apps | Playwright",
-    "error": "",
-    "elapsed_ms": 55
-  },
-  "github": {
-    "full_name": "microsoft/playwright",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 103669,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "automation",
-      "chrome",
-      "chromium",
-      "e2e-testing",
-      "electron",
-      "end-to-end-testing",
-      "firefox",
-      "javascript",
-      "playwright",
-      "test",
-      "test-automation",
-      "testing",
-      "testing-tools",
-      "web",
-      "webkit"
-    ],
-    "homepage": "https://playwright.dev",
-    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "playwright",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://playwright.dev",
+  "status": 200,
+  "final_url": "https://playwright.dev",
+  "title": "Fast and reliable end-to-end testing for modern web apps | Playwright",
+  "error": "",
+  "elapsed_ms": 55
+ },
+ "github": {
+  "full_name": "microsoft/playwright",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 103669,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "automation",
+   "chrome",
+   "chromium",
+   "e2e-testing",
+   "electron",
+   "end-to-end-testing",
+   "firefox",
+   "javascript",
+   "playwright",
+   "test",
+   "test-automation",
+   "testing",
+   "testing-tools",
+   "web",
+   "webkit"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://playwright.dev",
+  "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://playwright.dev",
+    "quote": "ython , .net , and java . chosen by companies and open source projects learn getting started playwright training learn videos featu"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://playwright.dev",
+    "quote": "ython , .net , and java . chosen by companies and open source projects learn getting started playwright training learn videos featu"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

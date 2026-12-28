@@ -1,43 +1,99 @@
 {
-  "id": "ntfy",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://ntfy.sh",
-    "status": 200,
-    "final_url": "https://ntfy.sh",
-    "title": "ntfy.sh | Send push notifications to your phone via PUT/POST",
-    "error": "",
-    "elapsed_ms": 1469
-  },
-  "github": {
-    "full_name": "binwiederhier/ntfy",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 36379,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "curl",
-      "notifications",
-      "ntfy",
-      "ntfysh",
-      "pubsub",
-      "push-notifications",
-      "rest-api"
-    ],
-    "homepage": "https://ntfy.sh",
-    "description": "Send push notifications to your phone or desktop using PUT/POST",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted",
-    "integrations.api",
-    "integrations.cli",
-    "no_signup"
+ "id": "ntfy",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://ntfy.sh",
+  "status": 200,
+  "final_url": "https://ntfy.sh",
+  "title": "ntfy.sh | Send push notifications to your phone via PUT/POST",
+  "error": "",
+  "elapsed_ms": 1469
+ },
+ "github": {
+  "full_name": "binwiederhier/ntfy",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 36379,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "curl",
+   "notifications",
+   "ntfy",
+   "ntfysh",
+   "pubsub",
+   "push-notifications",
+   "rest-api"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://ntfy.sh",
+  "description": "Send push notifications to your phone or desktop using PUT/POST",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted",
+  "integrations.api",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://ntfy.sh",
+    "quote": "tions to your phone via put/post features pricing open source docs blog log in open app push notifications made easy ntfy (pronounc"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://ntfy.sh",
+    "quote": "tions to your phone via put/post features pricing open source docs blog log in open app push notifications made easy ntfy (pronounc"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 6,
+   "supported": 6,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

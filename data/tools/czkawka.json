@@ -1,70 +1,70 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "czkawka",
-  "name": "Czkawka",
-  "description": "Desktop and CLI finder for duplicate files, similar images, empty folders and broken files.",
-  "website": "https://github.com/qarmin/czkawka",
-  "repository": "https://github.com/qarmin/czkawka",
-  "documentation": null,
-  "categories": [
-    "file-management",
-    "desktop-apps"
+ "$schema_version": "1.0.0",
+ "id": "czkawka",
+ "name": "Czkawka",
+ "description": "Desktop and CLI finder for duplicate files, similar images, empty folders and broken files.",
+ "website": "https://github.com/qarmin/czkawka",
+ "repository": "https://github.com/qarmin/czkawka",
+ "documentation": null,
+ "categories": [
+  "file-management",
+  "desktop-apps"
+ ],
+ "tags": [],
+ "capabilities": [
+  "local-processing",
+  "search"
+ ],
+ "use_cases": [
+  "file-sharing",
+  "backup"
+ ],
+ "supported_platforms": [
+  "linux",
+  "macos",
+  "windows"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": null,
+ "license": null,
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": true,
+ "privacy": {
+  "local_processing": true,
+  "account_required": false,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://github.com/qarmin/czkawka",
+   "https://github.com/qarmin/czkawka"
   ],
-  "tags": [],
-  "capabilities": [
-    "local-processing",
-    "search"
-  ],
-  "use_cases": [
-    "file-sharing",
-    "backup"
-  ],
-  "supported_platforms": [
-    "linux",
-    "macos",
-    "windows"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": null,
-  "license": null,
-  "self_hosted": null,
-  "no_signup": true,
-  "offline_support": true,
-  "privacy": {
-    "local_processing": true,
-    "account_required": false,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://github.com/qarmin/czkawka",
-      "https://github.com/qarmin/czkawka"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 3/5; unconfirmed: offline_support, pricing.open_source"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/czkawka.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 3/5 claims backed; unconfirmed: offline_support, privacy.local_processing"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/czkawka.json"
 }

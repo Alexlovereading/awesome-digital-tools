@@ -1,37 +1,72 @@
 {
-  "id": "cloudflared",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
-    "status": 200,
-    "final_url": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
-    "title": "Cloudflare Tunnel · Cloudflare One docs",
-    "error": "",
-    "elapsed_ms": 87
-  },
-  "github": {
-    "full_name": "cloudflare/cloudflared",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 17124,
-    "pushed_at": "2026-12-22",
-    "topics": [
-      "cloudflare",
-      "cloudflare-tunnel",
-      "reverse-proxy",
-      "zero-trust-network-access"
-    ],
-    "homepage": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
-    "description": "Cloudflare Tunnel client",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli"
+ "id": "cloudflared",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
+  "status": 200,
+  "final_url": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
+  "title": "Cloudflare Tunnel · Cloudflare One docs",
+  "error": "",
+  "elapsed_ms": 87
+ },
+ "github": {
+  "full_name": "cloudflare/cloudflared",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 17124,
+  "pushed_at": "2026-12-22",
+  "topics": [
+   "cloudflare",
+   "cloudflare-tunnel",
+   "reverse-proxy",
+   "zero-trust-network-access"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
+  "description": "Cloudflare Tunnel client",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/cloudflare/cloudflared",
+    "quote": "license=Apache-2.0 repository=https://github.com/cloudflare/cloudflared"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
+    "quote": "seful terms downloads overview update cloudflared license copyrights configure a tunnel overview tunnel with firewall tunnel av"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

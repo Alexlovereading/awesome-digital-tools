@@ -57,7 +57,7 @@
    {
     "claim": "pricing.open_source",
     "supported": true,
-    "quote": "vscodium - open source binaries of vscode \u2630 home why install more info thanks vscodium free/",
+    "quote": "vscodium - open source binaries of vscode ☰ home why install more info thanks vscodium free/",
     "source": "https://vscodium.com",
     "kind": "quote"
    },
@@ -70,5 +70,44 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://vscodium.com",
+    "quote": "ironment.systempackages in configuration.nix , or locally: nix-env -ia nixpkgs.vscodium install on arch linux vscodium is avail"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://vscodium.com",
+    "quote": "vscodium - open source binaries of vscode ☰ home why install more info thanks vscodium free/"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/VSCodium/vscodium",
+    "quote": "license=MIT repository=https://github.com/VSCodium/vscodium"
+   }
+  ],
+  "unconfirmed": [
+   "no_signup"
+  ],
+  "structural_claims_not_counted": [
+   "no_signup"
+  ],
+  "totals": {
+   "claims": 4,
+   "supported": 3,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

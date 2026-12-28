@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "keycloak",
-  "name": "Keycloak",
-  "description": "Identity and access management server from the CNCF ecosystem with SSO, social login and fine-grained authorisation.",
-  "website": "https://keycloak.org",
-  "repository": "https://github.com/keycloak/keycloak",
-  "documentation": null,
-  "categories": [
-    "authentication",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "keycloak",
+ "name": "Keycloak",
+ "description": "Identity and access management server from the CNCF ecosystem with SSO, social login and fine-grained authorisation.",
+ "website": "https://keycloak.org",
+ "repository": "https://github.com/keycloak/keycloak",
+ "documentation": null,
+ "categories": [
+  "authentication",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "authentication",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "self-hosting"
+ ],
+ "supported_platforms": [
+  "docker",
+  "self-hosted",
+  "linux"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": true,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "okta"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://keycloak.org",
+   "https://github.com/keycloak/keycloak"
   ],
-  "tags": [],
-  "capabilities": [
-    "authentication",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "self-hosting"
-  ],
-  "supported_platforms": [
-    "docker",
-    "self-hosted",
-    "linux"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": true,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "okta"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "maintainer_submitted",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://keycloak.org",
-      "https://github.com/keycloak/keycloak"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "quoted: 4/5; unconfirmed: integrations.cli"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/keycloak.json"
+  "checked_by": "verification-pass-2",
+  "notes": "pass 3: 4/5 claims backed; unconfirmed: integrations.cli"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/keycloak.json"
 }

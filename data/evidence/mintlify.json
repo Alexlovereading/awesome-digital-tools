@@ -45,5 +45,35 @@
   "unsupported": [
    "privacy.local_processing"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.mintlify.com/",
+    "quote": "score design index documentation getting started api reference components changelog company careers events wall of love roadmap lega"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.mintlify.com/",
+    "quote": "for agents llms.txt products solutions resources pricing sign in dashboard contact sales agent traffic 85.6232 . % the intelli"
+   }
+  ],
+  "unconfirmed": [
+   "privacy.local_processing"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 2,
+   "unconfirmed": 1,
+   "new_evidence_this_pass": 0
+  }
  }
 }

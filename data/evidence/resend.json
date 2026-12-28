@@ -5,7 +5,7 @@
   "url": "https://resend.com",
   "status": 200,
   "final_url": "https://resend.com",
-  "title": "Resend \u00b7 Email for developers",
+  "title": "Resend · Email for developers",
   "error": "",
   "elapsed_ms": 1394
  },
@@ -17,7 +17,7 @@
   "pricing.model"
  ],
  "claims_unsupported": [],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -44,5 +44,40 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://resend.com/pricing",
+    "quote": "ion automated backups multi-factor authentication api key permissions signed webhook endpoints customer support free pro scale"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://resend.com",
+    "quote": "ing languages. node.js serverless ruby python php cli go rust java elixir .net rest smtp node.js next.js remix nuxt express"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://resend.com",
+    "quote": "ain menu features company enterprise help docs ai pricing log in get started email for developers the best way to reach humans"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }

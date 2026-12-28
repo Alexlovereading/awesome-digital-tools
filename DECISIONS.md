@@ -119,3 +119,28 @@ fails CI.
   handful of spacing attributes; GitHub Pages cannot set headers. Documented as a limitation.
 - **Branch protection and workflows left as blockers rather than worked around** (no force-pushing
   workflow files, no rewriting history except the earlier filter-branch that removed them).
+
+
+## 2026-12-28 — remediation pass
+
+- **Structural inference no longer counts as verification.** Pass 3 accepts quote / repository
+  metadata / first-pass text; the 102 previously structural claims either gained a quote or the
+  listing dropped to `maintainer_submitted` (113 / 91). Counts were allowed to fall.
+- **Single validation gate with a content-fingerprint stamp.** export/generate/build run full
+  validation only when the fingerprint of `data/tools` + schema differs from `exports/.validated.json`;
+  the stamp has no timestamp so CI drift checks stay stable. MCP checks the stamp against the sha256 of
+  `exports/tools.json` and exits 3 when it does not match.
+- **Issue submissions are parsed from `GITHUB_EVENT_PATH`**, never from `${{ }}` inside `run:`. The
+  parse job cannot write to the repository; only a separate publish job can, and it re-parses and
+  re-validates the same event.
+- **PR filename handling moved into Python** (`pr_check.py`) with a strict allowlist; listing PRs
+  may not carry infrastructure changes.
+- **Mobile menu is `<details>`** (works without JS); the theme toggle is duplicated into the mobile
+  panel instead of restructuring the header. Touch targets set to 44 px for links that are not inline
+  in prose.
+- **Client filter uses a compact `search-index.json`** produced by the validated export; HTML no
+  longer embeds per-row `data-search` copies. Related tools per page reduced 5 → 3.
+- **50k site remains ~908 MB**: the 500 MB target was not chased by removing structured data or
+  per-tool pages; documented as a Pages ceiling with scaling options rather than a fake pass.
+- **Coverage config measures subprocesses** (`.coveragerc` without relative `source`, plus
+  `COVERAGE_PROCESS_START`); 81% versus 19% measured before.

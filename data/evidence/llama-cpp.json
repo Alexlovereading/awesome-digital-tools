@@ -1,39 +1,109 @@
 {
-  "id": "llama-cpp",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/ggml-org/llama.cpp",
-    "status": 200,
-    "final_url": "https://github.com/ggml-org/llama.cpp",
-    "title": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub",
-    "error": "",
-    "elapsed_ms": 801
-  },
-  "github": {
-    "full_name": "ggml-org/llama.cpp",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 141008,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "ggml"
-    ],
-    "homepage": "https://llama.app",
-    "description": "LLM inference in C/C++",
-    "is_template": false,
-    "language": "C++"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted",
-    "integrations.api",
-    "integrations.cli",
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+ "id": "llama-cpp",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/ggml-org/llama.cpp",
+  "status": 200,
+  "final_url": "https://github.com/ggml-org/llama.cpp",
+  "title": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub",
+  "error": "",
+  "elapsed_ms": 801
+ },
+ "github": {
+  "full_name": "ggml-org/llama.cpp",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 141008,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "ggml"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://llama.app",
+  "description": "LLM inference in C/C++",
+  "is_template": false,
+  "language": "C++"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted",
+  "integrations.api",
+  "integrations.cli",
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/ggml-org/llama.cpp",
+    "quote": "e in c/c++ llama.app topics ggml resources readme mit license contributing contributing security policy security policy act"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/ggml-org/llama.cpp",
+    "quote": "c/c++ llama.app topics ggml resources readme mit license contributing contributing security policy security policy activity cu"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 8,
+   "supported": 8,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

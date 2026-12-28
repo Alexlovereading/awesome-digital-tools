@@ -1,73 +1,73 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "mcp-registry",
-  "name": "Official MCP Registry",
-  "description": "Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface.",
-  "website": "https://registry.modelcontextprotocol.io",
-  "repository": "https://github.com/modelcontextprotocol/registry",
-  "documentation": null,
-  "categories": [
-    "tool-registries",
-    "mcp-servers"
-  ],
-  "tags": [],
-  "capabilities": [
-    "search",
-    "mcp-server"
-  ],
-  "use_cases": [
-    "agent-orchestration"
-  ],
-  "supported_platforms": [
-    "api",
-    "web",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "Submissions need a public package or a public remote endpoint plus proof of namespace ownership."
-    ]
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "mcp-registry",
+ "name": "Official MCP Registry",
+ "description": "Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface.",
+ "website": "https://registry.modelcontextprotocol.io",
+ "repository": "https://github.com/modelcontextprotocol/registry",
+ "documentation": null,
+ "categories": [
+  "tool-registries",
+  "mcp-servers"
+ ],
+ "tags": [],
+ "capabilities": [
+  "search",
+  "mcp-server"
+ ],
+ "use_cases": [
+  "agent-orchestration"
+ ],
+ "supported_platforms": [
+  "api",
+  "web",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "Submissions need a public package or a public remote endpoint plus proof of namespace ownership."
+   "Submissions need a public package or a public remote endpoint plus proof of namespace ownership."
+  ]
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Submissions need a public package or a public remote endpoint plus proof of namespace ownership."
+ ],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://registry.modelcontextprotocol.io",
+   "https://github.com/modelcontextprotocol/registry"
   ],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://registry.modelcontextprotocol.io",
-      "https://github.com/modelcontextprotocol/registry"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 4 claims quoted from official sources; see data/evidence/mcp-registry.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active",
-  "_path": "data/tools/mcp-registry.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active",
+ "_path": "data/tools/mcp-registry.json"
 }

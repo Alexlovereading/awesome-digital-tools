@@ -1,40 +1,75 @@
 {
-  "id": "penpot",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://penpot.app",
-    "status": 200,
-    "final_url": "https://penpot.app",
-    "title": "Penpot: The open-source design platform for teams.",
-    "error": "",
-    "elapsed_ms": 741
-  },
-  "github": {
-    "full_name": "penpot/penpot",
-    "license": "MPL-2.0",
-    "license_raw": "Mozilla Public License 2.0",
-    "archived": false,
-    "stars": 63852,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "clojure",
-      "clojurescript",
-      "design",
-      "prototyping",
-      "ui",
-      "ux-design",
-      "ux-experience"
-    ],
-    "homepage": "https://penpot.app",
-    "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-    "is_template": false,
-    "language": "Clojure"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "penpot",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://penpot.app",
+  "status": 200,
+  "final_url": "https://penpot.app",
+  "title": "Penpot: The open-source design platform for teams.",
+  "error": "",
+  "elapsed_ms": 741
+ },
+ "github": {
+  "full_name": "penpot/penpot",
+  "license": "MPL-2.0",
+  "license_raw": "Mozilla Public License 2.0",
+  "archived": false,
+  "stars": 63852,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "clojure",
+   "clojurescript",
+   "design",
+   "prototyping",
+   "ui",
+   "ux-design",
+   "ux-experience"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://penpot.app",
+  "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+  "is_template": false,
+  "language": "Clojure"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://penpot.app",
+    "quote": "penpot: the open-source design platform for teams. product self-host ai workflows roadmap rel"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://penpot.app",
+    "quote": "penpot: the open-source design platform for teams. product self-host ai workflows roadmap rel"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

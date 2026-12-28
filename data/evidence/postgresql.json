@@ -59,5 +59,29 @@
    "integrations.cli",
    "pricing.open_source"
   ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.postgresql.org/",
+    "quote": "postgresql: the world's most advanced open source database home about download documentation community developers suppo"
+   }
+  ],
+  "unconfirmed": [
+   "self_hosted",
+   "integrations.cli"
+  ],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 1,
+   "unconfirmed": 2,
+   "new_evidence_this_pass": 1
+  }
  }
 }

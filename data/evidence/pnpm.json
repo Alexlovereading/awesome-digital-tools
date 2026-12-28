@@ -1,43 +1,92 @@
 {
-  "id": "pnpm",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://pnpm.io",
-    "status": 200,
-    "final_url": "https://pnpm.io",
-    "title": "Fast, disk space efficient package manager | pnpm",
-    "error": "",
-    "elapsed_ms": 36
-  },
-  "github": {
-    "full_name": "pnpm/pnpm",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 37389,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "dependency-manager",
-      "install",
-      "javascript",
-      "modules",
-      "node",
-      "nodejs",
-      "npm",
-      "package-manager"
-    ],
-    "homepage": "https://pnpm.io",
-    "description": "Fast, disk space efficient package manager",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "pnpm",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://pnpm.io",
+  "status": 200,
+  "final_url": "https://pnpm.io",
+  "title": "Fast, disk space efficient package manager | pnpm",
+  "error": "",
+  "elapsed_ms": 36
+ },
+ "github": {
+  "full_name": "pnpm/pnpm",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 37389,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "dependency-manager",
+   "install",
+   "javascript",
+   "modules",
+   "node",
+   "nodejs",
+   "npm",
+   "package-manager"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://pnpm.io",
+  "description": "Fast, disk space efficient package manager",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/pnpm/pnpm/HEAD/README.md",
+    "quote": "m.io/img/benchmarks/alotta-files.svg) ## license [mit](https://github.com/pnpm/pnpm/blob/main/license), except the [`pnpr/`"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://raw.githubusercontent.com/pnpm/pnpm/HEAD/README.md",
+    "quote": "tps://pnpm.io/img/benchmarks/alotta-files.svg) ## license [mit](https://github.com/pnpm/pnpm/blob/main/license), except the [`p"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

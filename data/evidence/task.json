@@ -1,43 +1,92 @@
 {
-  "id": "task",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://taskfile.dev",
-    "status": 200,
-    "final_url": "https://taskfile.dev",
-    "title": "Task: The Modern Task Runner",
-    "error": "",
-    "elapsed_ms": 393
-  },
-  "github": {
-    "full_name": "go-task/task",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 16512,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "build-tool",
-      "devops",
-      "go",
-      "make",
-      "makefile",
-      "task",
-      "task-runner",
-      "taskfile"
-    ],
-    "homepage": "https://taskfile.dev",
-    "description": "A fast, cross-platform build tool inspired by Make, designed for modern workflows.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "task",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://taskfile.dev",
+  "status": 200,
+  "final_url": "https://taskfile.dev",
+  "title": "Task: The Modern Task Runner",
+  "error": "",
+  "elapsed_ms": 393
+ },
+ "github": {
+  "full_name": "go-task/task",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 16512,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "build-tool",
+   "devops",
+   "go",
+   "make",
+   "makefile",
+   "task",
+   "task-runner",
+   "taskfile"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://taskfile.dev",
+  "description": "A fast, cross-platform build tool inspired by Make, designed for modern workflows.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://taskfile.dev",
+    "quote": "asted. explore remote taskfiles // trusted across open source 16.5k stars see all adopters → microsoft → anthropic → docker → googl"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://taskfile.dev",
+    "quote": "asted. explore remote taskfiles // trusted across open source 16.5k stars see all adopters → microsoft → anthropic → docker → googl"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 5,
+   "supported": 5,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

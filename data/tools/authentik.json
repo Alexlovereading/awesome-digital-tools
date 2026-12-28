@@ -1,72 +1,72 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "authentik",
-  "name": "Authentik",
-  "description": "Identity provider for single sign-on, MFA and user management with OAuth2, OIDC, SAML and LDAP support.",
-  "website": "https://goauthentik.io",
-  "repository": "https://github.com/goauthentik/authentik",
-  "documentation": null,
-  "categories": [
-    "authentication",
-    "self-hosted",
-    "security-auditing"
+ "$schema_version": "1.0.0",
+ "id": "authentik",
+ "name": "Authentik",
+ "description": "Identity provider for single sign-on, MFA and user management with OAuth2, OIDC, SAML and LDAP support.",
+ "website": "https://goauthentik.io",
+ "repository": "https://github.com/goauthentik/authentik",
+ "documentation": null,
+ "categories": [
+  "authentication",
+  "self-hosted",
+  "security-auditing"
+ ],
+ "tags": [],
+ "capabilities": [
+  "authentication",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "self-hosting"
+ ],
+ "supported_platforms": [
+  "docker",
+  "self-hosted",
+  "linux"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MIT",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": null,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "okta",
+  "auth0"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://goauthentik.io",
+   "https://github.com/goauthentik/authentik"
   ],
-  "tags": [],
-  "capabilities": [
-    "authentication",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "self-hosting"
-  ],
-  "supported_platforms": [
-    "docker",
-    "self-hosted",
-    "linux"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MIT",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": null,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": true,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "okta",
-    "auth0"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://goauthentik.io",
-      "https://github.com/goauthentik/authentik"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence MIT read from the repository LICENSE file; 26800 stars, last push 2026-12-28"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

@@ -1,47 +1,82 @@
 {
-  "id": "traefik",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://traefik.io",
-    "status": 200,
-    "final_url": "https://traefik.io",
-    "title": "Unified Control Plane for APIs, Models, and Agents | Traefik Labs",
-    "error": "",
-    "elapsed_ms": 355
-  },
-  "github": {
-    "full_name": "traefik/traefik",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 66219,
-    "pushed_at": "2026-12-24",
-    "topics": [
-      "consul",
-      "docker",
-      "gateway",
-      "gatewayapi",
-      "go",
-      "golang",
-      "ingress-nginx",
-      "kubernetes",
-      "letsencrypt",
-      "load-balancer",
-      "microservice",
-      "opentelemetry",
-      "reverse-proxy",
-      "traefik"
-    ],
-    "homepage": "https://traefik.io",
-    "description": "The Cloud Native Application Proxy",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "traefik",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://traefik.io",
+  "status": 200,
+  "final_url": "https://traefik.io",
+  "title": "Unified Control Plane for APIs, Models, and Agents | Traefik Labs",
+  "error": "",
+  "elapsed_ms": 355
+ },
+ "github": {
+  "full_name": "traefik/traefik",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 66219,
+  "pushed_at": "2026-12-24",
+  "topics": [
+   "consul",
+   "docker",
+   "gateway",
+   "gatewayapi",
+   "go",
+   "golang",
+   "ingress-nginx",
+   "kubernetes",
+   "letsencrypt",
+   "load-balancer",
+   "microservice",
+   "opentelemetry",
+   "reverse-proxy",
+   "traefik"
   ],
-  "claims_unsupported": [],
-  "verification_status": "verified"
+  "homepage": "https://traefik.io",
+  "description": "The Cloud Native Application Proxy",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "verified",
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "pass1_text",
+    "source": null,
+    "quote": ""
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://traefik.io",
+    "quote": "resource library success stories glossary events open source documentation plugin catalog forum traefik ambassadors company about"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://traefik.io",
+    "quote": "resource library success stories glossary events open source documentation plugin catalog forum traefik ambassadors company about"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 3,
+   "supported": 3,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 2
+  }
+ }
 }

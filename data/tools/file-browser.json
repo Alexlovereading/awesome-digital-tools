@@ -1,73 +1,73 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "file-browser",
-  "name": "File Browser",
-  "description": "Web-based file manager for a server directory, distributed as a single Go binary.",
-  "website": "https://filebrowser.org",
-  "repository": "https://github.com/filebrowser/filebrowser",
-  "documentation": null,
-  "categories": [
-    "file-management",
-    "self-hosted"
-  ],
-  "tags": [],
-  "capabilities": [
-    "self-hosting",
-    "file-sharing"
-  ],
-  "use_cases": [
-    "self-hosting"
-  ],
-  "supported_platforms": [
-    "self-hosted",
-    "docker",
-    "linux"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": [
-      "The repository is archived, so the project no longer accepts changes."
-    ]
-  },
-  "open_source": true,
-  "license": "Apache-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": false,
-    "data_collection": "none"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [],
+ "$schema_version": "1.0.0",
+ "id": "file-browser",
+ "name": "File Browser",
+ "description": "Web-based file manager for a server directory, distributed as a single Go binary.",
+ "website": "https://filebrowser.org",
+ "repository": "https://github.com/filebrowser/filebrowser",
+ "documentation": null,
+ "categories": [
+  "file-management",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "self-hosting",
+  "file-sharing"
+ ],
+ "use_cases": [
+  "self-hosting"
+ ],
+ "supported_platforms": [
+  "self-hosted",
+  "docker",
+  "linux"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
   "limitations": [
-    "The repository is archived, so the project no longer accepts changes."
+   "The repository is archived, so the project no longer accepts changes."
+  ]
+ },
+ "open_source": true,
+ "license": "Apache-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": false,
+  "data_collection": "none"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "The repository is archived, so the project no longer accepts changes."
+ ],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://filebrowser.org",
+   "https://github.com/filebrowser/filebrowser"
   ],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://filebrowser.org",
-      "https://github.com/filebrowser/filebrowser"
-    ],
-    "checked_by": "verification-pass-2",
-    "notes": "all 3 claims quoted from official sources; see data/evidence/file-browser.json"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "unmaintained",
-  "_path": "data/tools/file-browser.json"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "unmaintained",
+ "_path": "data/tools/file-browser.json"
 }

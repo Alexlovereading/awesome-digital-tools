@@ -1,71 +1,71 @@
 {
-  "$schema_version": "1.0.0",
-  "id": "penpot",
-  "name": "Penpot",
-  "description": "Open-source design and prototyping platform with CSS-native inspection and self-hosting.",
-  "website": "https://penpot.app",
-  "repository": "https://github.com/penpot/penpot",
-  "documentation": null,
-  "categories": [
-    "design-tools",
-    "collaboration",
-    "self-hosted"
+ "$schema_version": "1.0.0",
+ "id": "penpot",
+ "name": "Penpot",
+ "description": "Open-source design and prototyping platform with CSS-native inspection and self-hosting.",
+ "website": "https://penpot.app",
+ "repository": "https://github.com/penpot/penpot",
+ "documentation": null,
+ "categories": [
+  "design-tools",
+  "collaboration",
+  "self-hosted"
+ ],
+ "tags": [],
+ "capabilities": [
+  "static-site-generation",
+  "self-hosting"
+ ],
+ "use_cases": [
+  "design"
+ ],
+ "supported_platforms": [
+  "web",
+  "docker",
+  "self-hosted"
+ ],
+ "pricing": {
+  "model": "open_source",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": true,
+ "license": "MPL-2.0",
+ "self_hosted": true,
+ "no_signup": null,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": true,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": null,
+  "mcp_endpoint": null,
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [
+  "figma"
+ ],
+ "limitations": [],
+ "verification": {
+  "status": "verified",
+  "last_checked": "2026-12-28",
+  "sources": [
+   "https://penpot.app",
+   "https://github.com/penpot/penpot"
   ],
-  "tags": [],
-  "capabilities": [
-    "static-site-generation",
-    "self-hosting"
-  ],
-  "use_cases": [
-    "design"
-  ],
-  "supported_platforms": [
-    "web",
-    "docker",
-    "self-hosted"
-  ],
-  "pricing": {
-    "model": "open_source",
-    "free_plan": null,
-    "price": null,
-    "currency": null,
-    "limitations": []
-  },
-  "open_source": true,
-  "license": "MPL-2.0",
-  "self_hosted": true,
-  "no_signup": null,
-  "offline_support": null,
-  "privacy": {
-    "local_processing": null,
-    "account_required": true,
-    "data_collection": "unknown"
-  },
-  "integrations": {
-    "api": null,
-    "api_documentation": null,
-    "mcp": null,
-    "mcp_endpoint": null,
-    "cli": null,
-    "webhooks": null
-  },
-  "alternatives_to": [
-    "figma"
-  ],
-  "limitations": [],
-  "verification": {
-    "status": "verified",
-    "last_checked": "2026-12-28",
-    "sources": [
-      "https://penpot.app",
-      "https://github.com/penpot/penpot"
-    ],
-    "checked_by": "adt-build-bot",
-    "notes": "site 200; licence MPL-2.0 from GitHub API; 63852 stars, last push 2026-12-27"
-  },
-  "submitted_by": "catalogue-bootstrap",
-  "maintainer_affiliation": false,
-  "added_at": "2026-12-28",
-  "updated_at": "2026-12-28",
-  "status": "active"
+  "checked_by": "verification-pass-3",
+  "notes": "pass 3: 3/3 non-null claims backed by official text, repository metadata or the first-pass quote check"
+ },
+ "submitted_by": "catalogue-bootstrap",
+ "maintainer_affiliation": false,
+ "added_at": "2026-12-28",
+ "updated_at": "2026-12-28",
+ "status": "active"
 }

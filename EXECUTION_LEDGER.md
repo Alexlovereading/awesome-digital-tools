@@ -130,3 +130,30 @@ without re-doing work: each entry says what was done, what was verified, and wha
 - **GitHub**: branch protection attempted → 403 (private repo on free plan, B-13); topics and
   description confirmed; re-measured visibility (0 views/clones, same search positions).
 - **Next**: owner approval gate. Remaining external steps are in `LAUNCH_CHECKLIST.md` §A2–C.
+
+
+## Entry 021 — 2026-12-28 — remediation of the independent audit
+
+- **Workflows**: rewrote `submission.yml` (event-JSON parsing in `issue_to_entry.py --event`, parse
+  job `contents: read`, publish job `contents: write`, all checkouts `persist-credentials: false`);
+  rewrote `pr-check.yml` (`git diff -z` → `scripts/pr_check.py` allowlist); added
+  `scripts/submission_comment.py`. Probe push of `.github/workflows/validate.yml` still rejected
+  (no `workflow` scope) → 0 runs, unchanged.
+- **Export gate**: `validate_catalog()` extracted; `gate()` + deterministic stamp
+  `exports/.validated.json`; atomic writes; `search-index.json` (115 KB vs 350 KB catalog);
+  MCP refuses unvalidated/tampered exports (exit 3).
+- **Verification pass 3**: `scripts/verify_pass3.py`; structural inference excluded; 113 verified,
+  91 maintainer_submitted, 138 unconfirmed claims; 4 audited listings fixed via quotes.
+- **MCP**: strict arg validation, explicit errors, no exception text; tested with official MCP SDK
+  2.4.1 client (initialize/list/ping/call/close).
+- **UI**: `<details>` mobile menu works without JS; mobile theme toggle; 44 px targets; corrected
+  no-JS copy; compact JSON-LD; 3 related tools.
+- **Perf**: fixed `build_site` llms dependency; full 1k/10k/50k pipeline all exit 0; 50k 188 s,
+  site 907.6 MB, RSS 1.88 GB.
+- **Tests**: 128 (26 new: remediation 19, mcp 5, catalogue 2); coverage 81% with subprocess tracing.
+- **QA**: axe 0/34, SEO 0 findings, HTML 0 problems, 0 document overflow (143 combos), 0 undersized
+  touch targets, Chromium + Firefox pass, WebKit still blocked by host libs.
+- **Docs**: FINAL_REPORT, TEST_REPORT, IMPLEMENTATION_STATUS, BLOCKERS, LAUNCH_CHECKLIST, DECISIONS,
+  VERIFICATION, METHODOLOGY, ACCESSIBILITY, PERFORMANCE, SECURITY_AUDIT, this ledger.
+- **Next**: owner approval gate. Owner actions: `workflow` scope (B-12), visibility (B-1), then
+  branch protection (B-13), 50k hosting decision (B-16).

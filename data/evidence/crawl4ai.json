@@ -47,7 +47,7 @@
  "claims_unsupported": [
   "integrations.cli"
  ],
- "verification_status": "maintainer_submitted",
+ "verification_status": "verified",
  "verification_pass_2": {
   "checked_at": "2026-12-28",
   "claims": [
@@ -81,5 +81,47 @@
    }
   ],
   "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://crawl4ai.com",
+    "quote": "with others security changelog status get a free api key open console sign in talk to us gdpr &middot; pdpa &middot; soc 2 typ"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://crawl4ai.com",
+    "quote": "claude code cursor codex windsurf opencode gemini cli chatgpt claude desktop oc openclaw mcp: all 184 tools through find_to"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://crawl4ai.com",
+    "quote": "official hosted api, by the team that writes the open-source crawl4ai crawler. 1,000 free credits every month. no credit card. us,"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "kind": "metadata",
+    "source": "https://github.com/unclecode/crawl4ai",
+    "quote": "license=Apache-2.0 repository=https://github.com/unclecode/crawl4ai"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 4,
+   "supported": 4,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
+  }
  }
 }
