@@ -247,3 +247,19 @@ fails CI.
   `maintainer_submitted` because `no_signup` and `privacy.local_processing` remain unconfirmed.
 - **JS clarification** on the directory: browsing and pagination work without JavaScript;
   interactive search/filtering require it (form submission still works).
+
+
+## 2026-12-28 — v4 final launch pass, merge & deploy (PR #8)
+
+- Hero fluid formula `clamp(2rem, 0.4rem + 7.84vw, 4.5rem)` keeps the approved two-line headline on
+  every viewport from 320 px to 2560 px; a 64–72 rem override caps the desktop size at 53–56 px so
+  the two-column 1024–1152 px range never clips the nowrap lines.
+- On ≤400 px the header uses 44 px icon-only theme (moon/sun) and menu buttons, keeping the theme
+  switcher always visible and the brand readable; from 401 px the labelled controls return.
+- Sticky-header obstruction fixed structurally via `scroll-padding-top`/`scroll-margin-top` rather
+  than shrinking the 72/64 px masthead.
+- Container 96 rem gives 1440 px content on 1920/2560 while keeping prose measure (66 ch) and
+  description width (68 ch) unchanged.
+- Embed widget's injected CSS was legacy; it now uses the same tokens with safe fallbacks so host
+  pages without the stylesheet still render correctly.
+- Merge PR #8 and deploy via `gh-pages` subtree split after final QA (owner approval granted).

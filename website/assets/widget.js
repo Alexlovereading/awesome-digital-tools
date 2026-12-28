@@ -17,15 +17,17 @@
 
   var style = document.createElement("style");
   style.textContent = [
-    ".adtw{font:inherit;max-width:44rem}",
-    ".adtw input{font:inherit;width:100%;padding:.55rem .7rem;border:1px solid #9aa8a3;border-radius:4px;background:transparent;color:inherit}",
-    ".adtw-status{font-size:.8rem;opacity:.75;margin:.4rem 0}",
-    ".adtw ul{list-style:none;margin:.5rem 0 0;padding:0;border-top:1px solid currentColor}",
-    ".adtw li{padding:.5rem .2rem;border-bottom:1px solid rgba(128,128,128,.28)}",
-    ".adtw a{font-weight:600;text-decoration:none;color:inherit}",
-    ".adtw a:hover{text-decoration:underline}",
-    ".adtw small{display:block;opacity:.78;font-weight:400;margin-top:.15rem}",
-    ".adtw mark{background:rgba(255,214,0,.35);color:inherit}"
+    ".adtw{font:inherit;max-width:44rem;color:var(--color-ink,#171715)}",
+    ".adtw input{font:inherit;width:100%;min-height:3rem;padding:.55rem .9rem;border:1px solid var(--color-border-strong,#c6bfb1);border-radius:8px;background:var(--color-surface,#fffefa);color:var(--color-ink,#171715)}",
+    ".adtw input::placeholder{color:var(--color-muted,#6b6358);opacity:.78}",
+    ".adtw input:focus-visible{outline:none;box-shadow:0 0 0 2px var(--color-bg,#f8f6f0),0 0 0 4px var(--color-gold,#80663e)}",
+    ".adtw-status{font-size:.8125rem;color:var(--color-muted,#6b6358);margin:.45rem 0}",
+    ".adtw ul{list-style:none;margin:.5rem 0 0;padding:0;border-top:1px solid var(--color-border,#ded9cf)}",
+    ".adtw li{padding:.5rem .1rem;border-bottom:1px solid var(--color-border,#ded9cf);margin:0}",
+    ".adtw a{font-weight:600;text-decoration:none;color:var(--color-ink,#171715)}",
+    ".adtw a:hover{color:var(--color-gold,#80663e);text-decoration:underline}",
+    ".adtw small{display:block;color:var(--color-muted,#6b6358);font-size:.875rem;font-weight:400;margin-top:.15rem}",
+    ".adtw mark{background:var(--color-accent-soft,#f0e8d8);color:inherit}"
   ].join("");
   document.head.appendChild(style);
 

@@ -946,7 +946,8 @@ def build_comparison_page(c: Ctx, comp: dict[str, Any]) -> str:
 
     def val(t: dict[str, Any], a: str) -> str:
         if a == "pricing_model":
-            return t["pricing"]["model"].replace("_", " ")
+            m = t["pricing"]["model"]
+            return "open source licence" if m == "open_source" else m.replace("_", " ")
         if a == "last_checked":
             return str(t["verification"].get("last_checked") or "—")
         if a in ("has_api", "has_cli", "has_mcp"):
@@ -1105,6 +1106,9 @@ ship it — no attribution required.</p>
 <h2>How to read it</h2>
 <ul>
   <li><strong>null means unknown</strong>, not false. We only store false when a source says so.</li>
+  <li><strong>pricing.model</strong> — <code>free</code> means the vendor states the core product costs nothing;
+  <code>open_source</code> records an open-source licence, <strong>not</strong> that the hosted product is free of charge;
+  <code>unknown</code> is never inferred from the licence field.</li>
   <li><strong>verification.status</strong> — <code>verified</code> (every non-null claim is backed by a quoted official
   source, repository metadata or the first-pass quote check; structural inference does not count),
   <code>maintainer_submitted</code> (at least one claim is unconfirmed), <code>stale</code> (no check for more than 180 days). {verified} of {len(c.tools)} are <code>verified</code>.</li>

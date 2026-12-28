@@ -72,6 +72,9 @@ ship it — no attribution required.</p>
 <h2>How to read it</h2>
 <ul>
   <li><strong>null means unknown</strong>, not false. We only store false when a source says so.</li>
+  <li><strong>pricing.model</strong> — <code>free</code> means the vendor states the core product costs nothing;
+  <code>open_source</code> records an open-source licence, <strong>not</strong> that the hosted product is free of charge;
+  <code>unknown</code> is never inferred from the licence field.</li>
   <li><strong>verification.status</strong> — <code>verified</code> (every non-null claim is backed by a quoted official
   source, repository metadata or the first-pass quote check; structural inference does not count),
   <code>maintainer_submitted</code> (at least one claim is unconfirmed), <code>stale</code> (no check for more than 180 days). 113 of 204 are <code>verified</code>.</li>

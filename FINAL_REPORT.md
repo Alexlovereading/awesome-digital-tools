@@ -78,7 +78,12 @@ CLS 0.010, 128 tests pass, html_check 0, seo_audit 0. Homepage 1440: 5573→4038
 tool facts 14 px label gap / 36 px section gaps, "Suggested searches" chips, mobile header theme
 toggle, 90 rem container (1344 px content at 1920/2560), pricing vs licence clarified (open source is
 not counted as free), Hoppscotch self-hosting verified from official docs; overflow 0 down to 320 px.
-Production (`main`/`gh-pages`) untouched until visual approval.
+v4 final pass (owner approval granted): hero 32→72 px / 2 lines at 320–2560, mobile header theme
+toggle always visible (44 px moon/sun icon ≤400 px), sticky-header scroll offsets, container 96 rem
+(1440 px content at 1920/2560), embed widget token-styled, comparison/data pricing terminology
+aligned. Final gate: 128 tests OK (1 skip), html_check 295 pages 0 problems, seo_audit 0, axe 0/34,
+overflow 0 (320–2560), touch 0, console 0, Firefox smoke pass. Merged PR #8 and deployed to
+`gh-pages`; production verified HTTP 200 with the new design.
 
 # Pre-launch remediation record (baseline `a724006` → launch)
 

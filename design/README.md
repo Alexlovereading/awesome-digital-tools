@@ -57,6 +57,17 @@ third-party requests.
   `free`, free filter / MCP `find_free_tools` free-only, facts text "Open source licence — price not
   recorded"); JS/no-JS copy clarified; Hoppscotch self-hosting verified from official docs and consistent.
 
+## v4 final launch pass (2026-12-28)
+
+- Hero 32→72 px fluid (2 lines at 320–2560; 53–56 px cap on 1024–1152 two-column range).
+- Header theme toggle always present on mobile: 44 px icon-only moon/sun ≤400 px (text at 401–895 px,
+  nav toggle ≥896 px); Menu also icon-only ≤400 px; brand 15.7 px below 400 px.
+- `scroll-padding-top` 5.75 rem / `scroll-margin-top` for the sticky header; skip link and tab focus
+  clear the 73 px header.
+- Container 96 rem → 1440 px content at 1920/2560.
+- Embed widget restyled with design tokens (min 48 px input, focus ring, editorial rows).
+- Comparison pricing column uses "open source licence"; data page explains pricing.model semantics.
+
 ## Design tokens (mandated palette, WCAG-adjusted where needed)
 
 Light — *Ivory & Champagne*: `--color-bg #F8F6F0`, surface `#FFFEFA`, ink `#171715`,

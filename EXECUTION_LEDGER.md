@@ -242,3 +242,16 @@ without re-doing work: each entry says what was done, what was verified, and wha
 - QA: 128 tests OK (1 skip), html_check 0, seo_audit 0, axe 0/34, overflow 0 (15 widths incl. 320,
   2560), touch 0, console [], Firefox smoke pass (fonts, focus ring visible). 82 screenshots in
   /home/ubuntu/adt-audit/design-preview/final.
+
+
+## Entry 027 — 2026-12-28 — v4 final launch pass + production deploy (PR #8)
+
+- Hero 32px@320 → 37@390 → 72@1440, 2 lines at all 21 measured widths; mobile header theme toggle
+  always visible (44px icon ≤400px, toggles to dark verified at 320 and 390); Menu icon ≤400px.
+- scroll-padding 5.75rem: skip lands mainTop 93 > header bottom 73; tab focus clears header.
+- Container 96rem: content 1440px at 1920/2560; wrap 1536.
+- Embed widget token-styled (8px radius, 48px input, works: "pdf" → 8 matches). Comparison pricing
+  shows "open source licence"; data page documents pricing semantics.
+- Final gate: tests 128 OK (1 skip), html 295/0, seo 0/0/0, axe 0/34, design_qa overflow 0 / touch 0
+  / console [], Firefox smoke pass, validate 0 errors. 123 final screenshots.
+- Merged PR #8 and deployed to gh-pages; verified production.

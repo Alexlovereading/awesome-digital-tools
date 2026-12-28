@@ -79,3 +79,24 @@
   read "Open source licence — price not recorded"; directory copy states browsing/pagination work
   without JS while interactive search and filtering require JS; Hoppscotch `self_hosted` = yes,
   backed by official self-host documentation (comparison prose and table now agree).
+
+
+## v4 final launch pass (2026-12-28)
+
+- **Narrow mobile typography**: hero now scales fluidly from **32 px @320 → 37 px @390 → 72 px @1440**
+  (2-line headline at every width, verified 320–2560). The 1024–1152 px two-column range caps at
+  53–56 px so the headline never overflows its column. Eyebrow tracking drops to 0.1em below 480 px.
+- **Mobile theme switcher always visible**: 44 px control in the header at every width; at ≤400 px it
+  is an icon-only moon/sun button (masked SVG, dark theme flips to sun) with an accessible name
+  (`aria-label="Switch colour theme"`) and text state. Menu becomes a 44 px icon button ≤400 px.
+- **Sticky header**: `html { scroll-padding-top: 5.75rem }` + `[id] { scroll-margin-top }`; skip link
+  lands at 93 px with the 73 px header clear; tab focus never lands under the header.
+- **Large screens**: container 96 rem (1536 px outer) → **1440 px content** at 1920 and 2560,
+  centred; prose stays 66 ch, descriptions 68 ch, hero 72 px.
+- **Remaining design-system gap closed**: the embed widget (widget.js) now ships its own token-based
+  styles (48 px input, 8 px radius, focus ring, editorial list rows, accent-soft mark) instead of
+  legacy grey/blue defaults; footer legal row spaced; comparison pricing column reads
+  "open source licence"; data page documents pricing.model vs licence; verified on all 16 page
+  types in light and dark.
+- Final gate: 128 tests OK (1 skip), html_check 295 pages 0 problems, seo_audit 0/0/0, axe 0/34,
+  overflow 0 across 320–2560, touch 0, console 0, Firefox smoke pass, widget search returns results.
