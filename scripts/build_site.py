@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import html
 import json
+import os
 import re
 import shutil
 import sys
@@ -1392,6 +1393,9 @@ def main() -> int:
     (out / "feed.xml").write_text(build_feed(c), encoding="utf-8")
     (out / "robots.txt").write_text(ROBOTS.format(site=SITE), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
+    custom = (os.environ.get("ADT_CUSTOM_DOMAIN") or "").strip().lower()
+    if custom:
+        (out / "CNAME").write_text(custom + "\n", encoding="utf-8")
     for name in ("llms.txt", "llms-full.txt"):
         (out / name).write_text((adt.ROOT / name).read_text(encoding="utf-8"), encoding="utf-8")
     assets = out / "assets"

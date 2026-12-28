@@ -8,6 +8,7 @@ Playwright once and committed at website/assets/og.png. Re-run if the headline c
 """
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -40,7 +41,8 @@ b{font-weight:600;color:#171715}
 def main() -> int:
     tools = adt.published_tools()
     verified = sum(1 for t in tools if t["verification"]["status"] == "verified")
-    html = (CARD.replace("__SITE__", "zer-0ne.github.io/awesome-digital-tools")
+    site_host = os.environ.get("ADT_BASE_URL", "https://zer-0ne.github.io/awesome-digital-tools").replace("https://", "").replace("http://", "").rstrip("/")
+    html = (CARD.replace("__SITE__", site_host)
                 .replace("__N__", str(len(tools))).replace("__LIC__", "CC0 data · MIT code"))
     tmp = ROOT / "reports" / "_og_card.html"
     tmp.parent.mkdir(exist_ok=True)
