@@ -22,12 +22,30 @@ This file separates three things that are easy to confuse:
 | Tests | 69, all passing | `python3 -m unittest discover -s tests` |
 | Research repos measured | 23, plus 20 low-star active, plus 10 search queries | `research/raw/` |
 
+## 1b. First real GitHub measurement (2026-12-28)
+
+`scripts/measure_visibility.py` output: `analytics/visibility_2026-12-28.json`.
+
+| Metric | Value |
+|---|---|
+| Stars / forks / watchers | 0 / 0 / 0 |
+| 14-day views / clones | 0 / 0 |
+| `awesome digital tools` (GitHub search) | position **75** of 108, authenticated view |
+| `awesome digital tools in:name` | position **4** of 8 |
+| `digital tools directory` | position 43 of 101 |
+| Six other tracked queries | not in the top 100 |
+
+**Read this carefully:** GitHub's search API returns private repositories to the authenticated owner with
+access. These positions are therefore what *the owner's own token* sees, not what a public searcher sees —
+the repository is still private and invisible to everyone else. Stars, views and clones are genuinely 0.
+The number to watch after launch is the same query re-run with an anonymous/public token.
+
 ## 2. Not measurable yet
 
 | Metric | Why | How it will be measured |
 |---|---|---|
-| Stars, forks, unique visitors, clones | repository private; traffic API only returns data for the owner with push access | `scripts/measure_visibility.py` |
-| GitHub search position for tracked queries | the public search API does not return private repositories | same script, after the repo is public |
+| Stars, forks, unique visitors, clones | measured as 0 on 2026-12-28 (private, no traffic yet); the series starts now | `scripts/measure_visibility.py` |
+| Public GitHub search position | the authenticated owner can see the private repo in search results (recorded in §1b); a public searcher cannot | same script after launch, with a public token |
 | Indexed pages, impressions, clicks, queries | no site indexed yet | Google Search Console / Bing Webmaster after deployment |
 | Referring domains | nothing links to a private repo | periodic manual check + Search Console |
 | AI citations across 120 prompts | an AI system cannot cite a source that is not public; and consumer interfaces are non-deterministic | manual sampling, `analytics/AI_BENCHMARK_PROMPTS.json` |

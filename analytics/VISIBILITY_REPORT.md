@@ -7,8 +7,9 @@
 
 | Area | Status | Evidence |
 |---|---|---|
-| GitHub metrics | measured for the competitors, **not measurable** for this repository while it is private | `research/raw/github_repos_2026-12-28.json`, `research/COMPETITIVE_MATRIX.csv` |
-| GitHub search position | **not measurable** (private repos are not returned by the public search API) | `scripts/measure_visibility.py` ready |
+| GitHub metrics | **measured 2026-12-28**: 0 stars, 0 forks, 0 watchers, 0 views, 0 clones (private, no traffic yet) | `analytics/visibility_2026-12-28.json` |
+| GitHub search position | **measured, authenticated owner view only**: `awesome digital tools` #75/108, `awesome digital tools in:name` #4/8. Not what a public searcher sees — the repo is private | same file |
+| Competitor metrics | measured: 23 repos, stars/forks/contributors/PR backlogs | `research/COMPETITIVE_MATRIX.csv` |
 | Website metrics | **not applicable** — site is built locally, not deployed | `website/` exists; `pages.yml` refuses to run until the repo is public |
 | AI citations (120 prompts) | **not measured** — every prompt is recorded as `null` with a reason | `analytics/AI_BENCHMARK_PROMPTS.json` |
 | Contributor metrics | **not applicable** — no public submissions yet | issue forms ready |

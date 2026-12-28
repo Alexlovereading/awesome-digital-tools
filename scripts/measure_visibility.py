@@ -92,7 +92,7 @@ def main(argv: list[str] | None = None) -> int:
         report["queries"].append({
             "query": q, "total_count": d.get("total_count"), "our_position": pos,
             "in_top_100": pos is not None,
-            "note": "private repositories are not returned by the public search API" if repo.get("private") else None,
+            "note": "private repository: GitHub returns it only to authenticated users with access, so this position is not what a public searcher sees" if repo.get("private") else None,
         })
 
     if not args.queries_only:

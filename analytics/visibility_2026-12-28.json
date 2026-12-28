@@ -1,0 +1,96 @@
+{
+ "measured_at": "2026-12-28",
+ "repo": "Zer-0ne/awesome-digital-tools",
+ "queries": [
+  {
+   "query": "awesome digital tools",
+   "total_count": 108,
+   "our_position": 75,
+   "in_top_100": true,
+   "note": "private repositories are not returned by the public search API"
+  },
+  {
+   "query": "awesome digital tools in:name",
+   "total_count": 8,
+   "our_position": 4,
+   "in_top_100": true,
+   "note": "private repositories are not returned by the public search API"
+  },
+  {
+   "query": "digital tools directory",
+   "total_count": 101,
+   "our_position": 43,
+   "in_top_100": true,
+   "note": "private repositories are not returned by the public search API"
+  },
+  {
+   "query": "awesome free tools",
+   "total_count": 761,
+   "our_position": null,
+   "in_top_100": false,
+   "note": "private repositories are not returned by the public search API"
+  },
+  {
+   "query": "free online tools",
+   "total_count": 6442,
+   "our_position": null,
+   "in_top_100": false,
+   "note": "private repositories are not returned by the public search API"
+  },
+  {
+   "query": "self-hosted software list",
+   "total_count": 60,
+   "our_position": null,
+   "in_top_100": false,
+   "note": "private repositories are not returned by the public search API"
+  },
+  {
+   "query": "public api directory",
+   "total_count": 536,
+   "our_position": null,
+   "in_top_100": false,
+   "note": "private repositories are not returned by the public search API"
+  },
+  {
+   "query": "agent tools directory",
+   "total_count": 439,
+   "our_position": null,
+   "in_top_100": false,
+   "note": "private repositories are not returned by the public search API"
+  },
+  {
+   "query": "developer tools list",
+   "total_count": 967,
+   "our_position": null,
+   "in_top_100": false,
+   "note": "private repositories are not returned by the public search API"
+  },
+  {
+   "query": "useful software tools",
+   "total_count": 571,
+   "our_position": null,
+   "in_top_100": false,
+   "note": "private repositories are not returned by the public search API"
+  }
+ ],
+ "traffic": {
+  "views": {
+   "count": 0,
+   "uniques": 0,
+   "days": 14
+  },
+  "clones": {
+   "count": 0,
+   "uniques": 0,
+   "days": 14
+  }
+ },
+ "repository": {
+  "private": true,
+  "stars": 0,
+  "forks": 0,
+  "watchers": 0,
+  "open_issues": 0,
+  "pushed_at": "2026-12-28T08:37:22Z"
+ }
+}
