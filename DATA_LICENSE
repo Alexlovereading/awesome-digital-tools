@@ -1,0 +1,30 @@
+CC0 1.0 Universal (CC0 1.0) — Public Domain Dedication
+
+The catalogue data in this repository is dedicated to the public domain under
+CC0 1.0 Universal, to the extent permitted by law.
+
+Applies to:
+
+  data/tools/*.json           (listing metadata)
+  data/categories.json        (taxonomy)
+  data/taxonomy.json          (controlled vocabularies)
+  data/evidence/*.json        (recorded checks)
+  exports/tools.json|jsonl|csv
+  CATALOG.md, categories/*.md, collections/*.md, comparisons/*.md
+  llms.txt, llms-full.txt
+  website/data/*.json
+
+You may copy, modify, distribute, mirror, index, train on and embed this data,
+including commercially, without asking permission and without attribution.
+
+What CC0 does not cover:
+
+  * the names, marks and logos of the tools listed (they belong to their owners);
+  * the text of the licence(s) of those tools;
+  * the code, which is under MIT — see LICENSE;
+  * third-party content quoted in research/ (research notes are our own writing,
+    but the facts in them are facts).
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+If you use the dataset, a link to the repository is welcome but not required.

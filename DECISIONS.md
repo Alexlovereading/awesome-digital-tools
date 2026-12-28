@@ -1,0 +1,97 @@
+# Decisions
+
+Each entry: what was decided, why, and what would make us revisit it. Anything a reviewer might otherwise
+question has a line here.
+
+## D-001 — One JSON file per tool is the source of truth (2026-12-28)
+
+**Context.** The competitor research shows single-README directories become unmaintainable: 1.8 MB README,
+9,000 open PRs, merge conflicts, no per-listing metadata.
+**Decision.** `data/tools/<id>.json`, schema v1.0.0. Everything else generated.
+**Trade-off.** A contributor cannot edit a line in a table any more. Mitigated by the issue form, which
+generates the file for them.
+**Revisit if.** The validator becomes the bottleneck for a 10k-entry catalogue (it is O(n) and takes <1s
+today).
+
+## D-002 — JSON only, no YAML entries (2026-12-28)
+
+**Context.** The brief mentions JSON *or* YAML.
+**Decision.** JSON only. YAML needs a parser (PyYAML) which would be a second dependency and a second
+schema surface; the issue form produces JSON directly.
+**Revisit if.** Contributors consistently ask for YAML.
+
+## D-003 — No MCP SDK; hand-written stdio JSON-RPC (2026-12-28)
+
+**Context.** Candidate stacks: the official Python SDK, `fastmcp`, or a direct implementation.
+**Decision.** Direct implementation, stdlib only. The 14 tools are read-only and need 4 protocol methods.
+**Trade-off.** No resources/prompts/sampling/OAuth; protocol updates need manual work.
+**Revisit if.** We add write tools, OAuth, or resources — then switch to the SDK.
+
+## D-004 — `null` is unknown, never false; a separate verification block (2026-12-28)
+
+**Decision.** All booleans are nullable; `verification.status` records how the values were established.
+**Why.** The most common failure in directories is a confident "No" that is actually "we did not check".
+
+## D-005 — `verified` requires machine-supported claims, not just a 200 (2026-12-28)
+
+**Context.** The brief forbids calling a tool verified because its homepage returns HTTP 200.
+**Decision.** Build script checks each non-null flag against fetched page text and repository metadata.
+Where a claim is unsupported the listing is `maintainer_submitted` and the gap is written into
+`data/evidence/<id>.json` → `claims_unsupported`. 60 of 204 passed; 144 were labelled honestly.
+**Revisit if.** A human review pass raises the verified count — that is the intended path.
+
+## D-006 — Licence from GitHub API, then the LICENSE file, then null (2026-12-28)
+
+**Decision.** GitHub's SPDX id first; when it returns "Other", fetch `LICENSE`/`LICENSE.md`/`COPYING` and
+classify with explicit markers; otherwise `null`. Never from memory.
+**Result.** 33 listings remain `license: null`. That is a visible gap, not a guess.
+
+## D-007 — Duplicate detection is per-field with an explicit vendor allowlist (2026-12-28)
+
+**Why.** `grafana.com` serves two products; `github.com` hosts thousands. An allowlist file
+(`data/duplicates-allowlist.json`) names every id that shares a domain, so a *new* listing on that domain
+is still flagged.
+
+## D-008 — Unmaintained (archived) listings stay visible with a warning (2026-12-28)
+
+**Decision.** `status: unmaintained` is published with a banner instead of being deleted. Only `removed` and
+`unverified` are hidden.
+**Why.** A directory that silently drops archived projects hides information a user needs.
+
+## D-009 — Relative internal links; absolute canonicals (2026-12-28)
+
+**Why.** The same build must work from `file://`, from `python -m http.server`, and from a GitHub Pages
+project subpath `/awesome-digital-tools/`. Relative links do; a hard-coded `/tools/` would break on Pages.
+`SITE_BASE` (env `ADT_BASE_URL`) is the one place the public URL is set.
+
+## D-010 — Deploy workflow refuses to run while the repository is private (2026-12-28)
+
+**Why.** The brief forbids public deployment before approval. The guard makes that a property of the
+workflow rather than a promise: `if: github.event.repository.private` → `exit 1`.
+
+## D-011 — Sitemap/llms/schema URLs use the *intended* Pages address (2026-12-28)
+
+**Why.** Canonicals and sitemaps need absolute URLs and the final URL is not decided. Default
+`https://zer-0ne.github.io/awesome-digital-tools`, overridable with `ADT_BASE_URL`. The site itself, and
+the badge docs, say that these URLs are not live yet.
+
+## D-012 — Collections and comparisons are data files with machine-checked criteria (2026-12-28)
+
+**Why.** A curated list out of a 204-tool catalogue must not drift from the catalogue. Each collection
+states a filter; `tests/test_site.py` asserts that every listed tool matches the filter, so a wrong claim
+fails CI.
+
+## D-013 — No keyword-volume numbers anywhere (2026-12-28)
+
+**Why.** No keyword tool was available. Autocomplete presence is reported as a demand signal; GitHub
+`total_count` as a supply signal. Inventing volumes would poison every decision built on them.
+
+## D-014 — Test framework is `unittest`, not `pytest` (2026-12-28)
+
+**Why.** Zero extra dependency; 69 tests run in about a second.
+
+## D-015 — Maintainer's own products are listed and disclosed (2026-12-28)
+
+**Decision.** scriptiii.com, metaryo, aitools.scriptiii.com, fonts.scriptiii.com are listed with
+`maintainer_affiliation: true`, same validation, alphabetical placement, disclosure on the page.
+**Why.** Excluding them would be a different kind of dishonesty; ranking them would be worse.

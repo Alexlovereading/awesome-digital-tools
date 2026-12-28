@@ -1,0 +1,86 @@
+# Execution ledger
+
+Append-only record of the build. Newest entries at the bottom. Written so a different agent can resume
+without re-doing work: each entry says what was done, what was verified, and what is next.
+
+## Entry 001 — 2026-12-28 — auth and repository
+
+- Verified `gh` was not installed; installed v2.63.2 (arm64) to `~/.local/bin`.
+- Token in `GH_API_KEY` has `repo` scope; `gh auth login` refused it for lacking `read:org`, so all API
+  work uses the token directly via curl / `GH_TOKEN`.
+- `Zer-0ne/awesome-digital-tools` did not exist (404). Created **private**, description set, wiki disabled.
+- Found prior related work `Zer-0ne/open-tool-index` (30 entries, same day) — reviewed and its data model
+  rejected (flat schema, no verification block); only the idea of a `docs/` site was reused.
+- Verified: repo is private per API.
+
+## Entry 002 — Phase 0 research
+
+- `scripts/research_competitors.py`: 23 repositories measured (stars, forks, contributors, commits/90d,
+  licence, archived, pushed_at) + 10 GitHub search queries + 20 low-star-active lists. Raw in `research/raw/`.
+- `scripts/research_pr_patterns.py`: merged/open PR and issue counts for 10 lists.
+- 56 Google Autocomplete seeds → 246 suggestions; no volume API available, recorded as such.
+- Wrote 7 research files. Corrected a claim after checking the API: `awesome-cli-apps` is **archived**.
+- Verified: every number in the research docs traces to a raw file under `research/raw/`.
+
+## Entry 003 — taxonomy and schema
+
+- `scripts/build_taxonomy.py` generates `data/categories.json` (94 categories, 8 groups) and
+  `data/taxonomy.json` (50 capabilities, 41 use cases, 11 platforms, 7 pricing models).
+- `schema/tool.schema.json` v1.0.0 written and validated against the JSON Schema draft 2020-12 metaschema
+  in tests.
+
+## Entry 004 — catalogue
+
+- Seeds: `scripts/catalogue/part1.py` (everyday + developer tools), `part2.py` (infra, AI, agent, security,
+  business, owner products). **205 candidates**.
+- `scripts/build_catalogue.py`: GitHub API metadata + SSRF-safe site fetch + per-claim evidence check;
+  writes `data/tools/`, `data/candidates/`, `data/evidence/`.
+- Result: 204 published (60 `verified`, 144 `maintainer_submitted`), 1 candidate held back
+  (`screaming-frog`, HTTP 403 to bots), 5 marked `unmaintained` after the API reported archived repos
+  (MinIO, Flowise, File Browser, AutoGen, Watchtower).
+- License gaps: 33 listings have `license: null` after the GitHub API, the repository LICENSE file and the
+  vendor page all failed to give a value. Deliberately left null.
+- Validator iterated through real failures: duplicate-domain false positives on github.com, 2-char ids,
+  "http" inside descriptions, missing `testing` capability, duplicate use-case ids, vendor domains with
+  several products (allowlist).
+- Verified: `validate.py` → 0 errors, 15 warnings (all reviewed: name-overlap warnings, one marketing word).
+
+## Entry 005 — generation and site
+
+- `export.py` → 5 files; `generate.py` → README, CATALOG, 55 category pages, 5 collections, 4 comparisons,
+  llms.txt, llms-full.txt; `build_site.py` → 289 pages + sitemap/feed/robots/404.
+- Screenshot pass with Playwright (`scripts/screenshot_site.py`) found real defects: no H1 on home, mid-word
+  truncation on cards, duplicate capability chip, unlabelled fact list, "Tags: —", orphan card. All fixed;
+  screenshots re-taken.
+- Moved data files to the site root (`/catalog.json`) after an internal-link test failed — the links and the
+  files now agree.
+- Verified: 69 tests pass; screenshots in `assets/screenshots/`.
+
+## Entry 006 — MCP server
+
+- Decided against an SDK: 14 read-only tools over one JSON file need only `initialize`, `tools/list`,
+  `tools/call`, `ping`. Implemented in `mcp-server/server.py`, stdlib only.
+- Tests speak real JSON-RPC to the spawned process: 16 tests, including pagination stability, determinism,
+  error shapes and a check that no tool starts with a write verb.
+- `mcp-server/server.json` prepared for the Official MCP Registry but **not submitted**: no public package
+  or remote endpoint exists, which the registry requires.
+
+## Entry 007 — automation
+
+- 6 workflows: validate, pr-check, submission (issue form → listing → PR), links (weekly), stale (monthly
+  issue), deploy (manual only, refuses while private).
+- All actions pinned to commit SHAs resolved from the API that day.
+- YAML validated with PyYAML in a throwaway venv; one quoting bug (`run: echo "…: …"`) fixed before commit.
+
+## Entry 008 — docs, analytics, review gates
+
+- Wrote CONTRIBUTING, GOVERNANCE, SECURITY, CODE_OF_CONDUCT, LICENSE (MIT), DATA_LICENSE (CC0),
+  CHANGELOG, ROADMAP, AGENTS.md, docs/{SUBMIT,METHODOLOGY,VERIFICATION,LISTING_POLICY,BADGE}.md.
+- Analytics: BASELINE, VISIBILITY_REPORT, KEYWORDS.json (no invented volumes), 120 benchmark prompts all
+  recorded as not-measurable with reasons.
+- Verified: markdown lint 0 problems, 69 tests pass.
+
+## Next entry should be
+
+- Owner review of this private repository. Nothing further happens without explicit approval —
+  see `LAUNCH_CHECKLIST.md` and `BLOCKERS.md`.

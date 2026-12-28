@@ -1,0 +1,93 @@
+{
+ "notes": "No keyword-volume API was available at build time (no Ahrefs/Semrush/DataForSEO key). Volumes are NOT recorded and must not be guessed. GitHub supply counts are real and dated.",
+ "tracked_queries": [
+  {
+   "query": "awesome digital tools",
+   "intent": "directory",
+   "github_total_count": 108,
+   "our_target": "own the exact phrase",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  },
+  {
+   "query": "digital tools directory",
+   "intent": "directory",
+   "github_total_count": null,
+   "our_target": "top 10",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  },
+  {
+   "query": "awesome free tools",
+   "intent": "directory",
+   "github_total_count": null,
+   "our_target": "top 20",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  },
+  {
+   "query": "free online tools",
+   "intent": "utility",
+   "github_total_count": 6430,
+   "our_target": "not targeted head-on",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  },
+  {
+   "query": "open source postman alternative",
+   "intent": "comparison",
+   "github_total_count": null,
+   "our_target": "comparisons/open-source-postman-alternatives",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  },
+  {
+   "query": "mcp server directory",
+   "intent": "agent",
+   "github_total_count": 198564,
+   "our_target": "collections/mcp-servers-for-developers",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  },
+  {
+   "query": "self-hosted software list",
+   "intent": "self-hosting",
+   "github_total_count": 19,
+   "our_target": "categories/self-hosted",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  },
+  {
+   "query": "public api directory",
+   "intent": "api",
+   "github_total_count": 523,
+   "our_target": "categories/public-apis",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  },
+  {
+   "query": "agent tools directory",
+   "intent": "agent",
+   "github_total_count": 419,
+   "our_target": "top 10",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  },
+  {
+   "query": "image metadata remover online free",
+   "intent": "utility",
+   "github_total_count": null,
+   "our_target": "collections/metadata-removal-tools",
+   "current_rank": null,
+   "status": "not_measurable_while_private"
+  }
+ ],
+ "autocomplete_signal": {
+  "source": "suggestqueries.google.com",
+  "fetched_at": "2026-12-28",
+  "seed_count": 56,
+  "suggestion_count": 246,
+  "raw_file": "research/raw/google_autocomplete.json"
+ },
+ "measurement_script": "scripts/measure_visibility.py"
+}
