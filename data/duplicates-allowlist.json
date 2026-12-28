@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "notes": "Domains that legitimately serve more than one listing. Each entry names every id that shares the domain and why. Adding a new listing on one of these domains is still flagged until this file lists it — the exception is for the reviewed set, not the whole domain.",
+  "domains": [
+    {
+      "domain": "langchain.com",
+      "ids": ["langchain", "langgraph"],
+      "reason": "Same vendor (LangChain Inc.) publishes the LangChain framework and LangGraph as separate products with their own pages."
+    },
+    {
+      "domain": "grafana.com",
+      "ids": ["grafana", "loki"],
+      "reason": "Grafana Labs publishes Grafana and Grafana Loki as separate products on one site; both have their own repositories."
+    },
+    {
+      "domain": "docs.astral.sh",
+      "ids": ["ruff", "uv"],
+      "reason": "Astral hosts documentation for both ruff and uv at docs.astral.sh."
+    }
+  ]
+}

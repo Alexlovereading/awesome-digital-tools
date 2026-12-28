@@ -1,0 +1,1335 @@
+{
+  "version": 1,
+  "updated": "2026-12-28",
+  "notes": "Stable ids are the contract. Never rename an id; add an alias and deprecate instead.",
+  "categories": [
+    {
+      "id": "artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "parent": null,
+      "aliases": [],
+      "related": [],
+      "description": "AI assistants, agents, generators, local models and the infrastructure around them."
+    },
+    {
+      "id": "ai-assistants",
+      "name": "AI Assistants",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "chatbot",
+        "chat assistant",
+        "copilot"
+      ],
+      "related": [
+        "ai-agents",
+        "ai-writing"
+      ],
+      "description": "General-purpose chat assistants and copilots."
+    },
+    {
+      "id": "ai-agents",
+      "name": "AI Agents",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "autonomous agents",
+        "agentic"
+      ],
+      "related": [
+        "ai-assistants",
+        "ai-writing"
+      ],
+      "description": "Tools that plan and execute multi-step tasks."
+    },
+    {
+      "id": "ai-writing",
+      "name": "AI Writing Tools",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "writing assistants",
+        "copywriting ai"
+      ],
+      "related": [
+        "ai-assistants",
+        "ai-agents"
+      ],
+      "description": "Drafting, editing and rewriting assistants."
+    },
+    {
+      "id": "ai-image",
+      "name": "AI Image Tools",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "image generation",
+        "text to image"
+      ],
+      "related": [
+        "ai-assistants",
+        "ai-agents"
+      ],
+      "description": "Image generation, editing and upscaling."
+    },
+    {
+      "id": "ai-video",
+      "name": "AI Video Tools",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "video generation",
+        "text to video"
+      ],
+      "related": [
+        "ai-assistants",
+        "ai-agents"
+      ],
+      "description": "Video generation, editing and lip-sync."
+    },
+    {
+      "id": "ai-audio",
+      "name": "AI Audio Tools",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "speech to text",
+        "text to speech",
+        "tts",
+        "stt"
+      ],
+      "related": [
+        "ai-assistants",
+        "ai-agents"
+      ],
+      "description": "Speech recognition, synthesis and audio cleanup."
+    },
+    {
+      "id": "local-ai",
+      "name": "Local AI",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "offline ai",
+        "on-device ai",
+        "local llm"
+      ],
+      "related": [
+        "ai-assistants",
+        "llm-infrastructure",
+        "privacy-utilities"
+      ],
+      "description": "Models and runtimes that work on your own machine."
+    },
+    {
+      "id": "llm-infrastructure",
+      "name": "LLM Infrastructure",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "llm serving",
+        "inference server",
+        "llm ops"
+      ],
+      "related": [
+        "ai-assistants",
+        "ai-agents"
+      ],
+      "description": "Serving, routing, caching and evaluating models."
+    },
+    {
+      "id": "rag-tools",
+      "name": "RAG Tools",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "retrieval augmented generation",
+        "vector search",
+        "embeddings"
+      ],
+      "related": [
+        "ai-assistants",
+        "ai-agents"
+      ],
+      "description": "Retrieval pipelines, embedding stores and RAG frameworks."
+    },
+    {
+      "id": "ai-automation",
+      "name": "AI Automation",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "workflow ai",
+        "ai workflows"
+      ],
+      "related": [
+        "ai-assistants",
+        "ai-agents"
+      ],
+      "description": "Workflow builders that call models as a step."
+    },
+    {
+      "id": "ai-coding",
+      "name": "AI Coding Tools",
+      "parent": "artificial-intelligence",
+      "aliases": [
+        "coding assistant",
+        "code generation",
+        "ai ide"
+      ],
+      "related": [
+        "ai-assistants",
+        "ai-agents"
+      ],
+      "description": "Code completion, review and generation."
+    },
+    {
+      "id": "developer-tools",
+      "name": "Developer Tools",
+      "parent": null,
+      "aliases": [],
+      "related": [],
+      "description": "Everything used to write, test, debug, ship and document software."
+    },
+    {
+      "id": "api-testing",
+      "name": "API Testing",
+      "parent": "developer-tools",
+      "aliases": [
+        "http client",
+        "rest client",
+        "api client"
+      ],
+      "related": [
+        "api-development",
+        "developer-productivity"
+      ],
+      "description": "Clients and suites for exercising HTTP APIs."
+    },
+    {
+      "id": "api-development",
+      "name": "API Development",
+      "parent": "developer-tools",
+      "aliases": [
+        "api framework",
+        "openapi",
+        "rest framework"
+      ],
+      "related": [
+        "api-testing",
+        "code-editors"
+      ],
+      "description": "Frameworks, gateways and schema tooling for building APIs."
+    },
+    {
+      "id": "code-editors",
+      "name": "Code Editors",
+      "parent": "developer-tools",
+      "aliases": [
+        "text editor",
+        "editor"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Lightweight and extendable editors."
+    },
+    {
+      "id": "ides",
+      "name": "IDEs",
+      "parent": "developer-tools",
+      "aliases": [
+        "integrated development environment"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Full development environments."
+    },
+    {
+      "id": "cli-tools",
+      "name": "CLI Tools",
+      "parent": "developer-tools",
+      "aliases": [
+        "command line",
+        "terminal",
+        "shell"
+      ],
+      "related": [
+        "developer-productivity",
+        "automation"
+      ],
+      "description": "Terminal utilities and command-line applications."
+    },
+    {
+      "id": "sdks",
+      "name": "SDKs and Libraries",
+      "parent": "developer-tools",
+      "aliases": [
+        "library",
+        "client library",
+        "sdk"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Language-specific client libraries and SDKs."
+    },
+    {
+      "id": "debugging",
+      "name": "Debugging",
+      "parent": "developer-tools",
+      "aliases": [
+        "debugger",
+        "profiler"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Debuggers, tracers and profilers."
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "parent": "developer-tools",
+      "aliases": [
+        "test runner",
+        "qa",
+        "browser testing"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Test runners, fixtures and browser automation."
+    },
+    {
+      "id": "developer-productivity",
+      "name": "Developer Productivity",
+      "parent": "developer-tools",
+      "aliases": [
+        "dev productivity",
+        "workflow"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Tools that remove friction from everyday development."
+    },
+    {
+      "id": "code-generators",
+      "name": "Code Generators",
+      "parent": "developer-tools",
+      "aliases": [
+        "scaffolding",
+        "boilerplate",
+        "codegen"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Scaffolding, boilerplate and code generation."
+    },
+    {
+      "id": "git-utilities",
+      "name": "Git Utilities",
+      "parent": "developer-tools",
+      "aliases": [
+        "git",
+        "version control"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Git clients, hooks and history tools."
+    },
+    {
+      "id": "documentation",
+      "name": "Documentation Tools",
+      "parent": "developer-tools",
+      "aliases": [
+        "docs site",
+        "technical writing"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Documentation generators, hosts and linters."
+    },
+    {
+      "id": "package-management",
+      "name": "Package Management",
+      "parent": "developer-tools",
+      "aliases": [
+        "package manager",
+        "dependency management"
+      ],
+      "related": [
+        "api-testing",
+        "api-development"
+      ],
+      "description": "Package managers, registries and dependency updaters."
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "parent": null,
+      "aliases": [],
+      "related": [],
+      "description": "Self-hosting, containers, databases, observability and deployment."
+    },
+    {
+      "id": "self-hosted",
+      "name": "Self-Hosted Software",
+      "parent": "infrastructure",
+      "aliases": [
+        "selfhosted",
+        "self-host",
+        "homelab"
+      ],
+      "related": [
+        "containers",
+        "hosting",
+        "privacy-utilities"
+      ],
+      "description": "Software you run on your own server."
+    },
+    {
+      "id": "containers",
+      "name": "Docker and Podman",
+      "parent": "infrastructure",
+      "aliases": [
+        "docker",
+        "podman",
+        "container",
+        "compose"
+      ],
+      "related": [
+        "self-hosted",
+        "databases"
+      ],
+      "description": "Container runtimes, images and management UIs."
+    },
+    {
+      "id": "databases",
+      "name": "Databases",
+      "parent": "infrastructure",
+      "aliases": [
+        "sql",
+        "postgres",
+        "sqlite",
+        "nosql"
+      ],
+      "related": [
+        "self-hosted",
+        "containers"
+      ],
+      "description": "Relational, document and key-value databases."
+    },
+    {
+      "id": "vector-databases",
+      "name": "Vector Databases",
+      "parent": "infrastructure",
+      "aliases": [
+        "vector store",
+        "embedding database"
+      ],
+      "related": [
+        "self-hosted",
+        "containers"
+      ],
+      "description": "Stores built for embedding similarity search."
+    },
+    {
+      "id": "cloud-platforms",
+      "name": "Cloud Platforms",
+      "parent": "infrastructure",
+      "aliases": [
+        "cloud",
+        "iaas",
+        "paas"
+      ],
+      "related": [
+        "self-hosted",
+        "containers"
+      ],
+      "description": "Hosting platforms and cloud control planes."
+    },
+    {
+      "id": "monitoring",
+      "name": "Monitoring",
+      "parent": "infrastructure",
+      "aliases": [
+        "uptime",
+        "observability",
+        "metrics"
+      ],
+      "related": [
+        "self-hosted",
+        "containers"
+      ],
+      "description": "Uptime checks, metrics and alerting."
+    },
+    {
+      "id": "logging",
+      "name": "Logging",
+      "parent": "infrastructure",
+      "aliases": [
+        "log aggregation",
+        "log viewer"
+      ],
+      "related": [
+        "self-hosted",
+        "containers"
+      ],
+      "description": "Log collection, search and retention."
+    },
+    {
+      "id": "hosting",
+      "name": "Hosting and Deployment",
+      "parent": "infrastructure",
+      "aliases": [
+        "paas",
+        "deploy",
+        "static hosting"
+      ],
+      "related": [
+        "self-hosted",
+        "containers"
+      ],
+      "description": "Where and how applications get deployed."
+    },
+    {
+      "id": "devops",
+      "name": "DevOps",
+      "parent": "infrastructure",
+      "aliases": [
+        "infrastructure as code",
+        "iac",
+        "platform engineering"
+      ],
+      "related": [
+        "self-hosted",
+        "containers"
+      ],
+      "description": "Infrastructure automation and platform tooling."
+    },
+    {
+      "id": "ci-cd",
+      "name": "CI/CD",
+      "parent": "infrastructure",
+      "aliases": [
+        "continuous integration",
+        "pipeline",
+        "build"
+      ],
+      "related": [
+        "self-hosted",
+        "containers"
+      ],
+      "description": "Build pipelines and release automation."
+    },
+    {
+      "id": "networking",
+      "name": "Networking",
+      "parent": "infrastructure",
+      "aliases": [
+        "vpn",
+        "proxy",
+        "tunnel",
+        "dns"
+      ],
+      "related": [
+        "self-hosted",
+        "containers"
+      ],
+      "description": "Tunnels, proxies, VPNs and DNS."
+    },
+    {
+      "id": "everyday-tools",
+      "name": "Everyday Digital Tools",
+      "parent": null,
+      "aliases": [],
+      "related": [],
+      "description": "Practical utilities for documents, media and files \u2014 mostly free, many browser-based."
+    },
+    {
+      "id": "pdf-tools",
+      "name": "PDF Tools",
+      "parent": "everyday-tools",
+      "aliases": [
+        "pdf editor",
+        "merge pdf",
+        "pdf"
+      ],
+      "related": [
+        "metadata-tools",
+        "file-converters",
+        "privacy-utilities"
+      ],
+      "description": "Editing, merging, signing and reading PDFs."
+    },
+    {
+      "id": "file-converters",
+      "name": "File Converters",
+      "parent": "everyday-tools",
+      "aliases": [
+        "convert",
+        "converter",
+        "format"
+      ],
+      "related": [
+        "pdf-tools",
+        "image-utilities"
+      ],
+      "description": "Converting between file formats."
+    },
+    {
+      "id": "image-utilities",
+      "name": "Image Utilities",
+      "parent": "everyday-tools",
+      "aliases": [
+        "image editor",
+        "photo",
+        "screenshot"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Editing, resizing and optimising images."
+    },
+    {
+      "id": "video-utilities",
+      "name": "Video Utilities",
+      "parent": "everyday-tools",
+      "aliases": [
+        "video editor",
+        "trim video",
+        "encode"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Trimming, converting and encoding video."
+    },
+    {
+      "id": "audio-utilities",
+      "name": "Audio Utilities",
+      "parent": "everyday-tools",
+      "aliases": [
+        "audio editor",
+        "record",
+        "convert audio"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Recording, trimming and converting audio."
+    },
+    {
+      "id": "metadata-tools",
+      "name": "Metadata Tools",
+      "parent": "everyday-tools",
+      "aliases": [
+        "exif",
+        "exif remover",
+        "document metadata"
+      ],
+      "related": [
+        "metadata-removal",
+        "privacy-utilities",
+        "image-utilities"
+      ],
+      "description": "Viewing and removing EXIF and document metadata."
+    },
+    {
+      "id": "ocr",
+      "name": "OCR",
+      "parent": "everyday-tools",
+      "aliases": [
+        "text recognition",
+        "scan to text"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Turning images and scans into text."
+    },
+    {
+      "id": "compression",
+      "name": "Compression",
+      "parent": "everyday-tools",
+      "aliases": [
+        "zip",
+        "archive",
+        "minify"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Archive tools and file size reduction."
+    },
+    {
+      "id": "qr-codes",
+      "name": "QR Code Tools",
+      "parent": "everyday-tools",
+      "aliases": [
+        "qr generator",
+        "qr reader"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Generating and scanning QR codes."
+    },
+    {
+      "id": "calculators",
+      "name": "Calculators",
+      "parent": "everyday-tools",
+      "aliases": [
+        "unit converter",
+        "calculator"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Online calculators and unit converters."
+    },
+    {
+      "id": "browser-utilities",
+      "name": "Browser Utilities",
+      "parent": "everyday-tools",
+      "aliases": [
+        "web tool",
+        "online tool"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Bookmarklets, extensions and in-browser helpers."
+    },
+    {
+      "id": "file-management",
+      "name": "File Management",
+      "parent": "everyday-tools",
+      "aliases": [
+        "file manager",
+        "rename",
+        "dedupe"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Finding, renaming, organising and deduplicating files."
+    },
+    {
+      "id": "file-sharing",
+      "name": "File Sharing",
+      "parent": "everyday-tools",
+      "aliases": [
+        "file transfer",
+        "send large files",
+        "temporary upload"
+      ],
+      "related": [
+        "pdf-tools",
+        "file-converters"
+      ],
+      "description": "Sending files directly or through short-lived links."
+    },
+    {
+      "id": "business-startup",
+      "name": "Business and Startup Tools",
+      "parent": null,
+      "aliases": [],
+      "related": [],
+      "description": "Tools for building, selling, marketing and running a small company."
+    },
+    {
+      "id": "saas",
+      "name": "SaaS Products",
+      "parent": "business-startup",
+      "aliases": [
+        "software as a service",
+        "subscription software"
+      ],
+      "related": [
+        "startup-resources",
+        "crm"
+      ],
+      "description": "Hosted subscription software."
+    },
+    {
+      "id": "startup-resources",
+      "name": "Startup Resources",
+      "parent": "business-startup",
+      "aliases": [
+        "founder resources",
+        "indie hacker"
+      ],
+      "related": [
+        "saas",
+        "crm"
+      ],
+      "description": "Templates, launch lists and founder resources."
+    },
+    {
+      "id": "crm",
+      "name": "CRM",
+      "parent": "business-startup",
+      "aliases": [
+        "customer relationship management",
+        "contacts",
+        "pipeline"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Contact and pipeline management."
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "parent": "business-startup",
+      "aliases": [
+        "campaigns",
+        "email marketing"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Campaign tools, email marketing and landing pages."
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics",
+      "parent": "business-startup",
+      "aliases": [
+        "web analytics",
+        "product analytics"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Traffic and product analytics."
+    },
+    {
+      "id": "seo",
+      "name": "SEO",
+      "parent": "business-startup",
+      "aliases": [
+        "search engine optimization",
+        "keyword research"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Technical SEO, keywords and rank tracking."
+    },
+    {
+      "id": "geo",
+      "name": "GEO",
+      "parent": "business-startup",
+      "aliases": [
+        "generative engine optimization"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Getting cited by generative answer engines."
+    },
+    {
+      "id": "aeo",
+      "name": "AEO",
+      "parent": "business-startup",
+      "aliases": [
+        "answer engine optimization"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Structuring content to be extracted as an answer."
+    },
+    {
+      "id": "customer-support",
+      "name": "Customer Support",
+      "parent": "business-startup",
+      "aliases": [
+        "helpdesk",
+        "live chat"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Helpdesks, shared inboxes and chat widgets."
+    },
+    {
+      "id": "productivity",
+      "name": "Productivity",
+      "parent": "business-startup",
+      "aliases": [
+        "notes",
+        "to do",
+        "tasks",
+        "knowledge base"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Notes, tasks and personal organisation."
+    },
+    {
+      "id": "project-management",
+      "name": "Project Management",
+      "parent": "business-startup",
+      "aliases": [
+        "kanban",
+        "issue tracker",
+        "roadmap"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Issue trackers, boards and planning."
+    },
+    {
+      "id": "automation",
+      "name": "Automation",
+      "parent": "business-startup",
+      "aliases": [
+        "no-code automation",
+        "zapier alternative",
+        "workflows"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Connecting apps and automating steps."
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-commerce",
+      "parent": "business-startup",
+      "aliases": [
+        "store",
+        "shop",
+        "checkout"
+      ],
+      "related": [
+        "saas",
+        "startup-resources"
+      ],
+      "description": "Storefronts, payments and product catalogues."
+    },
+    {
+      "id": "privacy-security",
+      "name": "Privacy and Security",
+      "parent": null,
+      "aliases": [],
+      "related": [],
+      "description": "Encryption, authentication, auditing and tools that keep data on your device."
+    },
+    {
+      "id": "encryption",
+      "name": "Encryption",
+      "parent": "privacy-security",
+      "aliases": [
+        "encrypt",
+        "gpg",
+        "zero knowledge"
+      ],
+      "related": [
+        "privacy-utilities",
+        "password-managers"
+      ],
+      "description": "Encrypting files, disks, messages and backups."
+    },
+    {
+      "id": "privacy-utilities",
+      "name": "Privacy Utilities",
+      "parent": "privacy-security",
+      "aliases": [
+        "privacy",
+        "tracker blocker",
+        "anonymity"
+      ],
+      "related": [
+        "encryption",
+        "password-managers"
+      ],
+      "description": "Blocking trackers, spoofing and reducing exposure."
+    },
+    {
+      "id": "password-managers",
+      "name": "Password Managers",
+      "parent": "privacy-security",
+      "aliases": [
+        "passwords",
+        "vault",
+        "secrets"
+      ],
+      "related": [
+        "encryption",
+        "authentication",
+        "privacy-utilities"
+      ],
+      "description": "Credential and secret storage."
+    },
+    {
+      "id": "authentication",
+      "name": "Authentication",
+      "parent": "privacy-security",
+      "aliases": [
+        "sso",
+        "identity",
+        "oauth",
+        "2fa"
+      ],
+      "related": [
+        "encryption",
+        "privacy-utilities"
+      ],
+      "description": "Identity providers, SSO and two-factor auth."
+    },
+    {
+      "id": "security-auditing",
+      "name": "Security Auditing",
+      "parent": "privacy-security",
+      "aliases": [
+        "vulnerability scanner",
+        "sbom",
+        "sast"
+      ],
+      "related": [
+        "encryption",
+        "privacy-utilities"
+      ],
+      "description": "Vulnerability scanning, SBOMs and code analysis."
+    },
+    {
+      "id": "secure-file-sharing",
+      "name": "Secure File Sharing",
+      "parent": "privacy-security",
+      "aliases": [
+        "encrypted file transfer",
+        "end to end"
+      ],
+      "related": [
+        "encryption",
+        "privacy-utilities"
+      ],
+      "description": "File transfer with end-to-end encryption."
+    },
+    {
+      "id": "metadata-removal",
+      "name": "Metadata Removal",
+      "parent": "privacy-security",
+      "aliases": [
+        "strip metadata",
+        "exif removal"
+      ],
+      "related": [
+        "metadata-tools",
+        "privacy-utilities",
+        "image-utilities"
+      ],
+      "description": "Removing identifying metadata before publishing a file."
+    },
+    {
+      "id": "agent-ecosystem",
+      "name": "Agent Ecosystem",
+      "parent": null,
+      "aliases": [],
+      "related": [],
+      "description": "MCP servers, agent frameworks, memory, orchestration and the registries that index them."
+    },
+    {
+      "id": "mcp-servers",
+      "name": "MCP Servers",
+      "parent": "agent-ecosystem",
+      "aliases": [
+        "model context protocol",
+        "mcp"
+      ],
+      "related": [
+        "ai-agents",
+        "tool-registries",
+        "public-apis"
+      ],
+      "description": "Servers exposing tools and data to MCP clients."
+    },
+    {
+      "id": "agent-frameworks",
+      "name": "Agent Frameworks",
+      "parent": "agent-ecosystem",
+      "aliases": [
+        "agent sdk",
+        "agent library"
+      ],
+      "related": [
+        "mcp-servers",
+        "agent-skills"
+      ],
+      "description": "Libraries for building agents."
+    },
+    {
+      "id": "agent-skills",
+      "name": "Agent Skills",
+      "parent": "agent-ecosystem",
+      "aliases": [
+        "skills",
+        "tool definitions"
+      ],
+      "related": [
+        "mcp-servers",
+        "agent-frameworks"
+      ],
+      "description": "Reusable skill packs and tool definitions for agents."
+    },
+    {
+      "id": "agent-memory",
+      "name": "Agent Memory",
+      "parent": "agent-ecosystem",
+      "aliases": [
+        "long term memory",
+        "memory store"
+      ],
+      "related": [
+        "mcp-servers",
+        "agent-frameworks"
+      ],
+      "description": "Persistent memory layers for agents."
+    },
+    {
+      "id": "agent-communication",
+      "name": "Agent Communication",
+      "parent": "agent-ecosystem",
+      "aliases": [
+        "a2a",
+        "agent protocol",
+        "messaging"
+      ],
+      "related": [
+        "mcp-servers",
+        "agent-frameworks"
+      ],
+      "description": "Protocols and transports between agents."
+    },
+    {
+      "id": "agent-orchestration",
+      "name": "Agent Orchestration",
+      "parent": "agent-ecosystem",
+      "aliases": [
+        "workflow orchestration",
+        "multi-agent"
+      ],
+      "related": [
+        "mcp-servers",
+        "agent-frameworks"
+      ],
+      "description": "Coordinating multiple agents and tools."
+    },
+    {
+      "id": "public-apis",
+      "name": "Public APIs",
+      "parent": "agent-ecosystem",
+      "aliases": [
+        "api directory",
+        "free api"
+      ],
+      "related": [
+        "mcp-servers",
+        "agent-frameworks"
+      ],
+      "description": "Publicly available APIs with free tiers."
+    },
+    {
+      "id": "browser-agents",
+      "name": "Browser Agents",
+      "parent": "agent-ecosystem",
+      "aliases": [
+        "computer use",
+        "browser automation"
+      ],
+      "related": [
+        "mcp-servers",
+        "agent-frameworks"
+      ],
+      "description": "Agents that drive a browser or desktop."
+    },
+    {
+      "id": "tool-registries",
+      "name": "Tool Registries",
+      "parent": "agent-ecosystem",
+      "aliases": [
+        "registry",
+        "directory",
+        "index"
+      ],
+      "related": [
+        "mcp-servers",
+        "agent-frameworks"
+      ],
+      "description": "Registries and indexes of tools, servers and APIs."
+    },
+    {
+      "id": "other",
+      "name": "Other Categories",
+      "parent": null,
+      "aliases": [],
+      "related": [],
+      "description": "Desktop and mobile apps, browser extensions, design, data and collaboration."
+    },
+    {
+      "id": "desktop-apps",
+      "name": "Desktop Applications",
+      "parent": "other",
+      "aliases": [
+        "desktop app",
+        "native app"
+      ],
+      "related": [
+        "mobile-apps",
+        "browser-extensions"
+      ],
+      "description": "Installed applications for desktop operating systems."
+    },
+    {
+      "id": "mobile-apps",
+      "name": "Mobile Applications",
+      "parent": "other",
+      "aliases": [
+        "android",
+        "ios",
+        "mobile app"
+      ],
+      "related": [
+        "desktop-apps",
+        "browser-extensions"
+      ],
+      "description": "Android and iOS applications."
+    },
+    {
+      "id": "browser-extensions",
+      "name": "Browser Extensions",
+      "parent": "other",
+      "aliases": [
+        "extension",
+        "add-on"
+      ],
+      "related": [
+        "desktop-apps",
+        "mobile-apps"
+      ],
+      "description": "Extensions for Chrome, Firefox, Safari and Edge."
+    },
+    {
+      "id": "open-source-alternatives",
+      "name": "Open-Source Alternatives",
+      "parent": "other",
+      "aliases": [
+        "alternative",
+        "oss alternative",
+        "replacement"
+      ],
+      "related": [
+        "saas",
+        "self-hosted",
+        "developer-tools"
+      ],
+      "description": "Open-source replacements for commercial products."
+    },
+    {
+      "id": "education",
+      "name": "Educational Software",
+      "parent": "other",
+      "aliases": [
+        "learning",
+        "study",
+        "courses"
+      ],
+      "related": [
+        "desktop-apps",
+        "mobile-apps"
+      ],
+      "description": "Learning platforms, flashcards and study tools."
+    },
+    {
+      "id": "design-tools",
+      "name": "Design Tools",
+      "parent": "other",
+      "aliases": [
+        "ui design",
+        "graphic design",
+        "fonts"
+      ],
+      "related": [
+        "desktop-apps",
+        "mobile-apps"
+      ],
+      "description": "Graphic, UI, vector and font tooling."
+    },
+    {
+      "id": "data-processing",
+      "name": "Data Processing",
+      "parent": "other",
+      "aliases": [
+        "etl",
+        "csv",
+        "data cleaning"
+      ],
+      "related": [
+        "desktop-apps",
+        "mobile-apps"
+      ],
+      "description": "Cleaning, transforming and moving data."
+    },
+    {
+      "id": "collaboration",
+      "name": "Collaboration",
+      "parent": "other",
+      "aliases": [
+        "wiki",
+        "whiteboard",
+        "shared docs"
+      ],
+      "related": [
+        "desktop-apps",
+        "mobile-apps"
+      ],
+      "description": "Shared documents, whiteboards and wikis."
+    },
+    {
+      "id": "real-time-communication",
+      "name": "Real-Time Communication",
+      "parent": "other",
+      "aliases": [
+        "chat",
+        "video call",
+        "voip"
+      ],
+      "related": [
+        "desktop-apps",
+        "mobile-apps"
+      ],
+      "description": "Messaging, voice and video."
+    }
+  ]
+}
