@@ -8,7 +8,7 @@ published or submitted anywhere. One approval is requested at the end.
 | Repository | https://github.com/Zer-0ne/awesome-digital-tools |
 | Visibility | **PRIVATE** (`private: true`, `has_pages: false`) |
 | Default branch | `main` |
-| Final commit | `fbc9cff` on `main` (site fix `4cba094`) |
+| Final commit | `94611db` (`main`); only documentation commits follow the commit named here — `git log -1` is authoritative |
 | Repository ZIP | `../awesome-digital-tools-main.zip` (also `dist/`, git-ignored — see "Artifacts") |
 | Local preview | `python3 -m http.server 8000 --directory website` → http://localhost:8000/ |
 | Licence | code MIT · catalogue data CC0-1.0 |
