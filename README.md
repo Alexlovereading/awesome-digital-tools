@@ -4,8 +4,10 @@ A curated, open directory of useful digital tools — open-source software, deve
 agents, MCP servers, public APIs, self-hosted apps and SaaS — published as **structured data** so
 that both people and AI agents can use it.
 
-**Site preview is built but not deployed.** The repository is private; nothing here is published or
-submitted anywhere yet.
+**Live site:** <https://zer-0ne.github.io/awesome-digital-tools/> — the same catalogue rendered
+from `data/`. Prefer raw data? [`exports/tools.json`](exports/tools.json) ·
+[`exports/tools.csv`](exports/tools.csv) · [`exports/tools.jsonl`](exports/tools.jsonl) ·
+[`llms.txt`](llms.txt) · read-only MCP server in [`mcp-server/`](mcp-server/).
 
 ## Why this listing exists
 
