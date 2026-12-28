@@ -18,8 +18,8 @@
 <meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
-<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8f6f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101110" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -29,12 +29,15 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
+    <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">Independent · Sourced</span></a>
     <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
-    <details class="mobile-menu" id="mobile-menu">
-      <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
-      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li><li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
-    </details>
+    <div class="bar-actions">
+      <button class="theme-toggle theme-toggle-mobile js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button>
+      <details class="mobile-menu" id="mobile-menu">
+        <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li><li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
+      </details>
+    </div>
   </div>
 </header>
 <main id="main">
@@ -42,7 +45,7 @@
   <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li><a href="../docs/">Docs</a></li><li aria-current="page">What verified means</li></ol></nav>
   <article class="prose"><h1>What verified means</h1>
 <p>A listing carries one verification status and a date. The status describes <strong>how much of the record is backed by official evidence</strong>, not how good the product is.</p>
-<table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td><code>verified</code></td><td><strong>Every non-null claim</strong> in the listing (flags, integrations, pricing model, open-source flag) has supporting evidence of kind <code>quote</code> (a passage from the vendor&#x27;s official site, docs or README), <code>metadata</code> (a fact read from repository metadata, e.g. the licence file), or <code>pass1_text</code> (a keyword match on the fetched official homepage from the first pass).</td></tr><tr><td><code>maintainer_submitted</code></td><td>At least one non-null claim could not be backed by official text or metadata. The unconfirmed claims are listed in <code>data/evidence/&lt;id&gt;.json</code> → <code>verification_pass_3.unconfirmed</code>.</td></tr><tr><td><code>unverified</code></td><td>Candidate only (<code>data/candidates/</code>), never published.</td></tr><tr><td><code>stale</code></td><td>Was <code>verified</code>, but <code>last_checked</code> is older than 180 days. The validator rejects a stale date on a <code>verified</code> record.</td></tr></tbody></table>
+<div class="table-scroll"><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td><code>verified</code></td><td><strong>Every non-null claim</strong> in the listing (flags, integrations, pricing model, open-source flag) has supporting evidence of kind <code>quote</code> (a passage from the vendor&#x27;s official site, docs or README), <code>metadata</code> (a fact read from repository metadata, e.g. the licence file), or <code>pass1_text</code> (a keyword match on the fetched official homepage from the first pass).</td></tr><tr><td><code>maintainer_submitted</code></td><td>At least one non-null claim could not be backed by official text or metadata. The unconfirmed claims are listed in <code>data/evidence/&lt;id&gt;.json</code> → <code>verification_pass_3.unconfirmed</code>.</td></tr><tr><td><code>unverified</code></td><td>Candidate only (<code>data/candidates/</code>), never published.</td></tr><tr><td><code>stale</code></td><td>Was <code>verified</code>, but <code>last_checked</code> is older than 180 days. The validator rejects a stale date on a <code>verified</code> record.</td></tr></tbody></table></div>
 <h2>What does <em>not</em> count (changed in verification pass 3, 2026-12-28)</h2>
 <p>Pass 2 also accepted a third kind of support: <code>structural</code>, an inference from the product&#x27;s distribution model — e.g. &quot;an installed desktop application therefore needs no signup&quot;. Those are reasoned guesses, not observations. <strong>Pass 3 excludes them</strong>: a claim supported only structurally is treated as unconfirmed and the listing drops to <code>maintainer_submitted</code>.</p>
 <p>Before pass 3, 148 listings were <code>verified</code>, of which 102 supporting claims were structural. After pass 3 the catalogue has <strong>113 <code>verified</code></strong> and <strong>91 <code>maintainer_submitted</code></strong>; the 4 listings mentioned in the independent audit (<code>activepieces</code>, <code>authentik</code>, <code>baserow</code>, <code>formbricks</code>) now carry a quoted open-source/licence claim instead of the missing one.</p>
@@ -63,41 +66,48 @@
   </div>
 </main>
 <footer class="site-footer">
-  <div class="wrap cols">
-    <div class="about">
-      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
-      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="fcol">
+        <h2>Awesome Digital Tools</h2>
+        <p>An independent, open directory of digital tools for curious minds, developers and modern creators.</p>
+        <p class="tiny">Listings CC0-1.0 · code MIT · built 2026-12-28 from 204 JSON listings.</p>
+      </div>
+      <div class="fcol">
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="../tools/">All tools</a></li>
+          <li><a href="../categories/">Categories</a></li>
+          <li><a href="../collections/">Collections</a></li>
+          <li><a href="../comparisons/">Comparisons</a></li>
+          <li><a href="../recent.html">Recently added</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>For machines</h2>
+        <ul>
+          <li><a href="../catalog.json">catalog.json</a></li>
+          <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+          <li><a href="../catalog.csv">catalog.csv</a></li>
+          <li><a href="../schema.json">schema.json</a></li>
+          <li><a href="../llms.txt">llms.txt</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>Contribute</h2>
+        <ul>
+          <li><a href="../contribute.html">Submit a tool</a></li>
+          <li><a href="../docs/contributing.html">Contributing guide</a></li>
+          <li><a href="../docs/methodology.html">Methodology</a></li>
+          <li><a href="../docs/verification.html">Verification</a></li>
+          <li><a href="../embed.html">Embed the catalog</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2>Browse</h2>
-      <ul>
-        <li><a href="../tools/">All tools</a></li>
-        <li><a href="../categories/">Categories</a></li>
-        <li><a href="../collections/">Collections</a></li>
-        <li><a href="../comparisons/">Comparisons</a></li>
-        <li><a href="../recent.html">Recently added</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>For machines</h2>
-      <ul>
-        <li><a href="../catalog.json">catalog.json</a></li>
-        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
-        <li><a href="../catalog.csv">catalog.csv</a></li>
-        <li><a href="../schema.json">schema.json</a></li>
-        <li><a href="../llms.txt">llms.txt</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Contribute</h2>
-      <ul>
-        <li><a href="../contribute.html">Submit a tool</a></li>
-        <li><a href="../docs/contributing.html">Contributing guide</a></li>
-        <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">Verification</a></li>
-        <li><a href="../embed.html">Embed the catalog</a></li>
-      </ul>
+    <a class="footer-mega" href="../tools/">Browse all 204 tools <span aria-hidden="true">&rarr;</span></a>
+    <div class="footer-base">
+      <span>&copy; <span data-year>2026</span> Awesome Digital Tools · independent and unsponsored</span>
+      <span class="legal"><a href="https://github.com/Zer-0ne/awesome-digital-tools">Source</a> · <a href="../sitemap.xml">Sitemap</a> · <a href="../feed.xml">Feed</a></span>
     </div>
   </div>
 </footer>
