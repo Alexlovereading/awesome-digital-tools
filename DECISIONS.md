@@ -263,3 +263,13 @@ fails CI.
 - Embed widget's injected CSS was legacy; it now uses the same tokens with safe fallbacks so host
   pages without the stylesheet still render correctly.
 - Merge PR #8 and deploy via `gh-pages` subtree split after final QA (owner approval granted).
+
+
+## 2026-12-28 — v5 mobile icons + theme wipe (owner follow-up)
+
+- CSS-mask pseudo-element icons were invisible on mobile (inline pseudo-elements ignore width/height).
+  Replaced with inline SVG elements in the markup: hamburger/close for the menu and moon/sun for the
+  theme toggle; visibility via CSS (`[data-theme]` / `[open]`), so icons work without JavaScript.
+- Buttons stay 44 px; labels collapse to visually-hidden text ≤480 px so accessible names persist.
+- Theme change animates with a circular clip-path wipe from the button (overlay in old background
+  shrinks 600 ms); reduced-motion users get an instant switch.
