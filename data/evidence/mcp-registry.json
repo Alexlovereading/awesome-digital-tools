@@ -1,38 +1,72 @@
 {
-  "id": "mcp-registry",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://registry.modelcontextprotocol.io",
-    "status": 200,
-    "final_url": "https://registry.modelcontextprotocol.io",
-    "title": "Official MCP Registry",
-    "error": "",
-    "elapsed_ms": 971
-  },
-  "github": {
-    "full_name": "modelcontextprotocol/registry",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 7609,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "mcp",
-      "mcp-servers"
-    ],
-    "homepage": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
-    "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
-    "is_template": false,
-    "language": "Go",
-    "license_file": "Apache-2.0",
-    "license_file_marker": "LICENSE: Apache License"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "integrations.api"
+ "id": "mcp-registry",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://registry.modelcontextprotocol.io",
+  "status": 200,
+  "final_url": "https://registry.modelcontextprotocol.io",
+  "title": "Official MCP Registry",
+  "error": "",
+  "elapsed_ms": 971
+ },
+ "github": {
+  "full_name": "modelcontextprotocol/registry",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 7609,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "mcp",
+   "mcp-servers"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
+  "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
+  "is_template": false,
+  "language": "Go",
+  "license_file": "Apache-2.0",
+  "license_file_marker": "LICENSE: Apache License"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "integrations.api"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "s issues ### quick start: #### pre-requisites - **docker** - **go** - version per the `go` directive in [go.mod](./go.mod); th",
+    "source": "https://raw.githubusercontent.com/modelcontextprotocol/registry/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "scover model context protocol servers github docs api reference searching... show only latest versions recently updated loading serve",
+    "source": "https://registry.modelcontextprotocol.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/modelcontextprotocol/registry",
+    "source": "https://github.com/modelcontextprotocol/registry",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/modelcontextprotocol/registry",
+    "source": "https://github.com/modelcontextprotocol/registry",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

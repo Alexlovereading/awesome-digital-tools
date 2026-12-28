@@ -1,44 +1,71 @@
 {
-  "id": "autogen",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://microsoft.github.io/autogen/",
-    "status": 200,
-    "final_url": "https://microsoft.github.io/autogen/",
-    "title": "Redirecting...",
-    "error": "",
-    "elapsed_ms": 14
-  },
-  "github": {
-    "full_name": "microsoft/autogen",
-    "license": "CC-BY-4.0",
-    "license_raw": "Creative Commons Attribution 4.0 International",
-    "archived": true,
-    "stars": 62048,
-    "pushed_at": "2026-11-12",
-    "topics": [
-      "agentic",
-      "agentic-agi",
-      "agents",
-      "ai",
-      "autogen",
-      "autogen-ecosystem",
-      "chatgpt",
-      "framework",
-      "llm-agent",
-      "llm-framework"
-    ],
-    "homepage": "https://microsoft.github.io/autogen/",
-    "description": "A programming framework for agentic AI",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "autogen",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://microsoft.github.io/autogen/",
+  "status": 200,
+  "final_url": "https://microsoft.github.io/autogen/",
+  "title": "Redirecting...",
+  "error": "",
+  "elapsed_ms": 14
+ },
+ "github": {
+  "full_name": "microsoft/autogen",
+  "license": "CC-BY-4.0",
+  "license_raw": "Creative Commons Attribution 4.0 International",
+  "archived": true,
+  "stars": 62048,
+  "pushed_at": "2026-11-12",
+  "topics": [
+   "agentic",
+   "agentic-agi",
+   "agents",
+   "ai",
+   "autogen",
+   "autogen-ecosystem",
+   "chatgpt",
+   "framework",
+   "llm-agent",
+   "llm-framework"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://microsoft.github.io/autogen/",
+  "description": "A programming framework for agentic AI",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license to any code in the repository under the [mit license](https://opensource.org/licenses/mit), see the [license-code]",
+    "source": "https://raw.githubusercontent.com/microsoft/autogen/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=CC-BY-4.0 repository=https://github.com/microsoft/autogen",
+    "source": "https://github.com/microsoft/autogen",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

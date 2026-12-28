@@ -53,18 +53,19 @@
   ],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://umami.is",
       "https://github.com/umami-software/umami"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 41096 stars, last push 2026-12-24; unconfirmed: self_hosted, integrations.api"
+    "checked_by": "verification-pass-2",
+    "notes": "all 4 claims quoted from official sources; see data/evidence/umami.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/umami.json"
 }

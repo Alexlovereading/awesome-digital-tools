@@ -1,41 +1,82 @@
 {
-  "id": "pre-commit",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://pre-commit.com",
-    "status": 200,
-    "final_url": "https://pre-commit.com",
-    "title": "pre-commit",
-    "error": "",
-    "elapsed_ms": 918
-  },
-  "github": {
-    "full_name": "pre-commit/pre-commit",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 15749,
-    "pushed_at": "2026-12-22",
-    "topics": [
-      "git",
-      "linter",
-      "pre-commit",
-      "python",
-      "refactoring"
-    ],
-    "homepage": "https://pre-commit.com",
-    "description": "A framework for managing and maintaining multi-language pre-commit hooks.",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "pre-commit",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://pre-commit.com",
+  "status": 200,
+  "final_url": "https://pre-commit.com",
+  "title": "pre-commit",
+  "error": "",
+  "elapsed_ms": 918
+ },
+ "github": {
+  "full_name": "pre-commit/pre-commit",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 15749,
+  "pushed_at": "2026-12-22",
+  "topics": [
+   "git",
+   "linter",
+   "pre-commit",
+   "python",
+   "refactoring"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://pre-commit.com",
+  "description": "A framework for managing and maintaining multi-language pre-commit hooks.",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "alled using the system installation of the dotnet cli. hook repositories must contain a dotnet cli tool which can be pack e",
+    "source": "https://pre-commit.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "u do not use in your project or have installed on your machine. for example scss-lint is a linter for scss written in ruby. if you\u2019r",
+    "source": "https://pre-commit.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/pre-commit/pre-commit",
+    "source": "https://github.com/pre-commit/pre-commit",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/pre-commit/pre-commit",
+    "source": "https://github.com/pre-commit/pre-commit",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

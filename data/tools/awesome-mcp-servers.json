@@ -58,12 +58,13 @@
       "https://github.com/punkpeye/awesome-mcp-servers",
       "https://github.com/punkpeye/awesome-mcp-servers"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 99669 stars, last push 2026-12-23; unconfirmed: no_signup"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 2/3; unconfirmed: no_signup"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/awesome-mcp-servers.json"
 }

@@ -1,40 +1,77 @@
 {
-  "id": "veracrypt",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.veracrypt.fr",
-    "status": 200,
-    "final_url": "https://veracrypt.io//",
-    "title": "VeraCrypt - Free Open source disk encryption with strong security for the Paranoid",
-    "error": "",
-    "elapsed_ms": 962
-  },
-  "github": {
-    "full_name": "veracrypt/VeraCrypt",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 12498,
-    "pushed_at": "2026-12-14",
-    "topics": [
-      "encryption",
-      "encryption-algorithms",
-      "encryption-decryption",
-      "idrix",
-      "veracrypt",
-      "veracrypt-source"
-    ],
-    "homepage": "https://veracrypt.jp",
-    "description": "Disk encryption with strong security based on TrueCrypt",
-    "is_template": false,
-    "language": "C"
-  },
-  "license_source": "unknown",
-  "claims_supported": [],
-  "claims_unsupported": [
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+ "id": "veracrypt",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.veracrypt.fr",
+  "status": 200,
+  "final_url": "https://veracrypt.io//",
+  "title": "VeraCrypt - Free Open source disk encryption with strong security for the Paranoid",
+  "error": "",
+  "elapsed_ms": 962
+ },
+ "github": {
+  "full_name": "veracrypt/VeraCrypt",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 12498,
+  "pushed_at": "2026-12-14",
+  "topics": [
+   "encryption",
+   "encryption-algorithms",
+   "encryption-decryption",
+   "idrix",
+   "veracrypt",
+   "veracrypt-source"
   ],
-  "verification_status": "maintainer_submitted"
+  "homepage": "https://veracrypt.jp",
+  "description": "Disk encryption with strong security based on TrueCrypt",
+  "is_template": false,
+  "language": "C"
+ },
+ "license_source": "unknown",
+ "claims_supported": [],
+ "claims_unsupported": [
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": false,
+    "quote": "license=None repository=https://github.com/veracrypt/VeraCrypt",
+    "source": "https://github.com/veracrypt/VeraCrypt",
+    "kind": "metadata"
+   }
+  ],
+  "unsupported": [
+   "offline_support",
+   "pricing.open_source"
+  ]
+ }
 }

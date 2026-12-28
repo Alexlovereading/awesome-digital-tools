@@ -1,37 +1,64 @@
 {
-  "id": "zed",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://zed.dev",
-    "status": 200,
-    "final_url": "https://zed.dev",
-    "title": "Zed — Your last next editor",
-    "error": "",
-    "elapsed_ms": 93
-  },
-  "github": {
-    "full_name": "zed-industries/zed",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 97731,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "gpui",
-      "rust-lang",
-      "text-editor",
-      "zed"
-    ],
-    "homepage": "https://zed.dev",
-    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "unknown",
-  "claims_supported": [],
-  "claims_unsupported": [
-    "no_signup",
-    "privacy.local_processing"
+ "id": "zed",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://zed.dev",
+  "status": 200,
+  "final_url": "https://zed.dev",
+  "title": "Zed \u2014 Your last next editor",
+  "error": "",
+  "elapsed_ms": 93
+ },
+ "github": {
+  "full_name": "zed-industries/zed",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 97731,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "gpui",
+   "rust-lang",
+   "text-editor",
+   "zed"
   ],
-  "verification_status": "maintainer_submitted"
+  "homepage": "https://zed.dev",
+  "description": "Code at the speed of thought \u2013 Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "unknown",
+ "claims_supported": [],
+ "claims_unsupported": [
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "5 rust zed est 2021 the world&#x27;s fastest ide. open source. download z zed overview pinned trace dropped keystrokes in gpui inpu",
+    "source": "https://zed.dev",
+    "kind": "quote"
+   }
+  ],
+  "unsupported": []
+ }
 }

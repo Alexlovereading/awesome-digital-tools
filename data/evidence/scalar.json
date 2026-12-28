@@ -1,45 +1,72 @@
 {
-  "id": "scalar",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://scalar.com",
-    "status": 200,
-    "final_url": "https://scalar.com",
-    "title": "Scalar — API Documentation, SDKs &amp; Hosted MCP Servers",
-    "error": "",
-    "elapsed_ms": 152
-  },
-  "github": {
-    "full_name": "scalar/scalar",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 16604,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "api",
-      "api-client",
-      "asyncapi",
-      "docs",
-      "http-client",
-      "openapi",
-      "openapi3",
-      "reference",
-      "rest-api",
-      "swagger",
-      "vue"
-    ],
-    "homepage": "https://scalar.com",
-    "description": "Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "scalar",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://scalar.com",
+  "status": 200,
+  "final_url": "https://scalar.com",
+  "title": "Scalar \u2014 API Documentation, SDKs &amp; Hosted MCP Servers",
+  "error": "",
+  "elapsed_ms": 152
+ },
+ "github": {
+  "full_name": "scalar/scalar",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 16604,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "api",
+   "api-client",
+   "asyncapi",
+   "docs",
+   "http-client",
+   "openapi",
+   "openapi3",
+   "reference",
+   "rest-api",
+   "swagger",
+   "vue"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://scalar.com",
+  "description": "Scalar is an open-source API platform:\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\ud83c\udf10 Modern REST API Client\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\ud83d\udcd6 Beautiful API References\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u2728 1st-Class OpenAPI/Swagger Support",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "the api documentation, and tell me how to run it locally and where to find it. ``` #### set up with html all you need is a sin",
+    "source": "https://raw.githubusercontent.com/scalar/scalar/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "gents read what your developers read. the core is open source, with 16k github stars. learn more \u2192 an mcp server to call scalar tur",
+    "source": "https://scalar.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/scalar/scalar",
+    "source": "https://github.com/scalar/scalar",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

@@ -54,12 +54,13 @@
       "https://pytest.org",
       "https://github.com/pytest-dev/pytest"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 15087 stars, last push 2026-12-28; unconfirmed: integrations.cli, privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 4/5; unconfirmed: integrations.cli"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/pytest.json"
 }

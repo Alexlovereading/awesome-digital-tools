@@ -1,43 +1,84 @@
 {
-  "id": "excalidraw",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://excalidraw.com",
-    "status": 200,
-    "final_url": "https://excalidraw.com",
-    "title": "Excalidraw Whiteboard",
-    "error": "",
-    "elapsed_ms": 26
-  },
-  "github": {
-    "full_name": "excalidraw/excalidraw",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 138222,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "canvas",
-      "collaboration",
-      "diagrams",
-      "drawing",
-      "hacktoberfest",
-      "productivity",
-      "whiteboard"
-    ],
-    "homepage": "https://excalidraw.com",
-    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "excalidraw",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://excalidraw.com",
+  "status": 200,
+  "final_url": "https://excalidraw.com",
+  "title": "Excalidraw Whiteboard",
+  "error": "",
+  "elapsed_ms": 26
+ },
+ "github": {
+  "full_name": "excalidraw/excalidraw",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 138222,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "canvas",
+   "collaboration",
+   "diagrams",
+   "drawing",
+   "hacktoberfest",
+   "productivity",
+   "whiteboard"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "no_signup",
-    "privacy.local_processing"
+  "homepage": "https://excalidraw.com",
+  "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "//plus.excalidraw.com/docs/sdk/excalidraw/faq) - [self-hosting the open source editor](https://plus.excalidraw.com/docs/self-hosting",
+    "source": "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "verts mermaid diagrams on your computer, free and without an account: ```bash npx @excalidraw/cli render drawing.excalidraw --out drawing.",
+    "source": "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "calidraw into your own app. to run the repository locally for development, please refer to our [development guide](https://plus",
+    "source": "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "tor \u00b7 documentation \u00b7 npm \u00b7 blog \u00b7 excalidraw+ an open source virtual whiteboard with a hand-drawn style, collaborative and end-to-",
+    "source": "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/excalidraw/excalidraw",
+    "source": "https://github.com/excalidraw/excalidraw",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

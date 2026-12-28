@@ -53,18 +53,19 @@
   ],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://chatwoot.com",
       "https://github.com/chatwoot/chatwoot"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT read from the repository LICENSE file; 42027 stars, last push 2026-12-25; unconfirmed: self_hosted"
+    "checked_by": "verification-pass-2",
+    "notes": "all 4 claims quoted from official sources; see data/evidence/chatwoot.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/chatwoot.json"
 }

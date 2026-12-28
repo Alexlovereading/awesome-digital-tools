@@ -1,55 +1,89 @@
 {
-  "id": "chatwoot",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.chatwoot.com",
-    "status": 200,
-    "final_url": "https://www.chatwoot.com",
-    "title": "Chatwoot: AI-Powered, Open-Source Customer Support Platform",
-    "error": "",
-    "elapsed_ms": 1183
-  },
-  "github": {
-    "full_name": "chatwoot/chatwoot",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 42027,
-    "pushed_at": "2026-12-25",
-    "topics": [
-      "actioncable",
-      "chat-widget",
-      "conversation",
-      "customer-support",
-      "dashboard",
-      "design",
-      "docker",
-      "docker-image",
-      "heroku",
-      "intercom",
-      "javascript",
-      "livechat",
-      "opensource",
-      "rails",
-      "ruby",
-      "sass",
-      "vuejs",
-      "whatsapp",
-      "zendesk"
-    ],
-    "homepage": "https://www.chatwoot.com/help-center",
-    "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
-    "is_template": false,
-    "language": "Ruby",
-    "license_file": "MIT",
-    "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "integrations.api"
+ "id": "chatwoot",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.chatwoot.com",
+  "status": 200,
+  "final_url": "https://www.chatwoot.com",
+  "title": "Chatwoot: AI-Powered, Open-Source Customer Support Platform",
+  "error": "",
+  "elapsed_ms": 1183
+ },
+ "github": {
+  "full_name": "chatwoot/chatwoot",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 42027,
+  "pushed_at": "2026-12-25",
+  "topics": [
+   "actioncable",
+   "chat-widget",
+   "conversation",
+   "customer-support",
+   "dashboard",
+   "design",
+   "docker",
+   "docker-image",
+   "heroku",
+   "intercom",
+   "javascript",
+   "livechat",
+   "opensource",
+   "rails",
+   "ruby",
+   "sass",
+   "vuejs",
+   "whatsapp",
+   "zendesk"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://www.chatwoot.com/help-center",
+  "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. \ud83d\udd25\ud83d\udcac",
+  "is_template": false,
+  "language": "Ruby",
+  "license_file": "MIT",
+  "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "integrations.api"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "chatwoot pricing: free, cloud and self-hosted plans product solutions resources pricing help center sign in request",
+    "source": "https://www.chatwoot.com/pricing",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "ebhooks to fit chatwoot into your stack. read the api reference our summer sale is live. 30% off everything until sunday. 10:24 am vi",
+    "source": "https://www.chatwoot.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "chatwoot: ai-powered, open-source customer support platform product solutions resources pricing help ce",
+    "source": "https://www.chatwoot.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/chatwoot/chatwoot",
+    "source": "https://github.com/chatwoot/chatwoot",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

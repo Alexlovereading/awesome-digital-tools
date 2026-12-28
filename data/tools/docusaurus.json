@@ -57,12 +57,13 @@
       "https://docusaurus.io",
       "https://github.com/facebook/docusaurus"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 67015 stars, last push 2026-12-25; unconfirmed: integrations.cli"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 3/5; unconfirmed: no_signup, privacy.local_processing"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/docusaurus.json"
 }

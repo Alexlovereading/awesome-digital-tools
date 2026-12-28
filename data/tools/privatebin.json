@@ -33,7 +33,7 @@
   "open_source": true,
   "license": "Apache-2.0",
   "self_hosted": true,
-  "no_signup": true,
+  "no_signup": null,
   "offline_support": null,
   "privacy": {
     "local_processing": true,
@@ -59,12 +59,13 @@
       "https://privatebin.info",
       "https://github.com/PrivateBin/PrivateBin"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Apache-2.0 read from the repository LICENSE file; 8820 stars, last push 2026-12-26; unconfirmed: self_hosted, no_signup"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 3/4; unconfirmed: privacy.local_processing"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/privatebin.json"
 }

@@ -1,46 +1,78 @@
 {
-  "id": "dozzle",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://dozzle.dev",
-    "status": 200,
-    "final_url": "https://dozzle.dev",
-    "title": "Dozzle | Real-time Docker Log Viewer",
-    "error": "",
-    "elapsed_ms": 17
-  },
-  "github": {
-    "full_name": "amir20/dozzle",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 15244,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "docker",
-      "docker-container",
-      "golang",
-      "k8s",
-      "log",
-      "logging",
-      "logging-server",
-      "real-time",
-      "sever-events",
-      "swarm",
-      "vuejs"
-    ],
-    "homepage": "https://dozzle.dev/",
-    "description": "Realtime log viewer for containers.  Supports Docker, Swarm and K8s. ",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "dozzle",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://dozzle.dev",
+  "status": 200,
+  "final_url": "https://dozzle.dev",
+  "title": "Dozzle | Real-time Docker Log Viewer",
+  "error": "",
+  "elapsed_ms": 17
+ },
+ "github": {
+  "full_name": "amir20/dozzle",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 15244,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "docker",
+   "docker-container",
+   "golang",
+   "k8s",
+   "log",
+   "logging",
+   "logging-server",
+   "real-time",
+   "sever-events",
+   "swarm",
+   "vuejs"
   ],
-  "claims_unsupported": [
-    "no_signup"
+  "homepage": "https://dozzle.dev/",
+  "description": "Realtime log viewer for containers.  Supports Docker, Swarm and K8s. ",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "ibutors 0 mit licensed single binary, no database self-hosted, your logs stay on your network sign in with github or oidc v11.6.7 r",
+    "source": "https://dozzle.dev",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/amir20/dozzle",
+    "source": "https://github.com/amir20/dozzle",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/amir20/dozzle",
+    "source": "https://github.com/amir20/dozzle",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup"
+  ],
+  "nulled": [
+   "no_signup"
+  ]
+ }
 }

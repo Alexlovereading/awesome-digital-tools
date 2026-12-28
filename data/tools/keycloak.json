@@ -59,12 +59,13 @@
       "https://keycloak.org",
       "https://github.com/keycloak/keycloak"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 38778 stars, last push 2026-12-27; unconfirmed: self_hosted, integrations.api, integrations.cli"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 4/5; unconfirmed: integrations.cli"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/keycloak.json"
 }

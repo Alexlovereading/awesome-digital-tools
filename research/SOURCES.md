@@ -47,3 +47,11 @@ Each listing in `data/tools/*.json` carries its own `verification.sources` array
 ## Primary official sites consulted for the Phase 4 catalogue
 
 Tool homepages and repositories are cited per entry rather than duplicated here. The verification process and what each `verification.status` value means is documented in `docs/VERIFICATION.md`.
+
+
+## Redaction note
+
+One captured competitor README (stored under `research/raw/readmes/`) contained a public AWS access key
+**ID** inside a long-expired S3 link. The ID was redacted to `AKIA_REDACTED_PUBLIC_KEY_ID` in both the
+raw README and the API response JSON. No secret of this project has ever been committed; `tests/test_security.py`
+scans the tree for credential-shaped strings on every run.

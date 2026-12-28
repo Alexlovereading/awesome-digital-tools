@@ -1,36 +1,86 @@
 {
-  "id": "whisper",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/openai/whisper",
-    "status": 200,
-    "final_url": "https://github.com/openai/whisper",
-    "title": "GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision · GitHub",
-    "error": "",
-    "elapsed_ms": 889
-  },
-  "github": {
-    "full_name": "openai/whisper",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 116538,
-    "pushed_at": "2026-08-31",
-    "topics": [],
-    "homepage": "",
-    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "offline_support"
+ "id": "whisper",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/openai/whisper",
+  "status": 200,
+  "final_url": "https://github.com/openai/whisper",
+  "title": "GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 889
+ },
+ "github": {
+  "full_name": "openai/whisper",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 116538,
+  "pushed_at": "2026-08-31",
+  "topics": [],
+  "homepage": "",
+  "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "offline_support"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "ithub.com/openai/whisper.git it also requires the command-line tool ffmpeg to be installed on your system, which is available from m",
+    "source": "https://github.com/openai/whisper",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/openai/whisper",
+    "source": "https://github.com/openai/whisper",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/openai/whisper",
+    "source": "https://github.com/openai/whisper",
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "offline_support"
+  ]
+ }
 }

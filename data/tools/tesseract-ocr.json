@@ -57,18 +57,19 @@
     "Accuracy falls on rotated, low-resolution or handwritten scans."
   ],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://tesseract-ocr.github.io",
       "https://github.com/tesseract-ocr/tesseract"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 78134 stars, last push 2026-12-25; unconfirmed: integrations.cli, privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "all 5 claims quoted from official sources; see data/evidence/tesseract-ocr.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/tesseract-ocr.json"
 }

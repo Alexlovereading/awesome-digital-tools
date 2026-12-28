@@ -1,53 +1,110 @@
 {
-  "id": "ollama",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://ollama.com",
-    "status": 200,
-    "final_url": "https://ollama.com",
-    "title": "Ollama · Ready for work",
-    "error": "",
-    "elapsed_ms": 413
-  },
-  "github": {
-    "full_name": "ollama/ollama",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 191668,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "deepseek",
-      "gemma",
-      "glm",
-      "go",
-      "golang",
-      "gpt-oss",
-      "llama",
-      "llm",
-      "llms",
-      "minimax",
-      "mistral",
-      "muse",
-      "ollama",
-      "qwen"
-    ],
-    "homepage": "https://ollama.com",
-    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.api",
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+ "id": "ollama",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://ollama.com",
+  "status": 200,
+  "final_url": "https://ollama.com",
+  "title": "Ollama \u00b7 Ready for work",
+  "error": "",
+  "elapsed_ms": 413
+ },
+ "github": {
+  "full_name": "ollama/ollama",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 191668,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "deepseek",
+   "gemma",
+   "glm",
+   "go",
+   "golang",
+   "gpt-oss",
+   "llama",
+   "llm",
+   "llms",
+   "minimax",
+   "mistral",
+   "muse",
+   "ollama",
+   "qwen"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.cli"
+  "homepage": "https://ollama.com",
+  "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.api",
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "//github.com/open-webui/open-webui) - extensible, self-hosted ai interface - [onyx](https://github.com/onyx-dot-app/onyx) - connect",
+    "source": "https://raw.githubusercontent.com/ollama/ollama/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "ared billing, usage and spend tracked by user and api key. $500 /month get team no commitment. cancel anytime. everything in pr",
+    "source": "https://ollama.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "s://docs.ollama.com/integrations/codex), [copilot cli](https://docs.ollama.com/integrations/copilot-cli), [deepseek harness",
+    "source": "https://raw.githubusercontent.com/ollama/ollama/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "e most private way to build with open models. run locally or in the cloud. download talk to us developers use ollama every mont",
+    "source": "https://ollama.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/ollama/ollama",
+    "source": "https://github.com/ollama/ollama",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/ollama/ollama",
+    "source": "https://github.com/ollama/ollama",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "offline_support"
+  ]
+ }
 }

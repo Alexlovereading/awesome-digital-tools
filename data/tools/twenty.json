@@ -55,18 +55,19 @@
   ],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://twenty.com",
       "https://github.com/twentyhq/twenty"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence AGPL-3.0 read from the repository LICENSE file; 62852 stars, last push 2026-12-28; unconfirmed: self_hosted"
+    "checked_by": "verification-pass-2",
+    "notes": "all 4 claims quoted from official sources; see data/evidence/twenty.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/twenty.json"
 }

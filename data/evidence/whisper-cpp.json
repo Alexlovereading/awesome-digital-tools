@@ -1,43 +1,91 @@
 {
-  "id": "whisper-cpp",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/ggml-org/whisper.cpp",
-    "status": 200,
-    "final_url": "https://github.com/ggml-org/whisper.cpp",
-    "title": "GitHub - ggml-org/whisper.cpp: Port of OpenAI&#39;s Whisper model in C/C++ · GitHub",
-    "error": "",
-    "elapsed_ms": 827
-  },
-  "github": {
-    "full_name": "ggml-org/whisper.cpp",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 56528,
-    "pushed_at": "2026-12-11",
-    "topics": [
-      "inference",
-      "openai",
-      "speech-recognition",
-      "speech-to-text",
-      "transformer",
-      "whisper"
-    ],
-    "homepage": "",
-    "description": "Port of OpenAI's Whisper model in C/C++",
-    "is_template": false,
-    "language": "C++"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup",
-    "offline_support"
+ "id": "whisper-cpp",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/ggml-org/whisper.cpp",
+  "status": 200,
+  "final_url": "https://github.com/ggml-org/whisper.cpp",
+  "title": "GitHub - ggml-org/whisper.cpp: Port of OpenAI&#39;s Whisper model in C/C++ \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 827
+ },
+ "github": {
+  "full_name": "ggml-org/whisper.cpp",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 56528,
+  "pushed_at": "2026-12-11",
+  "topics": [
+   "inference",
+   "openai",
+   "speech-recognition",
+   "speech-to-text",
+   "transformer",
+   "whisper"
   ],
-  "claims_unsupported": [
-    "integrations.cli",
-    "privacy.local_processing"
+  "homepage": "",
+  "description": "Port of OpenAI's Whisper model in C/C++",
+  "is_template": false,
+  "language": "C++"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup",
+  "offline_support"
+ ],
+ "claims_unsupported": [
+  "integrations.cli",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "quote": "running the model on an iphone 13 device - fully offline, on-device: [whisper.objc](examples/whisper.objc) https://user-images",
+    "source": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "-ggml-model.sh base.en ``` now build the [whisper-cli](examples/cli) example and transcribe an audio file like this: ```bas",
+    "source": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "the model on an iphone 13 device - fully offline, on-device: [whisper.objc](examples/whisper.objc) https://user-images.githubuser",
+    "source": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "eech-to-text transformer whisper resources readme mit license contributing contributing activity custom properties stars 56",
+    "source": "https://github.com/ggml-org/whisper.cpp",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/ggml-org/whisper.cpp",
+    "source": "https://github.com/ggml-org/whisper.cpp",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

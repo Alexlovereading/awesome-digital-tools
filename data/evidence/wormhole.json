@@ -1,21 +1,52 @@
 {
-  "id": "wormhole",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://wormhole.app",
-    "status": 200,
-    "final_url": "https://wormhole.app",
-    "title": "Wormhole - Simple, private file sharing",
-    "error": "",
-    "elapsed_ms": 304
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [],
-  "claims_unsupported": [
-    "no_signup",
-    "privacy.local_processing",
-    "pricing.model"
+ "id": "wormhole",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://wormhole.app",
+  "status": 200,
+  "final_url": "https://wormhole.app",
+  "title": "Wormhole - Simple, private file sharing",
+  "error": "",
+  "elapsed_ms": 304
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [],
+ "claims_unsupported": [
+  "no_signup",
+  "privacy.local_processing",
+  "pricing.model"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup",
+   "privacy.local_processing",
+   "pricing.free"
+  ]
+ }
 }

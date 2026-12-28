@@ -1,43 +1,77 @@
 {
-  "id": "vikunja",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://vikunja.io",
-    "status": 200,
-    "final_url": "https://vikunja.io",
-    "title": "Vikunja: The task manager you actually own",
-    "error": "",
-    "elapsed_ms": 68
-  },
-  "github": {
-    "full_name": "go-vikunja/vikunja",
-    "license": "AGPL-3.0",
-    "license_raw": "GNU Affero General Public License v3.0",
-    "archived": false,
-    "stars": 6496,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "api",
-      "golang",
-      "project-management",
-      "self-hosted",
-      "todo",
-      "todoapp",
-      "todolist",
-      "vuejs"
-    ],
-    "homepage": "https://vikunja.io",
-    "description": "The task manager you actually own.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "vikunja",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://vikunja.io",
+  "status": 200,
+  "final_url": "https://vikunja.io",
+  "title": "Vikunja: The task manager you actually own",
+  "error": "",
+  "elapsed_ms": 68
+ },
+ "github": {
+  "full_name": "go-vikunja/vikunja",
+  "license": "AGPL-3.0",
+  "license_raw": "GNU Affero General Public License v3.0",
+  "archived": false,
+  "stars": 6496,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "api",
+   "golang",
+   "project-management",
+   "self-hosted",
+   "todo",
+   "todoapp",
+   "todolist",
+   "vuejs"
   ],
-  "claims_unsupported": [
-    "integrations.api"
+  "homepage": "https://vikunja.io",
+  "description": "The task manager you actually own.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "k management with lists, kanban, gantt, and more. self-host it or let us run it for you. made and hosted in the eu. plan with the",
+    "source": "https://vikunja.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "https://hub.docker.com/r/vikunja/vikunja/) [![openapi docs](https://img.shields.io/badge/swagger-docs-brightgreen.svg)](https://",
+    "source": "https://raw.githubusercontent.com/go-vikunja/vikunja/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "ted the task manager you actually own. vikunja is open-source task management with lists, kanban, gantt, and more. self-host it or",
+    "source": "https://vikunja.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/go-vikunja/vikunja",
+    "source": "https://github.com/go-vikunja/vikunja",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

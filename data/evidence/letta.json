@@ -1,39 +1,75 @@
 {
-  "id": "letta",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.letta.com",
-    "status": 200,
-    "final_url": "https://www.letta.com",
-    "title": "Letta | Machines that learn",
-    "error": "",
-    "elapsed_ms": 95
-  },
-  "github": {
-    "full_name": "letta-ai/letta",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 25850,
-    "pushed_at": "2026-10-18",
-    "topics": [
-      "ai",
-      "ai-agents",
-      "llm",
-      "llm-agent"
-    ],
-    "homepage": "https://docs.letta.com/",
-    "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
-    "is_template": false,
-    "language": null
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.api"
+ "id": "letta",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.letta.com",
+  "status": 200,
+  "final_url": "https://www.letta.com",
+  "title": "Letta | Machines that learn",
+  "error": "",
+  "elapsed_ms": 95
+ },
+ "github": {
+  "full_name": "letta-ai/letta",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 25850,
+  "pushed_at": "2026-10-18",
+  "topics": [
+   "ai",
+   "ai-agents",
+   "llm",
+   "llm-agent"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://docs.letta.com/",
+  "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+  "is_template": false,
+  "language": null
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.api"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "```bash letta ``` run the app server for local or self-hosted agents: ```bash letta server ``` you can also use letta through: - [c",
+    "source": "https://raw.githubusercontent.com/letta-ai/letta/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/letta-ai/letta",
+    "source": "https://github.com/letta-ai/letta",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/letta-ai/letta",
+    "source": "https://github.com/letta-ai/letta",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api"
+  ]
+ }
 }

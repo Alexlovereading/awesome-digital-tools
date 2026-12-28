@@ -1,47 +1,88 @@
 {
-  "id": "ruff",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://docs.astral.sh/ruff/",
-    "status": 200,
-    "final_url": "https://docs.astral.sh/ruff/",
-    "title": "Ruff",
-    "error": "",
-    "elapsed_ms": 92
-  },
-  "github": {
-    "full_name": "astral-sh/ruff",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 52264,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "linter",
-      "pep8",
-      "python",
-      "python3",
-      "ruff",
-      "rust",
-      "rustpython",
-      "static-analysis",
-      "static-code-analysis",
-      "style-guide",
-      "styleguide"
-    ],
-    "homepage": "https://docs.astral.sh/ruff",
-    "description": "An extremely fast Python linter and code formatter, written in Rust.",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "ruff",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://docs.astral.sh/ruff/",
+  "status": 200,
+  "final_url": "https://docs.astral.sh/ruff/",
+  "title": "Ruff",
+  "error": "",
+  "elapsed_ms": 92
+ },
+ "github": {
+  "full_name": "astral-sh/ruff",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 52264,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "linter",
+   "pep8",
+   "python",
+   "python3",
+   "ruff",
+   "rust",
+   "rustpython",
+   "static-analysis",
+   "static-code-analysis",
+   "style-guide",
+   "styleguide"
   ],
-  "claims_unsupported": [
-    "integrations.cli"
+  "homepage": "https://docs.astral.sh/ruff",
+  "description": "An extremely fast Python linter and code formatter, written in Rust.",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "file, treating its contents as newline-delimited command-line arguments. ``` or, to run ruff as a formatter: ```shell ruff format #",
+    "source": "https://raw.githubusercontent.com/astral-sh/ruff/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "ool. ruff is actively developed and used in major open-source projects like: apache airflow apache superset fastapi hugging face pa",
+    "source": "https://docs.astral.sh/ruff/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/astral-sh/ruff",
+    "source": "https://github.com/astral-sh/ruff",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

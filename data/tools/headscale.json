@@ -54,18 +54,19 @@
   ],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://headscale.net",
       "https://github.com/juanfont/headscale"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence BSD-3-Clause from GitHub API; 47455 stars, last push 2026-12-28; unconfirmed: self_hosted"
+    "checked_by": "verification-pass-2",
+    "notes": "all 3 claims quoted from official sources; see data/evidence/headscale.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/headscale.json"
 }

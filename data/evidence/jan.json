@@ -1,43 +1,77 @@
 {
-  "id": "jan",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://jan.ai",
-    "status": 200,
-    "final_url": "https://www.jan.ai/",
-    "title": "Jan - Open-Source ChatGPT Replacement",
-    "error": "",
-    "elapsed_ms": 181
-  },
-  "github": {
-    "full_name": "janhq/jan",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 46929,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "chatgpt",
-      "gpt",
-      "llamacpp",
-      "llm",
-      "localai",
-      "open-source",
-      "self-hosted",
-      "tauri"
-    ],
-    "homepage": "https://jan.ai/",
-    "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "privacy.local_processing"
+ "id": "jan",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://jan.ai",
+  "status": 200,
+  "final_url": "https://www.jan.ai/",
+  "title": "Jan - Open-Source ChatGPT Replacement",
+  "error": "",
+  "elapsed_ms": 181
+ },
+ "github": {
+  "full_name": "janhq/jan",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 46929,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "chatgpt",
+   "gpt",
+   "llamacpp",
+   "llm",
+   "localai",
+   "open-source",
+   "self-hosted",
+   "tauri"
   ],
-  "claims_unsupported": [
-    "no_signup",
-    "offline_support"
+  "homepage": "https://jan.ai/",
+  "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "no_signup",
+  "offline_support"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "quote": "open source alternative to chatgpt that runs 100% offline on your computer. chatgpt gpt llamacpp llm localai open-source self-h",
+    "source": "https://github.com/janhq/jan",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "tice**.\\n\\n### security\\n\\n- **links in chat open in your browser.** links in model replies, tool results, model cards and release note",
+    "source": "https://www.jan.ai/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "jan - open-source chatgpt replacement jan jan jan desktop jan agent research docs compa",
+    "source": "https://www.jan.ai/",
+    "kind": "quote"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

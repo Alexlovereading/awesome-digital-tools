@@ -1,23 +1,57 @@
 {
-  "id": "scriptiii",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://scriptiii.com",
-    "status": 200,
-    "final_url": "https://scriptiii.com",
-    "title": "Scriptiii: Private, Browser-Based Utility Tools",
-    "error": "",
-    "elapsed_ms": 65
-  },
-  "github": {},
-  "license_source": "seed-override",
-  "claims_supported": [
-    "license",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "scriptiii",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://scriptiii.com",
+  "status": 200,
+  "final_url": "https://scriptiii.com",
+  "title": "Scriptiii: Private, Browser-Based Utility Tools",
+  "error": "",
+  "elapsed_ms": 65
+ },
+ "github": {},
+ "license_source": "seed-override",
+ "claims_supported": [
+  "license",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "pricing.model"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "o i need an account or subscription? no. there is no sign-up, no paywall, and no watermark on any tool. do my files leave my devic",
+    "source": "https://scriptiii.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "gnatures. jpg to png \u2197 lossless format conversion in your browser. png to jpg \u2197 flatten transparency to solid background. webp to jpg \u2197",
+    "source": "https://scriptiii.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "r device with no file transfer or cloud queue. 03 free and watermark-free no account, fees, paywalls, watermarks or deceptiv",
+    "source": "https://scriptiii.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Proprietary repository=None",
+    "source": null,
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "pricing.model"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

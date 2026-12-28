@@ -57,12 +57,13 @@
       "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
       "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence AGPL-3.0 from GitHub API; 165537 stars, last push 2026-03-02; unconfirmed: integrations.api, no_signup"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 4/5; unconfirmed: integrations.api"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/stable-diffusion-webui.json"
 }

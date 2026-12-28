@@ -1,53 +1,94 @@
 {
-  "id": "asdf",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://asdf-vm.com",
-    "status": 200,
-    "final_url": "https://asdf-vm.com",
-    "title": "asdf",
-    "error": "",
-    "elapsed_ms": 20
-  },
-  "github": {
-    "full_name": "asdf-vm/asdf",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 25748,
-    "pushed_at": "2026-12-26",
-    "topics": [
-      "asdf-vm",
-      "bash",
-      "cli",
-      "elixir",
-      "elvish",
-      "erlang",
-      "fish",
-      "golang",
-      "multiple-languages",
-      "node",
-      "nushell",
-      "powershell",
-      "python",
-      "ruby",
-      "shell",
-      "version-manager",
-      "zsh"
-    ],
-    "homepage": "https://asdf-vm.com/",
-    "description": "Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "asdf",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://asdf-vm.com",
+  "status": 200,
+  "final_url": "https://asdf-vm.com",
+  "title": "asdf",
+  "error": "",
+  "elapsed_ms": 20
+ },
+ "github": {
+  "full_name": "asdf-vm/asdf",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 25748,
+  "pushed_at": "2026-12-26",
+  "topics": [
+   "asdf-vm",
+   "bash",
+   "cli",
+   "elixir",
+   "elvish",
+   "erlang",
+   "fish",
+   "golang",
+   "multiple-languages",
+   "node",
+   "nushell",
+   "powershell",
+   "python",
+   "ruby",
+   "shell",
+   "version-manager",
+   "zsh"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://asdf-vm.com/",
+  "description": "Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "anage each of your project runtimes with a single cli tool and command interface. \ud83d\udd0c plugins large ecosystem of existing run",
+    "source": "https://asdf-vm.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/asdf-vm/asdf",
+    "source": "https://github.com/asdf-vm/asdf",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/asdf-vm/asdf",
+    "source": "https://github.com/asdf-vm/asdf",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

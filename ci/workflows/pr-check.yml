@@ -33,15 +33,39 @@ jobs:
           CHANGED=$(git diff --name-only --diff-filter=ACMR "origin/${{ github.base_ref }}...HEAD" -- 'data/tools/*.json' | tr '\n' ' ')
           echo "files=$CHANGED" >> "$GITHUB_OUTPUT"
           if [ -z "$CHANGED" ]; then echo "none=true" >> "$GITHUB_OUTPUT"; else echo "none=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Guard — a data-only PR must not touch infrastructure
+        run: |
+          INFRA=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD" | grep -E '^(scripts/|schema/|tests/|\.github/|ci/)' || true)
+          if [ -n "$INFRA" ] && [ "${{ steps.changed.outputs.none }}" = "false" ]; then
+            echo "::error::This PR changes listings and infrastructure together. Split it: listing data is reviewed on its own."
+            echo "$INFRA"
+            exit 1
+          fi
       - name: Validate changed listings
         if: steps.changed.outputs.none == 'false'
         run: |
           fail=0
+          : > /tmp/validate.log
           for f in ${{ steps.changed.outputs.files }}; do
-            echo "== $f"
-            python3 scripts/validate.py --entry "$f" || fail=1
+            echo "== $f" | tee -a /tmp/validate.log
+            python3 scripts/validate.py --entry "$f" 2>&1 | tee -a /tmp/validate.log || fail=1
           done
           exit $fail
+      - name: Comment the findings on the pull request
+        if: always() && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "### Listing check"
+            echo ""
+            echo '```'
+            head -60 /tmp/validate.log 2>/dev/null || echo "(no listing files changed)"
+            echo '```'
+            echo ""
+            echo "Run the same check locally: \`python3 scripts/validate.py --entry <file>\`"
+          } > /tmp/comment.md
+          gh pr comment "${{ github.event.pull_request.number }}" --body-file /tmp/comment.md || true
       - name: Report
         if: always()
         run: |

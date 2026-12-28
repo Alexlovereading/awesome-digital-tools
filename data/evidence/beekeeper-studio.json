@@ -1,55 +1,89 @@
 {
-  "id": "beekeeper-studio",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.beekeeperstudio.io",
-    "status": 200,
-    "final_url": "https://www.beekeeperstudio.io",
-    "title": "Edit your database like a spreadsheet | Beekeeper Studio",
-    "error": "",
-    "elapsed_ms": 45
-  },
-  "github": {
-    "full_name": "beekeeper-studio/beekeeper-studio",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 24015,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "cockroachdb",
-      "database-client",
-      "database-gui",
-      "database-management",
-      "datagrip-alternative",
-      "dbeaver-alternative",
-      "electron",
-      "firebird",
-      "linux-app",
-      "mac-app",
-      "mariadb",
-      "mssql",
-      "mysql",
-      "postgres",
-      "postgresql",
-      "sql",
-      "sql-editor",
-      "sql-server",
-      "sqlite",
-      "windows-app"
-    ],
-    "homepage": "https://www.beekeeperstudio.io",
-    "description": "Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.",
-    "is_template": false,
-    "language": "TypeScript",
-    "license_file": "GPL-3.0",
-    "license_file_marker": "LICENSE.md: GNU GENERAL PUBLIC LICENSE"
-  },
-  "license_source": "license-file",
-  "claims_supported": [],
-  "claims_unsupported": [
-    "no_signup",
-    "privacy.local_processing"
+ "id": "beekeeper-studio",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.beekeeperstudio.io",
+  "status": 200,
+  "final_url": "https://www.beekeeperstudio.io",
+  "title": "Edit your database like a spreadsheet | Beekeeper Studio",
+  "error": "",
+  "elapsed_ms": 45
+ },
+ "github": {
+  "full_name": "beekeeper-studio/beekeeper-studio",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 24015,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "cockroachdb",
+   "database-client",
+   "database-gui",
+   "database-management",
+   "datagrip-alternative",
+   "dbeaver-alternative",
+   "electron",
+   "firebird",
+   "linux-app",
+   "mac-app",
+   "mariadb",
+   "mssql",
+   "mysql",
+   "postgres",
+   "postgresql",
+   "sql",
+   "sql-editor",
+   "sql-server",
+   "sqlite",
+   "windows-app"
   ],
-  "verification_status": "maintainer_submitted"
+  "homepage": "https://www.beekeeperstudio.io",
+  "description": "Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.",
+  "is_template": false,
+  "language": "TypeScript",
+  "license_file": "GPL-3.0",
+  "license_file_marker": "LICENSE.md: GNU GENERAL PUBLIC LICENSE"
+ },
+ "license_source": "license-file",
+ "claims_supported": [],
+ "claims_unsupported": [
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "download and provides a lot of features for free, no sign-up, registration, or credit card required. the app provides some premium",
+    "source": "https://raw.githubusercontent.com/beekeeper-studio/beekeeper-studio/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": ". your connections, queries, and settings live on your machine, and the app keeps working after the trial with the free community ed",
+    "source": "https://www.beekeeperstudio.io/pricing/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "of 3 full time people. we care a lot about being open source and community oriented. that means we focus the app on helping you, n",
+    "source": "https://www.beekeeperstudio.io/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/beekeeper-studio/beekeeper-studio",
+    "source": "https://github.com/beekeeper-studio/beekeeper-studio",
+    "kind": "metadata"
+   }
+  ],
+  "unsupported": []
+ }
 }

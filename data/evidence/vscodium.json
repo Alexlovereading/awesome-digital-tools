@@ -1,40 +1,74 @@
 {
-  "id": "vscodium",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://vscodium.com",
-    "status": 200,
-    "final_url": "https://vscodium.com",
-    "title": "VSCodium - Open Source Binaries of VSCode",
-    "error": "",
-    "elapsed_ms": 492
-  },
-  "github": {
-    "full_name": "VSCodium/vscodium",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 34637,
-    "pushed_at": "2026-12-17",
-    "topics": [
-      "editor",
-      "floss",
-      "ide",
-      "open-source-licensing",
-      "vscode"
-    ],
-    "homepage": "https://vscodium.com",
-    "description": "binary releases of VS Code without MS branding/telemetry/licensing",
-    "is_template": false,
-    "language": "Shell"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "privacy.local_processing"
+ "id": "vscodium",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://vscodium.com",
+  "status": 200,
+  "final_url": "https://vscodium.com",
+  "title": "VSCodium - Open Source Binaries of VSCode",
+  "error": "",
+  "elapsed_ms": 492
+ },
+ "github": {
+  "full_name": "VSCodium/vscodium",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 34637,
+  "pushed_at": "2026-12-17",
+  "topics": [
+   "editor",
+   "floss",
+   "ide",
+   "open-source-licensing",
+   "vscode"
   ],
-  "claims_unsupported": [
-    "no_signup"
+  "homepage": "https://vscodium.com",
+  "description": "binary releases of VS Code without MS branding/telemetry/licensing",
+  "is_template": false,
+  "language": "Shell"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "ironment.systempackages in configuration.nix , or locally: nix-env -ia nixpkgs.vscodium install on arch linux vscodium is avail",
+    "source": "https://vscodium.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "vscodium - open source binaries of vscode \u2630 home why install more info thanks vscodium free/",
+    "source": "https://vscodium.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/VSCodium/vscodium",
+    "source": "https://github.com/VSCodium/vscodium",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

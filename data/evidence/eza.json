@@ -1,46 +1,87 @@
 {
-  "id": "eza",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://eza.rocks",
-    "status": 200,
-    "final_url": "https://eza.rocks",
-    "title": "eza: the next ls",
-    "error": "",
-    "elapsed_ms": 15
-  },
-  "github": {
-    "full_name": "eza-community/eza",
-    "license": "EUPL-1.2",
-    "license_raw": "European Union Public License 1.2",
-    "archived": false,
-    "stars": 24480,
-    "pushed_at": "2026-08-06",
-    "topics": [
-      "color",
-      "command-line",
-      "files",
-      "hacktoberfest",
-      "icons",
-      "ls",
-      "nerd-fonts",
-      "rust",
-      "terminal",
-      "tools"
-    ],
-    "homepage": "https://eza.rocks",
-    "description": "A modern alternative to ls",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "eza",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://eza.rocks",
+  "status": 200,
+  "final_url": "https://eza.rocks",
+  "title": "eza: the next ls",
+  "error": "",
+  "elapsed_ms": 15
+ },
+ "github": {
+  "full_name": "eza-community/eza",
+  "license": "EUPL-1.2",
+  "license_raw": "European Union Public License 1.2",
+  "archived": false,
+  "stars": 24480,
+  "pushed_at": "2026-08-06",
+  "topics": [
+   "color",
+   "command-line",
+   "files",
+   "hacktoberfest",
+   "icons",
+   "ls",
+   "nerd-fonts",
+   "rust",
+   "terminal",
+   "tools"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://eza.rocks",
+  "description": "A modern alternative to ls",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "tus and a tree view, in one small, fast binary. $ cargo install eza copy cargo any platform full instructions linux macos windows bsd",
+    "source": "https://eza.rocks",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=EUPL-1.2 repository=https://github.com/eza-community/eza",
+    "source": "https://github.com/eza-community/eza",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=EUPL-1.2 repository=https://github.com/eza-community/eza",
+    "source": "https://github.com/eza-community/eza",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

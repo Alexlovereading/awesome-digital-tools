@@ -1,22 +1,52 @@
 {
-  "id": "qr-code-monkey",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.qrcode-monkey.com",
-    "status": 200,
-    "final_url": "https://www.qrcode-monkey.com",
-    "title": "QRCode Monkey - The free QR Code Generator to create custom QR Codes with Logo",
-    "error": "",
-    "elapsed_ms": 351
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [
-    "pricing.model"
+ "id": "qr-code-monkey",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.qrcode-monkey.com",
+  "status": 200,
+  "final_url": "https://www.qrcode-monkey.com",
+  "title": "QRCode Monkey - The free QR Code Generator to create custom QR Codes with Logo",
+  "error": "",
+  "elapsed_ms": 351
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [
+  "pricing.model"
+ ],
+ "claims_unsupported": [
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "qrcode monkey - the free qr code generator to create custom qr codes with logo --> --> the 100",
+    "source": "https://www.qrcode-monkey.com/",
+    "kind": "quote"
+   }
   ],
-  "claims_unsupported": [
-    "no_signup",
-    "privacy.local_processing"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup",
+   "privacy.local_processing"
+  ]
+ }
 }

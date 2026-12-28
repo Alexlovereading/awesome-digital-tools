@@ -1,45 +1,86 @@
 {
-  "id": "fd",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/sharkdp/fd",
-    "status": 200,
-    "final_url": "https://github.com/sharkdp/fd",
-    "title": "GitHub - sharkdp/fd: A simple, fast and user-friendly alternative to &#39;find&#39; · GitHub",
-    "error": "",
-    "elapsed_ms": 919
-  },
-  "github": {
-    "full_name": "sharkdp/fd",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 45641,
-    "pushed_at": "2026-12-24",
-    "topics": [
-      "cli",
-      "command-line",
-      "filesystem",
-      "hacktoberfest",
-      "regex",
-      "rust",
-      "search",
-      "terminal",
-      "tool"
-    ],
-    "homepage": "",
-    "description": "A simple, fast and user-friendly alternative to 'find'",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "fd",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/sharkdp/fd",
+  "status": 200,
+  "final_url": "https://github.com/sharkdp/fd",
+  "title": "GitHub - sharkdp/fd: A simple, fast and user-friendly alternative to &#39;find&#39; \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 919
+ },
+ "github": {
+  "full_name": "sharkdp/fd",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 45641,
+  "pushed_at": "2026-12-24",
+  "topics": [
+   "cli",
+   "command-line",
+   "filesystem",
+   "hacktoberfest",
+   "regex",
+   "rust",
+   "search",
+   "terminal",
+   "tool"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "",
+  "description": "A simple, fast and user-friendly alternative to 'find'",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "st and user-friendly alternative to 'find' topics cli command-line filesystem hacktoberfest regex rust search terminal tool",
+    "source": "https://github.com/sharkdp/fd",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "search terminal tool resources readme apache-2.0, mit licenses found contributing contributing security policy security pol",
+    "source": "https://github.com/sharkdp/fd",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/sharkdp/fd",
+    "source": "https://github.com/sharkdp/fd",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

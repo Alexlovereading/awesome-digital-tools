@@ -3,75 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>Testing tools — Awesome Digital Tools</title>
 <meta name="description" content="Test runners, fixtures and browser automation. 8 reviewed listings with licence, pricing and self-hosting details.">
 <link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/categories/testing.html">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome Digital Tools">
 <meta property="og:title" content="Testing tools — Awesome Digital Tools">
 <meta property="og:description" content="Test runners, fixtures and browser automation. 8 reviewed listings with licence, pricing and self-hosting details.">
 <meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/categories/testing.html">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Testing tools", "description": "Test runners, fixtures and browser automation.", "url": "https://zer-0ne.github.io/awesome-digital-tools/categories/testing.html", "isPartOf": {"@type": "WebSite", "name": "Awesome Digital Tools", "url": "https://zer-0ne.github.io/awesome-digital-tools/"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "Categories", "item": "https://zer-0ne.github.io/awesome-digital-tools/categories/"}, {"@type": "ListItem", "position": 3, "name": "Developer Tools", "item": "https://zer-0ne.github.io/awesome-digital-tools/categories/developer-tools.html"}, {"@type": "ListItem", "position": 4, "name": "Testing", "item": null}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 2, "name": "Categories", "item": "https://zer-0ne.github.io/awesome-digital-tools/categories/"}, {"@type": "ListItem", "position": 3, "name": "Developer Tools", "item": "https://zer-0ne.github.io/awesome-digital-tools/categories/developer-tools.html"}, {"@type": "ListItem", "position": 4, "name": "Testing", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Testing tools", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cypress", "url": "https://zer-0ne.github.io/awesome-digital-tools/tools/cypress.html"}, {"@type": "ListItem", "position": 2, "name": "hyperfine", "url": "https://zer-0ne.github.io/awesome-digital-tools/tools/hyperfine.html"}, {"@type": "ListItem", "position": 3, "name": "k6", "url": "https://zer-0ne.github.io/awesome-digital-tools/tools/k6.html"}, {"@type": "ListItem", "position": 4, "name": "Playwright", "url": "https://zer-0ne.github.io/awesome-digital-tools/tools/playwright.html"}, {"@type": "ListItem", "position": 5, "name": "pytest", "url": "https://zer-0ne.github.io/awesome-digital-tools/tools/pytest.html"}, {"@type": "ListItem", "position": 6, "name": "ShellCheck", "url": "https://zer-0ne.github.io/awesome-digital-tools/tools/shellcheck.html"}, {"@type": "ListItem", "position": 7, "name": "Vitest", "url": "https://zer-0ne.github.io/awesome-digital-tools/tools/vitest.html"}, {"@type": "ListItem", "position": 8, "name": "WireMock", "url": "https://zer-0ne.github.io/awesome-digital-tools/tools/wiremock.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site">
+<header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="../">Awesome Digital Tools</a>
-    <nav class="main" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/" aria-current="page">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+    <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
+    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/" aria-current="page">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/">Docs</a><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
+  </div>
+  <div class="wrap">
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li></ul></nav>
   </div>
 </header>
 <main id="main">
   <div class="wrap">
   <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li><a href="../categories/">Categories</a></li><li><a href="../categories/developer-tools.html">Developer Tools</a></li><li aria-current="page">Testing</li></ol></nav>
   
-<h1>Testing tools</h1>
+<h1>Testing</h1>
 <p class="lede">Test runners, fixtures and browser automation.</p>
-<p class="small muted">8 listings · page updated 2026-12-28 · <a href="../catalog.json">JSON</a> · <a href="../docs/submit.html">submit a tool</a></p>
-<div class="grid"><article class="card" data-tool><h3><a href="../tools/cypress.html">Cypress</a></h3><p>End-to-end and component testing framework that runs tests inside a real browser with time-travel debugging.</p><p class="meta">Testing, Developer Tools</p></article><article class="card" data-tool><h3><a href="../tools/hyperfine.html">hyperfine</a></h3><p>Command-line benchmarking tool with warmup runs, statistical analysis and export to JSON.</p><p class="meta">CLI Tools, Testing</p></article><article class="card" data-tool><h3><a href="../tools/k6.html">k6</a></h3><p>Load-testing tool that runs JavaScript test scripts from the command line and exports metrics to Prometheus or Grafana Cloud.</p><p class="meta">Testing, Monitoring</p></article><article class="card" data-tool><h3><a href="../tools/playwright.html">Playwright</a></h3><p>Cross-browser automation library and test runner for Chromium, Firefox and WebKit with tracing and codegen.</p><p class="meta">Testing, Browser Agents</p></article><article class="card" data-tool><h3><a href="../tools/pytest.html">pytest</a></h3><p>Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem.</p><p class="meta">Testing, Developer Tools</p></article><article class="card" data-tool><h3><a href="../tools/shellcheck.html">ShellCheck</a></h3><p>Static analysis for shell scripts that flags quoting, portability and common logic bugs.</p><p class="meta">Testing, Developer Productivity</p></article><article class="card" data-tool><h3><a href="../tools/vitest.html">Vitest</a></h3><p>Unit test framework powered by Vite, with a Jest-compatible API and fast watch mode.</p><p class="meta">Testing, Developer Tools</p></article><article class="card" data-tool><h3><a href="../tools/wiremock.html">WireMock</a></h3><p>Mock server and API simulator for stubbing responses in tests and local development.</p><p class="meta">API Development, Testing</p></article></div>
+<p class="small muted">8 listings · updated 2026-12-28 · <a href="../catalog.json">JSON</a> · <a href="../contribute.html">submit a tool</a></p>
+<ul class="rows"><li class="row" data-tool data-search="cypress end-to-end and component testing framework that runs tests inside a real browser with time-travel debugging.  testing browser-automation testing  linux macos windows" data-cats="testing developer-tools" data-pricing="open_source" data-open_source="true" data-self_hosted="false" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/cypress.html"><span class="row-name">Cypress</span><span class="row-desc">End-to-end and component testing framework that runs tests inside a real browser with time-travel debugging.</span><span class="row-meta"><span class="tag">Testing</span> <span class="tag">Developer Tools</span><span>open source · no signup · CLI</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="hyperfine command-line benchmarking tool with warmup runs, statistical analysis and export to json.  cli-access testing debugging  linux macos windows" data-cats="cli-tools testing" data-pricing="open_source" data-open_source="true" data-self_hosted="false" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/hyperfine.html"><span class="row-name">hyperfine</span><span class="row-desc">Command-line benchmarking tool with warmup runs, statistical analysis and export to JSON.</span><span class="row-meta"><span class="tag">CLI Tools</span> <span class="tag">Testing</span><span>open source · no signup · CLI</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="k6 load-testing tool that runs javascript test scripts from the command line and exports metrics to prometheus or grafana cloud.  monitoring testing  linux macos windows docker" data-cats="testing monitoring" data-pricing="open_source" data-open_source="true" data-self_hosted="false" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/k6.html"><span class="row-name">k6</span><span class="row-desc">Load-testing tool that runs JavaScript test scripts from the command line and exports metrics to Prometheus or Grafana Cloud.</span><span class="row-meta"><span class="tag">Testing</span> <span class="tag">Monitoring</span><span>open source · no signup · CLI</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="playwright cross-browser automation library and test runner for chromium, firefox and webkit with tracing and codegen.  browser-automation testing browser-automation selenium linux macos windows docker" data-cats="testing browser-agents" data-pricing="open_source" data-open_source="true" data-self_hosted="false" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/playwright.html"><span class="row-name">Playwright</span><span class="row-desc">Cross-browser automation library and test runner for Chromium, Firefox and WebKit with tracing and codegen.</span><span class="row-meta"><span class="tag">Testing</span> <span class="tag">Browser Agents</span><span>open source · no signup · CLI</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="pytest python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem.   testing  linux macos windows" data-cats="testing developer-tools" data-pricing="open_source" data-open_source="true" data-self_hosted="false" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/pytest.html"><span class="row-name">pytest</span><span class="row-desc">Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem.</span><span class="row-meta"><span class="tag">Testing</span> <span class="tag">Developer Tools</span><span>open source · no signup · CLI</span><span class="pill pill-submitted">Maintainer-submitted</span></span></a></li><li class="row" data-tool data-search="shellcheck static analysis for shell scripts that flags quoting, portability and common logic bugs.  linting cli-access code-review debugging  linux macos windows" data-cats="testing developer-productivity" data-pricing="open_source" data-open_source="true" data-self_hosted="false" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/shellcheck.html"><span class="row-name">ShellCheck</span><span class="row-desc">Static analysis for shell scripts that flags quoting, portability and common logic bugs.</span><span class="row-meta"><span class="tag">Testing</span> <span class="tag">Developer Productivity</span><span>open source · no signup · CLI</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="vitest unit test framework powered by vite, with a jest-compatible api and fast watch mode.   testing  linux macos windows" data-cats="testing developer-tools" data-pricing="open_source" data-open_source="true" data-self_hosted="false" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/vitest.html"><span class="row-name">Vitest</span><span class="row-desc">Unit test framework powered by Vite, with a Jest-compatible API and fast watch mode.</span><span class="row-meta"><span class="tag">Testing</span> <span class="tag">Developer Tools</span><span>open source · no signup · CLI</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="wiremock mock server and api simulator for stubbing responses in tests and local development.  api-mocking testing testing api-development  linux macos windows docker self-hosted" data-cats="api-development testing" data-pricing="open_source" data-open_source="true" data-self_hosted="false" data-no_signup="true" data-api="false" data-mcp="false" data-cli="true"><a class="row-link" href="../tools/wiremock.html"><span class="row-name">WireMock</span><span class="row-desc">Mock server and API simulator for stubbing responses in tests and local development.</span><span class="row-meta"><span class="tag">API Development</span> <span class="tag">Testing</span><span>open source · no signup · CLI</span><span class="pill pill-verified">Verified</span></span></a></li></ul>
 
-<p>Related: <a class="tag" href="../categories/api-testing.html">API Testing</a> <a class="tag" href="../categories/api-development.html">API Development</a></p>
+<p class="small">Related: <a class="tag" href="../categories/api-testing.html">API Testing</a> <a class="tag" href="../categories/api-development.html">API Development</a></p>
 
   </div>
 </main>
-<footer class="site">
-  <div class="wrap footer-cols">
-    <div>
-      <strong>Awesome Digital Tools</strong>
-      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="small">Generated 2026-12-28. 204 listings.</p>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="about">
+      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
+      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
     </div>
     <div>
-      <strong>Browse</strong>
-      <ul class="small">
+      <h2>Browse</h2>
+      <ul>
         <li><a href="../tools/">All tools</a></li>
         <li><a href="../categories/">Categories</a></li>
         <li><a href="../collections/">Collections</a></li>
         <li><a href="../comparisons/">Comparisons</a></li>
+        <li><a href="../recent.html">Recently added</a></li>
       </ul>
     </div>
     <div>
-      <strong>For machines</strong>
-      <ul class="small">
+      <h2>For machines</h2>
+      <ul>
         <li><a href="../catalog.json">catalog.json</a></li>
         <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
         <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../schema.json">schema.json</a></li>
         <li><a href="../llms.txt">llms.txt</a></li>
       </ul>
     </div>
     <div>
-      <strong>Contribute</strong>
-      <ul class="small">
-        <li><a href="../docs/submit.html">Submit a tool</a></li>
+      <h2>Contribute</h2>
+      <ul>
+        <li><a href="../contribute.html">Submit a tool</a></li>
         <li><a href="../docs/contributing.html">Contributing guide</a></li>
         <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">What "verified" means</a></li>
+        <li><a href="../docs/verification.html">Verification</a></li>
+        <li><a href="../embed.html">Embed the catalog</a></li>
       </ul>
     </div>
   </div>

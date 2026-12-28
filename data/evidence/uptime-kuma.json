@@ -1,47 +1,79 @@
 {
-  "id": "uptime-kuma",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://uptime.kuma.pet",
-    "status": 200,
-    "final_url": "https://uptime.kuma.pet",
-    "title": "Uptime Kuma - Official Website",
-    "error": "",
-    "elapsed_ms": 41
-  },
-  "github": {
-    "full_name": "louislam/uptime-kuma",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 96003,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "docker",
-      "monitor",
-      "monitoring",
-      "responsive",
-      "self-hosted",
-      "selfhosted",
-      "single-page-app",
-      "socket-io",
-      "uptime",
-      "uptime-monitoring",
-      "webapp",
-      "websocket"
-    ],
-    "homepage": "https://uptime.kuma.pet",
-    "description": "A fancy self-hosted monitoring tool",
-    "is_template": false,
-    "language": "JavaScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "uptime-kuma",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://uptime.kuma.pet",
+  "status": 200,
+  "final_url": "https://uptime.kuma.pet",
+  "title": "Uptime Kuma - Official Website",
+  "error": "",
+  "elapsed_ms": 41
+ },
+ "github": {
+  "full_name": "louislam/uptime-kuma",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 96003,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "docker",
+   "monitor",
+   "monitoring",
+   "responsive",
+   "self-hosted",
+   "selfhosted",
+   "single-page-app",
+   "socket-io",
+   "uptime",
+   "uptime-monitoring",
+   "webapp",
+   "websocket"
   ],
-  "claims_unsupported": [
-    "no_signup"
+  "homepage": "https://uptime.kuma.pet",
+  "description": "A fancy self-hosted monitoring tool",
+  "is_template": false,
+  "language": "JavaScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "uptime kuma - official website uptime kuma a self-hosted monitoring tool live demo docs docker run -d --restart=always -p 3001",
+    "source": "https://uptime.kuma.pet",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/louislam/uptime-kuma",
+    "source": "https://github.com/louislam/uptime-kuma",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/louislam/uptime-kuma",
+    "source": "https://github.com/louislam/uptime-kuma",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup"
+  ],
+  "nulled": [
+   "no_signup"
+  ]
+ }
 }

@@ -1,45 +1,81 @@
 {
-  "id": "privacy-badger",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://privacybadger.org",
-    "status": 200,
-    "final_url": "https://privacybadger.org",
-    "title": "Privacy Badger | Fight hidden tracking with EFF",
-    "error": "",
-    "elapsed_ms": 1468
-  },
-  "github": {
-    "full_name": "EFForg/privacybadger",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 3923,
-    "pushed_at": "2026-12-23",
-    "topics": [
-      "browser-fingerprinting",
-      "chrome-extension",
-      "cookies",
-      "fingerprinting",
-      "firefox-extension",
-      "javascript",
-      "privacy",
-      "tracking",
-      "webextension"
-    ],
-    "homepage": "https://privacybadger.org",
-    "description": "Privacy Badger is a browser extension made by EFF to stop companies from spying on you online",
-    "is_template": false,
-    "language": "JavaScript",
-    "license_file": "GPL-3.0",
-    "license_file_marker": "LICENSE: GNU GENERAL PUBLIC LICENSE"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "privacy.local_processing"
+ "id": "privacy-badger",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://privacybadger.org",
+  "status": 200,
+  "final_url": "https://privacybadger.org",
+  "title": "Privacy Badger | Fight hidden tracking with EFF",
+  "error": "",
+  "elapsed_ms": 1468
+ },
+ "github": {
+  "full_name": "EFForg/privacybadger",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 3923,
+  "pushed_at": "2026-12-23",
+  "topics": [
+   "browser-fingerprinting",
+   "chrome-extension",
+   "cookies",
+   "fingerprinting",
+   "firefox-extension",
+   "javascript",
+   "privacy",
+   "tracking",
+   "webextension"
   ],
-  "claims_unsupported": [
-    "no_signup"
+  "homepage": "https://privacybadger.org",
+  "description": "Privacy Badger is a browser extension made by EFF to stop companies from spying on you online",
+  "is_template": false,
+  "language": "JavaScript",
+  "license_file": "GPL-3.0",
+  "license_file_marker": "LICENSE: GNU GENERAL PUBLIC LICENSE"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "cks that advertiser from loading any more content in your browser. to the advertiser, it&rsquo;s like you suddenly disappeared. how is",
+    "source": "https://privacybadger.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/EFForg/privacybadger",
+    "source": "https://github.com/EFForg/privacybadger",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/EFForg/privacybadger",
+    "source": "https://github.com/EFForg/privacybadger",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup"
+  ]
+ }
 }

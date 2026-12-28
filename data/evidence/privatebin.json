@@ -1,49 +1,85 @@
 {
-  "id": "privatebin",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://privatebin.info",
-    "status": 200,
-    "final_url": "https://privatebin.info",
-    "title": "PrivateBin",
-    "error": "",
-    "elapsed_ms": 536
-  },
-  "github": {
-    "full_name": "PrivateBin/PrivateBin",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 8820,
-    "pushed_at": "2026-12-26",
-    "topics": [
-      "crypto",
-      "cryptography",
-      "encrypted",
-      "hacktoberfest",
-      "one-time",
-      "paste",
-      "pastebin",
-      "php",
-      "security",
-      "self-destroy",
-      "self-hosted",
-      "self-hosting"
-    ],
-    "homepage": "https://privatebin.info/",
-    "description": "A minimalist, open source online pastebin where the server has zero knowledge of pasted data. Data is encrypted/decrypted in the browser using 256 bits AES.",
-    "is_template": false,
-    "language": "PHP",
-    "license_file": "Apache-2.0",
-    "license_file_marker": "LICENSE.md: Apache License"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "privacy.local_processing"
+ "id": "privatebin",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://privatebin.info",
+  "status": 200,
+  "final_url": "https://privatebin.info",
+  "title": "PrivateBin",
+  "error": "",
+  "elapsed_ms": 536
+ },
+ "github": {
+  "full_name": "PrivateBin/PrivateBin",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 8820,
+  "pushed_at": "2026-12-26",
+  "topics": [
+   "crypto",
+   "cryptography",
+   "encrypted",
+   "hacktoberfest",
+   "one-time",
+   "paste",
+   "pastebin",
+   "php",
+   "security",
+   "self-destroy",
+   "self-hosted",
+   "self-hosting"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "no_signup"
+  "homepage": "https://privatebin.info/",
+  "description": "A minimalist, open source online pastebin where the server has zero knowledge of pasted data. Data is encrypted/decrypted in the browser using 256 bits AES.",
+  "is_template": false,
+  "language": "PHP",
+  "license_file": "Apache-2.0",
+  "license_file_marker": "LICENSE.md: Apache License"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "one-time paste pastebin php security self-destroy self-hosted self-hosting",
+    "source": "https://github.com/PrivateBin/PrivateBin",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/PrivateBin/PrivateBin",
+    "source": "https://github.com/PrivateBin/PrivateBin",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/PrivateBin/PrivateBin",
+    "source": "https://github.com/PrivateBin/PrivateBin",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "privacy.local_processing"
+  ]
+ }
 }

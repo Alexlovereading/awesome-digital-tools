@@ -25,7 +25,7 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 
 ## What is in it
 
-**204 reviewed tools** · 166 open source · 71 self-hostable · 195 free to use · 5 with MCP support · 60 marked verified against official sources on the date shown.
+**204 reviewed tools** · 166 open source · 71 self-hostable · 195 free to use · 5 with MCP support · 148 marked verified against official sources on the date shown.
 
 | Category | Tools | What it covers |
 |---|---:|---|

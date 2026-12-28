@@ -50,18 +50,19 @@
   "alternatives_to": [],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://crewai.com",
       "https://github.com/crewAIInc/crewAI"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 62333 stars, last push 2026-12-27; unconfirmed: privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "all 3 claims quoted from official sources; see data/evidence/crewai.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/crewai.json"
 }

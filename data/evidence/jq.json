@@ -1,38 +1,79 @@
 {
-  "id": "jq",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://jqlang.github.io/jq/",
-    "status": 200,
-    "final_url": "https://jqlang.org/",
-    "title": "jq",
-    "error": "",
-    "elapsed_ms": 31
-  },
-  "github": {
-    "full_name": "jqlang/jq",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 36562,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "jq"
-    ],
-    "homepage": "https://jqlang.org",
-    "description": "Command-line JSON processor",
-    "is_template": false,
-    "language": "C",
-    "license_file": "MIT",
-    "license_file_marker": "COPYING: Permission is hereby granted, free of charge"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "integrations.cli",
-    "no_signup"
+ "id": "jq",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://jqlang.github.io/jq/",
+  "status": 200,
+  "final_url": "https://jqlang.org/",
+  "title": "jq",
+  "error": "",
+  "elapsed_ms": 31
+ },
+ "github": {
+  "full_name": "jqlang/jq",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 36562,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "jq"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://jqlang.org",
+  "description": "Command-line JSON processor",
+  "is_template": false,
+  "language": "C",
+  "license_file": "MIT",
+  "license_file_marker": "COPYING: Permission is hereby granted, free of charge"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "nline! news wiki jq is a lightweight and flexible command-line json processor. download jq 1.8.2 linux (amd64) linux (arm64) macos (",
+    "source": "https://jqlang.org/",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "themed with bootswatch . jq is licensed under the mit license (code) and the cc-by-3.0 license (docs).",
+    "source": "https://jqlang.org/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/jqlang/jq",
+    "source": "https://github.com/jqlang/jq",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

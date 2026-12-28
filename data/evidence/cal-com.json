@@ -1,46 +1,80 @@
 {
-  "id": "cal-com",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://cal.com",
-    "status": 200,
-    "final_url": "https://cal.com",
-    "title": "Cal.com | Scheduling Software for Online Bookings",
-    "error": "",
-    "elapsed_ms": 211
-  },
-  "github": {
-    "full_name": "calcom/cal.diy",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 51151,
-    "pushed_at": "2026-12-25",
-    "topics": [
-      "next-auth",
-      "nextjs",
-      "open-source",
-      "postgresql",
-      "prisma",
-      "t3-stack",
-      "tailwindcss",
-      "trpc",
-      "turborepo",
-      "typescript",
-      "zod"
-    ],
-    "homepage": "https://cal.diy",
-    "description": "Scheduling infrastructure for absolutely everyone.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "cal-com",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://cal.com",
+  "status": 200,
+  "final_url": "https://cal.com",
+  "title": "Cal.com | Scheduling Software for Online Bookings",
+  "error": "",
+  "elapsed_ms": 211
+ },
+ "github": {
+  "full_name": "calcom/cal.diy",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 51151,
+  "pushed_at": "2026-12-25",
+  "topics": [
+   "next-auth",
+   "nextjs",
+   "open-source",
+   "postgresql",
+   "prisma",
+   "t3-stack",
+   "tailwindcss",
+   "trpc",
+   "turborepo",
+   "typescript",
+   "zod"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api"
+  "homepage": "https://cal.diy",
+  "description": "Scheduling infrastructure for absolutely everyone.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "cal.com and it is intended for users who want to self-host their own cal.diy instance. it is strictly recommended for personal,",
+    "source": "https://raw.githubusercontent.com/calcom/cal.diy/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "cal.com for future scheduling requests. read the api docs book a demo chatgpt 5 cal.com connected find 45 minutes with priya fo",
+    "source": "https://cal.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "[!warning] > use at your own risk. cal.diy is the open source community edition of cal.com and it is intended for users who want to",
+    "source": "https://raw.githubusercontent.com/calcom/cal.diy/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/calcom/cal.diy",
+    "source": "https://github.com/calcom/cal.diy",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

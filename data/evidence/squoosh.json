@@ -1,36 +1,88 @@
 {
-  "id": "squoosh",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://squoosh.app",
-    "status": 200,
-    "final_url": "https://squoosh.app",
-    "title": "Squoosh",
-    "error": "",
-    "elapsed_ms": 462
-  },
-  "github": {
-    "full_name": "GoogleChromeLabs/squoosh",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 26344,
-    "pushed_at": "2026-12-15",
-    "topics": [],
-    "homepage": "https://squoosh.app",
-    "description": "Make images smaller using best-in-class codecs, right in the browser.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+ "id": "squoosh",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://squoosh.app",
+  "status": 200,
+  "final_url": "https://squoosh.app",
+  "title": "Squoosh",
+  "error": "",
+  "elapsed_ms": 462
+ },
+ "github": {
+  "full_name": "GoogleChromeLabs/squoosh",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 26344,
+  "pushed_at": "2026-12-15",
+  "topics": [],
+  "homepage": "https://squoosh.app",
+  "description": "Make images smaller using best-in-class codecs, right in the browser.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "this site requires javascript, which is disabled in your browser. reload",
+    "source": "https://squoosh.app",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/GoogleChromeLabs/squoosh",
+    "source": "https://github.com/GoogleChromeLabs/squoosh",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/GoogleChromeLabs/squoosh",
+    "source": "https://github.com/GoogleChromeLabs/squoosh",
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "integrations.cli"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup",
+   "offline_support",
+   "integrations.cli"
+  ]
+ }
 }

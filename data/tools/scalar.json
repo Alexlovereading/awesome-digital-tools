@@ -50,18 +50,19 @@
   "alternatives_to": [],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://scalar.com",
       "https://github.com/scalar/scalar"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 16604 stars, last push 2026-12-27; unconfirmed: privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "all 3 claims quoted from official sources; see data/evidence/scalar.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/scalar.json"
 }

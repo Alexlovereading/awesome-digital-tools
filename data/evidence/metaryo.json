@@ -1,22 +1,56 @@
 {
-  "id": "metaryo",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://metaryo.scriptiii.com",
-    "status": 200,
-    "final_url": "https://metaryo.scriptiii.com",
-    "title": "Remove EXIF &amp; GPS metadata from photos, video and PDF | Metaryo",
-    "error": "",
-    "elapsed_ms": 76
-  },
-  "github": {},
-  "license_source": "seed-override",
-  "claims_supported": [
-    "license",
-    "no_signup",
-    "privacy.local_processing",
-    "pricing.model"
+ "id": "metaryo",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://metaryo.scriptiii.com",
+  "status": 200,
+  "final_url": "https://metaryo.scriptiii.com",
+  "title": "Remove EXIF &amp; GPS metadata from photos, video and PDF | Metaryo",
+  "error": "",
+  "elapsed_ms": 76
+ },
+ "github": {},
+ "license_source": "seed-override",
+ "claims_supported": [
+  "license",
+  "no_signup",
+  "privacy.local_processing",
+  "pricing.model"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "ccount for the free plan? no. the free plan works without an account. paid plans need an account to hold the subscription and any api keys",
+    "source": "https://metaryo.scriptiii.com/pricing/",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "arks. are my files uploaded or stored? files stay in your browser. reading, cleaning, watermarking and content credentials checks happe",
+    "source": "https://metaryo.scriptiii.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "os \u00b7 video \u00b7 audio \u00b7 pdf \u00b7 forensics max checking free \u00b7 no account needed fig. 02 / what this file carries 3d view list exa",
+    "source": "https://metaryo.scriptiii.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Proprietary repository=None",
+    "source": null,
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

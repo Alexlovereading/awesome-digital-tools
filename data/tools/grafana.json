@@ -60,12 +60,13 @@
       "https://grafana.com/oss/grafana",
       "https://github.com/grafana/grafana"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence AGPL-3.0 from GitHub API; 78624 stars, last push 2026-12-28; unconfirmed: self_hosted, integrations.api"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 3/4; unconfirmed: integrations.api"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/grafana.json"
 }

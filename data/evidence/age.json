@@ -1,38 +1,79 @@
 {
-  "id": "age",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://age-encryption.org",
-    "status": 200,
-    "final_url": "https://github.com/FiloSottile/age",
-    "title": "GitHub - FiloSottile/age: A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. · GitHub",
-    "error": "",
-    "elapsed_ms": 1355
-  },
-  "github": {
-    "full_name": "FiloSottile/age",
-    "license": "BSD-3-Clause",
-    "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "archived": false,
-    "stars": 25121,
-    "pushed_at": "2026-12-01",
-    "topics": [
-      "age-encryption",
-      "built-at-rc"
-    ],
-    "homepage": "https://age-encryption.org",
-    "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "age",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://age-encryption.org",
+  "status": 200,
+  "final_url": "https://github.com/FiloSottile/age",
+  "title": "GitHub - FiloSottile/age: A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 1355
+ },
+ "github": {
+  "full_name": "FiloSottile/age",
+  "license": "BSD-3-Clause",
+  "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
+  "archived": false,
+  "stars": 25121,
+  "pushed_at": "2026-12-01",
+  "topics": [
+   "age-encryption",
+   "built-at-rc"
   ],
-  "claims_unsupported": [
-    "integrations.cli"
+  "homepage": "https://age-encryption.org",
+  "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "lowercase. installation homebrew (macos or linux) brew install age macports port install age windows winget install --id filosottile",
+    "source": "https://github.com/FiloSottile/age",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=BSD-3-Clause repository=https://github.com/FiloSottile/age",
+    "source": "https://github.com/FiloSottile/age",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=BSD-3-Clause repository=https://github.com/FiloSottile/age",
+    "source": "https://github.com/FiloSottile/age",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

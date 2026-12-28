@@ -1,46 +1,89 @@
 {
-  "id": "lossless-cut",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://mifi.no/losslesscut/",
-    "status": 200,
-    "final_url": "https://losslesscut.app/",
-    "title": "LosslessCut – Official Download | Free Lossless Video Cutter",
-    "error": "",
-    "elapsed_ms": 108
-  },
-  "github": {
-    "full_name": "mifi/lossless-cut",
-    "license": "GPL-2.0",
-    "license_raw": "GNU General Public License v2.0",
-    "archived": false,
-    "stars": 47703,
-    "pushed_at": "2026-12-16",
-    "topics": [
-      "codec",
-      "cut",
-      "editor",
-      "ffmpeg",
-      "lossless",
-      "losslesscut",
-      "player",
-      "video",
-      "video-editor",
-      "video-files"
-    ],
-    "homepage": "https://losslesscut.app/",
-    "description": "The swiss army knife of lossless video/audio editing",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "lossless-cut",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://mifi.no/losslesscut/",
+  "status": 200,
+  "final_url": "https://losslesscut.app/",
+  "title": "LosslessCut \u2013 Official Download | Free Lossless Video Cutter",
+  "error": "",
+  "elapsed_ms": 108
+ },
+ "github": {
+  "full_name": "mifi/lossless-cut",
+  "license": "GPL-2.0",
+  "license_raw": "GNU General Public License v2.0",
+  "archived": false,
+  "stars": 47703,
+  "pushed_at": "2026-12-16",
+  "topics": [
+   "codec",
+   "cut",
+   "editor",
+   "ffmpeg",
+   "lossless",
+   "losslesscut",
+   "player",
+   "video",
+   "video-editor",
+   "video-files"
   ],
-  "claims_unsupported": [
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+  "homepage": "https://losslesscut.app/",
+  "description": "The swiss army knife of lossless video/audio editing",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=GPL-2.0 repository=https://github.com/mifi/lossless-cut",
+    "source": "https://github.com/mifi/lossless-cut",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=GPL-2.0 repository=https://github.com/mifi/lossless-cut",
+    "source": "https://github.com/mifi/lossless-cut",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "offline_support"
+  ]
+ }
 }

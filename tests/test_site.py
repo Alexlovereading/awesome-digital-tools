@@ -153,10 +153,16 @@ class TestSite(unittest.TestCase):
         self.assertEqual(missing[:10], [])
 
     def test_no_javascript_only_content(self):
-        html = (SITE / "tools" / "index.html").read_text(encoding="utf-8")
-        # the tool list itself must be in the HTML, not injected by JS
-        self.assertGreater(html.count('data-tool'), 100)
-        self.assertIn("Stirling PDF", html)
+        pages = sorted((SITE / "tools").glob("index.html")) + sorted((SITE / "tools").glob("page-*.html"))
+        total = 0
+        for p in pages:
+            html = p.read_text(encoding="utf-8")
+            total += html.count("data-tool")
+        # the list must be in the HTML (across the static pages), not injected by JS
+        self.assertGreater(total, 150)
+        combined = "".join(p.read_text(encoding="utf-8") for p in pages)
+        self.assertIn("Stirling PDF", combined)
+        self.assertIn("Bruno", combined)
 
     def test_no_third_party_requests(self):
         for p in [SITE / "index.html", SITE / "tools" / "bruno.html"]:

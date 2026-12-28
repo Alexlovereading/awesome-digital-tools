@@ -57,12 +57,13 @@
       "https://pairdrop.net",
       "https://github.com/schlagmichdoch/PairDrop"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence GPL-3.0 from GitHub API; 12125 stars, last push 2026-12-21; unconfirmed: self_hosted, privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 4/5; unconfirmed: privacy.local_processing"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/pairdrop.json"
 }

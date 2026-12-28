@@ -1,56 +1,97 @@
 {
-  "id": "httpie",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://httpie.io",
-    "status": 200,
-    "final_url": "https://httpie.io",
-    "title": "HTTPie – API testing client that flows with you",
-    "error": "",
-    "elapsed_ms": 57
-  },
-  "github": {
-    "full_name": "httpie/cli",
-    "license": "BSD-3-Clause",
-    "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "archived": false,
-    "stars": 38769,
-    "pushed_at": "2024-12-17",
-    "topics": [
-      "api",
-      "api-client",
-      "api-testing",
-      "cli",
-      "client",
-      "curl",
-      "debugging",
-      "developer-tools",
-      "development",
-      "devops",
-      "http",
-      "http-client",
-      "httpie",
-      "json",
-      "python",
-      "rest",
-      "rest-api",
-      "terminal",
-      "usability",
-      "web"
-    ],
-    "homepage": "https://httpie.io",
-    "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "httpie",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://httpie.io",
+  "status": 200,
+  "final_url": "https://httpie.io",
+  "title": "HTTPie \u2013 API testing client that flows with you",
+  "error": "",
+  "elapsed_ms": 57
+ },
+ "github": {
+  "full_name": "httpie/cli",
+  "license": "BSD-3-Clause",
+  "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
+  "archived": false,
+  "stars": 38769,
+  "pushed_at": "2024-12-17",
+  "topics": [
+   "api",
+   "api-client",
+   "api-testing",
+   "cli",
+   "client",
+   "curl",
+   "debugging",
+   "developer-tools",
+   "development",
+   "devops",
+   "http",
+   "http-client",
+   "httpie",
+   "json",
+   "python",
+   "rest",
+   "rest-api",
+   "terminal",
+   "usability",
+   "web"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://httpie.io",
+  "description": "\ud83e\udd67 HTTPie CLI  \u2014 modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "get desktop app if you&#039;re in need of a great cli tool to use with http servers, restful apis, and web services you&#03",
+    "source": "https://httpie.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": ".org @github httpie for terminal the original. an open-source api testing client for open minds. $ &lt; tool &gt; install httpie ap",
+    "source": "https://httpie.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=BSD-3-Clause repository=https://github.com/httpie/cli",
+    "source": "https://github.com/httpie/cli",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

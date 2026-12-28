@@ -1,43 +1,91 @@
 {
-  "id": "comfyui",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.comfy.org",
-    "status": 200,
-    "final_url": "https://comfy.org/",
-    "title": "Comfy - Professional Control of Visual AI",
-    "error": "",
-    "elapsed_ms": 480
-  },
-  "github": {
-    "full_name": "Comfy-Org/ComfyUI",
-    "license": "GPL-3.0",
-    "license_raw": "GNU General Public License v3.0",
-    "archived": false,
-    "stars": 153494,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "ai",
-      "comfy",
-      "comfyui",
-      "python",
-      "pytorch",
-      "stable-diffusion"
-    ],
-    "homepage": "https://www.comfy.org/",
-    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.api",
-    "privacy.local_processing"
+ "id": "comfyui",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.comfy.org",
+  "status": 200,
+  "final_url": "https://comfy.org/",
+  "title": "Comfy - Professional Control of Visual AI",
+  "error": "",
+  "elapsed_ms": 480
+ },
+ "github": {
+  "full_name": "Comfy-Org/ComfyUI",
+  "license": "GPL-3.0",
+  "license_raw": "GNU General Public License v3.0",
+  "archived": false,
+  "stars": 153494,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "ai",
+   "comfy",
+   "comfyui",
+   "python",
+   "pytorch",
+   "stable-diffusion"
   ],
-  "claims_unsupported": [
-    "no_signup",
-    "offline_support"
+  "homepage": "https://www.comfy.org/",
+  "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.api",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "no_signup",
+  "offline_support"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "quote": "rkflow that made it, seeds included. - runs fully offline: core does not download anything unless you request it. use `--offlin",
+    "source": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "of a neon coral reef at dusk\" }, ) learn more get api key python typescript curl from comfy_sdk import comfy client = comfy ( a",
+    "source": "https://comfy.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "up from anywhere. create, edit, and run workflows in your browser with your team\u2019s custom nodes and models. comfy cloud manages the gpu",
+    "source": "https://comfy.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "u one credit balance runs partner node models and open-source models on comfy cloud gpus. here is roughly how many generations each",
+    "source": "https://comfy.org/pricing/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/Comfy-Org/ComfyUI",
+    "source": "https://github.com/Comfy-Org/ComfyUI",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

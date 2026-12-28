@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>How to submit a tool — Awesome Digital Tools</title>
+<meta name="description" content="Submit a tool to the directory in about two minutes: five fields, automated validation, a pull request opened for you, and a 72-hour response target.">
+<link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/contribute.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Digital Tools">
+<meta property="og:title" content="How to submit a tool — Awesome Digital Tools">
+<meta property="og:description" content="Submit a tool to the directory in about two minutes: five fields, automated validation, a pull request opened for you, and a 72-hour response target.">
+<meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/contribute.html">
+<meta property="og:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Recently added tools" href="feed.xml">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 2, "name": "Submit a tool", "item": "https://zer-0ne.github.io/awesome-digital-tools/contribute.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href=""><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
+    <nav class="nav nav-desktop" aria-label="Primary"><a href="tools/">Tools</a><a href="categories/">Categories</a><a href="collections/">Collections</a><a href="comparisons/">Comparisons</a><a href="data/">Data</a><a href="docs/">Docs</a><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
+  </div>
+  <div class="wrap">
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul><li><a href="tools/">Tools</a></li><li><a href="categories/">Categories</a></li><li><a href="collections/">Collections</a></li><li><a href="comparisons/">Comparisons</a></li><li><a href="data/">Data</a></li><li><a href="docs/">Docs</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li aria-current="page">Submit a tool</li></ol></nav>
+  
+<h1>Submit a tool</h1>
+<p class="lede">Five fields, about two minutes. A bot turns the form into the listing file and tells you what is
+missing before a person looks at it.</p>
+
+<div class="grid-2" style="margin-top:1.5rem">
+  <section class="panel">
+    <h2>What you need</h2>
+    <ol>
+      <li>Tool name</li>
+      <li>Official https URL</li>
+      <li>One factual sentence about what it does</li>
+      <li>Primary category id (<a href="categories/">browse categories</a>)</li>
+      <li>Whether you are the maintainer</li>
+    </ol>
+    <p><a class="btn" href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=submit-tool.yml">Open the submission form</a></p>
+  </section>
+  <section class="panel">
+    <h2>What we ask for</h2>
+    <p>Write the description yourself — not the homepage tagline. Mark anything you cannot confirm as unknown
+    rather than leaving it blank or setting it to “no”.</p>
+    <p>No backlink, star, payment or reciprocal listing is ever required.</p>
+  </section>
+</div>
+
+<h2>What happens next</h2>
+<ol>
+  <li>The form is parsed into <code>data/tools/&lt;id&gt;.json</code> by a workflow.</li>
+  <li>The validator checks schema, duplicates, URLs, categories and content safety, then comments on your issue.</li>
+  <li>A pull request is opened for you and linked in the same comment.</li>
+  <li>A maintainer reviews. Target: first response within 72 hours, decision within 7 days.</li>
+</ol>
+
+<h2>Other ways in</h2>
+<ul>
+  <li><a href="docs/submit.html">All submission routes</a>, including a one-file pull request.</li>
+  <li><a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=update-tool.yml">Update an existing listing</a>.</li>
+  <li><a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=broken-link.yml">Report a broken link</a>.</li>
+  <li><a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=report-incorrect.yml">Report an incorrect listing</a>.</li>
+  <li><a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=security-concern.yml">Report a security or privacy concern</a>.</li>
+</ul>
+
+<h2>If you are the vendor</h2>
+<p>Set the maintainer flag. A maintainer who is affiliated does not merge their own listing, and no listing is
+ranked above another: the list is alphabetical and the curated pages state their criterion.</p>
+
+<h2>Badge</h2>
+<p>Optional, and never a condition of being listed: <a href="docs/badge.html">the badge page</a>.</p>
+
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="about">
+      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
+      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
+    </div>
+    <div>
+      <h2>Browse</h2>
+      <ul>
+        <li><a href="tools/">All tools</a></li>
+        <li><a href="categories/">Categories</a></li>
+        <li><a href="collections/">Collections</a></li>
+        <li><a href="comparisons/">Comparisons</a></li>
+        <li><a href="recent.html">Recently added</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>For machines</h2>
+      <ul>
+        <li><a href="catalog.json">catalog.json</a></li>
+        <li><a href="catalog.jsonl">catalog.jsonl</a></li>
+        <li><a href="catalog.csv">catalog.csv</a></li>
+        <li><a href="schema.json">schema.json</a></li>
+        <li><a href="llms.txt">llms.txt</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contribute</h2>
+      <ul>
+        <li><a href="contribute.html">Submit a tool</a></li>
+        <li><a href="docs/contributing.html">Contributing guide</a></li>
+        <li><a href="docs/methodology.html">Methodology</a></li>
+        <li><a href="docs/verification.html">Verification</a></li>
+        <li><a href="embed.html">Embed the catalog</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

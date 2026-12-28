@@ -12,6 +12,6 @@ Metaryo and ExifCleaner are point-and-click browser or desktop tools for photos,
 |---|---|---|---|---|---|---|
 | [ExifCleaner](https://exifcleaner.com) | Desktop app that removes EXIF, IPTC and XMP metadata from images, video and PDFs with drag and drop. | open\_source | MIT | unknown | yes | maintainer_submitted 2026-12-28 |
 | [ExifTool](https://exiftool.org) | Perl library and command-line tool for reading and writing metadata in image, audio, video and PDF files. | open\_source | GPL-3.0 | unknown | yes | verified 2026-12-28 |
-| [Metaryo](https://metaryo.scriptiii.com) | Browser tool that shows and removes EXIF, GPS, XMP and IPTC metadata from photos, video, audio and PDFs without re-encoding. | free | Proprietary | unknown | yes | maintainer_submitted 2026-12-28 |
+| [Metaryo](https://metaryo.scriptiii.com) | Browser tool that shows and removes EXIF, GPS, XMP and IPTC metadata from photos, video, audio and PDFs without re-encoding. | free | Proprietary | unknown | yes | verified 2026-12-28 |
 
 > Pricing and limits change. The `Verified` column is the date a maintainer last confirmed the row; check the vendor page before you rely on it.

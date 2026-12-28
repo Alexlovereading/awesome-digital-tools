@@ -1,22 +1,60 @@
 {
-  "id": "forgejo",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://forgejo.org",
-    "status": 200,
-    "final_url": "https://forgejo.org",
-    "title": "Forgejo – Beyond coding. We forge.",
-    "error": "",
-    "elapsed_ms": 489
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [
-    "self_hosted"
+ "id": "forgejo",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://forgejo.org",
+  "status": 200,
+  "final_url": "https://forgejo.org",
+  "title": "Forgejo \u2013 Beyond coding. We forge.",
+  "error": "",
+  "elapsed_ms": 489
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [
+  "self_hosted"
+ ],
+ "claims_unsupported": [
+  "integrations.api",
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "--> forgejo beyond coding. we forge. forgejo is a self-hosted lightweight software forge. easy to install and low maintenance, it j",
+    "source": "https://forgejo.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": false,
+    "quote": "license=None repository=None",
+    "source": null,
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "integrations.api",
-    "integrations.cli"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api",
+   "integrations.cli",
+   "pricing.open_source"
+  ]
+ }
 }

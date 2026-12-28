@@ -1,39 +1,66 @@
 {
-  "id": "crewai",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.crewai.com",
-    "status": 200,
-    "final_url": "https://crewai.com/",
-    "title": "CrewAI",
-    "error": "",
-    "elapsed_ms": 368
-  },
-  "github": {
-    "full_name": "crewAIInc/crewAI",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 62333,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "agents",
-      "ai",
-      "ai-agents",
-      "aiagentframework",
-      "llms"
-    ],
-    "homepage": "https://crewai.com",
-    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "crewai",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.crewai.com",
+  "status": 200,
+  "final_url": "https://crewai.com/",
+  "title": "CrewAI",
+  "error": "",
+  "elapsed_ms": 368
+ },
+ "github": {
+  "full_name": "crewAIInc/crewAI",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 62333,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "agents",
+   "ai",
+   "ai-agents",
+   "aiagentframework",
+   "llms"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://crewai.com",
+  "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "crewai enterprise open source docs resources resources case studies webinars events blog partners p",
+    "source": "https://crewai.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/crewAIInc/crewAI",
+    "source": "https://github.com/crewAIInc/crewAI",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

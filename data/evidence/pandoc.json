@@ -1,45 +1,86 @@
 {
-  "id": "pandoc",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://pandoc.org",
-    "status": 200,
-    "final_url": "https://pandoc.org",
-    "title": "Pandoc - index",
-    "error": "",
-    "elapsed_ms": 1239
-  },
-  "github": {
-    "full_name": "jgm/pandoc",
-    "license": "GPL-2.0",
-    "license_raw": "GNU General Public License v2.0",
-    "archived": false,
-    "stars": 47418,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "commonmark",
-      "converter",
-      "document",
-      "haskell",
-      "markdown",
-      "markup",
-      "pandoc",
-      "presentation",
-      "publishing"
-    ],
-    "homepage": "https://pandoc.org",
-    "description": "Universal markup converter",
-    "is_template": false,
-    "language": "Haskell"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "pandoc",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://pandoc.org",
+  "status": 200,
+  "final_url": "https://pandoc.org",
+  "title": "Pandoc - index",
+  "error": "",
+  "elapsed_ms": 1239
+ },
+ "github": {
+  "full_name": "jgm/pandoc",
+  "license": "GPL-2.0",
+  "license_raw": "GNU General Public License v2.0",
+  "archived": false,
+  "stars": 47418,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "commonmark",
+   "converter",
+   "document",
+   "haskell",
+   "markdown",
+   "markup",
+   "pandoc",
+   "presentation",
+   "publishing"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://pandoc.org",
+  "description": "Universal markup converter",
+  "is_template": false,
+  "language": "Haskell"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "nic , wkhtmltopdf , weasyprint , prince , pagedjs-cli , context , or pdfroff . pandoc understands a number of useful markdo",
+    "source": "https://pandoc.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "dule. pandoc is free software, released under the gpl . copyright 2006\u20132025 john macfarlane . code signing policy &times; s",
+    "source": "https://pandoc.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=GPL-2.0 repository=https://github.com/jgm/pandoc",
+    "source": "https://github.com/jgm/pandoc",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

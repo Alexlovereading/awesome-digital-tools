@@ -1,74 +1,68 @@
 # Launch checklist
 
-**Nothing in the "public" sections may be done without explicit owner approval.** This file is the
-sequence, not an authorisation.
+**Nothing in the "public" sections may be done without explicit owner approval.** This is the sequence,
+not an authorisation. State: repository private, Pages disabled, nothing published or submitted.
 
-## A. Ready now (already done, private)
+## A. Done (private)
 
-- [x] Repository private, description set, 20 topics set
-- [x] 204 reviewed listings, 1 candidate held back, evidence per listing
-- [x] Schema, validator, duplicate detection, content-safety scan
-- [x] Generated README / CATALOG / category pages / collections / comparisons / llms files
-- [x] Static site built locally (289 pages), screenshots taken
-- [x] MCP server with 14 tools, tested end to end
-- [x] 69 automated tests, markdown lint clean
-- [x] Workflows written, actions pinned, deploy refused while private
-- [x] `LICENSE`, `DATA_LICENSE`, `SECURITY.md`, `GOVERNANCE.md`, `CODE_OF_CONDUCT.md`
-- [x] Research, analytics baseline, roadmap, changelog
+- [x] Repository private, description + 20 topics set
+- [x] 204 reviewed listings (148 `verified`, 56 `maintainer_submitted`), 1 candidate held back, 5 archived
+      listings labelled `unmaintained`, evidence file per listing
+- [x] Schema, validator, duplicate detection, content-safety scan, CSV-injection guard
+- [x] Generated README / CATALOG / 63 category pages / 5 collections / 4 comparisons / llms files
+- [x] Static site: 294 pages + 404, OG image, sitemap, Atom feed, robots, JSON-LD, CSP meta
+- [x] Website QA: axe 0 violations (34 renders), 0 overflow (84 combos), CLS 0.0004, Chromium + Firefox
+- [x] MCP server, 14 tools, 14/14 smoke, 16 protocol tests
+- [x] 102 automated tests including a full lifecycle test
+- [x] Workflows written and YAML-validated (staged in `ci/workflows/`, **not installed** — B-12)
+- [x] `LICENSE`, `DATA_LICENSE`, `SECURITY.md`, `GOVERNANCE.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`
+- [x] Research, benchmark, SEO audit, accessibility report, security audit, analytics baseline
+- [x] Changelog / contributors / weekly-digest automation
+- [x] Registry metadata prepared (`mcp-server/server.json`, `registry.md`, `glama.json`, `pyproject.toml`)
 
-## A2. Before anything runs on GitHub (needs a token with `workflow` scope)
+## A2. Blocked on the token / plan (owner action)
 
-- [ ] Install the six workflows: `mkdir -p .github/workflows && cp ci/workflows/*.yml .github/workflows/`
-      then commit and push (see `ci/README.md`)
+- [ ] **B-12**: give the token `workflow` scope, then
+      `mkdir -p .github/workflows && cp ci/workflows/*.yml .github/workflows/ && git add .github/workflows && git commit -m "ci: install workflows" && git push`
+- [ ] Watch the first `validate` run; fix anything real; record the run URL in `FINAL_REPORT.md`
 - [ ] Create the labels the automation uses: `submission`, `needs-review`, `update`, `correction`,
       `broken-link`, `taxonomy`, `security`, `maintenance`
-- [ ] Watch the first `validate` run and fix anything the first real execution turns up
+- [ ] **B-13**: enable branch protection on `main` after the repository is public (required checks:
+      `catalogue`, `submission check`)
 
 ## B. Owner review — the gate
 
-- [ ] Owner reads `IMPLEMENTATION_STATUS.md`, `TEST_REPORT.md`, `BLOCKERS.md`, `DECISIONS.md`
-- [ ] Owner checks the local preview (`python3 -m http.server 8000 --directory website`)
-- [ ] Owner decides the public URL and, if not `https://zer-0ne.github.io/awesome-digital-tools`,
-      sets `ADT_BASE_URL` and rebuilds before deploying
-- [ ] Owner approves: visibility flip, Pages enablement, npm publication, dataset publication, any posts
+- [ ] Read `FINAL_REPORT.md`, `TEST_REPORT.md`, `BLOCKERS.md`, `DECISIONS.md`
+- [ ] Local preview: `python3 -m http.server 8000 --directory website` → <http://localhost:8000/>
+- [ ] Decide on visibility, Pages, and the launch window
 
-## C. Launch day (only after B)
+## C. Public launch (only after approval)
 
-1. [ ] `gh repo edit Zer-0ne/awesome-digital-tools --visibility public --accept-visibility-change-consequences`
-2. [ ] Confirm topics and description are intact
-3. [ ] Create release `v1.0.0` with the CHANGELOG text
-4. [ ] Actions → "deploy site" → run workflow (it will refuse while private; now it should pass)
-5. [ ] Verify: `/`, `/tools/`, one tool page, `/catalog.json`, `/sitemap.xml`, `/robots.txt`, `/llms.txt`
-6. [ ] Settings → Pages → source: GitHub Actions (already implied by the workflow)
-7. [ ] Check the Actions run for the drift check and the link check
-8. [ ] Google Search Console: add property, verify, submit sitemap
-9. [ ] Bing Webmaster Tools: import from GSC, submit sitemap
-10. [ ] Run `GH_TOKEN=… python3 scripts/measure_visibility.py` → first real `visibility_<date>.json`
+1. **Make the repository public** (Settings → Danger zone). Re-check: description, topics, social preview
+   (uses `website/assets/og.png`), README renders.
+2. **Install the workflows** (A2) and confirm a green `validate` run.
+3. **Enable Pages**: Settings → Pages → Source "GitHub Actions", then run `pages.yml` manually.
+   Confirm `https://zer-0ne.github.io/awesome-digital-tools/`.
+4. **Search engines**: add the property to Google Search Console and Bing Webmaster Tools, set
+   `ADT_GOOGLE_SITE_VERIFICATION` / `ADT_BING_SITE_VERIFICATION`, rebuild, submit `sitemap.xml`.
+   Optional: `INDEXNOW_KEY=... python3 scripts/indexnow.py --send`.
+5. **MCP**: publish `awesome-digital-tools-mcp` to PyPI, fill `packages[]` in `server.json`,
+   `mcp-publisher publish`; claim on Glama via `glama.json`.
+6. **Community launch** — one community per day, in this order, following each community's current rules:
+   `docs/community/README.md` has the drafts and the rules notes.
+   - [ ] Hacker News (Show HN, weekday morning US time)
+   - [ ] Product Hunt (needs a launch date; assets: OG image + screenshots)
+   - [ ] r/selfhosted (megathread rules), r/opensource, r/devops — read pinned rules first
+   - [ ] Indie Hackers, Dev.to, Hashnode
+   - [ ] awesome-list PRs (e.g. `punkpeye/awesome-mcp-servers` for the MCP server)
+7. **Post-launch monitoring** (weekly, ~20 minutes):
+   - `python3 scripts/measure_visibility.py` (GitHub metrics + search positions)
+   - `python3 scripts/weekly_digest.py` → `docs/digests/`
+   - `python3 scripts/check_links.py` → fix broken links
+   - review issue-form submissions, run `scripts/changelog.py` + `scripts/contributors.py` after merges
+   - record AI visibility samples manually in `analytics/AI_BENCHMARK_PROMPTS.json`
 
-## D. Distribution (owner-approved, one at a time)
+## D. Never
 
-- [ ] Publish the CC0 dataset on one dataset platform (Hugging Face datasets / Kaggle)
-- [ ] Publish the npm wrapper for the MCP server, then `mcp-publisher publish`
-- [ ] Submit to the Official MCP Registry; then Glama / Smithery / PulseMCP
-- [ ] One technical post on Dev.to, one on Hashnode (original text, not syndicated duplicates)
-- [ ] r/selfhosted: weekly New Project Megathread while under 3 months old; read the rules that day
-- [ ] Hacker News: **not Show HN** (lists are excluded by the Show HN guidelines); only a regular
-      submission if there is a real engineering story
-- [ ] `sindresorhus/awesome` Miscellaneous — only after at least three months of history
-- [ ] 3–5 relevant newsletters (plain text, one paragraph)
-- [ ] Never: fake stars, vote solicitation, mass DMs, automated PRs into other repositories
-
-## E. First week after launch
-
-- [ ] Answer every submission within 72 hours (target)
-- [ ] Check the issue-form workflow actually created a valid listing file
-- [ ] Re-read the site's canonical URLs now that they resolve to a live host
-- [ ] Update `analytics/BASELINE.md` with the first real numbers
-
-## F. Acceptance criteria for calling the launch done
-
-- Site loads with JS disabled and all catalogue content present
-- `catalog.json` is fetchable and validates against the published schema
-- A first-time visitor can submit a tool in under two minutes and sees a response within 72 hours
-- No secret, token or private path is in the public history (verified with a scan)
-- `LAUNCH_CHECKLIST.md` §B and §C are all checked
+- No purchased stars/followers, no sockpuppets, no automated voting, no mass unsolicited messages,
+  no backlink requirements, no fake reviews or statistics.

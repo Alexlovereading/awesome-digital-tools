@@ -31,7 +31,7 @@
   "open_source": null,
   "license": null,
   "self_hosted": true,
-  "no_signup": true,
+  "no_signup": null,
   "offline_support": null,
   "privacy": {
     "local_processing": true,
@@ -55,12 +55,13 @@
       "https://jsoncrack.com",
       "https://github.com/AykutSarac/jsoncrack"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; unconfirmed: repository, self_hosted, no_signup"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 0/3; unconfirmed: self_hosted, privacy.local_processing, pricing.open_source"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/json-crack.json"
 }

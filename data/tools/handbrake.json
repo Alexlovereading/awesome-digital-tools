@@ -60,12 +60,13 @@
       "https://handbrake.fr",
       "https://github.com/HandBrake/HandBrake"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence GPL-3.0 read from the repository LICENSE file; 25610 stars, last push 2026-12-27; unconfirmed: no_signup, offline_support, privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 4/5; unconfirmed: offline_support"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/handbrake.json"
 }

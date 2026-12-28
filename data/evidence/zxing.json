@@ -1,43 +1,79 @@
 {
-  "id": "zxing",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://zxing.github.io/zxing/",
-    "status": 200,
-    "final_url": "https://zxing.github.io/zxing/",
-    "title": "About – ZXing",
-    "error": "",
-    "elapsed_ms": 13
-  },
-  "github": {
-    "full_name": "zxing/zxing",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 34415,
-    "pushed_at": "2026-12-25",
-    "topics": [
-      "android",
-      "barcode",
-      "barcode-scanner",
-      "datamatrix",
-      "java",
-      "qr-code",
-      "upc",
-      "zxing"
-    ],
-    "homepage": "",
-    "description": "ZXing (\"Zebra Crossing\") barcode scanning library for Java, Android",
-    "is_template": false,
-    "language": "Java"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "privacy.local_processing"
+ "id": "zxing",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://zxing.github.io/zxing/",
+  "status": 200,
+  "final_url": "https://zxing.github.io/zxing/",
+  "title": "About \u2013 ZXing",
+  "error": "",
+  "elapsed_ms": 13
+ },
+ "github": {
+  "full_name": "zxing/zxing",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 34415,
+  "pushed_at": "2026-12-25",
+  "topics": [
+   "android",
+   "barcode",
+   "barcode-scanner",
+   "datamatrix",
+   "java",
+   "qr-code",
+   "upc",
+   "zxing"
   ],
-  "claims_unsupported": [
-    "integrations.cli"
+  "homepage": "",
+  "description": "ZXing (\"Zebra Crossing\") barcode scanning library for Java, Android",
+  "is_template": false,
+  "language": "Java"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.cli",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (android, linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/zxing/zxing",
+    "source": "https://github.com/zxing/zxing",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/zxing/zxing",
+    "source": "https://github.com/zxing/zxing",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.cli"
+  ]
+ }
 }

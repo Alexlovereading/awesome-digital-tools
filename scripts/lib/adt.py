@@ -14,7 +14,9 @@ from pathlib import Path
 from typing import Any, Iterable, Iterator
 from urllib.parse import urlparse
 
-ROOT = Path(__file__).resolve().parents[2]
+# ADT_ROOT lets benchmarks and the e2e test run the whole toolchain against a
+# temporary tree without touching the real repository.
+ROOT = Path(__import__("os").environ.get("ADT_ROOT") or Path(__file__).resolve().parents[2]).resolve()
 DATA = ROOT / "data"
 TOOLS_DIR = DATA / "tools"
 CANDIDATES_DIR = DATA / "candidates"
@@ -33,6 +35,9 @@ TODAY = date.today()
 # until the site is actually deployed (which requires owner approval); override
 # with ADT_BASE_URL when the real URL is known.
 SITE_BASE = (__import__("os").environ.get("ADT_BASE_URL") or "https://zer-0ne.github.io/awesome-digital-tools").rstrip("/")
+# Search-engine ownership verification tags are injected only when these are set at build time.
+GOOGLE_SITE_VERIFICATION = __import__("os").environ.get("ADT_GOOGLE_SITE_VERIFICATION", "")
+BING_SITE_VERIFICATION = __import__("os").environ.get("ADT_BING_SITE_VERIFICATION", "")
 REPO_URL = "https://github.com/Zer-0ne/awesome-digital-tools"
 
 # --------------------------------------------------------------------------

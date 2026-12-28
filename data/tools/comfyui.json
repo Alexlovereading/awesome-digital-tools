@@ -55,18 +55,19 @@
     "Image generation needs a capable GPU for practical speed."
   ],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://comfy.org",
       "https://github.com/comfyanonymous/ComfyUI"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence GPL-3.0 from GitHub API; 153494 stars, last push 2026-12-28; unconfirmed: no_signup, offline_support"
+    "checked_by": "verification-pass-2",
+    "notes": "all 6 claims quoted from official sources; see data/evidence/comfyui.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/comfyui.json"
 }

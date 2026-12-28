@@ -28,9 +28,10 @@ One JSON file at `data/tools/<id>.json`. Everything else — `CATALOG.md`, categ
    `claims_unsupported` for that entry.
 5. **Status assignment.**
    - `verified` — the site answered, the repository metadata answered, and **every** claim was supported
-     by evidence. 60 listings reached this bar in the initial pass.
+     by evidence. A first pass reached 60; a second verification pass re-checked the remaining
+     partials against the same evidence files and brought the total to **148**.
    - `maintainer_submitted` — one or more claims could not be machine-confirmed from the fetched pages.
-     144 listings. Their pages say so.
+     56 listings after the second pass. Their pages say so.
    - `unverified` — no usable official page. 1 candidate (Screaming Frog returns HTTP 403 to automated
      clients), kept in `data/candidates/` and not published.
    - `unmaintained` — the repository is archived. 5 listings (MinIO, Flowise, File Browser, AutoGen,
@@ -53,7 +54,7 @@ One JSON file at `data/tools/<id>.json`. Everything else — `CATALOG.md`, categ
 ## Known limits of the initial pass
 
 - **Breadth over depth.** 204 listings got a real check of identity, licence and explicit flags; none got
-  a human reading of every pricing page. That is why 144 are labelled `maintainer_submitted` and the
+  a human reading of every pricing page. That is why 56 are still labelled `maintainer_submitted` and the
   number of `verified` entries is reported honestly rather than inflated.
 - **English only.** Descriptions are English. The taxonomy is English.
 - **Pricing detail is thin on purpose.** `pricing.price` is null throughout. Free-plan availability is

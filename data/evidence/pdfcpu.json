@@ -1,43 +1,84 @@
 {
-  "id": "pdfcpu",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://pdfcpu.io",
-    "status": 200,
-    "final_url": "https://pdfcpu.io",
-    "title": "PDF tooling for Go and the command line | pdfcpu",
-    "error": "",
-    "elapsed_ms": 22
-  },
-  "github": {
-    "full_name": "pdfcpu/pdfcpu",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 8958,
-    "pushed_at": "2026-11-02",
-    "topics": [
-      "cli",
-      "go",
-      "golang",
-      "golang-library",
-      "pdf",
-      "pdf-files",
-      "pdf-tools"
-    ],
-    "homepage": "http://pdfcpu.io/",
-    "description": "PDF tooling for Go and the command line.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "pdfcpu",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://pdfcpu.io",
+  "status": 200,
+  "final_url": "https://pdfcpu.io",
+  "title": "PDF tooling for Go and the command line | pdfcpu",
+  "error": "",
+  "elapsed_ms": 22
+ },
+ "github": {
+  "full_name": "pdfcpu/pdfcpu",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 8958,
+  "pushed_at": "2026-11-02",
+  "topics": [
+   "cli",
+   "go",
+   "golang",
+   "golang-library",
+   "pdf",
+   "pdf-files",
+   "pdf-tools"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "http://pdfcpu.io/",
+  "description": "PDF tooling for Go and the command line.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "pdf tooling for go and the command line | pdfcpu pdfcpu pdf tooling for go and the command line. view the pro",
+    "source": "https://pdfcpu.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "[![license](https://img.shields.io/badge/license-apache%202.0-blue.svg)](https://opensource.org/licenses/apache-2.0) [![spons",
+    "source": "https://raw.githubusercontent.com/pdfcpu/pdfcpu/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/pdfcpu/pdfcpu",
+    "source": "https://github.com/pdfcpu/pdfcpu",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

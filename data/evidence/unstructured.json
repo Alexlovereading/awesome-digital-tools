@@ -1,56 +1,97 @@
 {
-  "id": "unstructured",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://unstructured.io",
-    "status": 200,
-    "final_url": "https://unstructured.io",
-    "title": "Convert Documents into Structured, AI-Ready Data | Unstructured",
-    "error": "",
-    "elapsed_ms": 2093
-  },
-  "github": {
-    "full_name": "Unstructured-IO/unstructured",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 16045,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "data-pipelines",
-      "deep-learning",
-      "document-image-analysis",
-      "document-image-processing",
-      "document-parser",
-      "document-parsing",
-      "docx",
-      "donut",
-      "information-retrieval",
-      "langchain",
-      "llm",
-      "machine-learning",
-      "ml",
-      "natural-language-processing",
-      "nlp",
-      "ocr",
-      "pdf",
-      "pdf-to-json",
-      "pdf-to-text",
-      "preprocessing"
-    ],
-    "homepage": "https://www.unstructured.io/",
-    "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
-    "is_template": false,
-    "language": "HTML"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.api",
-    "integrations.cli"
+ "id": "unstructured",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://unstructured.io",
+  "status": 200,
+  "final_url": "https://unstructured.io",
+  "title": "Convert Documents into Structured, AI-Ready Data | Unstructured",
+  "error": "",
+  "elapsed_ms": 2093
+ },
+ "github": {
+  "full_name": "Unstructured-IO/unstructured",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 16045,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "data-pipelines",
+   "deep-learning",
+   "document-image-analysis",
+   "document-image-processing",
+   "document-parser",
+   "document-parsing",
+   "docx",
+   "donut",
+   "information-retrieval",
+   "langchain",
+   "llm",
+   "machine-learning",
+   "ml",
+   "natural-language-processing",
+   "nlp",
+   "ocr",
+   "pdf",
+   "pdf-to-json",
+   "pdf-to-text",
+   "preprocessing"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://www.unstructured.io/",
+  "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
+  "is_template": false,
+  "language": "HTML"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.api",
+  "integrations.cli"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "te a team account includes a shared workspace and api keys. unlimited seats and role-based access control. add a card and balan",
+    "source": "https://unstructured.io/pricing",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "he python sdk to support all document types with `pip install \"unstructured[all-docs]\"` - for plain text files, html, xml, json and",
+    "source": "https://raw.githubusercontent.com/Unstructured-IO/unstructured/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "o help you get up and running with `unstructured` locally if you are planning to contribute to the project. this project uses [",
+    "source": "https://raw.githubusercontent.com/Unstructured-IO/unstructured/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "stions please contact us here . i like using your open source software. why should i try unstructured? open source is great for exp",
+    "source": "https://unstructured.io/pricing",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/Unstructured-IO/unstructured",
+    "source": "https://github.com/Unstructured-IO/unstructured",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

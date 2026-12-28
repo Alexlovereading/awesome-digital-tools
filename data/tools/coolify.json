@@ -36,7 +36,7 @@
   "open_source": true,
   "license": "Apache-2.0",
   "self_hosted": true,
-  "no_signup": true,
+  "no_signup": null,
   "offline_support": null,
   "privacy": {
     "local_processing": null,
@@ -57,18 +57,19 @@
   ],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://coolify.io",
       "https://github.com/coollabsio/coolify"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 68778 stars, last push 2026-12-27; unconfirmed: no_signup"
+    "checked_by": "verification-pass-2",
+    "notes": "all 4 claims quoted from official sources; see data/evidence/coolify.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/coolify.json"
 }

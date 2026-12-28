@@ -1,55 +1,87 @@
 {
-  "id": "netdata",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.netdata.cloud",
-    "status": 200,
-    "final_url": "https://www.netdata.cloud",
-    "title": "Netdata: Real-Time Full-Stack Observability, Open Source",
-    "error": "",
-    "elapsed_ms": 596
-  },
-  "github": {
-    "full_name": "netdata/netdata",
-    "license": "GPL-3.0",
-    "license_raw": "GNU General Public License v3.0",
-    "archived": false,
-    "stars": 82068,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "ai",
-      "anomaly-detection",
-      "dashboard",
-      "data-visualization",
-      "database",
-      "devops",
-      "docker",
-      "grafana",
-      "kubernetes",
-      "linux",
-      "mcp",
-      "monitoring",
-      "mysql",
-      "netdata",
-      "observability",
-      "opentelemetry",
-      "postgresql",
-      "prometheus",
-      "self-hosted",
-      "sysadmin"
-    ],
-    "homepage": "https://www.netdata.cloud",
-    "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "netdata",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.netdata.cloud",
+  "status": 200,
+  "final_url": "https://www.netdata.cloud",
+  "title": "Netdata: Real-Time Full-Stack Observability, Open Source",
+  "error": "",
+  "elapsed_ms": 596
+ },
+ "github": {
+  "full_name": "netdata/netdata",
+  "license": "GPL-3.0",
+  "license_raw": "GNU General Public License v3.0",
+  "archived": false,
+  "stars": 82068,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "ai",
+   "anomaly-detection",
+   "dashboard",
+   "data-visualization",
+   "database",
+   "devops",
+   "docker",
+   "grafana",
+   "kubernetes",
+   "linux",
+   "mcp",
+   "monitoring",
+   "mysql",
+   "netdata",
+   "observability",
+   "opentelemetry",
+   "postgresql",
+   "prometheus",
+   "self-hosted",
+   "sysadmin"
   ],
-  "claims_unsupported": [
-    "no_signup"
+  "homepage": "https://www.netdata.cloud",
+  "description": "Full-stack observability \u00b7 Metrics \u00b7 Logs \u00b7 Traces \u00b7 Flows \u00b7 Topology \u00b7 Infrastructure \u00b7 APM \u00b7 NPM \u00b7 DBM \u00b7 RUM \u00b7 Synthetics \u00b7 Cloud \u00b7 AI SRE \u00b7 OpenTelemetry \u00b7 SNMP \u00b7 NetFlow/IPFIX/sFlow \u00b7 IPMI \u00b7 Redfish \u00b7 2000+ integrations",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "opentelemetry-native open source core freedom to self-host platform what netdata monitors infrastructure applications network di",
+    "source": "https://www.netdata.cloud/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/netdata/netdata",
+    "source": "https://github.com/netdata/netdata",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/netdata/netdata",
+    "source": "https://github.com/netdata/netdata",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup"
+  ],
+  "nulled": [
+   "no_signup"
+  ]
+ }
 }

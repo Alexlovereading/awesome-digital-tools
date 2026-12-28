@@ -17,6 +17,8 @@ Design rules:
 from __future__ import annotations
 
 import json
+import os
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -27,7 +29,7 @@ PROTOCOL_VERSION = "2025-06-18"
 MAX_LIMIT = 50
 DEFAULT_LIMIT = 20
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(os.environ.get("ADT_ROOT") or Path(__file__).resolve().parent.parent)
 CATALOG = ROOT / "exports" / "tools.json"
 TAXONOMY = ROOT / "data" / "taxonomy.json"
 CATEGORIES = ROOT / "data" / "categories.json"
@@ -90,6 +92,40 @@ class Catalog:
             "results": [self.brief(t) for t in window],
         }
 
+    # intent phrases that should act as filters when present in a natural-language query
+    INTENTS = {
+        "free": ("free", "no cost", "gratis"),
+        "open_source": ("open source", "open-source", "oss", "foss"),
+        "self_hosted": ("self hosted", "self-hosted", "selfhosted", "home server", "homelab", "self host"),
+        "no_signup": ("no signup", "no sign-up", "without an account", "no account", "no registration"),
+        "api": ("api", "rest api", "programmatic"),
+        "cli": ("cli", "command line", "command-line", "terminal"),
+        "mcp": ("mcp", "model context protocol"),
+    }
+
+    def intent_flags(self, query: str) -> tuple[set[str], list[tuple[str, str]]]:
+        """Return (flags, [(flag, phrase)]) for intent phrases found in a query.
+
+        Phrases for filter-like intents (free, open_source, self_hosted, no_signup, mcp) are
+        later removed from the text terms, so "free self-hosted notes" ranks on "notes".
+        "api" and "cli" stay in the query text because they are usually the topic.
+        """
+        q = " " + (query or "").lower().strip() + " "
+        hits: set[str] = set()
+        matched: list[tuple[str, str]] = []
+        for flag, phrases in self.INTENTS.items():
+            for phrase in phrases:
+                if phrase in q:
+                    hits.add(flag)
+                    matched.append((flag, phrase))
+                    break
+        return hits, matched
+
+    def stem(self, word: str) -> str:
+        if len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
+            return word[:-1]
+        return word
+
     def expand(self, query: str) -> list[str]:
         """Expand a natural-language query into matched vocabulary ids."""
         q = query.lower().strip()
@@ -102,8 +138,27 @@ class Catalog:
     def search(self, query: str, category: str | None = None, limit: int = DEFAULT_LIMIT, offset: int = 0,
                flag: str | None = None, pricing: str | None = None) -> dict[str, Any]:
         q = (query or "").lower().strip()
-        terms = [w for w in q.replace(",", " ").split() if w]
-        expanded = self.expand(q)
+        intents, matched_phrases = self.intent_flags(q)
+        residual = q
+        strip_flags = {"free", "open_source", "self_hosted", "no_signup", "mcp"}
+        for mflag, phrase in matched_phrases:
+            if mflag in strip_flags:
+                residual = residual.replace(phrase, " ")
+        stop = {"a", "an", "the", "for", "to", "of", "in", "on", "with", "that", "and", "or", "is", "it",
+                "alternative", "alternatives", "best", "tool", "tools", "app", "apps", "software", "service"}
+        terms = [w for w in residual.replace(",", " ").split() if w and w not in stop]
+        expanded = self.expand(" ".join(terms))
+        # a query that is exactly a category / capability name should put that whole group first
+        exact = {vid for vid in expanded if q and (q == vid or q in self.aliases.get(vid, set()))}
+        auto_flag = None
+        if not flag:
+            # a query like "free self-hosted note taking" should filter, not just rank.
+            # Only unambiguous phrases auto-filter: "api" or "cli" in a query are often
+            # the topic rather than a requirement, so those stay as ranking signals.
+            for candidate in ("self_hosted", "no_signup", "mcp", "open_source"):
+                if candidate in intents:
+                    flag = auto_flag = candidate
+                    break
         scored: list[tuple[float, str, dict[str, Any]]] = []
         for t in self.tools:
             if category and category not in t["categories"]:
@@ -126,15 +181,25 @@ class Catalog:
                     score += 12
                 if term in hay:
                     score += 4
-                if any(term in a for vid, names in self.aliases.items() if vid in expanded for a in names):
-                    score += 2
+                elif self.stem(term) in hay:
+                    score += 3
             for vid in expanded:
                 if vid in t["categories"]:
-                    score += 8
+                    score += 25 if vid in exact else 8
                 if vid in t.get("capabilities", []) or vid in t.get("use_cases", []):
-                    score += 6
+                    score += 25 if vid in exact else 6
+            if intents and score > 0:
+                score += 1
+            if q and auto_flag and score <= 1:
+                continue
             if not q or score > 0:
                 scored.append((score, name, t))
+        if auto_flag and not scored:
+            # the query was mainly a filter ("self hosted …") with no text that matches any tool:
+            # return everything the filter allows, alphabetically, instead of nothing
+            for t in self.tools:
+                if _flag_true(t, flag) and (not category or category in t["categories"]) and (not pricing or t["pricing"]["model"] == pricing):
+                    scored.append((0.0, t["name"].lower(), t))
         scored.sort(key=lambda x: (-x[0], x[1], x[2]["id"]))
         return self.page([s[2] for s in scored], limit, offset)
 

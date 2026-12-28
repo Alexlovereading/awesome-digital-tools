@@ -34,6 +34,7 @@ LABEL_MAP = {
     "pricing model": "pricing",
     "licence": "license",
     "is the source code open source": "open_source",
+    "can it be self hosted": "self_hosted",
     "can it be self-hosted": "self_hosted",
     "can it be used without an account": "no_signup",
     "does it have an api": "api",
@@ -110,7 +111,11 @@ def build_entry(fields: dict[str, str], author: str) -> tuple[dict, list[str]]:
             problems.append(f"Unknown category id '{c}'. Use an id from data/categories.json.")
     if not cats:
         problems.append("Pick at least one category.")
-    platforms = [p.strip().lower() for p in re.split(r"[,\n]", fields.get("platforms", "")) if p.strip()]
+    raw_platforms = fields.get("platforms", "")
+    # checkboxes arrive as "- [x] Linux"; a selected slash label as "Docker / self-hosted"
+    cleaned = re.sub(r"^\s*[-*]\s*(\[[ xX]\]\s*)?", "", raw_platforms, flags=re.M)
+    cleaned = cleaned.replace("/", ",")
+    platforms = [p.strip().lower() for p in re.split(r"[,\n]", cleaned) if p.strip()]
     vocab = adt.vocab_ids()
     tips = [p for p in platforms if p not in vocab["supported_platforms"]]
     if tips:
@@ -165,7 +170,7 @@ def build_entry(fields: dict[str, str], author: str) -> tuple[dict, list[str]]:
             "checked_by": f"submitter ({author})" if author else "submitter",
             "notes": "Submitted through the issue form; awaiting maintainer verification.",
         },
-        "submitted_by": fields.get("submitter") or author or None,
+        "submitted_by": (fields.get("submitter", "").lstrip("@").strip() or author or None),
         "maintainer_affiliation": affiliation,
         "added_at": today,
         "updated_at": today,

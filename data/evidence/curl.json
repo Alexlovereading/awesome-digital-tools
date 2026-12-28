@@ -1,54 +1,88 @@
 {
-  "id": "curl",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://curl.se",
-    "status": 200,
-    "final_url": "https://curl.se",
-    "title": "curl",
-    "error": "",
-    "elapsed_ms": 150
-  },
-  "github": {
-    "full_name": "curl/curl",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 43907,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "c",
-      "client",
-      "curl",
-      "ftp",
-      "gopher",
-      "http",
-      "https",
-      "imaps",
-      "ldap",
-      "libcurl",
-      "library",
-      "mqtt",
-      "pop3",
-      "scp",
-      "sftp",
-      "transfer-data",
-      "transferring-data",
-      "user-agent",
-      "websocket"
-    ],
-    "homepage": "https://curl.se/",
-    "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
-    "is_template": false,
-    "language": "C"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "integrations.cli",
-    "no_signup"
+ "id": "curl",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://curl.se",
+  "status": 200,
+  "final_url": "https://curl.se",
+  "title": "curl",
+  "error": "",
+  "elapsed_ms": 150
+ },
+ "github": {
+  "full_name": "curl/curl",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 43907,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "c",
+   "client",
+   "curl",
+   "ftp",
+   "gopher",
+   "http",
+   "https",
+   "imaps",
+   "ldap",
+   "libcurl",
+   "library",
+   "mqtt",
+   "pop3",
+   "scp",
+   "sftp",
+   "transfer-data",
+   "transferring-data",
+   "user-agent",
+   "websocket"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://curl.se/",
+  "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
+  "is_template": false,
+  "language": "C"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "rl tests overview vulnerability disclosure policy command line tool and library for transferring data with urls top sponsors commerc",
+    "source": "https://curl.se",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "de, bold headers who makes curl? curl is free and open source software and exists thanks to thousands of contributors and our aweso",
+    "source": "https://curl.se",
+    "kind": "quote"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

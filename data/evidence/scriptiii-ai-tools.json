@@ -1,22 +1,51 @@
 {
-  "id": "scriptiii-ai-tools",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://aitools.scriptiii.com",
-    "status": 200,
-    "final_url": "https://aitools.scriptiii.com",
-    "title": "Scriptiii AI Tools: a reviewed directory of AI tools",
-    "error": "",
-    "elapsed_ms": 346
-  },
-  "github": {},
-  "license_source": "seed-override",
-  "claims_supported": [
-    "license",
-    "pricing.model"
+ "id": "scriptiii-ai-tools",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://aitools.scriptiii.com",
+  "status": 200,
+  "final_url": "https://aitools.scriptiii.com",
+  "title": "Scriptiii AI Tools: a reviewed directory of AI tools",
+  "error": "",
+  "elapsed_ms": 346
+ },
+ "github": {},
+ "license_source": "seed-override",
+ "claims_supported": [
+  "license",
+  "pricing.model"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "ectors with hybrid search and filtering. coding \u00b7 free \u00b7 \u25b2 1 \u25b2 1 2 v vllm high-throughput, memory-efficient inference and se",
+    "source": "https://aitools.scriptiii.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Proprietary repository=None",
+    "source": null,
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "no_signup"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup"
+  ]
+ }
 }

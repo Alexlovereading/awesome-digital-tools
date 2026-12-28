@@ -1,48 +1,89 @@
 {
-  "id": "appflowy",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://appflowy.io",
-    "status": 200,
-    "final_url": "https://appflowy.com/",
-    "title": "Self-Hosted AI Workspace for Enterprise Teams | AppFlowy",
-    "error": "",
-    "elapsed_ms": 738
-  },
-  "github": {
-    "full_name": "AppFlowy-IO/AppFlowy",
-    "license": "AGPL-3.0",
-    "license_raw": "GNU Affero General Public License v3.0",
-    "archived": false,
-    "stars": 81008,
-    "pushed_at": "2026-12-23",
-    "topics": [
-      "blog",
-      "confluence-alternative",
-      "content-management",
-      "content-services",
-      "documentation",
-      "flutter",
-      "note-taking",
-      "notion-alternative",
-      "project-management",
-      "task-management",
-      "team-collaboration",
-      "wiki"
-    ],
-    "homepage": "https://appflowy.com",
-    "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
-    "is_template": false,
-    "language": "Dart"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "privacy.local_processing"
+ "id": "appflowy",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://appflowy.io",
+  "status": 200,
+  "final_url": "https://appflowy.com/",
+  "title": "Self-Hosted AI Workspace for Enterprise Teams | AppFlowy",
+  "error": "",
+  "elapsed_ms": 738
+ },
+ "github": {
+  "full_name": "AppFlowy-IO/AppFlowy",
+  "license": "AGPL-3.0",
+  "license_raw": "GNU Affero General Public License v3.0",
+  "archived": false,
+  "stars": 81008,
+  "pushed_at": "2026-12-23",
+  "topics": [
+   "blog",
+   "confluence-alternative",
+   "content-management",
+   "content-services",
+   "documentation",
+   "flutter",
+   "note-taking",
+   "notion-alternative",
+   "project-management",
+   "task-management",
+   "team-collaboration",
+   "wiki"
   ],
-  "claims_unsupported": [
-    "no_signup",
-    "offline_support"
+  "homepage": "https://appflowy.com",
+  "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+  "is_template": false,
+  "language": "Dart"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "no_signup",
+  "offline_support"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (android, ios, linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "quote": "hitecture centralised admin panel on-prem, cloud, air-gapped run appflowy on your infrastructure, in your cloud, or in a fully air",
+    "source": "https://appflowy.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (android, ios, linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "ias traub reviewed on google play one of the best open-source alternatives to notion. it was easy to transfer my data from notion t",
+    "source": "https://appflowy.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/AppFlowy-IO/AppFlowy",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

@@ -53,18 +53,19 @@
   "alternatives_to": [],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://caddyserver.com",
       "https://github.com/caddyserver/caddy"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 80546 stars, last push 2026-12-24; unconfirmed: self_hosted"
+    "checked_by": "verification-pass-2",
+    "notes": "all 4 claims quoted from official sources; see data/evidence/caddy.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/caddy.json"
 }

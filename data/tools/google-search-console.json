@@ -59,12 +59,13 @@
     "sources": [
       "https://search.google.com/search-console"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; unconfirmed: integrations.api, pricing.model"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 0/3; unconfirmed: integrations.api, privacy.local_processing, pricing.free"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/google-search-console.json"
 }

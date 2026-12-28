@@ -1,21 +1,51 @@
 {
-  "id": "hugging-face",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://huggingface.co",
-    "status": 200,
-    "final_url": "https://huggingface.co",
-    "title": "Hugging Face – The AI community building the future.",
-    "error": "",
-    "elapsed_ms": 208
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [
-    "integrations.api",
-    "integrations.cli",
-    "pricing.model"
+ "id": "hugging-face",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://huggingface.co",
+  "status": 200,
+  "final_url": "https://huggingface.co",
+  "title": "Hugging Face \u2013 The AI community building the future.",
+  "error": "",
+  "elapsed_ms": 208
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [
+  "integrations.api",
+  "integrations.cli",
+  "pricing.model"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "quote": "k models datasets spaces buckets docs enterprise pricing more website tasks huggingchat container repos kernels collections or",
+    "source": "https://huggingface.co",
+    "kind": "quote"
+   }
   ],
-  "claims_unsupported": [],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api",
+   "integrations.cli"
+  ]
+ }
 }

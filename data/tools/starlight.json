@@ -57,12 +57,13 @@
       "https://starlight.astro.build",
       "https://github.com/withastro/starlight"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 9800 stars, last push 2026-12-27; unconfirmed: integrations.cli, privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 2/5; unconfirmed: no_signup, integrations.cli, privacy.local_processing"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/starlight.json"
 }

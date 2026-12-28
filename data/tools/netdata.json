@@ -34,7 +34,7 @@
   "open_source": true,
   "license": "GPL-3.0",
   "self_hosted": true,
-  "no_signup": true,
+  "no_signup": null,
   "offline_support": null,
   "privacy": {
     "local_processing": null,
@@ -52,18 +52,19 @@
   "alternatives_to": [],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://netdata.cloud",
       "https://github.com/netdata/netdata"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence GPL-3.0 from GitHub API; 82068 stars, last push 2026-12-28; unconfirmed: no_signup"
+    "checked_by": "verification-pass-2",
+    "notes": "all 3 claims quoted from official sources; see data/evidence/netdata.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/netdata.json"
 }

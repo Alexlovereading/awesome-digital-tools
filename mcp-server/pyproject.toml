@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+# Prepared for a future PyPI release so the server can be published to the official MCP
+# Registry (which requires a package or a public remote endpoint). NOT published.
+[project]
+name = "awesome-digital-tools-mcp"
+version = "1.0.0"
+description = "Read-only MCP server over the Awesome Digital Tools catalogue: search, filter and compare digital tools with licence, pricing and verification data."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Zer-0ne" }]
+keywords = ["mcp", "mcp-server", "directory", "tools", "ai-agents"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+[project.urls]
+Homepage = "https://github.com/Zer-0ne/awesome-digital-tools"
+Repository = "https://github.com/Zer-0ne/awesome-digital-tools"
+Issues = "https://github.com/Zer-0ne/awesome-digital-tools/issues"
+
+[project.scripts]
+awesome-digital-tools-mcp = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]

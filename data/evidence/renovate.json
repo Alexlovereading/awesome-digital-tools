@@ -1,43 +1,72 @@
 {
-  "id": "renovate",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://docs.renovatebot.com",
-    "status": 200,
-    "final_url": "https://docs.renovatebot.com",
-    "title": "Mend Renovate CLI Docs",
-    "error": "",
-    "elapsed_ms": 15
-  },
-  "github": {
-    "full_name": "renovatebot/renovate",
-    "license": "AGPL-3.0",
-    "license_raw": "GNU Affero General Public License v3.0",
-    "archived": false,
-    "stars": 23666,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "azure-devops",
-      "bitbucket",
-      "dependencies",
-      "dependencies-checking",
-      "dependency-manager",
-      "github",
-      "gitlab",
-      "npm",
-      "package-management"
-    ],
-    "homepage": "https://mend.io/renovate",
-    "description": "Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "renovate",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://docs.renovatebot.com",
+  "status": 200,
+  "final_url": "https://docs.renovatebot.com",
+  "title": "Mend Renovate CLI Docs",
+  "error": "",
+  "elapsed_ms": 15
+ },
+ "github": {
+  "full_name": "renovatebot/renovate",
+  "license": "AGPL-3.0",
+  "license_raw": "GNU Affero General Public License v3.0",
+  "archived": false,
+  "stars": 23666,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "azure-devops",
+   "bitbucket",
+   "dependencies",
+   "dependencies-checking",
+   "dependency-manager",
+   "github",
+   "gitlab",
+   "npm",
+   "package-management"
   ],
-  "claims_unsupported": [
-    "integrations.api"
+  "homepage": "https://mend.io/renovate",
+  "description": "Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/renovatebot/renovate",
+    "source": "https://github.com/renovatebot/renovate",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/renovatebot/renovate",
+    "source": "https://github.com/renovatebot/renovate",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api"
+  ]
+ }
 }

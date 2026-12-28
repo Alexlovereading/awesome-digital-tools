@@ -1,45 +1,86 @@
 {
-  "id": "openhands",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.all-hands.dev",
-    "status": 200,
-    "final_url": "https://www.openhands.dev/",
-    "title": "OpenHands | Open Source AI Coding Agent Platform",
-    "error": "",
-    "elapsed_ms": 398
-  },
-  "github": {
-    "full_name": "OpenHands/OpenHands",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 96547,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "agent",
-      "artificial-intelligence",
-      "chatgpt",
-      "claude-ai",
-      "cli",
-      "developer-tools",
-      "gpt",
-      "llm",
-      "openai"
-    ],
-    "homepage": "https://openhands.dev",
-    "description": "🙌 OpenHands: AI-Driven Development",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.api"
+ "id": "openhands",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.all-hands.dev",
+  "status": 200,
+  "final_url": "https://www.openhands.dev/",
+  "title": "OpenHands | Open Source AI Coding Agent Platform",
+  "error": "",
+  "elapsed_ms": 398
+ },
+ "github": {
+  "full_name": "OpenHands/OpenHands",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 96547,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "agent",
+   "artificial-intelligence",
+   "chatgpt",
+   "claude-ai",
+   "cli",
+   "developer-tools",
+   "gpt",
+   "llm",
+   "openai"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.cli"
+  "homepage": "https://openhands.dev",
+  "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.api"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "table, extensible foundation you can run locally, self-host, and carry into production without rebuilding around a proprietary pl",
+    "source": "https://www.openhands.dev/",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "agent_canvas_allow_lan_session_key` and enter the api key in the ui. set `local_backend_api_key` to a strong value, or retrieve",
+    "source": "https://raw.githubusercontent.com/OpenHands/OpenHands/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "ne agent or model. use claude code, codex, gemini cli, openhands, or your own stack. openhands runs both closed models and",
+    "source": "https://www.openhands.dev/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "openhands | open source ai coding agent platform product \u25be enterprise pricing community resou",
+    "source": "https://www.openhands.dev/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/OpenHands/OpenHands",
+    "source": "https://github.com/OpenHands/OpenHands",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

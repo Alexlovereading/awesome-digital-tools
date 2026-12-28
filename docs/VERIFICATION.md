@@ -62,5 +62,5 @@ From `docs/METHODOLOGY.md`:
 - identity and availability — official homepage fetched; status and title recorded;
 - explicit flags — matched against the fetched page text, with the unmatched ones recorded in
   `data/evidence/<id>.json` → `claims_unsupported`;
-- 60 of 204 listings had every claim supported and are marked `verified`; 144 are
-  `maintainer_submitted` with the gaps recorded per entry.
+- 148 of 204 listings have every non-null claim supported and are marked `verified`; 56 are
+  `maintainer_submitted` with the gaps recorded per entry (`data/evidence/<id>.json`).

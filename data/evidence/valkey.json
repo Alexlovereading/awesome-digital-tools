@@ -1,43 +1,77 @@
 {
-  "id": "valkey",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://valkey.io",
-    "status": 200,
-    "final_url": "https://valkey.io",
-    "title": "Valkey",
-    "error": "",
-    "elapsed_ms": 345
-  },
-  "github": {
-    "full_name": "valkey-io/valkey",
-    "license": "BSD-3-Clause",
-    "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "archived": false,
-    "stars": 28180,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "cache",
-      "database",
-      "key-value",
-      "key-value-store",
-      "nosql",
-      "redis",
-      "valkey",
-      "valkey-client"
-    ],
-    "homepage": "https://valkey.io",
-    "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
-    "is_template": false,
-    "language": "C"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli"
+ "id": "valkey",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://valkey.io",
+  "status": 200,
+  "final_url": "https://valkey.io",
+  "title": "Valkey",
+  "error": "",
+  "elapsed_ms": 345
+ },
+ "github": {
+  "full_name": "valkey-io/valkey",
+  "license": "BSD-3-Clause",
+  "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
+  "archived": false,
+  "stars": 28180,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "cache",
+   "database",
+   "key-value",
+   "key-value-store",
+   "nosql",
+   "redis",
+   "valkey",
+   "valkey-client"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://valkey.io",
+  "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+  "is_template": false,
+  "language": "C"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "te. migrate freely between redis and valkey, from self-hosted to cloud, or vice versa. run it self-hosted , including fully air-gap",
+    "source": "https://valkey.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "and better manage your instances with a powerful cli. di\u2026 digitalocean digitalocean offers a managed database service for",
+    "source": "https://valkey.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "icipants planet try valkey github fast. reliable. open source, forever. valkey is an open source (bsd) high-performance key/value d",
+    "source": "https://valkey.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=BSD-3-Clause repository=https://github.com/valkey-io/valkey",
+    "source": "https://github.com/valkey-io/valkey",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

@@ -1,21 +1,57 @@
 {
-  "id": "tally",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://tally.so",
-    "status": 200,
-    "final_url": "https://tally.so",
-    "title": "Tally - Create Beautiful Forms for Free | Unlimited Forms &amp; Submissions",
-    "error": "",
-    "elapsed_ms": 661
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [
-    "integrations.api",
-    "no_signup",
-    "pricing.model"
+ "id": "tally",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://tally.so",
+  "status": 200,
+  "final_url": "https://tally.so",
+  "title": "Tally - Create Beautiful Forms for Free | Unlimited Forms &amp; Submissions",
+  "error": "",
+  "elapsed_ms": 661
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [
+  "integrations.api",
+  "no_signup",
+  "pricing.model"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "ilder you\u2019ve been looking for. create a free form no signup required powering 2,500,000+ teams at the world\u2019s best companies a fo",
+    "source": "https://tally.so",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "g2 resources join the community referral program api docs mcp server fair use policy gdpr terms and privacy compare typeform al",
+    "source": "https://tally.so",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "quote": "forms for free | unlimited forms and submissions pricing log in sign up create form the simplest way to create forms say goodb",
+    "source": "https://tally.so",
+    "kind": "quote"
+   }
   ],
-  "claims_unsupported": [],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "privacy.local_processing"
+  ]
+ }
 }

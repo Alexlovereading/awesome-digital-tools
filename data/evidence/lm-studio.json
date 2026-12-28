@@ -1,23 +1,57 @@
 {
-  "id": "lm-studio",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://lmstudio.ai",
-    "status": 200,
-    "final_url": "https://lmstudio.ai",
-    "title": "LM Studio Bionic - Agent for Work and Code",
-    "error": "",
-    "elapsed_ms": 603
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [
-    "privacy.local_processing",
-    "pricing.model"
+ "id": "lm-studio",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://lmstudio.ai",
+  "status": 200,
+  "final_url": "https://lmstudio.ai",
+  "title": "LM Studio Bionic - Agent for Work and Code",
+  "error": "",
+  "elapsed_ms": 603
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [
+  "privacy.local_processing",
+  "pricing.model"
+ ],
+ "claims_unsupported": [
+  "no_signup",
+  "offline_support"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "quote": "cal llms using llama.cpp and mlx state-of-the-art offline voice transcription lm link for up to 5 devices limited web search do",
+    "source": "https://lmstudio.ai/pricing",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "real time. your voice and audio data is processed locally and never leaves your device. supports multiple languages. natively l",
+    "source": "https://lmstudio.ai",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "ence is us-hosted, with zero data retention (zdr) free $ 0 run local llms on your machine includes: bionic agent run local l",
+    "source": "https://lmstudio.ai/pricing",
+    "kind": "quote"
+   }
   ],
-  "claims_unsupported": [
-    "no_signup",
-    "offline_support"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

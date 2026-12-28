@@ -1,20 +1,51 @@
 {
-  "id": "google-search-console",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://search.google.com/search-console",
-    "status": 200,
-    "final_url": "https://search.google.com/search-console/about",
-    "title": "Google Search Console",
-    "error": "",
-    "elapsed_ms": 873
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [],
-  "claims_unsupported": [
-    "integrations.api",
-    "pricing.model"
+ "id": "google-search-console",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://search.google.com/search-console",
+  "status": 200,
+  "final_url": "https://search.google.com/search-console/about",
+  "title": "Google Search Console",
+  "error": "",
+  "elapsed_ms": 873
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [],
+ "claims_unsupported": [
+  "integrations.api",
+  "pricing.model"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api",
+   "privacy.local_processing",
+   "pricing.free"
+  ]
+ }
 }

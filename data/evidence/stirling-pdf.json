@@ -1,52 +1,102 @@
 {
-  "id": "stirling-pdf",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://stirlingpdf.com",
-    "status": 200,
-    "final_url": "https://www.stirling.com/",
-    "title": "Stirling PDF - 46M+ Downloads",
-    "error": "",
-    "elapsed_ms": 413
-  },
-  "github": {
-    "full_name": "Stirling-Tools/Stirling-PDF",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 100075,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "docker",
-      "hacktoberfest",
-      "java",
-      "pdf",
-      "pdf-converter",
-      "pdf-editor",
-      "pdf-manipulation",
-      "pdf-merger",
-      "pdf-ocr",
-      "pdf-tools",
-      "pdf-web-apps",
-      "pdfmerger",
-      "self-hosted"
-    ],
-    "homepage": "https://stirling.com",
-    "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
-    "is_template": false,
-    "language": "TypeScript",
-    "license_file": "MIT",
-    "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "self_hosted",
-    "integrations.cli",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "stirling-pdf",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://stirlingpdf.com",
+  "status": 200,
+  "final_url": "https://www.stirling.com/",
+  "title": "Stirling PDF - 46M+ Downloads",
+  "error": "",
+  "elapsed_ms": 413
+ },
+ "github": {
+  "full_name": "Stirling-Tools/Stirling-PDF",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 100075,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "docker",
+   "hacktoberfest",
+   "java",
+   "pdf",
+   "pdf-converter",
+   "pdf-editor",
+   "pdf-manipulation",
+   "pdf-merger",
+   "pdf-ocr",
+   "pdf-tools",
+   "pdf-web-apps",
+   "pdfmerger",
+   "self-hosted"
   ],
-  "claims_unsupported": [
-    "integrations.api"
+  "homepage": "https://stirling.com",
+  "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
+  "is_template": false,
+  "language": "TypeScript",
+  "license_file": "MIT",
+  "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "self_hosted",
+  "integrations.cli",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "start for free book a demo book a demo open core self-hosted runs air-gapped agreement.pdf redact sign ocr agreement no. msa-2026-",
+    "source": "https://www.stirling.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "e on\u2011prem deployments. - **developer platform** - rest apis available for nearly all tools to integrate into your existing syste",
+    "source": "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "edit your first pdf? free for individuals. use it in your browser, install it on windows, macos or linux, or self-host it with docker.",
+    "source": "https://www.stirling.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/Stirling-Tools/Stirling-PDF",
+    "source": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/Stirling-Tools/Stirling-PDF",
+    "source": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.cli"
+  ]
+ }
 }

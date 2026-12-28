@@ -53,17 +53,18 @@
     "Maintained by the author of this directory; metadata formats without an in-browser parser are surfaced but not editable."
   ],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://metaryo.scriptiii.com"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Proprietary from the vendor page"
+    "checked_by": "verification-pass-2",
+    "notes": "all 4 claims quoted from official sources; see data/evidence/metaryo.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": true,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/metaryo.json"
 }

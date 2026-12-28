@@ -1,52 +1,79 @@
 {
-  "id": "metabase",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.metabase.com",
-    "status": 200,
-    "final_url": "https://www.metabase.com",
-    "title": "Open source AI analytics you can verify | Metabase",
-    "error": "",
-    "elapsed_ms": 321
-  },
-  "github": {
-    "full_name": "metabase/metabase",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 51157,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "analytics",
-      "bi",
-      "business-intelligence",
-      "businessintelligence",
-      "clojure",
-      "dashboard",
-      "data",
-      "data-analysis",
-      "data-visualization",
-      "database",
-      "metabase",
-      "mysql",
-      "postgres",
-      "postgresql",
-      "reporting",
-      "slack",
-      "sql-editor",
-      "visualization"
-    ],
-    "homepage": "https://metabase.com",
-    "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
-    "is_template": false,
-    "language": "Clojure"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "self_hosted"
+ "id": "metabase",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.metabase.com",
+  "status": 200,
+  "final_url": "https://www.metabase.com",
+  "title": "Open source AI analytics you can verify | Metabase",
+  "error": "",
+  "elapsed_ms": 321
+ },
+ "github": {
+  "full_name": "metabase/metabase",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 51157,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "analytics",
+   "bi",
+   "business-intelligence",
+   "businessintelligence",
+   "clojure",
+   "dashboard",
+   "data",
+   "data-analysis",
+   "data-visualization",
+   "database",
+   "metabase",
+   "mysql",
+   "postgres",
+   "postgresql",
+   "reporting",
+   "slack",
+   "sql-editor",
+   "visualization"
   ],
-  "claims_unsupported": [
-    "integrations.api"
+  "homepage": "https://metabase.com",
+  "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
+  "is_template": false,
+  "language": "Clojure"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "self_hosted"
+ ],
+ "claims_unsupported": [
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "s and metrics in git, with your agent open source self-host metabase for free cloud regional hosting, managed by us security sso,",
+    "source": "https://www.metabase.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "eatures ai most folks bring their own ai provider api key to power metabase's ai features. if you use our ai service, it's $3.7",
+    "source": "https://www.metabase.com/pricing?use_case=bi",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "open source ai analytics you can verify | metabase skip to content for ai agents:",
+    "source": "https://www.metabase.com/",
+    "kind": "quote"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

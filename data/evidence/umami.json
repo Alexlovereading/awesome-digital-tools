@@ -1,44 +1,78 @@
 {
-  "id": "umami",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://umami.is",
-    "status": 200,
-    "final_url": "https://umami.is",
-    "title": "Umami – Open-Source Web and Product Analytics",
-    "error": "",
-    "elapsed_ms": 97
-  },
-  "github": {
-    "full_name": "umami-software/umami",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 41096,
-    "pushed_at": "2026-12-24",
-    "topics": [
-      "analytics",
-      "audience-segmentation",
-      "charts",
-      "cohort-analysis",
-      "google-analytics",
-      "product-analytics",
-      "statistics",
-      "user-journey",
-      "web-analytics"
-    ],
-    "homepage": "https://umami.is",
-    "description": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "umami",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://umami.is",
+  "status": 200,
+  "final_url": "https://umami.is",
+  "title": "Umami \u2013 Open-Source Web and Product Analytics",
+  "error": "",
+  "elapsed_ms": 97
+ },
+ "github": {
+  "full_name": "umami-software/umami",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 41096,
+  "pushed_at": "2026-12-24",
+  "topics": [
+   "analytics",
+   "audience-segmentation",
+   "charts",
+   "cohort-analysis",
+   "google-analytics",
+   "product-analytics",
+   "statistics",
+   "user-journey",
+   "web-analytics"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api"
+  "homepage": "https://umami.is",
+  "description": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "hosting your website umami cloud managed database self-hosted run the open-source app on your own servers. choose where your data l",
+    "source": "https://umami.is",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "ases compare cloud resources documentation guides api reference release notes open source company community blog contact legal securi",
+    "source": "https://umami.is",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "umami \u2013 open-source web and product analytics umami product use cases resources docs pric",
+    "source": "https://umami.is",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/umami-software/umami",
+    "source": "https://github.com/umami-software/umami",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

@@ -51,18 +51,19 @@
   "alternatives_to": [],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://nomic.ai/gpt4all",
       "https://github.com/nomic-ai/gpt4all"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 77338 stars, last push 2025-05-27; unconfirmed: integrations.cli"
+    "checked_by": "verification-pass-2",
+    "notes": "all 6 claims quoted from official sources; see data/evidence/gpt4all.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/gpt4all.json"
 }

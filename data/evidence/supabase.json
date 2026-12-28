@@ -1,55 +1,96 @@
 {
-  "id": "supabase",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://supabase.com",
-    "status": 200,
-    "final_url": "https://supabase.com",
-    "title": "Supabase | The Postgres Development Platform",
-    "error": "",
-    "elapsed_ms": 60
-  },
-  "github": {
-    "full_name": "supabase/supabase",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 116518,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "ai",
-      "alternative",
-      "auth",
-      "database",
-      "deno",
-      "embeddings",
-      "example",
-      "firebase",
-      "nextjs",
-      "oauth2",
-      "pgvector",
-      "postgis",
-      "postgres",
-      "postgresql",
-      "postgrest",
-      "realtime",
-      "supabase",
-      "vectors",
-      "websockets"
-    ],
-    "homepage": "https://supabase.com",
-    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.api",
-    "integrations.cli"
+ "id": "supabase",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://supabase.com",
+  "status": 200,
+  "final_url": "https://supabase.com",
+  "title": "Supabase | The Postgres Development Platform",
+  "error": "",
+  "elapsed_ms": 60
+ },
+ "github": {
+  "full_name": "supabase/supabase",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 116518,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "ai",
+   "alternative",
+   "auth",
+   "database",
+   "deno",
+   "embeddings",
+   "example",
+   "firebase",
+   "nextjs",
+   "oauth2",
+   "pgvector",
+   "postgis",
+   "postgres",
+   "postgresql",
+   "postgrest",
+   "realtime",
+   "supabase",
+   "vectors",
+   "websockets"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://supabase.com",
+  "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.api",
+  "integrations.cli"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "le, and owned by the community. read, contribute, self-host. you&#x27;re never locked in, and always in control. view on github b",
+    "source": "https://supabase.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "logo hugging face data apis instant ready-to-use rest apis . use one or all. best of breed products. integrated as a platform.",
+    "source": "https://supabase.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "yes, you can use the docker setup or the supabase cli . supabase studio is also available in the docker setup. can i pause",
+    "source": "https://supabase.com/pricing",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "abase, typescript and tailwind css. ai chatbot an open-source ai chatbot app template built with next.js, the vercel ai sdk, openai",
+    "source": "https://supabase.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/supabase/supabase",
+    "source": "https://github.com/supabase/supabase",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

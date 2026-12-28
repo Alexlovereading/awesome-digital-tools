@@ -1,22 +1,52 @@
 {
-  "id": "photopea",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.photopea.com",
-    "status": 200,
-    "final_url": "https://www.photopea.com",
-    "title": "Photopea | Online Photo Editor",
-    "error": "",
-    "elapsed_ms": 156
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [
-    "privacy.local_processing",
-    "pricing.model"
+ "id": "photopea",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.photopea.com",
+  "status": 200,
+  "final_url": "https://www.photopea.com",
+  "title": "Photopea | Online Photo Editor",
+  "error": "",
+  "elapsed_ms": 156
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [
+  "privacy.local_processing",
+  "pricing.model"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "ls in a free online photo editor that works right in your browser. no downloads, no hassle. start using photopea fully local there are",
+    "source": "https://www.photopea.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   }
   ],
-  "claims_unsupported": [
-    "no_signup"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup",
+   "pricing.freemium"
+  ]
+ }
 }

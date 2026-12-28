@@ -1,43 +1,84 @@
 {
-  "id": "tesseract-ocr",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://tesseract-ocr.github.io",
-    "status": 200,
-    "final_url": "https://tesseract-ocr.github.io",
-    "title": "Tesseract documentation | Tesseract OCR",
-    "error": "",
-    "elapsed_ms": 11
-  },
-  "github": {
-    "full_name": "tesseract-ocr/tesseract",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 78134,
-    "pushed_at": "2026-12-25",
-    "topics": [
-      "hacktoberfest",
-      "lstm",
-      "machine-learning",
-      "ocr",
-      "ocr-engine",
-      "tesseract",
-      "tesseract-ocr"
-    ],
-    "homepage": "https://tesseract-ocr.github.io/",
-    "description": "Tesseract Open Source OCR Engine (main repository)",
-    "is_template": false,
-    "language": "C++"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup"
+ "id": "tesseract-ocr",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://tesseract-ocr.github.io",
+  "status": 200,
+  "final_url": "https://tesseract-ocr.github.io",
+  "title": "Tesseract documentation | Tesseract OCR",
+  "error": "",
+  "elapsed_ms": 11
+ },
+ "github": {
+  "full_name": "tesseract-ocr/tesseract",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 78134,
+  "pushed_at": "2026-12-25",
+  "topics": [
+   "hacktoberfest",
+   "lstm",
+   "machine-learning",
+   "ocr",
+   "ocr-engine",
+   "tesseract",
+   "tesseract-ocr"
   ],
-  "claims_unsupported": [
-    "integrations.cli",
-    "privacy.local_processing"
+  "homepage": "https://tesseract-ocr.github.io/",
+  "description": "Tesseract Open Source OCR Engine (main repository)",
+  "is_template": false,
+  "language": "C++"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "integrations.cli",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "ntains an **ocr engine** - `libtesseract` and a **command line program** - `tesseract`. tesseract 4 adds a new neural net (lstm) bas",
+    "source": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "and some c++izing in 1998. in 2005 tesseract was open sourced by hp. from 2006 until august 2017 it was developed by google. major",
+    "source": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/tesseract-ocr/tesseract",
+    "source": "https://github.com/tesseract-ocr/tesseract",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

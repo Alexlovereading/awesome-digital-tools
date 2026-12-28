@@ -1,56 +1,99 @@
 {
-  "id": "exifcleaner",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://exifcleaner.com",
-    "status": 200,
-    "final_url": "https://exifcleaner.com",
-    "title": "ExifCleaner — Metadata, removed.",
-    "error": "",
-    "elapsed_ms": 769
-  },
-  "github": {
-    "full_name": "szTheory/exifcleaner",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 2987,
-    "pushed_at": "2026-12-21",
-    "topics": [
-      "concurrency",
-      "dark-mode",
-      "desktop-app",
-      "electron",
-      "exif",
-      "exiftool",
-      "gui",
-      "image",
-      "image-processing",
-      "javascript",
-      "linux",
-      "macos",
-      "nodejs",
-      "open-source",
-      "parallel",
-      "pdf",
-      "privacy",
-      "security",
-      "video",
-      "windows"
-    ],
-    "homepage": "https://exifcleaner.com",
-    "description": "Cross-platform desktop GUI app to clean image metadata",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "exifcleaner",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://exifcleaner.com",
+  "status": 200,
+  "final_url": "https://exifcleaner.com",
+  "title": "ExifCleaner \u2014 Metadata, removed.",
+  "error": "",
+  "elapsed_ms": 769
+ },
+ "github": {
+  "full_name": "szTheory/exifcleaner",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 2987,
+  "pushed_at": "2026-12-21",
+  "topics": [
+   "concurrency",
+   "dark-mode",
+   "desktop-app",
+   "electron",
+   "exif",
+   "exiftool",
+   "gui",
+   "image",
+   "image-processing",
+   "javascript",
+   "linux",
+   "macos",
+   "nodejs",
+   "open-source",
+   "parallel",
+   "pdf",
+   "privacy",
+   "security",
+   "video",
+   "windows"
   ],
-  "claims_unsupported": [
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+  "homepage": "https://exifcleaner.com",
+  "description": "Cross-platform desktop GUI app to clean image metadata",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/szTheory/exifcleaner",
+    "source": "https://github.com/szTheory/exifcleaner",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/szTheory/exifcleaner",
+    "source": "https://github.com/szTheory/exifcleaner",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "offline_support"
+  ]
+ }
 }

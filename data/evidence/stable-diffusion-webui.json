@@ -1,52 +1,95 @@
 {
-  "id": "stable-diffusion-webui",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-    "status": 200,
-    "final_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-    "title": "GitHub - AUTOMATIC1111/stable-diffusion-webui: Stable Diffusion web UI · GitHub",
-    "error": "",
-    "elapsed_ms": 980
-  },
-  "github": {
-    "full_name": "AUTOMATIC1111/stable-diffusion-webui",
-    "license": "AGPL-3.0",
-    "license_raw": "GNU Affero General Public License v3.0",
-    "archived": false,
-    "stars": 165537,
-    "pushed_at": "2026-03-02",
-    "topics": [
-      "ai",
-      "ai-art",
-      "deep-learning",
-      "diffusion",
-      "gradio",
-      "image-generation",
-      "image2image",
-      "img2img",
-      "pytorch",
-      "stable-diffusion",
-      "text2image",
-      "torch",
-      "txt2img",
-      "unstable",
-      "upscaling",
-      "web"
-    ],
-    "homepage": "",
-    "description": "Stable Diffusion web UI",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "privacy.local_processing"
+ "id": "stable-diffusion-webui",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "status": 200,
+  "final_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "title": "GitHub - AUTOMATIC1111/stable-diffusion-webui: Stable Diffusion web UI \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 980
+ },
+ "github": {
+  "full_name": "AUTOMATIC1111/stable-diffusion-webui",
+  "license": "AGPL-3.0",
+  "license_raw": "GNU Affero General Public License v3.0",
+  "archived": false,
+  "stars": 165537,
+  "pushed_at": "2026-03-02",
+  "topics": [
+   "ai",
+   "ai-art",
+   "deep-learning",
+   "diffusion",
+   "gradio",
+   "image-generation",
+   "image2image",
+   "img2img",
+   "pytorch",
+   "stable-diffusion",
+   "text2image",
+   "torch",
+   "txt2img",
+   "unstable",
+   "upscaling",
+   "web"
   ],
-  "claims_unsupported": [
-    "integrations.api",
-    "no_signup"
+  "homepage": "",
+  "description": "Stable Diffusion web UI",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "integrations.api",
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api"
+  ]
+ }
 }

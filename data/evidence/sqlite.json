@@ -1,36 +1,86 @@
 {
-  "id": "sqlite",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://sqlite.org",
-    "status": 200,
-    "final_url": "https://sqlite.org",
-    "title": "SQLite Home Page",
-    "error": "",
-    "elapsed_ms": 1244
-  },
-  "github": {
-    "full_name": "sqlite/sqlite",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 11476,
-    "pushed_at": "2026-12-27",
-    "topics": [],
-    "homepage": "",
-    "description": "Official Git mirror of the SQLite source tree",
-    "is_template": false,
-    "language": "C"
-  },
-  "license_source": "seed-override",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup",
-    "offline_support"
+ "id": "sqlite",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://sqlite.org",
+  "status": 200,
+  "final_url": "https://sqlite.org",
+  "title": "SQLite Home Page",
+  "error": "",
+  "elapsed_ms": 1244
+ },
+ "github": {
+  "full_name": "sqlite/sqlite",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 11476,
+  "pushed_at": "2026-12-27",
+  "topics": [],
+  "homepage": "",
+  "description": "Official Git mirror of the SQLite source tree",
+  "is_template": false,
+  "language": "C"
+ },
+ "license_source": "seed-override",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup",
+  "offline_support"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "ther bindings: tcl android c# javascript/wasm the cli (command-line interface) quirks and gotchas frequently asked question",
+    "source": "https://sqlite.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Public Domain repository=https://github.com/sqlite/sqlite",
+    "source": "https://github.com/sqlite/sqlite",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Public Domain repository=https://github.com/sqlite/sqlite",
+    "source": "https://github.com/sqlite/sqlite",
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "offline_support"
+  ]
+ }
 }

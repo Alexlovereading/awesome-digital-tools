@@ -1,20 +1,49 @@
 {
-  "id": "mintlify",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://mintlify.com",
-    "status": 200,
-    "final_url": "https://www.mintlify.com/",
-    "title": "Mintlify - The documentation platform for agents",
-    "error": "",
-    "elapsed_ms": 679
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [
-    "integrations.api",
-    "pricing.model"
+ "id": "mintlify",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://mintlify.com",
+  "status": 200,
+  "final_url": "https://www.mintlify.com/",
+  "title": "Mintlify - The documentation platform for agents",
+  "error": "",
+  "elapsed_ms": 679
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [
+  "integrations.api",
+  "pricing.model"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "score design index documentation getting started api reference components changelog company careers events wall of love roadmap lega",
+    "source": "https://www.mintlify.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "quote": "for agents llms.txt products solutions resources pricing sign in dashboard contact sales agent traffic 85.6232 . % the intelli",
+    "source": "https://www.mintlify.com/",
+    "kind": "quote"
+   }
   ],
-  "claims_unsupported": [],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "privacy.local_processing"
+  ]
+ }
 }

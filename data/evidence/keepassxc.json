@@ -1,47 +1,81 @@
 {
-  "id": "keepassxc",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://keepassxc.org",
-    "status": 200,
-    "final_url": "https://keepassxc.org",
-    "title": "KeePassXC Password Manager",
-    "error": "",
-    "elapsed_ms": 77
-  },
-  "github": {
-    "full_name": "keepassxreboot/keepassxc",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 30920,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "cross-platform",
-      "hacktoberfest",
-      "keepass",
-      "keepassxc",
-      "linux",
-      "macos",
-      "password",
-      "password-manager",
-      "privacy",
-      "security",
-      "windows",
-      "yubikey"
-    ],
-    "homepage": "https://keepassxc.org/",
-    "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
-    "is_template": false,
-    "language": "C++"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "offline_support",
-    "privacy.local_processing"
+ "id": "keepassxc",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://keepassxc.org",
+  "status": 200,
+  "final_url": "https://keepassxc.org",
+  "title": "KeePassXC Password Manager",
+  "error": "",
+  "elapsed_ms": 77
+ },
+ "github": {
+  "full_name": "keepassxreboot/keepassxc",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 30920,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "cross-platform",
+   "hacktoberfest",
+   "keepass",
+   "keepassxc",
+   "linux",
+   "macos",
+   "password",
+   "password-manager",
+   "privacy",
+   "security",
+   "windows",
+   "yubikey"
   ],
-  "claims_unsupported": [
-    "no_signup"
+  "homepage": "https://keepassxc.org/",
+  "description": "KeePassXC is a cross-platform community-driven port of the Windows application \u201cKeePass Password Safe\u201d.",
+  "is_template": false,
+  "language": "C++"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "quote": "es, passwords, urls, attachments, and notes in an offline, encrypted file that can be stored in any location, including private",
+    "source": "https://keepassxc.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "ee, tracker-free, and cloud-free manner. free and open source. keepassxc has been awarded a security visa by the french national cy",
+    "source": "https://keepassxc.org",
+    "kind": "quote"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

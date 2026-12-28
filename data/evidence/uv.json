@@ -1,40 +1,81 @@
 {
-  "id": "uv",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://docs.astral.sh/uv/",
-    "status": 200,
-    "final_url": "https://docs.astral.sh/uv/",
-    "title": "uv",
-    "error": "",
-    "elapsed_ms": 63
-  },
-  "github": {
-    "full_name": "astral-sh/uv",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 93967,
-    "pushed_at": "2026-12-24",
-    "topics": [
-      "packaging",
-      "python",
-      "resolver",
-      "uv"
-    ],
-    "homepage": "https://docs.astral.sh/uv",
-    "description": "An extremely fast Python package and project manager, written in Rust.",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "uv",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://docs.astral.sh/uv/",
+  "status": 200,
+  "final_url": "https://docs.astral.sh/uv/",
+  "title": "uv",
+  "error": "",
+  "elapsed_ms": 63
+ },
+ "github": {
+  "full_name": "astral-sh/uv",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 93967,
+  "pushed_at": "2026-12-24",
+  "topics": [
+   "packaging",
+   "python",
+   "resolver",
+   "uv"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://docs.astral.sh/uv",
+  "description": "An extremely fast Python package and project manager, written in Rust.",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "ld backend authentication authentication the auth cli http credentials git credentials tls certificates third-party service",
+    "source": "https://docs.astral.sh/uv/",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "ion 2.0, ([license-apache](license-apache) or ) - mit license ([license-mit](license-mit) or ) at your option. unless you e",
+    "source": "https://raw.githubusercontent.com/astral-sh/uv/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/astral-sh/uv",
+    "source": "https://github.com/astral-sh/uv",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

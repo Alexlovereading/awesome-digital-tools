@@ -1,40 +1,81 @@
 {
-  "id": "context7",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://context7.com",
-    "status": 200,
-    "final_url": "https://context7.com",
-    "title": "Context7 - Up-to-date docs for AI agents",
-    "error": "",
-    "elapsed_ms": 50
-  },
-  "github": {
-    "full_name": "upstash/context7",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 67051,
-    "pushed_at": "2026-12-25",
-    "topics": [
-      "llm",
-      "mcp",
-      "mcp-server",
-      "vibe-coding"
-    ],
-    "homepage": "https://context7.com",
-    "description": "Context7 Platform -- Up-to-date docs for AI agents",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.api",
-    "integrations.cli"
+ "id": "context7",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://context7.com",
+  "status": 200,
+  "final_url": "https://context7.com",
+  "title": "Context7 - Up-to-date docs for AI agents",
+  "error": "",
+  "elapsed_ms": 50
+ },
+ "github": {
+  "full_name": "upstash/context7",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 67051,
+  "pushed_at": "2026-12-25",
+  "topics": [
+   "llm",
+   "mcp",
+   "mcp-server",
+   "vibe-coding"
   ],
-  "claims_unsupported": [
-    "integrations.mcp"
+  "homepage": "https://context7.com",
+  "description": "Context7 Platform -- Up-to-date docs for AI agents",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.api",
+  "integrations.cli"
+ ],
+ "claims_unsupported": [
+  "integrations.mcp"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "r and other agents copy prompt copied install get api key star on github explore all libraries. find exactly what you need. pow",
+    "source": "https://context7.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "ocs.blender.org/api/current 60.0 27k 3 days codex cli /openai/codex 72.8 4.3k 12 hours claude code code.claude.com/docs 80.",
+    "source": "https://context7.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "quote": "no mcp required) - **mcp** \u2014 registers a context7 mcp server so your agent can call documentation tools natively ## installation >",
+    "source": "https://raw.githubusercontent.com/upstash/context7/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "//www.npmjs.com/package/@upstash/context7-mcp) [![mit licensed](https://img.shields.io/npm/l/%40upstash%2fcontext7-mcp)](./",
+    "source": "https://raw.githubusercontent.com/upstash/context7/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/upstash/context7",
+    "source": "https://github.com/upstash/context7",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

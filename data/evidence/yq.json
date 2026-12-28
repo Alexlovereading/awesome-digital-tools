@@ -1,51 +1,92 @@
 {
-  "id": "yq",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://mikefarah.gitbook.io/yq/",
-    "status": 200,
-    "final_url": "https://mikefarah.gitbook.io/yq",
-    "title": "yq",
-    "error": "",
-    "elapsed_ms": 687
-  },
-  "github": {
-    "full_name": "mikefarah/yq",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 16525,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "bash",
-      "cli",
-      "csv",
-      "devops-tools",
-      "golang",
-      "hcl",
-      "json",
-      "portable",
-      "properties",
-      "splat",
-      "terraform",
-      "toml",
-      "xml",
-      "yaml",
-      "yaml-processor"
-    ],
-    "homepage": "https://mikefarah.gitbook.io/yq/",
-    "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL  and properties processor",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "yq",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://mikefarah.gitbook.io/yq/",
+  "status": 200,
+  "final_url": "https://mikefarah.gitbook.io/yq",
+  "title": "yq",
+  "error": "",
+  "elapsed_ms": 687
+ },
+ "github": {
+  "full_name": "mikefarah/yq",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 16525,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "bash",
+   "cli",
+   "csv",
+   "devops-tools",
+   "golang",
+   "hcl",
+   "json",
+   "portable",
+   "properties",
+   "splat",
+   "terraform",
+   "toml",
+   "xml",
+   "yaml",
+   "yaml-processor"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://mikefarah.gitbook.io/yq/",
+  "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL  and properties processor",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "y on this page v4.x yq a lightweight and portable command-line yaml, json, ini and xml processor. yq uses jq like syntax but works w",
+    "source": "https://mikefarah.gitbook.io/yq",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/mikefarah/yq",
+    "source": "https://github.com/mikefarah/yq",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/mikefarah/yq",
+    "source": "https://github.com/mikefarah/yq",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

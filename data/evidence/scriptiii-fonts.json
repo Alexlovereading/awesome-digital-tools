@@ -1,23 +1,57 @@
 {
-  "id": "scriptiii-fonts",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://fonts.scriptiii.com",
-    "status": 200,
-    "final_url": "https://fonts.scriptiii.com",
-    "title": "Fancy Text Generator — Scriptiii Fonts Studio",
-    "error": "",
-    "elapsed_ms": 88
-  },
-  "github": {},
-  "license_source": "seed-override",
-  "claims_supported": [
-    "license",
-    "privacy.local_processing",
-    "pricing.model"
+ "id": "scriptiii-fonts",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://fonts.scriptiii.com",
+  "status": 200,
+  "final_url": "https://fonts.scriptiii.com",
+  "title": "Fancy Text Generator \u2014 Scriptiii Fonts Studio",
+  "error": "",
+  "elapsed_ms": 88
+ },
+ "github": {},
+ "license_source": "seed-override",
+ "claims_supported": [
+  "license",
+  "privacy.local_processing",
+  "pricing.model"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "with care by scriptiii \u00a9 2026 private by design. no login. no backend. just words. \u2733",
+    "source": "https://fonts.scriptiii.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "ntly. your text edit anything make your own magic never leaves your browser 19 / 600 need a little inspiration? stay a little wild \u2197",
+    "source": "https://fonts.scriptiii.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "anywhere. 248 live styles stays on your device \u2733 free, always \ud835\udd5e\ud835\udd52\ud835\udd5c\ud835\udd56 \ud835\udd5a\ud835\udd65 extra ordinary \u2733 \ud835\udcf1\ud835\udcee\ud835\udcf5\ud835\udcf5\ud835\udcf8 . abc \u2192 \ud835\udc9c\u212c\ud835\udc9e 01. type experimen",
+    "source": "https://fonts.scriptiii.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Proprietary repository=None",
+    "source": null,
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "no_signup"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

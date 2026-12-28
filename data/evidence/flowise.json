@@ -1,52 +1,86 @@
 {
-  "id": "flowise",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://flowiseai.com",
-    "status": null,
-    "final_url": "",
-    "title": "",
-    "error": "blocked: cannot resolve flowiseai.com: [Errno -5] No address associated with hostname",
-    "elapsed_ms": 0
-  },
-  "github": {
-    "full_name": "FlowiseAI/Flowise",
-    "license": null,
-    "license_raw": "Other",
-    "archived": true,
-    "stars": 55632,
-    "pushed_at": "2026-08-13",
-    "topics": [
-      "agentic-ai",
-      "agentic-workflow",
-      "agents",
-      "artificial-intelligence",
-      "chatbot",
-      "chatgpt",
-      "javascript",
-      "langchain",
-      "large-language-models",
-      "low-code",
-      "multiagent-systems",
-      "no-code",
-      "openai",
-      "rag",
-      "react",
-      "typescript",
-      "workflow-automation"
-    ],
-    "homepage": "https://flowiseai.com",
-    "description": "Build AI Agents, Visually",
-    "is_template": false,
-    "language": "TypeScript",
-    "license_file": "Apache-2.0",
-    "license_file_marker": "LICENSE.md: Apache License"
-  },
-  "license_source": "license-file",
-  "claims_supported": [],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api"
+ "id": "flowise",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://flowiseai.com",
+  "status": null,
+  "final_url": "",
+  "title": "",
+  "error": "blocked: cannot resolve flowiseai.com: [Errno -5] No address associated with hostname",
+  "elapsed_ms": 0
+ },
+ "github": {
+  "full_name": "FlowiseAI/Flowise",
+  "license": null,
+  "license_raw": "Other",
+  "archived": true,
+  "stars": 55632,
+  "pushed_at": "2026-08-13",
+  "topics": [
+   "agentic-ai",
+   "agentic-workflow",
+   "agents",
+   "artificial-intelligence",
+   "chatbot",
+   "chatgpt",
+   "javascript",
+   "langchain",
+   "large-language-models",
+   "low-code",
+   "multiagent-systems",
+   "no-code",
+   "openai",
+   "rag",
+   "react",
+   "typescript",
+   "workflow-automation"
   ],
-  "verification_status": "maintainer_submitted"
+  "homepage": "https://flowiseai.com",
+  "description": "Build AI Agents, Visually",
+  "is_template": false,
+  "language": "TypeScript",
+  "license_file": "Apache-2.0",
+  "license_file_marker": "LICENSE.md: Apache License"
+ },
+ "license_source": "license-file",
+ "claims_supported": [],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "iables) - [\ud83d\udcd6 documentation](#-documentation) - [\ud83c\udf10 self host](#-self-host) - [\u2601\ufe0f flowise cloud](#\ufe0f-flowise-cloud) - [\ud83d\ude4b support](#-",
+    "source": "https://raw.githubusercontent.com/FlowiseAI/Flowise/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "- `api-documentation`: auto-generated swagger-ui api docs from express ### prerequisite - install [pnpm](https://pnpm.io/instal",
+    "source": "https://raw.githubusercontent.com/FlowiseAI/Flowise/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "oyment/hugging-face) - [elestio](https://elest.io/open-source/flowiseai) [![deploy on elestio](https://elest.io/images/logos/deploy",
+    "source": "https://raw.githubusercontent.com/FlowiseAI/Flowise/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/FlowiseAI/Flowise",
+    "source": "https://github.com/FlowiseAI/Flowise",
+    "kind": "metadata"
+   }
+  ],
+  "unsupported": []
+ }
 }

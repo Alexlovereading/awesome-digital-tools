@@ -51,18 +51,19 @@
   "alternatives_to": [],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://docs.astral.sh/ruff",
       "https://github.com/astral-sh/ruff"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 52264 stars, last push 2026-12-27; unconfirmed: integrations.cli"
+    "checked_by": "verification-pass-2",
+    "notes": "all 5 claims quoted from official sources; see data/evidence/ruff.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/ruff.json"
 }

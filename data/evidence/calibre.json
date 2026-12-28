@@ -1,46 +1,89 @@
 {
-  "id": "calibre",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://calibre-ebook.com",
-    "status": 200,
-    "final_url": "https://calibre-ebook.com",
-    "title": "calibre - E-book management",
-    "error": "",
-    "elapsed_ms": 969
-  },
-  "github": {
-    "full_name": "kovidgoyal/calibre",
-    "license": "GPL-3.0",
-    "license_raw": "GNU General Public License v3.0",
-    "archived": false,
-    "stars": 26885,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "calibre",
-      "ebook",
-      "ebook-formats",
-      "ebook-manager",
-      "ebook-reader",
-      "ebooks",
-      "epub",
-      "epub-generation",
-      "kindle",
-      "python"
-    ],
-    "homepage": "https://calibre-ebook.com",
-    "description": "The official source code repository for the calibre ebook manager",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "calibre",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://calibre-ebook.com",
+  "status": 200,
+  "final_url": "https://calibre-ebook.com",
+  "title": "calibre - E-book management",
+  "error": "",
+  "elapsed_ms": 969
+ },
+ "github": {
+  "full_name": "kovidgoyal/calibre",
+  "license": "GPL-3.0",
+  "license_raw": "GNU General Public License v3.0",
+  "archived": false,
+  "stars": 26885,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "calibre",
+   "ebook",
+   "ebook-formats",
+   "ebook-manager",
+   "ebook-reader",
+   "ebooks",
+   "epub",
+   "epub-generation",
+   "kindle",
+   "python"
   ],
-  "claims_unsupported": [
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+  "homepage": "https://calibre-ebook.com",
+  "description": "The official source code repository for the calibre ebook manager",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/kovidgoyal/calibre",
+    "source": "https://github.com/kovidgoyal/calibre",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/kovidgoyal/calibre",
+    "source": "https://github.com/kovidgoyal/calibre",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "offline_support"
+  ]
+ }
 }

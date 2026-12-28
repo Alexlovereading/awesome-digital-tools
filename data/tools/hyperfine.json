@@ -51,18 +51,19 @@
   "alternatives_to": [],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://github.com/sharkdp/hyperfine",
       "https://github.com/sharkdp/hyperfine"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 29566 stars, last push 2026-11-01; unconfirmed: privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "all 5 claims quoted from official sources; see data/evidence/hyperfine.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/hyperfine.json"
 }

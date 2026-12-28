@@ -1,46 +1,92 @@
 {
-  "id": "devdocs",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://devdocs.io",
-    "status": 200,
-    "final_url": "https://devdocs.io",
-    "title": "DevDocs API Documentation",
-    "error": "",
-    "elapsed_ms": 883
-  },
-  "github": {
-    "full_name": "freeCodeCamp/devdocs",
-    "license": "MPL-2.0",
-    "license_raw": "Mozilla Public License 2.0",
-    "archived": false,
-    "stars": 39764,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "api-documentation",
-      "app",
-      "devdocs",
-      "developer-tools",
-      "docs",
-      "documentation",
-      "documentation-tool",
-      "offline",
-      "pwa"
-    ],
-    "homepage": "https://devdocs.io",
-    "description": "API Documentation Browser",
-    "is_template": false,
-    "language": "Ruby"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "offline_support"
+ "id": "devdocs",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://devdocs.io",
+  "status": 200,
+  "final_url": "https://devdocs.io",
+  "title": "DevDocs API Documentation",
+  "error": "",
+  "elapsed_ms": 883
+ },
+ "github": {
+  "full_name": "freeCodeCamp/devdocs",
+  "license": "MPL-2.0",
+  "license_raw": "Mozilla Public License 2.0",
+  "archived": false,
+  "stars": 39764,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "api-documentation",
+   "app",
+   "devdocs",
+   "developer-tools",
+   "docs",
+   "documentation",
+   "documentation-tool",
+   "offline",
+   "pwa"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "no_signup",
-    "privacy.local_processing"
+  "homepage": "https://devdocs.io",
+  "description": "API Documentation Browser",
+  "is_template": false,
+  "language": "Ruby"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "offline_support"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "-date and works offline out-of-the-box. ### using docker (recommended) the easiest way to run devdocs locally is using docker:",
+    "source": "https://raw.githubusercontent.com/freeCodeCamp/devdocs/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "offline_support",
+    "supported": true,
+    "quote": "vascript to run. clear search devdocs preferences offline data changelog guide about report a bug back apply docs settings",
+    "source": "https://devdocs.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "e scope of the project. ## app the web app is all client-side javascript, powered by a small [sinatra](http://www.sinatrarb.com)/[s",
+    "source": "https://raw.githubusercontent.com/freeCodeCamp/devdocs/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MPL-2.0 repository=https://github.com/freeCodeCamp/devdocs",
+    "source": "https://github.com/freeCodeCamp/devdocs",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MPL-2.0 repository=https://github.com/freeCodeCamp/devdocs",
+    "source": "https://github.com/freeCodeCamp/devdocs",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup"
+  ],
+  "nulled": [
+   "no_signup"
+  ]
+ }
 }

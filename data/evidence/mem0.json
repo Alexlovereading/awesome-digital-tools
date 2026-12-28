@@ -1,49 +1,85 @@
 {
-  "id": "mem0",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://mem0.ai",
-    "status": 200,
-    "final_url": "https://mem0.ai",
-    "title": "Mem0: AI Memory Layer for Agents | Persistent User Context",
-    "error": "",
-    "elapsed_ms": 109
-  },
-  "github": {
-    "full_name": "mem0ai/mem0",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 71071,
-    "pushed_at": "2026-12-16",
-    "topics": [
-      "agentic-memory",
-      "agentic-memory-system",
-      "agents",
-      "ai",
-      "ai-agents",
-      "chatgpt",
-      "genai",
-      "llm",
-      "long-term-memory",
-      "memory",
-      "memory-management",
-      "python",
-      "rag",
-      "state-management"
-    ],
-    "homepage": "https://mem0.ai",
-    "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "mem0",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://mem0.ai",
+  "status": 200,
+  "final_url": "https://mem0.ai",
+  "title": "Mem0: AI Memory Layer for Agents | Persistent User Context",
+  "error": "",
+  "elapsed_ms": 109
+ },
+ "github": {
+  "full_name": "mem0ai/mem0",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 71071,
+  "pushed_at": "2026-12-16",
+  "topics": [
+   "agentic-memory",
+   "agentic-memory-system",
+   "agents",
+   "ai",
+   "ai-agents",
+   "chatgpt",
+   "genai",
+   "llm",
+   "long-term-memory",
+   "memory",
+   "memory-management",
+   "python",
+   "rag",
+   "state-management"
   ],
-  "claims_unsupported": [
-    "integrations.api",
-    "privacy.local_processing"
+  "homepage": "https://mem0.ai",
+  "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "integrations.api",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "soc 2 type i gdpr ready developers developer docs api reference mcp integration openmemory gateway cli trust center status product re",
+    "source": "https://mem0.ai/pricing",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/mem0ai/mem0",
+    "source": "https://github.com/mem0ai/mem0",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/mem0ai/mem0",
+    "source": "https://github.com/mem0ai/mem0",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "privacy.local_processing"
+  ]
+ }
 }

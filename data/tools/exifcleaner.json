@@ -58,12 +58,13 @@
       "https://exifcleaner.com",
       "https://github.com/szTheory/exifcleaner"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 2987 stars, last push 2026-12-21; unconfirmed: no_signup, offline_support, privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 4/5; unconfirmed: offline_support"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/exifcleaner.json"
 }

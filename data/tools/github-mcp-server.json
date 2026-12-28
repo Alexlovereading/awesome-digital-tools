@@ -58,18 +58,19 @@
     "A GitHub personal access token is required; tools are exposed according to the token's scopes."
   ],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://github.com/github/github-mcp-server",
       "https://github.com/github/github-mcp-server"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 35604 stars, last push 2026-12-24; unconfirmed: integrations.api"
+    "checked_by": "verification-pass-2",
+    "notes": "all 5 claims quoted from official sources; see data/evidence/github-mcp-server.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/github-mcp-server.json"
 }

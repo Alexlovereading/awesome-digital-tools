@@ -1,48 +1,92 @@
 {
-  "id": "minio",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://min.io",
-    "status": 200,
-    "final_url": "https://www.min.io/",
-    "title": "Data and Memory Foundation for Enterprise AI | MinIO",
-    "error": "",
-    "elapsed_ms": 450
-  },
-  "github": {
-    "full_name": "minio/minio",
-    "license": "AGPL-3.0",
-    "license_raw": "GNU Affero General Public License v3.0",
-    "archived": true,
-    "stars": 61290,
-    "pushed_at": "2026-04-24",
-    "topics": [
-      "amazon-s3",
-      "cloud",
-      "cloudnative",
-      "cloudstorage",
-      "go",
-      "k8s",
-      "kubernetes",
-      "multi-cloud",
-      "multi-cloud-kubernetes",
-      "objectstorage",
-      "s3",
-      "storage"
-    ],
-    "homepage": "",
-    "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "minio",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://min.io",
+  "status": 200,
+  "final_url": "https://www.min.io/",
+  "title": "Data and Memory Foundation for Enterprise AI | MinIO",
+  "error": "",
+  "elapsed_ms": 450
+ },
+ "github": {
+  "full_name": "minio/minio",
+  "license": "AGPL-3.0",
+  "license_raw": "GNU Affero General Public License v3.0",
+  "archived": true,
+  "stars": 61290,
+  "pushed_at": "2026-04-24",
+  "topics": [
+   "amazon-s3",
+   "cloud",
+   "cloudnative",
+   "cloudstorage",
+   "go",
+   "k8s",
+   "kubernetes",
+   "multi-cloud",
+   "multi-cloud-kubernetes",
+   "objectstorage",
+   "s3",
+   "storage"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api",
-    "integrations.cli"
+  "homepage": "",
+  "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api",
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "ructure. one-click health diagnostics for aistor, kubernetes, linux, network drive, cpu and memory. performance tests, inspect and",
+    "source": "https://www.min.io/pricing",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/minio/minio",
+    "source": "https://github.com/minio/minio",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/minio/minio",
+    "source": "https://github.com/minio/minio",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api",
+   "integrations.cli"
+  ]
+ }
 }

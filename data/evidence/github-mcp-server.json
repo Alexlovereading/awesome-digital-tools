@@ -1,39 +1,80 @@
 {
-  "id": "github-mcp-server",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/github/github-mcp-server",
-    "status": 200,
-    "final_url": "https://github.com/github/github-mcp-server",
-    "title": "GitHub - github/github-mcp-server: GitHub&#39;s official MCP Server · GitHub",
-    "error": "",
-    "elapsed_ms": 883
-  },
-  "github": {
-    "full_name": "github/github-mcp-server",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 35604,
-    "pushed_at": "2026-12-24",
-    "topics": [
-      "github",
-      "mcp",
-      "mcp-server"
-    ],
-    "homepage": "",
-    "description": "GitHub's official MCP Server",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.mcp",
-    "integrations.cli"
+ "id": "github-mcp-server",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/github/github-mcp-server",
+  "status": 200,
+  "final_url": "https://github.com/github/github-mcp-server",
+  "title": "GitHub - github/github-mcp-server: GitHub&#39;s official MCP Server \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 883
+ },
+ "github": {
+  "full_name": "github/github-mcp-server",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 35604,
+  "pushed_at": "2026-12-24",
+  "topics": [
+   "github",
+   "mcp",
+   "mcp-server"
   ],
-  "claims_unsupported": [
-    "integrations.api"
+  "homepage": "",
+  "description": "GitHub's official MCP Server",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.mcp",
+  "integrations.cli"
+ ],
+ "claims_unsupported": [
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "code it; this server does that before calling the rest api. (string, required) - `message`: commit message (string, required) -",
+    "source": "https://raw.githubusercontent.com/github/github-mcp-server/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "lob/main/docs/installation-guides/install-copilot-cli.md\\\"\\u003ecopilot cli\\u003c/a\\u003e\\u003c/strong\\u003e - installation",
+    "source": "https://github.com/github/github-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "quote": "hub - github/github-mcp-server: github's official mcp server \u00b7 github skip to content navigation menu sign in products platform gi",
+    "source": "https://github.com/github/github-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "is project is licensed under the terms of the mit open source license. please refer to [mit](./license) for the full terms.",
+    "source": "https://raw.githubusercontent.com/github/github-mcp-server/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/github/github-mcp-server",
+    "source": "https://github.com/github/github-mcp-server",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

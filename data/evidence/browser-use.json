@@ -1,54 +1,95 @@
 {
-  "id": "browser-use",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://browser-use.com",
-    "status": 200,
-    "final_url": "https://browser-use.com",
-    "title": "Browser Use: Stealth Browser Infrastructure for AI Agents",
-    "error": "",
-    "elapsed_ms": 120
-  },
-  "github": {
-    "full_name": "browser-use/browser-use",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 124540,
-    "pushed_at": "2026-12-26",
-    "topics": [
-      "ai-agents",
-      "ai-tools",
-      "browser-agent",
-      "browser-automation",
-      "browser-infrastructure",
-      "browser-use",
-      "cdp",
-      "cloud-browser",
-      "computer-use",
-      "headless-browser",
-      "llm",
-      "mcp",
-      "playwright",
-      "python",
-      "remote-browser",
-      "stealth-browser",
-      "web-automation",
-      "web-scraping"
-    ],
-    "homepage": "https://browser-use.com",
-    "description": "Stealth browser infrastructure for AI agents.",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.api",
-    "privacy.local_processing"
+ "id": "browser-use",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://browser-use.com",
+  "status": 200,
+  "final_url": "https://browser-use.com",
+  "title": "Browser Use: Stealth Browser Infrastructure for AI Agents",
+  "error": "",
+  "elapsed_ms": 120
+ },
+ "github": {
+  "full_name": "browser-use/browser-use",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 124540,
+  "pushed_at": "2026-12-26",
+  "topics": [
+   "ai-agents",
+   "ai-tools",
+   "browser-agent",
+   "browser-automation",
+   "browser-infrastructure",
+   "browser-use",
+   "cdp",
+   "cloud-browser",
+   "computer-use",
+   "headless-browser",
+   "llm",
+   "mcp",
+   "playwright",
+   "python",
+   "remote-browser",
+   "stealth-browser",
+   "web-automation",
+   "web-scraping"
   ],
-  "claims_unsupported": [
-    "integrations.cli"
+  "homepage": "https://browser-use.com",
+  "description": "Stealth browser infrastructure for AI agents.",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.api",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "assword sign-ups start at $0. one per person. get api key \u2192 product stealth browsers web agents browser harness pricing develop",
+    "source": "https://browser-use.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "no keys, passwords or customer data. library and cli: `browser-use feedback \"kind: integration_report ...\"`. cloud api: `p",
+    "source": "https://raw.githubusercontent.com/browser-use/browser-use/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "chrome devtools protocol (cdp). runs on any llm, locally or on [browser use cloud](https://cloud.browser-use.com). mit license",
+    "source": "https://raw.githubusercontent.com/browser-use/browser-use/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "rowsers agents harness resources learn cloud docs open source docs see it run showcase what people run case studies build developer",
+    "source": "https://browser-use.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/browser-use/browser-use",
+    "source": "https://github.com/browser-use/browser-use",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

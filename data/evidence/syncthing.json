@@ -1,43 +1,103 @@
 {
-  "id": "syncthing",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://syncthing.net",
-    "status": 200,
-    "final_url": "https://syncthing.net",
-    "title": "Syncthing",
-    "error": "",
-    "elapsed_ms": 13
-  },
-  "github": {
-    "full_name": "syncthing/syncthing",
-    "license": "MPL-2.0",
-    "license_raw": "Mozilla Public License 2.0",
-    "archived": false,
-    "stars": 92254,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "go",
-      "p2p",
-      "peer-to-peer",
-      "synchronization"
-    ],
-    "homepage": "https://syncthing.net/",
-    "description": "Open Source Continuous File Synchronization",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup",
-    "offline_support",
-    "privacy.local_processing"
+ "id": "syncthing",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://syncthing.net",
+  "status": 200,
+  "final_url": "https://syncthing.net",
+  "title": "Syncthing",
+  "error": "",
+  "elapsed_ms": 13
+ },
+ "github": {
+  "full_name": "syncthing/syncthing",
+  "license": "MPL-2.0",
+  "license_raw": "Mozilla Public License 2.0",
+  "archived": false,
+  "stars": 92254,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "go",
+   "p2p",
+   "peer-to-peer",
+   "synchronization"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api",
-    "integrations.cli"
+  "homepage": "https://syncthing.net/",
+  "description": "Open Source Continuous File Synchronization",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup",
+  "offline_support",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api",
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "lementations][11] for windows, mac, and linux. ## docker to run syncthing in docker, see [the docker readme][16]. ## getting i",
+    "source": "https://raw.githubusercontent.com/syncthing/syncthing/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MPL-2.0 repository=https://github.com/syncthing/syncthing",
+    "source": "https://github.com/syncthing/syncthing",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MPL-2.0 repository=https://github.com/syncthing/syncthing",
+    "source": "https://github.com/syncthing/syncthing",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "offline_support",
+   "integrations.api",
+   "integrations.cli",
+   "privacy.local_processing"
+  ]
+ }
 }

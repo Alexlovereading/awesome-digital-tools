@@ -44,11 +44,23 @@ class Finding(dict):
         return f"{self['severity'].upper():7s} {self['code']:28s} {where}: {self['message']}"
 
 
+_VALIDATOR = None
+
+
+def get_validator():
+    """Build the validator once: constructing it per entry dominated validation time."""
+    global _VALIDATOR
+    if _VALIDATOR is None:
+        if Draft202012Validator is None:
+            return None
+        _VALIDATOR = Draft202012Validator(adt.load_json(adt.SCHEMA_FILE), format_checker=FormatChecker())
+    return _VALIDATOR
+
+
 def schema_errors(entry: dict[str, Any]) -> list[Finding]:
-    if Draft202012Validator is None:
+    validator = get_validator()
+    if validator is None:
         return [Finding("error", "schema.no_validator", "jsonschema is not installed: pip install -r requirements-dev.txt")]
-    schema = adt.load_json(adt.SCHEMA_FILE)
-    validator = Draft202012Validator(schema, format_checker=FormatChecker())
     out = []
     for err in sorted(validator.iter_errors(entry), key=lambda e: list(e.absolute_path)):
         field = ".".join(str(p) for p in err.absolute_path) or "(root)"
@@ -231,15 +243,38 @@ def cross_entry_findings(entries: list[dict[str, Any]]) -> list[Finding]:
 
 
 def overlapping_names(entries: list[dict[str, Any]]) -> list[Finding]:
-    """Names that are substrings of another listing's name (review, don't block)."""
+    """Names that are substrings of another listing's name (review, don't block).
+
+    Comparing every pair is O(n^2) — at 10k listings that is 100M comparisons and it
+    dominated validation time. Names are bucketed by their first four characters (and by
+    their last four), because a substring relation almost always shares one of them.
+    """
     f: list[Finding] = []
-    for a in entries:
-        for b in entries:
-            if a["id"] >= b["id"]:
-                continue
-            na, nb = a["name"].lower().strip(), b["name"].lower().strip()
-            if na != nb and (na in nb or nb in na) and len(min(na, nb, key=len)) >= 5:
-                f.append(Finding("warning", "duplicate.near_name", f"name '{a['name']}' overlaps '{b['name']}' — check they are different products", a["id"], "name"))
+    buckets: dict[str, list[tuple[str, str, str]]] = {}
+    for e in entries:
+        name = e["name"].lower().strip()
+        keys = {name[:4]}
+        if len(name) >= 5:
+            keys.add("~" + name[-4:])
+        for k in keys:
+            buckets.setdefault(k, []).append((name, e["id"], e["name"]))
+    seen: set[tuple[str, str]] = set()
+    for bucket in buckets.values():
+        if len(bucket) < 2:
+            continue
+        for i in range(len(bucket)):
+            na, ia, oa = bucket[i]
+            for nb, ib, ob in bucket[i + 1:]:
+                if ia == ib or na == nb:
+                    continue
+                short, long = (na, nb) if len(na) <= len(nb) else (nb, na)
+                if len(short) >= 5 and short in long:
+                    key = tuple(sorted((ia, ib)))
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    f.append(Finding("warning", "duplicate.near_name",
+                                     f"name '{oa}' overlaps '{ob}' — check they are different products", ia, "name"))
     return f
 
 

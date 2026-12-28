@@ -1,45 +1,86 @@
 {
-  "id": "gitui",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/extrawurst/gitui",
-    "status": 200,
-    "final_url": "https://github.com/gitui-org/gitui",
-    "title": "GitHub - gitui-org/gitui: Blazing 💥 fast terminal-ui for git written in rust 🦀 · GitHub",
-    "error": "",
-    "elapsed_ms": 1261
-  },
-  "github": {
-    "full_name": "gitui-org/gitui",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 22769,
-    "pushed_at": "2026-10-06",
-    "topics": [
-      "async",
-      "bash",
-      "command-line-interface",
-      "command-line-tool",
-      "git",
-      "hacktoberfest",
-      "rust",
-      "terminal",
-      "tui"
-    ],
-    "homepage": "",
-    "description": "Blazing 💥 fast terminal-ui for git written in rust 🦀",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "gitui",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/extrawurst/gitui",
+  "status": 200,
+  "final_url": "https://github.com/gitui-org/gitui",
+  "title": "GitHub - gitui-org/gitui: Blazing \ud83d\udca5 fast terminal-ui for git written in rust \ud83e\udd80 \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 1261
+ },
+ "github": {
+  "full_name": "gitui-org/gitui",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 22769,
+  "pushed_at": "2026-10-06",
+  "topics": [
+   "async",
+   "bash",
+   "command-line-interface",
+   "command-line-tool",
+   "git",
+   "hacktoberfest",
+   "rust",
+   "terminal",
+   "tui"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "",
+  "description": "Blazing \ud83d\udca5 fast terminal-ui for git written in rust \ud83e\udd80",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "al-ui for git written in rust \ud83e\udd80 topics async bash command-line-interface command-line-tool git hacktoberfest rust terminal tui resou",
+    "source": "https://github.com/gitui-org/gitui",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "hacktoberfest rust terminal tui resources readme mit license contributing contributing activity custom properties stars 22",
+    "source": "https://github.com/gitui-org/gitui",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/gitui-org/gitui",
+    "source": "https://github.com/gitui-org/gitui",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

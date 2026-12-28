@@ -1,38 +1,65 @@
 {
-  "id": "headscale",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://headscale.net",
-    "status": 200,
-    "final_url": "https://headscale.net",
-    "title": "Redirecting",
-    "error": "",
-    "elapsed_ms": 75
-  },
-  "github": {
-    "full_name": "juanfont/headscale",
-    "license": "BSD-3-Clause",
-    "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "archived": false,
-    "stars": 47455,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "tailscale",
-      "tailscale-control-server",
-      "tailscale-server",
-      "wireguard"
-    ],
-    "homepage": "",
-    "description": "An open source, self-hosted implementation of the Tailscale control server",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "headscale",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://headscale.net",
+  "status": 200,
+  "final_url": "https://headscale.net",
+  "title": "Redirecting",
+  "error": "",
+  "elapsed_ms": 75
+ },
+ "github": {
+  "full_name": "juanfont/headscale",
+  "license": "BSD-3-Clause",
+  "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
+  "archived": false,
+  "stars": 47455,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "tailscale",
+   "tailscale-control-server",
+   "tailscale-server",
+   "wireguard"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "",
+  "description": "An open source, self-hosted implementation of the Tailscale control server",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "ons/workflows/test.yml/badge.svg) an open source, self-hosted implementation of the tailscale control server. join our [discord ser",
+    "source": "https://raw.githubusercontent.com/juanfont/headscale/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "eadscale/actions/workflows/test.yml/badge.svg) an open source, self-hosted implementation of the tailscale control server. join our",
+    "source": "https://raw.githubusercontent.com/juanfont/headscale/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=BSD-3-Clause repository=https://github.com/juanfont/headscale",
+    "source": "https://github.com/juanfont/headscale",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

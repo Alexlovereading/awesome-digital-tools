@@ -57,12 +57,13 @@
       "https://helix-editor.com",
       "https://github.com/helix-editor/helix"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MPL-2.0 from GitHub API; 47461 stars, last push 2026-11-30; unconfirmed: privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 4/6; unconfirmed: offline_support, integrations.cli"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/helix.json"
 }

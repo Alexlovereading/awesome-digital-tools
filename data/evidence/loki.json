@@ -1,40 +1,67 @@
 {
-  "id": "loki",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://grafana.com/oss/loki/",
-    "status": 200,
-    "final_url": "https://grafana.com/oss/loki/",
-    "title": "",
-    "error": "",
-    "elapsed_ms": 340
-  },
-  "github": {
-    "full_name": "grafana/loki",
-    "license": "AGPL-3.0",
-    "license_raw": "GNU Affero General Public License v3.0",
-    "archived": false,
-    "stars": 29694,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "cloudnative",
-      "grafana",
-      "hacktoberfest",
-      "logging",
-      "loki",
-      "prometheus"
-    ],
-    "homepage": "https://grafana.com/oss/loki",
-    "description": "Like Prometheus, but for logs.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "loki",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://grafana.com/oss/loki/",
+  "status": 200,
+  "final_url": "https://grafana.com/oss/loki/",
+  "title": "",
+  "error": "",
+  "elapsed_ms": 340
+ },
+ "github": {
+  "full_name": "grafana/loki",
+  "license": "AGPL-3.0",
+  "license_raw": "GNU Affero General Public License v3.0",
+  "archived": false,
+  "stars": 29694,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "cloudnative",
+   "grafana",
+   "hacktoberfest",
+   "logging",
+   "loki",
+   "prometheus"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://grafana.com/oss/loki",
+  "description": "Like Prometheus, but for logs.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "730/192x192/72eeda1f75/logo-homepage-plugin-orbit-docker.png\\\",\\\"copyright\\\":\\\"\\\",\\\"fieldtype\\\":\\\"asset\\\",\\\"meta_data\\\":{}},{\\",
+    "source": "https://grafana.com/oss/loki/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "nloads contact us grafana cloud solutions pricing open source learn docs company ai/search sign in sign up site search ask ai open",
+    "source": "https://grafana.com/oss/loki/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/grafana/loki",
+    "source": "https://github.com/grafana/loki",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

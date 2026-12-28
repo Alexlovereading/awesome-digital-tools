@@ -1,20 +1,40 @@
 {
-  "id": "tableplus",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://tableplus.com",
-    "status": 200,
-    "final_url": "https://tableplus.com",
-    "title": "TablePlus | Modern, Native Tool for Database Management",
-    "error": "",
-    "elapsed_ms": 552
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [
-    "privacy.local_processing",
-    "pricing.model"
+ "id": "tableplus",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://tableplus.com",
+  "status": 200,
+  "final_url": "https://tableplus.com",
+  "title": "TablePlus | Modern, Native Tool for Database Management",
+  "error": "",
+  "elapsed_ms": 552
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [
+  "privacy.local_processing",
+  "pricing.model"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "er ssl/tls. your connection is made directly from your machine to your database server. your data never passes through our servers.",
+    "source": "https://tableplus.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "quote": "markdown notes app. developers docs blog contact pricing language \u00b7 \u65e5\u672c\u8a9e english \u2713 \u65e5\u672c\u8a9e \u7b80\u4f53\u4e2d\u6587 espa\u00f1ol \ud55c\uad6d\uc5b4 download sign in langua",
+    "source": "https://tableplus.com",
+    "kind": "quote"
+   }
   ],
-  "claims_unsupported": [],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

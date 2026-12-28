@@ -16,8 +16,8 @@
 
 ## What was actually measured
 
-See `analytics/BASELINE.md` §1. In short: 204 listings (60 verified, 144 maintainer-submitted), 94
-categories, 55 category pages, 289 site pages, 69 tests passing, 23 competitor repositories measured
+See `analytics/BASELINE.md` §1. In short: 204 listings (148 verified, 56 maintainer-submitted), 94
+categories, 63 category pages, 294 site pages, 102 tests passing, 23 competitor repositories measured
 with real star/fork/contributor numbers on 2026-12-28.
 
 ## Competitor position (measured, for context)

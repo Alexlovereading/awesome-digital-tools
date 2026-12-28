@@ -1,55 +1,91 @@
 {
-  "id": "plausible",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://plausible.io",
-    "status": 200,
-    "final_url": "https://plausible.io",
-    "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics alternative",
-    "error": "",
-    "elapsed_ms": 42
-  },
-  "github": {
-    "full_name": "plausible/analytics",
-    "license": "AGPL-3.0",
-    "license_raw": "GNU Affero General Public License v3.0",
-    "archived": false,
-    "stars": 30249,
-    "pushed_at": "2026-12-25",
-    "topics": [
-      "analytics",
-      "analytics-dashboard",
-      "clickhouse",
-      "elixir",
-      "google-analytics",
-      "marketing",
-      "open-source-analytics",
-      "phoenix",
-      "plausible-analytics",
-      "postgresql",
-      "privacy",
-      "privacy-friendly",
-      "self-hosted",
-      "simple-analytics",
-      "statistics",
-      "tailwindcss",
-      "web-analytics",
-      "website-analytics",
-      "website-stats",
-      "website-tracking"
-    ],
-    "homepage": "https://plausible.io",
-    "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-    "is_template": false,
-    "language": "Elixir"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "plausible",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://plausible.io",
+  "status": 200,
+  "final_url": "https://plausible.io",
+  "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics alternative",
+  "error": "",
+  "elapsed_ms": 42
+ },
+ "github": {
+  "full_name": "plausible/analytics",
+  "license": "AGPL-3.0",
+  "license_raw": "GNU Affero General Public License v3.0",
+  "archived": false,
+  "stars": 30249,
+  "pushed_at": "2026-12-25",
+  "topics": [
+   "analytics",
+   "analytics-dashboard",
+   "clickhouse",
+   "elixir",
+   "google-analytics",
+   "marketing",
+   "open-source-analytics",
+   "phoenix",
+   "plausible-analytics",
+   "postgresql",
+   "privacy",
+   "privacy-friendly",
+   "self-hosted",
+   "simple-analytics",
+   "statistics",
+   "tailwindcss",
+   "web-analytics",
+   "website-analytics",
+   "website-stats",
+   "website-tracking"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api"
+  "homepage": "https://plausible.io",
+  "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
+  "is_template": false,
+  "language": "Elixir"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "-google-analytics). available in managed cloud or self-hosted community edition. - \ud83d\udd10 [privacy-focused](https://plausible.io/privacy",
+    "source": "https://raw.githubusercontent.com/plausible/analytics/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/plausible/analytics",
+    "source": "https://github.com/plausible/analytics",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/plausible/analytics",
+    "source": "https://github.com/plausible/analytics",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api"
+  ]
+ }
 }

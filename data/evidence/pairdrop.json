@@ -1,42 +1,85 @@
 {
-  "id": "pairdrop",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://pairdrop.net",
-    "status": 200,
-    "final_url": "https://pairdrop.net",
-    "title": "PairDrop | Transfer Files Cross-Platform. No Setup, No Signup.",
-    "error": "",
-    "elapsed_ms": 775
-  },
-  "github": {
-    "full_name": "schlagmichdoch/PairDrop",
-    "license": "GPL-3.0",
-    "license_raw": "GNU General Public License v3.0",
-    "archived": false,
-    "stars": 12125,
-    "pushed_at": "2026-12-21",
-    "topics": [
-      "file-sharing",
-      "indexeddb",
-      "nodejs",
-      "pwa",
-      "webrtc",
-      "websockets"
-    ],
-    "homepage": "https://pairdrop.net",
-    "description": "PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.",
-    "is_template": false,
-    "language": "JavaScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup"
+ "id": "pairdrop",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://pairdrop.net",
+  "status": 200,
+  "final_url": "https://pairdrop.net",
+  "title": "PairDrop | Transfer Files Cross-Platform. No Setup, No Signup.",
+  "error": "",
+  "elapsed_ms": 775
+ },
+ "github": {
+  "full_name": "schlagmichdoch/PairDrop",
+  "license": "GPL-3.0",
+  "license_raw": "GNU General Public License v3.0",
+  "archived": false,
+  "stars": 12125,
+  "pushed_at": "2026-12-21",
+  "topics": [
+   "file-sharing",
+   "indexeddb",
+   "nodejs",
+   "pwa",
+   "webrtc",
+   "websockets"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "privacy.local_processing"
+  "homepage": "https://pairdrop.net",
+  "description": "PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.",
+  "is_template": false,
+  "language": "JavaScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "k [faq](docs/faq.md) [host your own instance with docker or node.js](docs/host-your-own.md). ## support pairdrop is libre, and",
+    "source": "https://raw.githubusercontent.com/schlagmichdoch/PairDrop/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "irdrop | transfer files cross-platform. no setup, no signup. in room iaiai \u0627\u0644\u0639\u0631\u0628\u064a\u0629 - (arabic) az\u0259rbaycan dili - (azerbaijani) \u0431\u0435\u043b",
+    "source": "https://pairdrop.net",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/schlagmichdoch/PairDrop",
+    "source": "https://github.com/schlagmichdoch/PairDrop",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/schlagmichdoch/PairDrop",
+    "source": "https://github.com/schlagmichdoch/PairDrop",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "privacy.local_processing"
+  ]
+ }
 }

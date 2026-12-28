@@ -1,43 +1,86 @@
 {
-  "id": "prometheus",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://prometheus.io",
-    "status": 200,
-    "final_url": "https://prometheus.io",
-    "title": "Prometheus - Monitoring system &amp; time series database",
-    "error": "",
-    "elapsed_ms": 114
-  },
-  "github": {
-    "full_name": "prometheus/prometheus",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 68487,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "alerting",
-      "graphing",
-      "hacktoberfest",
-      "metrics",
-      "monitoring",
-      "prometheus",
-      "time-series"
-    ],
-    "homepage": "https://prometheus.io/",
-    "description": "The Prometheus monitoring system and time series database.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "prometheus",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://prometheus.io",
+  "status": 200,
+  "final_url": "https://prometheus.io",
+  "title": "Prometheus - Monitoring system &amp; time series database",
+  "error": "",
+  "elapsed_ms": 114
+ },
+ "github": {
+  "full_name": "prometheus/prometheus",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 68487,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "alerting",
+   "graphing",
+   "hacktoberfest",
+   "metrics",
+   "monitoring",
+   "prometheus",
+   "time-series"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api",
-    "integrations.cli"
+  "homepage": "https://prometheus.io/",
+  "description": "The Prometheus monitoring system and time series database.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api",
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "he cloud native world, prometheus integrates with kubernetes and other cloud and container managers to continuously discover and m",
+    "source": "https://prometheus.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "/img.shields.io/endpoint?url=https://clomonitor.io/api/projects/cncf/prometheus/badge)](https://clomonitor.io/projects/cncf/p",
+    "source": "https://raw.githubusercontent.com/prometheus/prometheus/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/prometheus/prometheus",
+    "source": "https://github.com/prometheus/prometheus",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/prometheus/prometheus",
+    "source": "https://github.com/prometheus/prometheus",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.cli"
+  ]
+ }
 }

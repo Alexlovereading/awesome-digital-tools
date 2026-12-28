@@ -38,7 +38,7 @@
   "open_source": true,
   "license": "MIT",
   "self_hosted": true,
-  "no_signup": true,
+  "no_signup": null,
   "offline_support": true,
   "privacy": {
     "local_processing": true,
@@ -64,12 +64,13 @@
       "https://ollama.com",
       "https://github.com/ollama/ollama"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MIT from GitHub API; 191668 stars, last push 2026-12-28; unconfirmed: self_hosted, integrations.cli"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 6/7; unconfirmed: offline_support"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/ollama.json"
 }

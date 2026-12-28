@@ -1,43 +1,77 @@
 {
-  "id": "ghost",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://ghost.org",
-    "status": 200,
-    "final_url": "https://ghost.org",
-    "title": "Ghost: The best open source blog & newsletter platform",
-    "error": "",
-    "elapsed_ms": 368
-  },
-  "github": {
-    "full_name": "TryGhost/Ghost",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 56105,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "blogging",
-      "cms",
-      "ghost",
-      "javascript",
-      "journalism",
-      "nodejs",
-      "publishing",
-      "web-application"
-    ],
-    "homepage": "https://ghost.org",
-    "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.api"
+ "id": "ghost",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://ghost.org",
+  "status": 200,
+  "final_url": "https://ghost.org",
+  "title": "Ghost: The best open source blog & newsletter platform",
+  "error": "",
+  "elapsed_ms": 368
+ },
+ "github": {
+  "full_name": "TryGhost/Ghost",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 56105,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "blogging",
+   "cms",
+   "ghost",
+   "javascript",
+   "journalism",
+   "nodejs",
+   "publishing",
+   "web-application"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://ghost.org",
+  "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.api"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "however this requires customers to run their own self-hosted reverse proxy with a custom configuration. supporting this setup is n",
+    "source": "https://ghost.org/pricing/",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "how to install ghost core concepts ghost hosting api documentation security overview source code resources ghost tutorials resources gho",
+    "source": "https://ghost.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "ghost: the best open source blog & newsletter platform open menu product for creators youtubers,",
+    "source": "https://ghost.org",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/TryGhost/Ghost",
+    "source": "https://github.com/TryGhost/Ghost",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

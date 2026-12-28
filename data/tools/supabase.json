@@ -56,18 +56,19 @@
   ],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://supabase.com",
       "https://github.com/supabase/supabase"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 116518 stars, last push 2026-12-28; unconfirmed: self_hosted"
+    "checked_by": "verification-pass-2",
+    "notes": "all 5 claims quoted from official sources; see data/evidence/supabase.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/supabase.json"
 }

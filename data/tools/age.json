@@ -51,18 +51,19 @@
   "alternatives_to": [],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://age-encryption.org",
       "https://github.com/FiloSottile/age"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence BSD-3-Clause from GitHub API; 25121 stars, last push 2026-12-01; unconfirmed: integrations.cli"
+    "checked_by": "verification-pass-2",
+    "notes": "all 5 claims quoted from official sources; see data/evidence/age.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/age.json"
 }

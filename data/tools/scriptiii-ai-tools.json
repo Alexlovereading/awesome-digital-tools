@@ -57,12 +57,13 @@
     "sources": [
       "https://aitools.scriptiii.com"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Proprietary from the vendor page; unconfirmed: no_signup"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 2/3; unconfirmed: no_signup"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": true,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/scriptiii-ai-tools.json"
 }

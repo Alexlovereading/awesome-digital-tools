@@ -1,53 +1,87 @@
 {
-  "id": "twenty",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://twenty.com",
-    "status": 200,
-    "final_url": "https://twenty.com",
-    "title": "Twenty | #1 Open Source CRM",
-    "error": "",
-    "elapsed_ms": 78
-  },
-  "github": {
-    "full_name": "twentyhq/twenty",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 62852,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "crm",
-      "crm-system",
-      "customer",
-      "good-first-issue",
-      "graphql",
-      "hacktoberfest",
-      "javascript",
-      "marketing",
-      "monorepo",
-      "nestjs",
-      "open-source",
-      "postgresql",
-      "react",
-      "reactjs",
-      "sales",
-      "typescript",
-      "web"
-    ],
-    "homepage": "https://twenty.com",
-    "description": "The open alternative to Salesforce, designed for AI.",
-    "is_template": false,
-    "language": "TypeScript",
-    "license_file": "AGPL-3.0",
-    "license_file_marker": "LICENSE: GNU AFFERO GENERAL PUBLIC LICENSE"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "integrations.api"
+ "id": "twenty",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://twenty.com",
+  "status": 200,
+  "final_url": "https://twenty.com",
+  "title": "Twenty | #1 Open Source CRM",
+  "error": "",
+  "elapsed_ms": 78
+ },
+ "github": {
+  "full_name": "twentyhq/twenty",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 62852,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "crm",
+   "crm-system",
+   "customer",
+   "good-first-issue",
+   "graphql",
+   "hacktoberfest",
+   "javascript",
+   "marketing",
+   "monorepo",
+   "nestjs",
+   "open-source",
+   "postgresql",
+   "react",
+   "reactjs",
+   "sales",
+   "typescript",
+   "web"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://twenty.com",
+  "description": "The open alternative to Salesforce, designed for AI.",
+  "is_template": false,
+  "language": "TypeScript",
+  "license_file": "AGPL-3.0",
+  "license_file_marker": "LICENSE: GNU AFFERO GENERAL PUBLIC LICENSE"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "integrations.api"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "e partners control without drag acandt moved to a self-hosted twenty instance with no vendor risk, no forced migration, and crm cos",
+    "source": "https://twenty.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "ols set usage limits for individual team members, api keys and apps. no yes yes extra credits add a credit pack to your monthly",
+    "source": "https://twenty.com/pricing",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "twenty | #1 open source crm product resources customers pricing 62.7k 7.5k log in get started",
+    "source": "https://twenty.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/twentyhq/twenty",
+    "source": "https://github.com/twentyhq/twenty",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

@@ -3,28 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>Mem0 — Agent Memory | Awesome Digital Tools</title>
 <meta name="description" content="Memory layer for agents that extracts, stores and retrieves user and session facts across interactions.">
 <link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/tools/mem0.html">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome Digital Tools">
 <meta property="og:title" content="Mem0 — Agent Memory | Awesome Digital Tools">
 <meta property="og:description" content="Memory layer for agents that extracts, stores and retrieves user and session facts across interactions.">
 <meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/tools/mem0.html">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
+<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mem0", "description": "Memory layer for agents that extracts, stores and retrieves user and session facts across interactions.", "url": "https://mem0.ai", "applicationCategory": "Agent Memory", "operatingSystem": "linux, macos, windows, web", "isAccessibleForFree": true, "license": "Apache-2.0", "sameAs": ["https://github.com/mem0ai/mem0"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": null}, {"@type": "ListItem", "position": 2, "name": "All tools", "item": "https://zer-0ne.github.io/awesome-digital-tools/tools/"}, {"@type": "ListItem", "position": 3, "name": "Agent Memory", "item": "https://zer-0ne.github.io/awesome-digital-tools/categories/agent-memory.html"}, {"@type": "ListItem", "position": 4, "name": "Mem0", "item": "https://zer-0ne.github.io/awesome-digital-tools/tools/mem0.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zer-0ne.github.io/awesome-digital-tools/"}, {"@type": "ListItem", "position": 2, "name": "All tools", "item": "https://zer-0ne.github.io/awesome-digital-tools/tools/"}, {"@type": "ListItem", "position": 3, "name": "Agent Memory", "item": "https://zer-0ne.github.io/awesome-digital-tools/categories/agent-memory.html"}, {"@type": "ListItem", "position": 4, "name": "Mem0", "item": "https://zer-0ne.github.io/awesome-digital-tools/tools/mem0.html"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site">
+<header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="../">Awesome Digital Tools</a>
-    <nav class="main" aria-label="Primary"><a href="../tools/" aria-current="page">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/">Docs</a><button class="theme" id="theme-toggle" type="button" hidden>Dark mode</button></nav>
+    <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
+    <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/" aria-current="page">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/">Docs</a><button class="theme-toggle" id="theme-toggle" type="button" hidden>Dark</button></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" id="menu-btn">Menu</button>
+  </div>
+  <div class="wrap">
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Primary" hidden><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li></ul></nav>
   </div>
 </header>
 <main id="main">
@@ -33,57 +44,67 @@
   
 <h1>Mem0</h1>
 <p class="lede">Memory layer for agents that extracts, stores and retrieves user and session facts across interactions.</p>
-<p><span class="pill warn">Maintainer-submitted</span>  <span class="small muted">Last checked 2026-12-28</span></p>
+<p><span class="pill pill-submitted">Maintainer-submitted</span> <span class="small muted">Last checked 2026-12-28</span></p>
+<p class="actions"><a class="btn" href="https://mem0.ai" rel="noopener">Visit website</a><a class="btn btn-ghost" href="https://github.com/mem0ai/mem0" rel="noopener">Source code</a></p>
 
 <h2>Facts</h2>
-<dl class="facts"><dt>Website</dt><dd><a href="https://mem0.ai" rel="noopener nofollow">mem0.ai</a></dd><dt>Repository</dt><dd><a href="https://github.com/mem0ai/mem0" rel="noopener nofollow">github.com/mem0ai/mem0</a></dd><dt>Categories</dt><dd><a class="tag" href="../categories/agent-memory.html">Agent Memory</a> <a class="tag" href="../categories/rag-tools.html">RAG Tools</a></dd><dt>Pricing model</dt><dd>open source</dd><dt>Licence</dt><dd>Apache-2.0</dd><dt>Open source</dt><dd>yes</dd><dt>Self-hostable</dt><dd>unknown</dd><dt>No signup</dt><dd>unknown</dd><dt>Works offline</dt><dd>unknown</dd><dt>Processes locally</dt><dd>yes</dd><dt>Data collection</dt><dd>unknown</dd><dt>API</dt><dd>yes</dd><dt>CLI</dt><dd>unknown</dd><dt>MCP</dt><dd>unknown</dd><dt>Platforms</dt><dd>Linux, macOS, Windows, Web</dd></dl>
+<dl class="facts"><div><dt>Website</dt><span class="leader" aria-hidden="true"></span><dd><a href="https://mem0.ai" rel="noopener">mem0.ai</a></dd></div><div><dt>Repository</dt><span class="leader" aria-hidden="true"></span><dd><a href="https://github.com/mem0ai/mem0" rel="noopener">github.com/mem0ai/mem0</a></dd></div><div><dt>Categories</dt><span class="leader" aria-hidden="true"></span><dd><a class="tag" href="../categories/agent-memory.html">Agent Memory</a> <a class="tag" href="../categories/rag-tools.html">RAG Tools</a></dd></div><div><dt>Pricing model</dt><span class="leader" aria-hidden="true"></span><dd>open source</dd></div><div><dt>Licence</dt><span class="leader" aria-hidden="true"></span><dd>Apache-2.0</dd></div><div><dt>Open source</dt><span class="leader" aria-hidden="true"></span><dd>yes</dd></div><div><dt>Self-hostable</dt><span class="leader" aria-hidden="true"></span><dd><span class="unknown">unknown</span></dd></div><div><dt>No signup</dt><span class="leader" aria-hidden="true"></span><dd><span class="unknown">unknown</span></dd></div><div><dt>Works offline</dt><span class="leader" aria-hidden="true"></span><dd><span class="unknown">unknown</span></dd></div><div><dt>Processes locally</dt><span class="leader" aria-hidden="true"></span><dd>yes</dd></div><div><dt>Data collection</dt><span class="leader" aria-hidden="true"></span><dd>unknown</dd></div><div><dt>API</dt><span class="leader" aria-hidden="true"></span><dd>yes</dd></div><div><dt>CLI</dt><span class="leader" aria-hidden="true"></span><dd><span class="unknown">unknown</span></dd></div><div><dt>MCP</dt><span class="leader" aria-hidden="true"></span><dd><span class="unknown">unknown</span></dd></div><div><dt>Platforms</dt><span class="leader" aria-hidden="true"></span><dd>Linux, macOS, Windows, Web</dd></div></dl>
 
 
-<h2>Capabilities and use cases</h2><p><strong>Capabilities:</strong> <span class="tag">Vector search</span></p><p><strong>Use cases:</strong> <span class="tag">Agent memory</span></p>
+<h2>What it does</h2><p><strong>Capabilities</strong> <span class="tag">Vector search</span></p><p><strong>Use cases</strong> <span class="tag">Agent memory</span></p>
 
-<h2>Verification</h2>
-<p class="small">official site responded HTTP 200; licence Apache-2.0 from GitHub API; 71071 stars, last push 2026-12-16; unconfirmed: integrations.api, privacy.local_processing</p>
-<p class="small muted">Status <strong>maintainer_submitted</strong>: these values come from the vendor's own material and were not independently confirmed. Values we did not confirm are shown as "unknown", never guessed.</p>
-<ul class="small"><li><a href="https://mem0.ai" rel="noopener nofollow">https://mem0.ai</a></li><li><a href="https://github.com/mem0ai/mem0" rel="noopener nofollow">https://github.com/mem0ai/mem0</a></li></ul>
+<section class="block">
+  <div class="block-head"><h2>More in Agent Memory</h2>
+  <a class="more" href="../categories/agent-memory.html">See all</a></div>
+  <ul class="rows"><li class="row" data-tool data-search="graphiti temporal knowledge-graph framework for agents that tracks how facts change over time.  vector-search memory-management  linux macos windows" data-cats="agent-memory vector-databases" data-pricing="open_source" data-open_source="true" data-self_hosted="false" data-no_signup="false" data-api="true" data-mcp="false" data-cli="false"><a class="row-link" href="../tools/graphiti.html"><span class="row-name">Graphiti</span><span class="row-desc">Temporal knowledge-graph framework for agents that tracks how facts change over time.</span><span class="row-meta"><span>open source · API</span><span class="pill pill-verified">Verified</span></span></a></li><li class="row" data-tool data-search="letta agent framework built around persistent, editable memory blocks and stateful agents.  workflow-automation memory-management agent-orchestration  docker self-hosted web" data-cats="agent-memory agent-frameworks" data-pricing="open_source" data-open_source="true" data-self_hosted="true" data-no_signup="false" data-api="true" data-mcp="false" data-cli="false"><a class="row-link" href="../tools/letta.html"><span class="row-name">Letta</span><span class="row-desc">Agent framework built around persistent, editable memory blocks and stateful agents.</span><span class="row-meta"><span>open source · self-hosted · API</span><span class="pill pill-submitted">Maintainer-submitted</span></span></a></li></ul>
+</section>
 
-<h2>Related tools in Agent Memory</h2>
-<div class="grid"><article class="card" data-tool><h3><a href="../tools/graphiti.html">Graphiti</a></h3><p>Temporal knowledge-graph framework for agents that tracks how facts change over time.</p><p class="meta">Agent Memory, Vector Databases</p></article><article class="card" data-tool><h3><a href="../tools/letta.html">Letta</a></h3><p>Agent framework built around persistent, editable memory blocks and stateful agents.</p><p class="meta">Agent Memory, Agent Frameworks</p></article></div>
-<p class="small"><a href="../categories/agent-memory.html">All Agent Memory tools →</a></p>
+<section class="block verify">
+  <div class="panel">
+    <h3>How this listing was checked</h3>
+    <p class="small">quoted: 3/4; unconfirmed: privacy.local_processing</p>
+    <p class="small muted">These values come from the vendor&#x27;s own material and were not independently confirmed. Unconfirmed values read <em>unknown</em>, never guessed.</p>
+    <ul class="small"><li><a href="https://mem0.ai" rel="noopener">https://mem0.ai</a></li><li><a href="https://github.com/mem0ai/mem0" rel="noopener">https://github.com/mem0ai/mem0</a></li></ul>
+  </div>
+</section>
 
   </div>
 </main>
-<footer class="site">
-  <div class="wrap footer-cols">
-    <div>
-      <strong>Awesome Digital Tools</strong>
-      <p class="small">A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="small">Generated 2026-12-28. 204 listings.</p>
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="about">
+      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
+      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
+      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
     </div>
     <div>
-      <strong>Browse</strong>
-      <ul class="small">
+      <h2>Browse</h2>
+      <ul>
         <li><a href="../tools/">All tools</a></li>
         <li><a href="../categories/">Categories</a></li>
         <li><a href="../collections/">Collections</a></li>
         <li><a href="../comparisons/">Comparisons</a></li>
+        <li><a href="../recent.html">Recently added</a></li>
       </ul>
     </div>
     <div>
-      <strong>For machines</strong>
-      <ul class="small">
+      <h2>For machines</h2>
+      <ul>
         <li><a href="../catalog.json">catalog.json</a></li>
         <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
         <li><a href="../catalog.csv">catalog.csv</a></li>
+        <li><a href="../schema.json">schema.json</a></li>
         <li><a href="../llms.txt">llms.txt</a></li>
       </ul>
     </div>
     <div>
-      <strong>Contribute</strong>
-      <ul class="small">
-        <li><a href="../docs/submit.html">Submit a tool</a></li>
+      <h2>Contribute</h2>
+      <ul>
+        <li><a href="../contribute.html">Submit a tool</a></li>
         <li><a href="../docs/contributing.html">Contributing guide</a></li>
         <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">What "verified" means</a></li>
+        <li><a href="../docs/verification.html">Verification</a></li>
+        <li><a href="../embed.html">Embed the catalog</a></li>
       </ul>
     </div>
   </div>

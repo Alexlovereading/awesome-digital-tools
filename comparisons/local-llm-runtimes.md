@@ -12,8 +12,8 @@ Ollama is the easiest way to pull and serve a model; llama.cpp is the underlying
 | [Jan](https://jan.ai) | — | open\_source | unknown | yes | yes | unknown | unknown | 2026-12-28 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | MIT | open\_source | yes | yes | yes | yes | yes | 2026-12-28 |
 | [LM Studio](https://lmstudio.ai) | — | free | unknown | yes | yes | unknown | unknown | 2026-12-28 |
-| [LocalAI](https://localai.io) | MIT | open\_source | yes | yes | unknown | yes | unknown | 2026-12-28 |
-| [Ollama](https://ollama.com) | MIT | open\_source | yes | yes | yes | yes | yes | 2026-12-28 |
+| [LocalAI](https://localai.io) | MIT | open\_source | yes | unknown | unknown | yes | unknown | 2026-12-28 |
+| [Ollama](https://ollama.com) | MIT | open\_source | yes | unknown | yes | yes | yes | 2026-12-28 |
 
 **Limitations we know about each option:**
 

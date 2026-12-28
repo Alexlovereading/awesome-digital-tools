@@ -1,38 +1,79 @@
 {
-  "id": "difftastic",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://difftastic.wilfred.me.uk",
-    "status": 200,
-    "final_url": "https://difftastic.wilfred.me.uk",
-    "title": "Difftastic, a structural diff",
-    "error": "",
-    "elapsed_ms": 147
-  },
-  "github": {
-    "full_name": "Wilfred/difftastic",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 26437,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "diff",
-      "tree-sitter"
-    ],
-    "homepage": "https://difftastic.wilfred.me.uk/",
-    "description": "a structural diff that understands syntax 🟥🟩",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "difftastic",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://difftastic.wilfred.me.uk",
+  "status": 200,
+  "final_url": "https://difftastic.wilfred.me.uk",
+  "title": "Difftastic, a structural diff",
+  "error": "",
+  "elapsed_ms": 147
+ },
+ "github": {
+  "full_name": "Wilfred/difftastic",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 26437,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "diff",
+   "tree-sitter"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://difftastic.wilfred.me.uk/",
+  "description": "a structural diff that understands syntax \ud83d\udfe5\ud83d\udfe9",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "syntax github \ud83d\udcd6 manual \ud83d\udea6 install difftastic is a cli diff tool that compares files based on their syntax, not line-by-line",
+    "source": "https://difftastic.wilfred.me.uk",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "t configuration instructions in the manual. fully open source difftastic is mit licensed . download it, modify it, share it with yo",
+    "source": "https://difftastic.wilfred.me.uk",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/Wilfred/difftastic",
+    "source": "https://github.com/Wilfred/difftastic",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

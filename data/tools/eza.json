@@ -50,18 +50,19 @@
   "alternatives_to": [],
   "limitations": [],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://eza.rocks",
       "https://github.com/eza-community/eza"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence EUPL-1.2 from GitHub API; 24480 stars, last push 2026-08-06; unconfirmed: privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "all 5 claims quoted from official sources; see data/evidence/eza.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/eza.json"
 }

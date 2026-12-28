@@ -37,7 +37,7 @@
   "open_source": true,
   "license": "MPL-2.0",
   "self_hosted": true,
-  "no_signup": true,
+  "no_signup": null,
   "offline_support": true,
   "privacy": {
     "local_processing": true,
@@ -63,12 +63,13 @@
       "https://syncthing.net",
       "https://github.com/syncthing/syncthing"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence MPL-2.0 from GitHub API; 92254 stars, last push 2026-12-28; unconfirmed: self_hosted, integrations.api, integrations.cli"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 3/7; unconfirmed: offline_support, integrations.api, integrations.cli, privacy.local_processing"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/syncthing.json"
 }

@@ -1,50 +1,84 @@
 {
-  "id": "caddy",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://caddyserver.com",
-    "status": 200,
-    "final_url": "https://caddyserver.com",
-    "title": "Caddy - The Ultimate Server with Automatic HTTPS",
-    "error": "",
-    "elapsed_ms": 1280
-  },
-  "github": {
-    "full_name": "caddyserver/caddy",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 80546,
-    "pushed_at": "2026-12-24",
-    "topics": [
-      "acme",
-      "automatic-https",
-      "caddy",
-      "caddyfile",
-      "go",
-      "golang",
-      "http",
-      "http-server",
-      "http3",
-      "https",
-      "privacy",
-      "reverse-proxy",
-      "security",
-      "tls",
-      "web-server"
-    ],
-    "homepage": "https://caddyserver.com",
-    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli"
+ "id": "caddy",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://caddyserver.com",
+  "status": 200,
+  "final_url": "https://caddyserver.com",
+  "title": "Caddy - The Ultimate Server with Automatic HTTPS",
+  "error": "",
+  "elapsed_ms": 1280
+ },
+ "github": {
+  "full_name": "caddyserver/caddy",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 80546,
+  "pushed_at": "2026-12-24",
+  "topics": [
+   "acme",
+   "automatic-https",
+   "caddy",
+   "caddyfile",
+   "go",
+   "golang",
+   "http",
+   "http-server",
+   "http3",
+   "https",
+   "privacy",
+   "reverse-proxy",
+   "security",
+   "tls",
+   "web-server"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://caddyserver.com",
+  "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "pts and tooling. caddy 2 is a highly extensible , self-hosted platform on which you can build, configure, and deploy long-running s",
+    "source": "https://caddyserver.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "s posted through a restful admin api, and caddy's cli helps you work with config files easily. $ caddy start --config caddy",
+    "source": "https://caddyserver.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "our private pki reliably at scale. --> powered by open source smallstep libraries , caddy becomes a self-managing certificate autho",
+    "source": "https://caddyserver.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/caddyserver/caddy",
+    "source": "https://github.com/caddyserver/caddy",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

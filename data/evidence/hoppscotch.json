@@ -1,52 +1,89 @@
 {
-  "id": "hoppscotch",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://hoppscotch.io",
-    "status": 200,
-    "final_url": "https://hoppscotch.io",
-    "title": "Hoppscotch • Open source API development ecosystem",
-    "error": "",
-    "elapsed_ms": 201
-  },
-  "github": {
-    "full_name": "hoppscotch/hoppscotch",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 81232,
-    "pushed_at": "2026-12-14",
-    "topics": [
-      "api",
-      "api-client",
-      "api-rest",
-      "api-testing",
-      "developer-tools",
-      "graphql",
-      "http",
-      "http-client",
-      "pwa",
-      "rest",
-      "rest-api",
-      "spa",
-      "testing",
-      "testing-tools",
-      "tools",
-      "vue",
-      "vuejs",
-      "websocket"
-    ],
-    "homepage": "https://hoppscotch.io",
-    "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "hoppscotch",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://hoppscotch.io",
+  "status": 200,
+  "final_url": "https://hoppscotch.io",
+  "title": "Hoppscotch \u2022 Open source API development ecosystem",
+  "error": "",
+  "elapsed_ms": 201
+ },
+ "github": {
+  "full_name": "hoppscotch/hoppscotch",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 81232,
+  "pushed_at": "2026-12-14",
+  "topics": [
+   "api",
+   "api-client",
+   "api-rest",
+   "api-testing",
+   "developer-tools",
+   "graphql",
+   "http",
+   "http-client",
+   "pwa",
+   "rest",
+   "rest-api",
+   "spa",
+   "testing",
+   "testing-tools",
+   "tools",
+   "vue",
+   "vuejs",
+   "websocket"
   ],
-  "claims_unsupported": [
-    "no_signup"
+  "homepage": "https://hoppscotch.io",
+  "description": "Open-Source API Development Ecosystem \u2022 https://hoppscotch.io \u2022 Offline, On-Prem & Cloud \u2022 Web, Desktop & CLI \u2022 Open-Source Alternative to Postman, Insomnia",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/hoppscotch/hoppscotch",
+    "source": "https://github.com/hoppscotch/hoppscotch",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/hoppscotch/hoppscotch",
+    "source": "https://github.com/hoppscotch/hoppscotch",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup",
+   "privacy.local_processing"
+  ]
+ }
 }

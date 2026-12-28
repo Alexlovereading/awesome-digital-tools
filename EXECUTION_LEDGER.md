@@ -95,3 +95,38 @@ without re-doing work: each entry says what was done, what was verified, and wha
 
 - Owner review of this private repository. Nothing further happens without explicit approval —
   see `LAUNCH_CHECKLIST.md` and `BLOCKERS.md`.
+
+
+## Entry 020 — 2026-12-28 — completion pass
+
+- **Workflows**: probe branch with `.github/workflows/validate.yml` rejected again (token lacks
+  `workflow` scope) → branch deleted. Workflow content updated instead: `validate.yml` gained a SEO
+  audit step; `pr-check.yml` gained an infrastructure-split guard and a real PR comment step.
+- **Verification**: second pass over partial listings → 148 `verified`, 56 `maintainer_submitted`.
+- **Website**: rebuilt the generator around a new design system (hero, ledger tables, rows, filters,
+  pagination). Pages: 294 + 404. Added `/recent.html`, `/contribute.html`, `/embed.html`, `/data/`.
+- **Search/filter**: server form works without JS; client filter loads `catalog.json` once, 24 per
+  page, "show more", empty and loading states.
+- **OG image**: `scripts/make_og.py` → 1200×630 PNG, wired into og/twitter tags.
+- **SEO**: `scripts/seo_audit.py` → 294 pages, 0 findings. Fixed duplicate descriptions on paginated
+  tools pages and long titles by trimming the brand suffix. `scripts/indexnow.py` (dry-run default).
+- **MCP**: intent-aware natural-language search (free / open source / self-hosted / no signup / mcp
+  phrases become filters and are removed from the text terms), stemming, stop-word list, exact
+  category-name boost, fallback when a filter yields no text match. Fixed a real bug where the loop
+  variable `flag` overwrote the parameter. 14/14 tools smoke-tested.
+- **MCP publishing prep**: `pyproject.toml`, `glama.json`, `registry.md` (official registry in
+  preview; needs a PyPI package or public remote).
+- **Testing**: added `tests/test_security.py` (22) and `tests/test_lifecycle.py` (10, isolated
+  `ADT_ROOT`) → 102 tests. Fixed two real bugs the lifecycle test found: `can it be self-hosted?`
+  was never mapped (answer silently dropped) and checkbox platform values were rejected.
+- **QA**: axe-core 4.14.1 → 0 violations / 34 renders (heading-order fixed); 0 overflow / 84 combos;
+  CLS 0.0004; Chromium + Firefox pass, WebKit not installed (B-14).
+- **Performance**: benchmark 1k/10k/50k; fixed O(n²) name-overlap check (validation at 10k: 63 s →
+  13 s) and per-entry validator construction. Table in `docs/PERFORMANCE.md`.
+- **Security**: pip-audit clean; secret tree scan; git history scan (one third-party key ID,
+  redacted); CSP meta added; CSV/SSRF/injection tests.
+- **Growth tooling**: `scripts/changelog.py`, `scripts/contributors.py`, `scripts/weekly_digest.py`,
+  `scripts/make_og.py`, `scripts/seo_audit.py`, embed widget `website/assets/widget.js`.
+- **GitHub**: branch protection attempted → 403 (private repo on free plan, B-13); topics and
+  description confirmed; re-measured visibility (0 views/clones, same search positions).
+- **Next**: owner approval gate. Remaining external steps are in `LAUNCH_CHECKLIST.md` §A2–C.

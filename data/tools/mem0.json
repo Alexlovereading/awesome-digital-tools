@@ -57,12 +57,13 @@
       "https://mem0.ai",
       "https://github.com/mem0ai/mem0"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 71071 stars, last push 2026-12-16; unconfirmed: integrations.api, privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 3/4; unconfirmed: privacy.local_processing"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/mem0.json"
 }

@@ -1,46 +1,87 @@
 {
-  "id": "fzf",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/junegunn/fzf",
-    "status": 200,
-    "final_url": "https://github.com/junegunn/fzf",
-    "title": "GitHub - junegunn/fzf: :cherry_blossom: A command-line fuzzy finder · GitHub",
-    "error": "",
-    "elapsed_ms": 860
-  },
-  "github": {
-    "full_name": "junegunn/fzf",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 85080,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "bash",
-      "cli",
-      "fish",
-      "fzf",
-      "go",
-      "neovim",
-      "tmux",
-      "unix",
-      "vim",
-      "zsh"
-    ],
-    "homepage": "https://junegunn.github.io/fzf/",
-    "description": ":cherry_blossom: A command-line fuzzy finder",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "fzf",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/junegunn/fzf",
+  "status": 200,
+  "final_url": "https://github.com/junegunn/fzf",
+  "title": "GitHub - junegunn/fzf: :cherry_blossom: A command-line fuzzy finder \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 860
+ },
+ "github": {
+  "full_name": "junegunn/fzf",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 85080,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "bash",
+   "cli",
+   "fish",
+   "fzf",
+   "go",
+   "neovim",
+   "tmux",
+   "unix",
+   "vim",
+   "zsh"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://junegunn.github.io/fzf/",
+  "description": ":cherry_blossom: A command-line fuzzy finder",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "fuzzy finder junegunn.github.io/fzf/ topics bash cli fish fzf go neovim tmux unix vim zsh resources readme mit license sec",
+    "source": "https://github.com/junegunn/fzf",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "fzf go neovim tmux unix vim zsh resources readme mit license security policy security policy activity stars 85.1k stars wa",
+    "source": "https://github.com/junegunn/fzf",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/junegunn/fzf",
+    "source": "https://github.com/junegunn/fzf",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

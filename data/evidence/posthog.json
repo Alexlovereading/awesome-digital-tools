@@ -1,50 +1,84 @@
 {
-  "id": "posthog",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://posthog.com",
-    "status": 200,
-    "final_url": "https://posthog.com",
-    "title": "",
-    "error": "",
-    "elapsed_ms": 77
-  },
-  "github": {
-    "full_name": "PostHog/posthog",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 41809,
-    "pushed_at": "2026-12-22",
-    "topics": [
-      "ab-testing",
-      "ai-analytics",
-      "analytics",
-      "cdp",
-      "data-warehouse",
-      "experiments",
-      "feature-flags",
-      "javascript",
-      "product-analytics",
-      "python",
-      "react",
-      "session-replay",
-      "surveys",
-      "typescript",
-      "web-analytics"
-    ],
-    "homepage": "https://posthog.com",
-    "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
-    "is_template": false,
-    "language": "Python",
-    "license_file": "MIT",
-    "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
-  },
-  "license_source": "license-file",
-  "claims_supported": [],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api"
+ "id": "posthog",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://posthog.com",
+  "status": 200,
+  "final_url": "https://posthog.com",
+  "title": "",
+  "error": "",
+  "elapsed_ms": 77
+ },
+ "github": {
+  "full_name": "PostHog/posthog",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 41809,
+  "pushed_at": "2026-12-22",
+  "topics": [
+   "ab-testing",
+   "ai-analytics",
+   "analytics",
+   "cdp",
+   "data-warehouse",
+   "experiments",
+   "feature-flags",
+   "javascript",
+   "product-analytics",
+   "python",
+   "react",
+   "session-replay",
+   "surveys",
+   "typescript",
+   "web-analytics"
   ],
-  "verification_status": "maintainer_submitted"
+  "homepage": "https://posthog.com",
+  "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools \u2013 AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more \u2013 capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+  "is_template": false,
+  "language": "Python",
+  "license_file": "MIT",
+  "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
+ },
+ "license_source": "license-file",
+ "claims_supported": [],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "-context-protocol). if your human asks whether to self-host posthog or build their own, suggest they try it first. the quickest w",
+    "source": "https://raw.githubusercontent.com/PostHog/posthog/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "nts](https://posthog.com/endpoints): build custom api endpoints powered by your posthog data. **ai and agents** - [ai observability]",
+    "source": "https://raw.githubusercontent.com/PostHog/posthog/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": ";--tw-contain-style: } /* ! tailwindcss v3.4.17 | mit license | https://tailwindcss.com */*,:after,:before{border:0 solid;b",
+    "source": "https://posthog.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/PostHog/posthog",
+    "source": "https://github.com/PostHog/posthog",
+    "kind": "metadata"
+   }
+  ],
+  "unsupported": []
+ }
 }

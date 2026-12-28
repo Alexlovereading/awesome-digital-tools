@@ -1,21 +1,55 @@
 {
-  "id": "postman",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.postman.com",
-    "status": 200,
-    "final_url": "https://www.postman.com",
-    "title": "API engineering for your agents",
-    "error": "",
-    "elapsed_ms": 937
-  },
-  "github": {},
-  "license_source": "unknown",
-  "claims_supported": [
-    "integrations.api",
-    "integrations.cli",
-    "pricing.model"
+ "id": "postman",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.postman.com",
+  "status": 200,
+  "final_url": "https://www.postman.com",
+  "title": "API engineering for your agents",
+  "error": "",
+  "elapsed_ms": 937
+ },
+ "github": {},
+ "license_source": "unknown",
+ "claims_supported": [
+  "integrations.api",
+  "integrations.cli",
+  "pricing.model"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "y 01 secure access proxy 02 verified secret store api key api attributed request 03 your cloud caller credential reference orde",
+    "source": "https://www.postman.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "ode automate api workflows with native ai postman cli equip your agents with pre-built skills postman mcp server give api c",
+    "source": "https://www.postman.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "nst an api that doesn&#x27;t exist yet mocks, run locally free see what happens when a dependency is slow, failing or rate-limi",
+    "source": "https://www.postman.com/pricing/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "quote": "utomation embed quality into every delivery stage pricing enterprise resources learn learning hub docs enterprise onboarding po",
+    "source": "https://www.postman.com/",
+    "kind": "quote"
+   }
   ],
-  "claims_unsupported": [],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

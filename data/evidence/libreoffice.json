@@ -1,23 +1,66 @@
 {
-  "id": "libreoffice",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.libreoffice.org",
-    "status": 200,
-    "final_url": "https://www.libreoffice.org",
-    "title": "Free and private office suite, no forced AI — LibreOffice",
-    "error": "",
-    "elapsed_ms": 602
-  },
-  "github": {},
-  "license_source": "seed-override",
-  "claims_supported": [
-    "license",
-    "privacy.local_processing"
+ "id": "libreoffice",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.libreoffice.org",
+  "status": 200,
+  "final_url": "https://www.libreoffice.org",
+  "title": "Free and private office suite, no forced AI \u2014 LibreOffice",
+  "error": "",
+  "elapsed_ms": 602
+ },
+ "github": {},
+ "license_source": "seed-override",
+ "claims_supported": [
+  "license",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "no_signup",
+  "offline_support"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "offline_support",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=MPL-2.0 repository=None",
+    "source": null,
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MPL-2.0 repository=None",
+    "source": null,
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "no_signup",
-    "offline_support"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "offline_support"
+  ]
+ }
 }

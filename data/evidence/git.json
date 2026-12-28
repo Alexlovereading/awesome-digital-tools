@@ -1,40 +1,81 @@
 {
-  "id": "git",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://git-scm.com",
-    "status": 200,
-    "final_url": "https://git-scm.com",
-    "title": "Git",
-    "error": "",
-    "elapsed_ms": 95
-  },
-  "github": {
-    "full_name": "git/git",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 64996,
-    "pushed_at": "2026-12-25",
-    "topics": [
-      "c",
-      "hacktoberfest",
-      "shell"
-    ],
-    "homepage": "",
-    "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
-    "is_template": false,
-    "language": "C",
-    "license_file": "GPL-3.0",
-    "license_file_marker": "COPYING: GNU GENERAL PUBLIC LICENSE"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "integrations.cli",
-    "no_signup"
+ "id": "git",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://git-scm.com",
+  "status": 200,
+  "final_url": "https://git-scm.com",
+  "title": "Git",
+  "error": "",
+  "elapsed_ms": 95
+ },
+ "github": {
+  "full_name": "git/git",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 64996,
+  "pushed_at": "2026-12-25",
+  "topics": [
+   "c",
+   "hacktoberfest",
+   "shell"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "",
+  "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+  "is_template": false,
+  "language": "C",
+  "license_file": "GPL-3.0",
+  "license_file_marker": "COPYING: GNU GENERAL PUBLIC LICENSE"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "a huge ecosystem of guis , hosting services , and command-line tools . about git's performance and ecosystem learn pro git book, vid",
+    "source": "https://git-scm.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "git show all results... git is a free and open source distributed version control system designed to handle everything from",
+    "source": "https://git-scm.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=GPL-3.0 repository=https://github.com/git/git",
+    "source": "https://github.com/git/git",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

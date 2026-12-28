@@ -1,41 +1,84 @@
 {
-  "id": "continue",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.continue.dev",
-    "status": 200,
-    "final_url": "https://continue.dev/",
-    "title": "Continue (acquired by Cursor)",
-    "error": "",
-    "elapsed_ms": 29
-  },
-  "github": {
-    "full_name": "continuedev/continue",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 36750,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "agent",
-      "ai",
-      "cli",
-      "developer-tools",
-      "open-source"
-    ],
-    "homepage": "https://continue.dev",
-    "description": "open-source coding agent",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "continue",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.continue.dev",
+  "status": 200,
+  "final_url": "https://continue.dev/",
+  "title": "Continue (acquired by Cursor)",
+  "error": "",
+  "elapsed_ms": 29
+ },
+ "github": {
+  "full_name": "continuedev/continue",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 36750,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "agent",
+   "ai",
+   "cli",
+   "developer-tools",
+   "open-source"
   ],
-  "claims_unsupported": [
-    "integrations.api",
-    "integrations.cli",
-    "privacy.local_processing"
+  "homepage": "https://continue.dev",
+  "description": "open-source coding agent",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "integrations.api",
+  "integrations.cli",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "sers._ continue is a coding agent available as a [cli](#cli), [vs code extension](#vs-code), and [jetbrains plugin](#jetbra",
+    "source": "https://raw.githubusercontent.com/continuedev/continue/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/continuedev/continue",
+    "source": "https://github.com/continuedev/continue",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/continuedev/continue",
+    "source": "https://github.com/continuedev/continue",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api"
+  ]
+ }
 }

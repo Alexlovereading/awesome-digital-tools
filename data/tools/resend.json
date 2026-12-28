@@ -53,17 +53,18 @@
     "The free tier is limited to a small monthly volume and one custom domain."
   ],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://resend.com"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200"
+    "checked_by": "verification-pass-2",
+    "notes": "all 3 claims quoted from official sources; see data/evidence/resend.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/resend.json"
 }

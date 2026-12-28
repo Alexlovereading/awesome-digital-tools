@@ -1,47 +1,77 @@
 {
-  "id": "bitwarden",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://bitwarden.com",
-    "status": 200,
-    "final_url": "https://bitwarden.com",
-    "title": "Best Password Manager for Business, Enterprise & Personal | Bitwarden | Bitwarden",
-    "error": "",
-    "elapsed_ms": 29
-  },
-  "github": {
-    "full_name": "bitwarden/clients",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 14552,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "angular",
-      "bitwarden",
-      "browser-extension",
-      "chrome",
-      "cli",
-      "desktop",
-      "electron",
-      "firefox",
-      "javascript",
-      "nodejs",
-      "safari",
-      "typescript",
-      "webextension"
-    ],
-    "homepage": "https://bitwarden.com",
-    "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "integrations.cli"
+ "id": "bitwarden",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://bitwarden.com",
+  "status": 200,
+  "final_url": "https://bitwarden.com",
+  "title": "Best Password Manager for Business, Enterprise & Personal | Bitwarden | Bitwarden",
+  "error": "",
+  "elapsed_ms": 29
+ },
+ "github": {
+  "full_name": "bitwarden/clients",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 14552,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "angular",
+   "bitwarden",
+   "browser-extension",
+   "chrome",
+   "cli",
+   "desktop",
+   "electron",
+   "firefox",
+   "javascript",
+   "nodejs",
+   "safari",
+   "typescript",
+   "webextension"
   ],
-  "claims_unsupported": [
-    "integrations.api"
+  "homepage": "https://bitwarden.com",
+  "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "integrations.cli"
+ ],
+ "claims_unsupported": [
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "client apps (web, browser extension, desktop, and cli). angular bitwarden browser-extension chrome cli desktop electron fir",
+    "source": "https://github.com/bitwarden/clients",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": false,
+    "quote": "license=None repository=https://github.com/bitwarden/clients",
+    "source": "https://github.com/bitwarden/clients",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api",
+   "pricing.open_source"
+  ]
+ }
 }

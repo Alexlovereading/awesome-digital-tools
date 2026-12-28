@@ -1,0 +1,5 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "_comment": "Prepared for Glama (https://glama.ai). Glama indexes public GitHub repositories automatically; this file lets the owner claim and verify the server. Not submitted.",
+  "maintainers": ["Zer-0ne"]
+}

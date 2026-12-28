@@ -1,39 +1,80 @@
 {
-  "id": "vitest",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://vitest.dev",
-    "status": 200,
-    "final_url": "https://vitest.dev",
-    "title": "Vitest | Next Generation testing framework",
-    "error": "",
-    "elapsed_ms": 1069
-  },
-  "github": {
-    "full_name": "vitest-dev/vitest",
-    "license": "MIT",
-    "license_raw": "MIT License",
-    "archived": false,
-    "stars": 17701,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "test",
-      "testing-tools",
-      "vite"
-    ],
-    "homepage": "https://vitest.dev",
-    "description": "Next generation testing framework powered by Vite.",
-    "is_template": false,
-    "language": "TypeScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup"
+ "id": "vitest",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://vitest.dev",
+  "status": 200,
+  "final_url": "https://vitest.dev",
+  "title": "Vitest | Next Generation testing framework",
+  "error": "",
+  "elapsed_ms": 1069
+ },
+ "github": {
+  "full_name": "vitest-dev/vitest",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 17701,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "test",
+   "testing-tools",
+   "vite"
   ],
-  "claims_unsupported": [
-    "integrations.cli",
-    "privacy.local_processing"
+  "homepage": "https://vitest.dev",
+  "description": "Next generation testing framework powered by Vite.",
+  "is_template": false,
+  "language": "TypeScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "integrations.cli",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "o: 'bar' }).tomatchsnapshot() }) }) ``` ```bash $ npx vitest ``` ## sponsors ## credits thanks to: - [the jest team and comm",
+    "source": "https://raw.githubusercontent.com/vitest-dev/vitest/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "powered by oxc . see full features list free and open source vitest is free and open source, made possible by wonderful sponsors.",
+    "source": "https://vitest.dev",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=MIT repository=https://github.com/vitest-dev/vitest",
+    "source": "https://github.com/vitest-dev/vitest",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

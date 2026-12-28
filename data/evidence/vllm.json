@@ -1,56 +1,99 @@
 {
-  "id": "vllm",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://vllm.ai",
-    "status": 200,
-    "final_url": "https://vllm.ai",
-    "title": "vLLM",
-    "error": "",
-    "elapsed_ms": 59
-  },
-  "github": {
-    "full_name": "vllm-project/vllm",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 99743,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "amd",
-      "blackwell",
-      "cuda",
-      "deepseek",
-      "deepseek-v3",
-      "gpt",
-      "gpt-oss",
-      "inference",
-      "kimi",
-      "llama",
-      "llm",
-      "llm-serving",
-      "model-serving",
-      "moe",
-      "openai",
-      "pytorch",
-      "qwen",
-      "qwen3",
-      "tpu",
-      "transformer"
-    ],
-    "homepage": "https://vllm.ai",
-    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted",
-    "integrations.api"
+ "id": "vllm",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://vllm.ai",
+  "status": 200,
+  "final_url": "https://vllm.ai",
+  "title": "vLLM",
+  "error": "",
+  "elapsed_ms": 59
+ },
+ "github": {
+  "full_name": "vllm-project/vllm",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 99743,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "amd",
+   "blackwell",
+   "cuda",
+   "deepseek",
+   "deepseek-v3",
+   "gpt",
+   "gpt-oss",
+   "inference",
+   "kimi",
+   "llama",
+   "llm",
+   "llm-serving",
+   "model-serving",
+   "moe",
+   "openai",
+   "pytorch",
+   "qwen",
+   "qwen3",
+   "tpu",
+   "transformer"
   ],
-  "claims_unsupported": [
-    "integrations.cli"
+  "homepage": "https://vllm.ai",
+  "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted",
+  "integrations.api"
+ ],
+ "claims_unsupported": [
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "da rocm xpu cpu ascend package python (uv) python docker cuda version cuda 13.0 cuda 12.9 run this command: uv pip install vll",
+    "source": "https://vllm.ai",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "version cuda 13.0 cuda 12.9 run this command: uv pip install vllm --torch-backend auto \ud83d\udca1 compatible with all cuda 13.x versions (1",
+    "source": "https://vllm.ai",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/vllm-project/vllm",
+    "source": "https://github.com/vllm-project/vllm",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/vllm-project/vllm",
+    "source": "https://github.com/vllm-project/vllm",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api"
+  ]
+ }
 }

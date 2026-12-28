@@ -95,3 +95,27 @@ fails CI.
 **Decision.** scriptiii.com, metaryo, aitools.scriptiii.com, fonts.scriptiii.com are listed with
 `maintainer_affiliation: true`, same validation, alphabetical placement, disclosure on the page.
 **Why.** Excluding them would be a different kind of dishonesty; ranking them would be worse.
+
+
+## 2026-12-28 — completion pass
+
+- **Client-side filtering loads `catalog.json` only on first interaction.** Keeps every page a
+  self-contained document while giving whole-catalogue search; 24 results per batch with "show more".
+- **Pagination at 72 tools per page, server-rendered.** Every listing stays reachable without JS;
+  each page gets a unique title/description so paginated pages are not duplicates.
+- **Title shaping in `layout()`**: drop the brand suffix when a title exceeds 60 characters rather
+  than truncating mid-word. Tool names are never truncated.
+- **Meta description truncated on a word boundary to 155 characters** before escaping; audit measures
+  the unescaped length.
+- **Category pages still need ≥3 listings.** 63 of 94 categories qualify; smaller ones are reachable
+  through `/tools/` and the dataset.
+- **MCP intents**: only unambiguous phrases (free, open source, self-hosted, no signup, mcp) auto-filter.
+  "api" and "cli" stay as ranking signals because they are often the subject of the query.
+- **Benchmark skips the site build at 50k** and says so; synthetic data never enters the repository.
+- **`changelog.py` and `contributors.py` are local/maintainer steps, not CI steps**: they read git
+  history, and running them on a pull-request branch would compare a different commit list to main
+  and break the drift check.
+- **Meta CSP with `'unsafe-inline'`** for scripts/styles: required for static JSON-LD blocks and a
+  handful of spacing attributes; GitHub Pages cannot set headers. Documented as a limitation.
+- **Branch protection and workflows left as blockers rather than worked around** (no force-pushing
+  workflow files, no rewriting history except the earlier filter-branch that removed them).

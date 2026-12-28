@@ -57,12 +57,13 @@
       "https://letta.com",
       "https://github.com/letta-ai/letta"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence Apache-2.0 from GitHub API; 25850 stars, last push 2026-10-18; unconfirmed: self_hosted"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 3/4; unconfirmed: integrations.api"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/letta.json"
 }

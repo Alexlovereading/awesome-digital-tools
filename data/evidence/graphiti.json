@@ -1,39 +1,73 @@
 {
-  "id": "graphiti",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://help.getzep.com/graphiti",
-    "status": 200,
-    "final_url": "https://help.getzep.com/graphiti/getting-started/welcome",
-    "title": "Welcome to Graphiti! | Zep Documentation",
-    "error": "",
-    "elapsed_ms": 1344
-  },
-  "github": {
-    "full_name": "getzep/graphiti",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 33979,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "agents",
-      "graph",
-      "llms",
-      "rag"
-    ],
-    "homepage": "https://help.getzep.com/graphiti",
-    "description": "Build Real-Time Knowledge Graphs for AI Agents",
-    "is_template": false,
-    "language": "Python"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "graphiti",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://help.getzep.com/graphiti",
+  "status": 200,
+  "final_url": "https://help.getzep.com/graphiti/getting-started/welcome",
+  "title": "Welcome to Graphiti! | Zep Documentation",
+  "error": "",
+  "elapsed_ms": 1344
+ },
+ "github": {
+  "full_name": "getzep/graphiti",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 33979,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "agents",
+   "graph",
+   "llms",
+   "rag"
   ],
-  "claims_unsupported": [
-    "integrations.api",
-    "privacy.local_processing"
+  "homepage": "https://help.getzep.com/graphiti",
+  "description": "Build Real-Time Knowledge Graphs for AI Agents",
+  "is_template": false,
+  "language": "Python"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "integrations.api",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "ion (serves as the full text search backend) - an api key for an llm provider: openai, anthropic, google gemini, or an openai-c",
+    "source": "https://raw.githubusercontent.com/getzep/graphiti/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "us identifier**: a randomly generated uuid stored locally in `~/.cache/graphiti/telemetry_anon_id` - **system information**: op",
+    "source": "https://raw.githubusercontent.com/getzep/graphiti/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "copy page build temporal context graphs with the open-source graphiti framework this page is for version v4 (default). for other v",
+    "source": "https://help.getzep.com/graphiti/getting-started/welcome",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/getzep/graphiti",
+    "source": "https://github.com/getzep/graphiti",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

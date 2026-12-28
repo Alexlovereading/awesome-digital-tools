@@ -1,47 +1,81 @@
 {
-  "id": "tokei",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/XAMPPRocky/tokei",
-    "status": 200,
-    "final_url": "https://github.com/XAMPPRocky/tokei",
-    "title": "GitHub - XAMPPRocky/tokei: Count your code, quickly. · GitHub",
-    "error": "",
-    "elapsed_ms": 897
-  },
-  "github": {
-    "full_name": "XAMPPRocky/tokei",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 15261,
-    "pushed_at": "2026-09-06",
-    "topics": [
-      "badge",
-      "cli",
-      "cloc",
-      "code",
-      "command-line-tool",
-      "linux",
-      "macos",
-      "rust",
-      "sloc",
-      "statistics",
-      "tokei",
-      "windows"
-    ],
-    "homepage": "",
-    "description": "Count your code, quickly.",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "unknown",
-  "claims_supported": [
-    "integrations.cli",
-    "no_signup"
+ "id": "tokei",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/XAMPPRocky/tokei",
+  "status": 200,
+  "final_url": "https://github.com/XAMPPRocky/tokei",
+  "title": "GitHub - XAMPPRocky/tokei: Count your code, quickly. \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 897
+ },
+ "github": {
+  "full_name": "XAMPPRocky/tokei",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 15261,
+  "pushed_at": "2026-09-06",
+  "topics": [
+   "badge",
+   "cli",
+   "cloc",
+   "code",
+   "command-line-tool",
+   "linux",
+   "macos",
+   "rust",
+   "sloc",
+   "statistics",
+   "tokei",
+   "windows"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "",
+  "description": "Count your code, quickly.",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "unknown",
+ "claims_supported": [
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "tory about count your code, quickly. topics badge cli cloc code command-line-tool linux macos rust sloc statistics tokei wi",
+    "source": "https://github.com/XAMPPRocky/tokei",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "tatistics tokei windows resources readme license, mit licenses found code of conduct code of conduct contributing contribut",
+    "source": "https://github.com/XAMPPRocky/tokei",
+    "kind": "quote"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

@@ -1,42 +1,74 @@
 {
-  "id": "file-browser",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://filebrowser.org",
-    "status": 200,
-    "final_url": "https://github.com/filebrowser/filebrowser",
-    "title": "GitHub - filebrowser/filebrowser: File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files. · GitHub",
-    "error": "",
-    "elapsed_ms": 926
-  },
-  "github": {
-    "full_name": "filebrowser/filebrowser",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": true,
-    "stars": 35793,
-    "pushed_at": "2026-07-31",
-    "topics": [
-      "file-browser",
-      "file-manager",
-      "file-sharing",
-      "go",
-      "material-design",
-      "self-hosted",
-      "vue"
-    ],
-    "homepage": "",
-    "description": "File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "self_hosted"
+ "id": "file-browser",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://filebrowser.org",
+  "status": 200,
+  "final_url": "https://github.com/filebrowser/filebrowser",
+  "title": "GitHub - filebrowser/filebrowser: File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files. \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 926
+ },
+ "github": {
+  "full_name": "filebrowser/filebrowser",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": true,
+  "stars": 35793,
+  "pushed_at": "2026-07-31",
+  "topics": [
+   "file-browser",
+   "file-manager",
+   "file-sharing",
+   "go",
+   "material-design",
+   "self-hosted",
+   "vue"
   ],
-  "claims_unsupported": [
-    "no_signup"
+  "homepage": "",
+  "description": "File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "self_hosted"
+ ],
+ "claims_unsupported": [
+  "no_signup"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "wser file-manager file-sharing go material-design self-hosted vue",
+    "source": "https://github.com/filebrowser/filebrowser",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/filebrowser/filebrowser",
+    "source": "https://github.com/filebrowser/filebrowser",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/filebrowser/filebrowser",
+    "source": "https://github.com/filebrowser/filebrowser",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "no_signup"
+  ],
+  "nulled": [
+   "no_signup"
+  ]
+ }
 }

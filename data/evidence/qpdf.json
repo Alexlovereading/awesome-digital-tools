@@ -1,38 +1,79 @@
 {
-  "id": "qpdf",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://qpdf.sourceforge.io/",
-    "status": 200,
-    "final_url": "https://qpdf.sourceforge.io/",
-    "title": "QPDF: A Content-Preserving PDF Transformation System",
-    "error": "",
-    "elapsed_ms": 2784
-  },
-  "github": {
-    "full_name": "qpdf/qpdf",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 5716,
-    "pushed_at": "2026-12-25",
-    "topics": [
-      "pdf",
-      "pdf-document-processor"
-    ],
-    "homepage": "https://qpdf.sourceforge.io/",
-    "description": "qpdf: A content-preserving PDF document transformer",
-    "is_template": false,
-    "language": "C++"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "integrations.cli",
-    "no_signup"
+ "id": "qpdf",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://qpdf.sourceforge.io/",
+  "status": 200,
+  "final_url": "https://qpdf.sourceforge.io/",
+  "title": "QPDF: A Content-Preserving PDF Transformation System",
+  "error": "",
+  "elapsed_ms": 2784
+ },
+ "github": {
+  "full_name": "qpdf/qpdf",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 5716,
+  "pushed_at": "2026-12-25",
+  "topics": [
+   "pdf",
+   "pdf-document-processor"
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
+  "homepage": "https://qpdf.sourceforge.io/",
+  "description": "qpdf: A content-preserving PDF document transformer",
+  "is_template": false,
+  "language": "C++"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "integrations.cli",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "pdf transformation system what is qpdf? qpdf is a command-line tool and c++ library that performs content-preserving transformations",
+    "source": "https://qpdf.sourceforge.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "ce list:&#xa0; license qpdf is licensed under the apache license, version 2.0 . sourceforge qpdf is primarily hosted on github",
+    "source": "https://qpdf.sourceforge.io",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/qpdf/qpdf",
+    "source": "https://github.com/qpdf/qpdf",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

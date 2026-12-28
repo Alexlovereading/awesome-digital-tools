@@ -62,12 +62,13 @@
       "https://postgresql.org",
       "https://github.com/postgres/postgres"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; 23389 stars, last push 2026-12-27; unconfirmed: self_hosted, integrations.cli"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 0/3; unconfirmed: self_hosted, integrations.cli, pricing.open_source"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/postgresql.json"
 }

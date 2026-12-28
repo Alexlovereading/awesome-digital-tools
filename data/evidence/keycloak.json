@@ -1,39 +1,82 @@
 {
-  "id": "keycloak",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.keycloak.org",
-    "status": 200,
-    "final_url": "https://www.keycloak.org",
-    "title": "Keycloak",
-    "error": "",
-    "elapsed_ms": 415
-  },
-  "github": {
-    "full_name": "keycloak/keycloak",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 38778,
-    "pushed_at": "2026-12-27",
-    "topics": [
-      "keycloak",
-      "oidc",
-      "saml"
-    ],
-    "homepage": "https://www.keycloak.org",
-    "description": "Open Source Identity and Access Management For Modern Applications and Services",
-    "is_template": false,
-    "language": "Java"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "keycloak",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.keycloak.org",
+  "status": 200,
+  "final_url": "https://www.keycloak.org",
+  "title": "Keycloak",
+  "error": "",
+  "elapsed_ms": 415
+ },
+ "github": {
+  "full_name": "keycloak/keycloak",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 38778,
+  "pushed_at": "2026-12-27",
+  "topics": [
+   "keycloak",
+   "oidc",
+   "saml"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api",
-    "integrations.cli"
+  "homepage": "https://www.keycloak.org",
+  "description": "Open Source Identity and Access Management For Modern Applications and Services",
+  "is_template": false,
+  "language": "Java"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api",
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "[sh|bat] start-dev alternatively, you can use the docker image by running: docker run quay.io/keycloak/keycloak start-dev for",
+    "source": "https://raw.githubusercontent.com/keycloak/keycloak/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "/img.shields.io/endpoint?url=https://clomonitor.io/api/projects/cncf/keycloak/badge)](https://clomonitor.io/projects/cncf/key",
+    "source": "https://raw.githubusercontent.com/keycloak/keycloak/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/keycloak/keycloak",
+    "source": "https://github.com/keycloak/keycloak",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/keycloak/keycloak",
+    "source": "https://github.com/keycloak/keycloak",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.cli"
+  ]
+ }
 }

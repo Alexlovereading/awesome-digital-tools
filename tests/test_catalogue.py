@@ -59,6 +59,21 @@ def codes(entry: dict) -> list[str]:
     return [f["code"] for f in V.validate_entry(entry, CATS, VOCAB) if f["severity"] == "error"]
 
 
+class TestIssueFormRegression(unittest.TestCase):
+    def test_self_hosted_answer_is_not_dropped(self):
+        import issue_to_entry as I
+        body = ("### Tool name\nX\n### Website URL\nhttps://x.example.org\n### One-sentence description\n"
+                + ("d" * 80)
+                + "\n### Primary category\ncli-tools\n### Can it be self-hosted?\nYes\n"
+                  "### Supported platforms\n- [x] Linux\n- [x] Docker / self-hosted\n")
+        fields = I.parse_issue_body(body)
+        self.assertEqual(fields.get("self_hosted"), "Yes", fields)
+        entry, problems = I.build_entry(fields, "tester")
+        self.assertTrue(entry["self_hosted"])
+        self.assertEqual(set(entry["supported_platforms"]), {"linux", "docker", "self-hosted"})
+        self.assertNotIn("self_hosted", " ".join(problems))
+
+
 class TestSchemaFile(unittest.TestCase):
     def test_schema_is_valid_json_schema(self):
         import jsonschema

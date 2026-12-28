@@ -54,18 +54,19 @@
     "The repository is archived, so the project no longer accepts changes."
   ],
   "verification": {
-    "status": "maintainer_submitted",
+    "status": "verified",
     "last_checked": "2026-12-28",
     "sources": [
       "https://microsoft.github.io/autogen",
       "https://github.com/microsoft/autogen"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; licence CC-BY-4.0 from GitHub API; 62048 stars, last push 2026-11-12; repo archived; unconfirmed: privacy.local_processing"
+    "checked_by": "verification-pass-2",
+    "notes": "all 3 claims quoted from official sources; see data/evidence/autogen.json"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "unmaintained"
+  "status": "unmaintained",
+  "_path": "data/tools/autogen.json"
 }

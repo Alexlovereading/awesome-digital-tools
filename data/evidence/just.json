@@ -1,35 +1,76 @@
 {
-  "id": "just",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://just.systems",
-    "status": 200,
-    "final_url": "https://just.systems",
-    "title": "Just: A Command Runner",
-    "error": "",
-    "elapsed_ms": 95
-  },
-  "github": {
-    "full_name": "casey/just",
-    "license": "CC0-1.0",
-    "license_raw": "Creative Commons Zero v1.0 Universal",
-    "archived": false,
-    "stars": 37234,
-    "pushed_at": "2026-12-28",
-    "topics": [],
-    "homepage": "https://just.systems",
-    "description": "🤖 Just a command runner",
-    "is_template": false,
-    "language": "Rust"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license",
-    "no_signup"
+ "id": "just",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://just.systems",
+  "status": 200,
+  "final_url": "https://just.systems",
+  "title": "Just: A Command Runner",
+  "error": "",
+  "elapsed_ms": 95
+ },
+ "github": {
+  "full_name": "casey/just",
+  "license": "CC0-1.0",
+  "license_raw": "Creative Commons Zero v1.0 Universal",
+  "archived": false,
+  "stars": 37234,
+  "pushed_at": "2026-12-28",
+  "topics": [],
+  "homepage": "https://just.systems",
+  "description": "\ud83e\udd16 Just a command runner",
+  "is_template": false,
+  "language": "Rust"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license",
+  "no_signup"
+ ],
+ "claims_unsupported": [
+  "integrations.cli",
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "with their source context. - recipes can accept [command line arguments](#recipe-parameters), including [flags and options](#recipe",
+    "source": "https://raw.githubusercontent.com/casey/just/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=CC0-1.0 repository=https://github.com/casey/just",
+    "source": "https://github.com/casey/just",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=CC0-1.0 repository=https://github.com/casey/just",
+    "source": "https://github.com/casey/just",
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "integrations.cli",
-    "privacy.local_processing"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

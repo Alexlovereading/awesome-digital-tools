@@ -66,12 +66,13 @@
     "sources": [
       "https://forgejo.org"
     ],
-    "checked_by": "catalogue-bootstrap",
-    "notes": "site 200; unconfirmed: integrations.api, integrations.cli"
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 1/4; unconfirmed: integrations.api, integrations.cli, pricing.open_source"
   },
   "submitted_by": "catalogue-bootstrap",
   "maintainer_affiliation": false,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/forgejo.json"
 }

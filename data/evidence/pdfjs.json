@@ -1,33 +1,60 @@
 {
-  "id": "pdfjs",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://mozilla.github.io/pdf.js/",
-    "status": 200,
-    "final_url": "https://mozilla.github.io/pdf.js/",
-    "title": "PDF.js - Home",
-    "error": "",
-    "elapsed_ms": 13
-  },
-  "github": {
-    "full_name": "mozilla/pdf.js",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 54329,
-    "pushed_at": "2026-12-27",
-    "topics": [],
-    "homepage": "https://mozilla.github.io/pdf.js/",
-    "description": "PDF Reader in JavaScript",
-    "is_template": false,
-    "language": "JavaScript"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "pdfjs",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://mozilla.github.io/pdf.js/",
+  "status": 200,
+  "final_url": "https://mozilla.github.io/pdf.js/",
+  "title": "PDF.js - Home",
+  "error": "",
+  "elapsed_ms": 13
+ },
+ "github": {
+  "full_name": "mozilla/pdf.js",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 54329,
+  "pushed_at": "2026-12-27",
+  "topics": [],
+  "homepage": "https://mozilla.github.io/pdf.js/",
+  "description": "PDF Reader in JavaScript",
+  "is_template": false,
+  "language": "JavaScript"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "privacy.local_processing"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "into a report afterwards. ### collecting coverage locally add the `--coverage` flag to any of the test tasks, for example: $ np",
+    "source": "https://raw.githubusercontent.com/mozilla/pdf.js/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "individual contributors pdf.js is licensed under apache 2.0 , documentation is licensed under cc by-sa 2.5 .",
+    "source": "https://mozilla.github.io/pdf.js/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/mozilla/pdf.js",
+    "source": "https://github.com/mozilla/pdf.js",
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "privacy.local_processing"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

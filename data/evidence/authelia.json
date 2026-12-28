@@ -1,54 +1,81 @@
 {
-  "id": "authelia",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://www.authelia.com",
-    "status": 200,
-    "final_url": "https://www.authelia.com",
-    "title": "Authelia | Free Open-Source Software Modern IAM Solution",
-    "error": "",
-    "elapsed_ms": 535
-  },
-  "github": {
-    "full_name": "authelia/authelia",
-    "license": "Apache-2.0",
-    "license_raw": "Apache License 2.0",
-    "archived": false,
-    "stars": 30033,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "2fa",
-      "authentication",
-      "golang",
-      "homelab",
-      "iam",
-      "identity-provider",
-      "kubernetes",
-      "ldap",
-      "mfa",
-      "oauth2",
-      "oidc",
-      "openid-connect",
-      "passkeys",
-      "pqc",
-      "security",
-      "selfhosted",
-      "sso",
-      "totp",
-      "webauthn",
-      "zero-trust"
-    ],
-    "homepage": "https://www.authelia.com",
-    "description": "The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "authelia",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://www.authelia.com",
+  "status": 200,
+  "final_url": "https://www.authelia.com",
+  "title": "Authelia | Free Open-Source Software Modern IAM Solution",
+  "error": "",
+  "elapsed_ms": 535
+ },
+ "github": {
+  "full_name": "authelia/authelia",
+  "license": "Apache-2.0",
+  "license_raw": "Apache License 2.0",
+  "archived": false,
+  "stars": 30033,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "2fa",
+   "authentication",
+   "golang",
+   "homelab",
+   "iam",
+   "identity-provider",
+   "kubernetes",
+   "ldap",
+   "mfa",
+   "oauth2",
+   "oidc",
+   "openid-connect",
+   "passkeys",
+   "pqc",
+   "security",
+   "selfhosted",
+   "sso",
+   "totp",
+   "webauthn",
+   "zero-trust"
   ],
-  "claims_unsupported": [
-    "self_hosted"
+  "homepage": "https://www.authelia.com",
+  "description": "The Single Sign-On Multi-Factor portal for web apps. OpenID Certified\u2122 and Post-Quantum Cryptography Ready.",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "containers on lifecycle management platforms like kubernetes. multi-factor and passwordless authentication \ud83d\udddd\ufe0f support for password",
+    "source": "https://www.authelia.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "authelia | free open-source software modern iam solution help us fund a security audit. authelia",
+    "source": "https://www.authelia.com/",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/authelia/authelia",
+    "source": "https://github.com/authelia/authelia",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }

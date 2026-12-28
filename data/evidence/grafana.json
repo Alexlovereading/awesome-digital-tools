@@ -1,50 +1,86 @@
 {
-  "id": "grafana",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://grafana.com/oss/grafana/",
-    "status": 200,
-    "final_url": "https://grafana.com/oss/grafana/",
-    "title": "Grafana OSS | Open source dashboards and visualization | Grafana Labs",
-    "error": "",
-    "elapsed_ms": 1078
-  },
-  "github": {
-    "full_name": "grafana/grafana",
-    "license": "AGPL-3.0",
-    "license_raw": "GNU Affero General Public License v3.0",
-    "archived": false,
-    "stars": 78624,
-    "pushed_at": "2026-12-28",
-    "topics": [
-      "alerting",
-      "analytics",
-      "business-intelligence",
-      "dashboard",
-      "data-visualization",
-      "elasticsearch",
-      "go",
-      "grafana",
-      "hacktoberfest",
-      "influxdb",
-      "metrics",
-      "monitoring",
-      "mysql",
-      "postgres",
-      "prometheus"
-    ],
-    "homepage": "https://grafana.com",
-    "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-    "is_template": false,
-    "language": "Go"
-  },
-  "license_source": "github-api",
-  "claims_supported": [
-    "license"
+ "id": "grafana",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://grafana.com/oss/grafana/",
+  "status": 200,
+  "final_url": "https://grafana.com/oss/grafana/",
+  "title": "Grafana OSS | Open source dashboards and visualization | Grafana Labs",
+  "error": "",
+  "elapsed_ms": 1078
+ },
+ "github": {
+  "full_name": "grafana/grafana",
+  "license": "AGPL-3.0",
+  "license_raw": "GNU Affero General Public License v3.0",
+  "archived": false,
+  "stars": 78624,
+  "pushed_at": "2026-12-28",
+  "topics": [
+   "alerting",
+   "analytics",
+   "business-intelligence",
+   "dashboard",
+   "data-visualization",
+   "elasticsearch",
+   "go",
+   "grafana",
+   "hacktoberfest",
+   "influxdb",
+   "metrics",
+   "monitoring",
+   "mysql",
+   "postgres",
+   "prometheus"
   ],
-  "claims_unsupported": [
-    "self_hosted",
-    "integrations.api"
+  "homepage": "https://grafana.com",
+  "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
+  "is_template": false,
+  "language": "Go"
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "license"
+ ],
+ "claims_unsupported": [
+  "self_hosted",
+  "integrations.api"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "730/192x192/72eeda1f75/logo-homepage-plugin-orbit-docker.png\\\",\\\"copyright\\\":\\\"\\\",\\\"fieldtype\\\":\\\"asset\\\",\\\"meta_data\\\":{}},{\\",
+    "source": "https://grafana.com/oss/grafana/",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": false,
+    "quote": null,
+    "source": null,
+    "kind": "none"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/grafana/grafana",
+    "source": "https://github.com/grafana/grafana",
+    "kind": "metadata"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=AGPL-3.0 repository=https://github.com/grafana/grafana",
+    "source": "https://github.com/grafana/grafana",
+    "kind": "metadata"
+   }
   ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": [
+   "integrations.api"
+  ]
+ }
 }

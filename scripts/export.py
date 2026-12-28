@@ -33,6 +33,17 @@ CSV_COLUMNS = [
 
 SOURCE_URL = "https://github.com/Zer-0ne/awesome-digital-tools"
 
+# Spreadsheet applications evaluate a cell that begins with = + - @ (or tab/CR) as a formula.
+# Every cell that comes from contributor text is therefore prefixed with an apostrophe so a
+# downloaded tools.csv cannot execute anything. See SECURITY.md.
+FORMULA_PREFIXES = ("=", "+", "-", "@", "\t", "\r")
+
+
+def csv_safe(value: Any) -> Any:
+    if isinstance(value, str) and value.startswith(FORMULA_PREFIXES):
+        return "'" + value
+    return value
+
 
 def public_view(entry: dict[str, Any]) -> dict[str, Any]:
     out = {k: v for k, v in entry.items() if not k.startswith("_")}
@@ -104,7 +115,8 @@ def main() -> int:
     writer = csv.DictWriter(buf, fieldnames=CSV_COLUMNS, extrasaction="ignore", lineterminator="\n")
     writer.writeheader()
     for t in tools:
-        writer.writerow(flat_row(t))
+        row = flat_row(t)
+        writer.writerow({k: csv_safe(v) for k, v in row.items()})
     (adt.EXPORTS / "tools.csv").write_text(buf.getvalue(), encoding="utf-8")
 
     cat_doc = adt.load_category_doc()

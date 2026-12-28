@@ -1,37 +1,85 @@
 {
-  "id": "mcp-servers",
-  "fetched_at": "2026-12-28",
-  "website": {
-    "url": "https://github.com/modelcontextprotocol/servers",
-    "status": 200,
-    "final_url": "https://github.com/modelcontextprotocol/servers",
-    "title": "GitHub - modelcontextprotocol/servers: Model Context Protocol Reference Servers · GitHub",
-    "error": "",
-    "elapsed_ms": 830
-  },
-  "github": {
-    "full_name": "modelcontextprotocol/servers",
-    "license": null,
-    "license_raw": "Other",
-    "archived": false,
-    "stars": 93260,
-    "pushed_at": "2026-12-26",
-    "topics": [],
-    "homepage": "https://modelcontextprotocol.io",
-    "description": "Model Context Protocol Reference Servers",
-    "is_template": false,
-    "language": "TypeScript",
-    "license_file": "Apache-2.0",
-    "license_file_marker": "LICENSE: Apache License"
-  },
-  "license_source": "license-file",
-  "claims_supported": [
-    "integrations.mcp",
-    "no_signup",
-    "privacy.local_processing"
+ "id": "mcp-servers",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://github.com/modelcontextprotocol/servers",
+  "status": 200,
+  "final_url": "https://github.com/modelcontextprotocol/servers",
+  "title": "GitHub - modelcontextprotocol/servers: Model Context Protocol Reference Servers \u00b7 GitHub",
+  "error": "",
+  "elapsed_ms": 830
+ },
+ "github": {
+  "full_name": "modelcontextprotocol/servers",
+  "license": null,
+  "license_raw": "Other",
+  "archived": false,
+  "stars": 93260,
+  "pushed_at": "2026-12-26",
+  "topics": [],
+  "homepage": "https://modelcontextprotocol.io",
+  "description": "Model Context Protocol Reference Servers",
+  "is_template": false,
+  "language": "TypeScript",
+  "license_file": "Apache-2.0",
+  "license_file_marker": "LICENSE: Apache License"
+ },
+ "license_source": "license-file",
+ "claims_supported": [
+  "integrations.mcp",
+  "no_signup",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [
+  "integrations.cli"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); no hosted account in the distribution model",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "integrations.cli",
+    "supported": true,
+    "quote": "server: # with uvx uvx mcp-server-git # with pip pip install mcp-server-git python -m mcp_server_git follow these instructions to",
+    "source": "https://github.com/modelcontextprotocol/servers",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "quote": "urces. important if you are looking for a list of mcp servers, you can browse published servers on the mcp registry . the reposito",
+    "source": "https://github.com/modelcontextprotocol/servers",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "structural: installed application (linux, macos, windows); files stay on the device",
+    "source": "(structural)",
+    "kind": "structural"
+   },
+   {
+    "claim": "pricing.open_source",
+    "supported": true,
+    "quote": "with the community. the model context protocol is open source and we encourage everyone to contribute their own servers and improve",
+    "source": "https://github.com/modelcontextprotocol/servers",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "license=Apache-2.0 repository=https://github.com/modelcontextprotocol/servers",
+    "source": "https://github.com/modelcontextprotocol/servers",
+    "kind": "metadata"
+   }
   ],
-  "claims_unsupported": [
-    "integrations.cli"
-  ],
-  "verification_status": "maintainer_submitted"
+  "unsupported": []
+ }
 }
