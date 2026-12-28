@@ -1,0 +1,37 @@
+name: link check
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"   # Mondays 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Check every website and repository URL
+        run: python3 scripts/check_links.py --soft
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: link-check
+          path: reports/link-check.json
+          retention-days: 30
+      - name: Summarise
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, pathlib
+          r = json.loads(pathlib.Path('reports/link-check.json').read_text())
+          print(f"Checked {r['urls']} URLs across {r['entries']} entries: {r['ok']} ok, {len(r['broken'])} failed.")
+          for b in r['broken'][:40]:
+              print(f"- {b['id']} {b['kind']} {b['status'] or '-'} {b['error']}")
+          PY
