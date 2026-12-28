@@ -721,7 +721,7 @@ Licence of this document and the dataset: CC0-1.0.
 - repository: https://github.com/hoppscotch/hoppscotch
 - categories: api-testing, browser-utilities
 - summary: Browser-based client for HTTP, GraphQL and WebSocket that can be installed as a PWA or self-hosted.
-- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
 ## HTTPie

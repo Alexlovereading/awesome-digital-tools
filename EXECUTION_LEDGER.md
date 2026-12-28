@@ -192,3 +192,66 @@ without re-doing work: each entry says what was done, what was verified, and wha
   analytics README updated. 90-day plan `analytics/GROWTH_90_DAY.md`.
 - Docs: FINAL_REPORT, BLOCKERS, LAUNCH_CHECKLIST, DECISIONS, this ledger, `docs/SEARCH_ENGINE_VERIFICATION.md`.
 - Tests: 128 pass; validation 0 errors; no site files changed.
+
+
+## Entry 024 — 2026-12-28 — luxury editorial redesign (branch design/luxury-editorial, NOT merged)
+
+- Built Tailwind v4 pipeline (`design/input.css`, `design/package.json`, compiled style.css 34 KB /
+  7.6 KB gzip) with the mandated palette tokens, Bodoni Moda / Manrope / IBM Plex Mono self-hosted.
+- Reworked masthead, hero ("Exceptional tools. Considered choices."), stats ledger, section numbering,
+  filter bar, tool rows (stacked right rail + dates on recent), tags/pills, panels, breadcrumbs,
+  pagination, callouts, tables (`.table-scroll`), prose, docs, 404, new "How listings are checked" +
+  contributor invite bands, and a four-column editorial footer with mega-link; new favicon + OG card.
+- QA: axe-core 0/34, overflow 0 across 15 widths × 7 page types, touch 0 undersized, 0 console errors,
+  0 third-party requests, fonts loaded, CLS 0.020, LCP 256 ms local; Firefox smoke pass; WebKit still
+  unavailable (host libs). 128 tests pass, html_check 0, seo_audit 0.
+- Perf delta: CSS 17.5 → 34.0 KB (gzip 4.5 → 7.6 KB), +78 KB fonts (4 WOFF2), homepage HTML
+  18.9 → 21.7 KB, whole site 4.47 → 4.85 MB (+8.4%).
+- Preview: screenshots in `/home/ubuntu/adt-audit/design-preview/`; local preview server on :8130.
+  PR opened for review; **not merged, not deployed**.
+
+
+## Entry 025 — 2026-12-28 — v2 refinement of luxury editorial redesign (PR #8, NOT merged)
+
+- Hero: copy → search → actions grid; gold Search CTA; outline Browse + quiet Submit link; stats band
+  under hero; lede shortened; 2-line hero at all widths (38–72 px).
+- Type: sentence-case Manrope UI (nav/buttons/tags/pills/breadcrumbs/footer headings); mono only for
+  dates/counters/section numbers; body 16–17 px; tool titles 18–22 px; headings 26–40 px.
+- Rows: compact recent rows without indices/tags, 2-line clamp; directory rows keep full metadata.
+- Category cards: heading + count + one-liner + Explore; tag clouds on detail pages only; mobile
+  2-column compact grid.
+- QA: 128 tests OK, html_check 0, seo_audit 0, axe 0/34, overflow 0 (15 widths × 7 pages), touch 0,
+  0 console errors, 0 third-party requests, fonts loaded, CLS 0.013, Firefox smoke pass.
+- Measured: homepage 1440 5573→4138 px (−25.7%); 390 8626→5622 px (−34.8%); recently-added section
+  1440 1163→643 px (−45%), 390 1531→870 px (−43%); hero 591→508 / 947→778 px.
+- Deliverables: screenshots in /home/ubuntu/adt-audit/design-preview/final (1440×900, 1920×1080,
+  390×844; light+dark; above-fold + full-page for home/directory/tool/category/comparison + mobile search).
+
+
+## Entry 026 — 2026-12-28 — v3 final luxury UI polish (PR #8, NOT merged)
+
+- Tool pages: actions→Facts 0→36 px gap; `.wrap > h2` rhythm 36 px; facts grid label/value 14 px gap
+  (was 997 px); 320 px tag wrap fix.
+- Directory: rows 118–139→86–109 px at 1440, doc height 10,279→8,119 px; meta column 21.5 rem;
+  status pill inline with metadata; underline + hover + focus ring on names.
+- Home: "Suggested searches" label, chips single row desktop, 44 px mobile, wrap at 320.
+- Mobile: header theme toggle ≥376 px (works, toggles to dark), hero→search gap 18 px.
+- Large screens: container 1440 px (content 1344 px) at 1920/2560; prose 66 ch.
+- Data: Hoppscotch self_hosted=true with official docs quote (submitted status kept); pricing
+  semantics fixed across build_site/app.js/MCP/tests/schema/METHODOLOGY; JS/no-JS copy clarified.
+- QA: 128 tests OK (1 skip), html_check 0, seo_audit 0, axe 0/34, overflow 0 (15 widths incl. 320,
+  2560), touch 0, console [], Firefox smoke pass (fonts, focus ring visible). 82 screenshots in
+  /home/ubuntu/adt-audit/design-preview/final.
+
+
+## Entry 027 — 2026-12-28 — v4 final launch pass + production deploy (PR #8)
+
+- Hero 32px@320 → 37@390 → 72@1440, 2 lines at all 21 measured widths; mobile header theme toggle
+  always visible (44px icon ≤400px, toggles to dark verified at 320 and 390); Menu icon ≤400px.
+- scroll-padding 5.75rem: skip lands mainTop 93 > header bottom 73; tab focus clears header.
+- Container 96rem: content 1440px at 1920/2560; wrap 1536.
+- Embed widget token-styled (8px radius, 48px input, works: "pdf" → 8 matches). Comparison pricing
+  shows "open source licence"; data page documents pricing semantics.
+- Final gate: tests 128 OK (1 skip), html 295/0, seo 0/0/0, axe 0/34, design_qa overflow 0 / touch 0
+  / console [], Firefox smoke pass, validate 0 errors. 123 final screenshots.
+- Merged PR #8 and deployed to gh-pages; verified production.

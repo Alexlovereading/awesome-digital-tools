@@ -66,6 +66,7 @@
       "properties": {
         "model": {
           "type": "string",
+          "description": "Pricing model as recorded from the vendor. `free` = the vendor states the core product costs nothing; `open_source` = the product is open-source licensed (NOT a statement that it is free of charge); `unknown` = not verified.",
           "enum": ["free", "freemium", "open_source", "paid", "free_trial", "contact_sales", "unknown"]
         },
         "free_plan": { "type": ["boolean", "null"] },

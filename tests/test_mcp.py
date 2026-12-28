@@ -204,7 +204,7 @@ class TestMCPServer(unittest.TestCase):
             self.assertGreater(data["total"], 0, tool)
             for row in data["results"]:
                 if tool == "find_free_tools":
-                    self.assertIn(row["pricing"], ("free", "open_source"))
+                    self.assertEqual(row["pricing"], "free")
                 else:
                     self.assertIs(row[field], True, f"{tool} returned {row['id']} with {field}={row[field]}")
 

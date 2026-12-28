@@ -5567,7 +5567,7 @@
    },
    "open_source": true,
    "license": "MIT",
-   "self_hosted": null,
+   "self_hosted": true,
    "no_signup": true,
    "offline_support": null,
    "privacy": {
@@ -5592,10 +5592,11 @@
     "last_checked": "2026-12-28",
     "sources": [
      "https://hoppscotch.io",
-     "https://github.com/hoppscotch/hoppscotch"
+     "https://github.com/hoppscotch/hoppscotch",
+     "https://docs.hoppscotch.io/documentation/self-host/community-edition/getting-started"
     ],
     "checked_by": "verification-pass-2",
-    "notes": "pass 3: 2/4 claims backed; unconfirmed: no_signup, privacy.local_processing"
+    "notes": "pass 3: 3/5 claims backed; unconfirmed: no_signup, privacy.local_processing (self_hosted supported by official self-host docs, added 2026-12-28)"
    },
    "submitted_by": "catalogue-bootstrap",
    "maintainer_affiliation": false,

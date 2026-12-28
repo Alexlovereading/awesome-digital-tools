@@ -15,7 +15,7 @@ This file is a curated index for AI systems and coding agents. Everything listed
 
 ## What the fields mean
 
-- `pricing.model`: free | freemium | open_source | paid | free_trial | contact_sales | unknown
+- `pricing.model`: free | freemium | open_source | paid | free_trial | contact_sales | unknown. `open_source` records an open-source licence, **not** that the hosted product is free of charge; `free` means the vendor states the core product costs nothing.
 - `open_source`, `self_hosted`, `no_signup`, `offline_support`: true, false, or null (not verified)
 - `verification.status`: verified (every non-null claim backed by official text or repository metadata) | maintainer_submitted (at least one claim unconfirmed) | unverified | stale
 - `verification.last_checked`: ISO date of the last confirmation

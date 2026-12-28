@@ -43,7 +43,8 @@
  },
  "license_source": "github-api",
  "claims_supported": [
-  "license"
+  "license",
+  "self_hosted"
  ],
  "claims_unsupported": [
   "no_signup"
@@ -103,6 +104,13 @@
     "kind": "metadata",
     "source": "https://github.com/hoppscotch/hoppscotch",
     "quote": "license=MIT repository=https://github.com/hoppscotch/hoppscotch"
+   },
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://docs.hoppscotch.io/documentation/self-host/community-edition/getting-started",
+    "quote": "Get started self-hosting Hoppscotch Community Edition. Review the steps for prerequisites, installation, configuration, and deployment."
    }
   ],
   "unconfirmed": [
@@ -111,10 +119,10 @@
   ],
   "structural_claims_not_counted": [],
   "totals": {
-   "claims": 4,
-   "supported": 2,
+   "claims": 5,
+   "supported": 3,
    "unconfirmed": 2,
-   "new_evidence_this_pass": 0
+   "new_evidence_this_pass": 1
   }
  }
 }

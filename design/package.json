@@ -1,0 +1,14 @@
+{
+  "name": "awesome-digital-tools-design",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build step for the site stylesheet: Tailwind CSS v4 compiles design/input.css into website/assets/style.css. No runtime dependency; node_modules is git-ignored.",
+  "scripts": {
+    "build": "tailwindcss -i input.css -o ../website/assets/style.css --minify",
+    "watch": "tailwindcss -i input.css -o ../website/assets/style.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

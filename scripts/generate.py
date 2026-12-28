@@ -164,7 +164,9 @@ def build_llms_txt(tools: list[dict[str, Any]], cats: dict[str, Any], collection
         "",
         "## What the fields mean",
         "",
-        "- `pricing.model`: free | freemium | open_source | paid | free_trial | contact_sales | unknown",
+        "- `pricing.model`: free | freemium | open_source | paid | free_trial | contact_sales | unknown. "
+        "`open_source` records an open-source licence, **not** that the hosted product is free of charge; "
+        "`free` means the vendor states the core product costs nothing.",
         "- `open_source`, `self_hosted`, `no_signup`, `offline_support`: true, false, or null (not verified)",
         "- `verification.status`: verified (every non-null claim backed by official text or repository metadata) | maintainer_submitted (at least one claim unconfirmed) | unverified | stale",
         "- `verification.last_checked`: ISO date of the last confirmation",
@@ -290,7 +292,7 @@ def build_readme(tools: list[dict[str, Any]], cats: dict[str, Any], collections:
     oss = sum(1 for t in tools if t.get("open_source") is True)
     selfh = sum(1 for t in tools if t.get("self_hosted") is True)
     mcp = sum(1 for t in tools if (t.get("integrations") or {}).get("mcp") is True)
-    free = sum(1 for t in tools if t["pricing"]["model"] in ("free", "open_source"))
+    free = sum(1 for t in tools if t["pricing"]["model"] == "free")
     recent = sorted(tools, key=lambda t: (t.get("added_at") or "", t["name"]), reverse=True)[:8]
 
     out = [

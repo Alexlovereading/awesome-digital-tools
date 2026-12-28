@@ -180,3 +180,86 @@ fails CI.
   90-day plan and are labelled targets.
 - **External publication stays gated:** MCP package/registry, Glama/Smithery/PulseMCP, HF dataset,
   community posts and newsletters are fully drafted but not sent (see approval request).
+
+
+## 2026-12-28 — luxury editorial redesign (feature branch, pending visual approval)
+
+- **Approach:** stay on the Python static generator; compile Tailwind CSS v4 at build time
+  (`design/input.css` → `website/assets/style.css`) with shadcn-style token → component layering.
+  No React/Next/Astro, no runtime framework, no CDN. Node is a devDependency only; the site build
+  never needs it.
+- **Palette:** mandated Ivory & Champagne / Obsidian & Brushed Gold tokens; `--color-muted` darkened
+  from `#746C61` to `#6B6358` in light mode to keep small metadata text at WCAG AA. Gold is
+  restricted to accents/eyebrows/italic hero line/links; no gradients or metallic effects.
+- **Typography:** Bodoni Moda (display), Manrope (body/UI), IBM Plex Mono (metadata), self-hosted
+  WOFF2 from Fontsource (OFL-1.1, 78 KB total, `font-display: swap`). Fluid `clamp()` scale follows
+  the brief (hero 44–75 px, H1 36–64, H2 28–46, H3 22–30, body 15–17, meta 11–12).
+- **Rows:** the server and `app.js` row builders are restructured into `.row-tags` + `.row-status`
+  (stacked right rail) so rows keep a consistent rhythm and `no&nbsp;signup` never splits; category
+  cards keep left-flowing tag clouds via `.panel .row-meta` override.
+- **Verification visibility:** `Verified` stays green; `Maintainer-submitted` was quieted to a
+  neutral outline so submission provenance does not outrank verification.
+- **Homepage addition:** "How listings are checked" (three columns) and a contributor invitation
+  band; recent listings show their `added_at` date; footer rewritten as an editorial four-column
+  footer with a serif mega-link.
+- **No deploy before approval:** all work sits on `design/luxury-editorial`; `gh-pages` and `main`
+  are untouched. Preview via local server + screenshots; merge only after the owner approves.
+
+
+## 2026-12-28 — v2 refinement of the luxury editorial redesign (PR #8)
+
+- **Search is the hero's primary action.** Hero DOM is copy → search → actions; on mobile the search
+  card follows the headline before the CTAs. Search button uses the brushed-gold accent with dark
+  text (AA contrast) so Browse/Submit can stay secondary (outline button + quiet link) without two
+  competing black primaries.
+- **Stats moved out of the search card** into a four-column trust band under the hero — slimmer card,
+  less duplicated "204", better above-fold density (first "Recently added" row fully visible at 1440×900).
+- **Sentence-case functional type:** navigation, buttons, tags, pills, breadcrumbs, table headers and
+  footer headings switched from uppercase mono to Manrope; IBM Plex Mono limited to counters, dates
+  and section numbers. Hero is 38–72 px over exactly two lines at every breakpoint (nowrap ≥64rem).
+- **Compact "Recently added":** no row index (avoids 01/01 collision), no tag chips, date · pricing ·
+  status only, 2-line description clamp; section height −45% desktop / −43% mobile.
+- **Category cards simplified:** tag clouds removed from homepage cards (kept on category pages),
+  2-column compact layout on mobile without description; "Explore →" cue.
+- **Quick links:** wrap (never a clipped horizontal scroller); 44 px targets on mobile; labels hidden
+  below 48rem but the group carries `aria-label="Popular searches"`.
+- All changes remain on `design/luxury-editorial`; not merged, not deployed.
+
+
+## 2026-12-28 — v3 final luxury UI polish (PR #8, not merged)
+
+- **Directory rows stay row-shaped.** Meta column widened to 21.5 rem so tags, metadata and the
+  verification pill share two lines instead of three; names get a permanent accent underline plus
+  a row-wide hover/focus state; no card conversion.
+- **Facts is a definition grid, not a space-between list.** Label column max 10.5 rem, value starts
+  0.9 rem later, 14 px gap at 1440 (was 997 px); tags wrap at 320 px.
+- **"Suggested searches", not "Popular".** No popularity data exists; label describes function.
+  Chips are 44 px on mobile, one row at desktop, wrapping beneath the label at 320 px.
+- **Theme toggle lives in the mobile header from 376 px up.** Below that, brand + toggle + Menu do
+  not fit, so the toggle remains in the mobile menu.
+- **Container 78 → 90 rem (1440 px).** Satisfies large-screen utilization without stretching prose
+  (66 ch) or descriptions (68 ch).
+- **Open source is a licence, not a price.** `pricing.model = open_source` no longer counts as
+  "free" anywhere (JSON-LD `isAccessibleForFree`, directory filter, MCP `find_free_tools`, README
+  counts); facts show "Open source licence — price not recorded".
+- **Hoppscotch self-hosting** set to `true` with official docs quote
+  (docs.hoppscotch.io/documentation/self-host/community-edition/getting-started); verification stays
+  `maintainer_submitted` because `no_signup` and `privacy.local_processing` remain unconfirmed.
+- **JS clarification** on the directory: browsing and pagination work without JavaScript;
+  interactive search/filtering require it (form submission still works).
+
+
+## 2026-12-28 — v4 final launch pass, merge & deploy (PR #8)
+
+- Hero fluid formula `clamp(2rem, 0.4rem + 7.84vw, 4.5rem)` keeps the approved two-line headline on
+  every viewport from 320 px to 2560 px; a 64–72 rem override caps the desktop size at 53–56 px so
+  the two-column 1024–1152 px range never clips the nowrap lines.
+- On ≤400 px the header uses 44 px icon-only theme (moon/sun) and menu buttons, keeping the theme
+  switcher always visible and the brand readable; from 401 px the labelled controls return.
+- Sticky-header obstruction fixed structurally via `scroll-padding-top`/`scroll-margin-top` rather
+  than shrinking the 72/64 px masthead.
+- Container 96 rem gives 1440 px content on 1920/2560 while keeping prose measure (66 ch) and
+  description width (68 ch) unchanged.
+- Embed widget's injected CSS was legacy; it now uses the same tokens with safe fallbacks so host
+  pages without the stylesheet still render correctly.
+- Merge PR #8 and deploy via `gh-pages` subtree split after final QA (owner approval granted).

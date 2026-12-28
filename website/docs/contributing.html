@@ -18,8 +18,8 @@
 <meta property="og:image:alt" content="Awesome Digital Tools — every tool here has a source and a date.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
-<meta name="theme-color" content="#f1f4f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8f6f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101110" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="alternate" type="application/atom+xml" title="Recently added tools" href="../feed.xml">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -29,12 +29,15 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">204 tools</span></a>
+    <a class="brand" href="../"><span class="brand-mark">Awesome Digital Tools</span><span class="brand-sub">Independent · Sourced</span></a>
     <nav class="nav nav-desktop" aria-label="Primary"><a href="../tools/">Tools</a><a href="../categories/">Categories</a><a href="../collections/">Collections</a><a href="../comparisons/">Comparisons</a><a href="../data/">Data</a><a href="../docs/" aria-current="page">Docs</a><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></nav>
-    <details class="mobile-menu" id="mobile-menu">
-      <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
-      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li><li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
-    </details>
+    <div class="bar-actions">
+      <button class="theme-toggle theme-toggle-mobile js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button>
+      <details class="mobile-menu" id="mobile-menu">
+        <summary class="menu-btn" id="menu-btn" aria-controls="mobile-nav">Menu</summary>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile primary"><ul><li><a href="../tools/">Tools</a></li><li><a href="../categories/">Categories</a></li><li><a href="../collections/">Collections</a></li><li><a href="../comparisons/">Comparisons</a></li><li><a href="../data/">Data</a></li><li><a href="../docs/">Docs</a></li><li><button class="theme-toggle js-theme-toggle" type="button" hidden aria-label="Switch colour theme">Dark</button></li></ul></nav>
+      </details>
+    </div>
   </div>
 </header>
 <main id="main">
@@ -75,7 +78,7 @@ python3 scripts/export.py &amp;&amp; python3 scripts/generate.py</code></pre>
 }</code></pre>
 <p>The full contract is <a href="https://github.com/Zer-0ne/awesome-digital-tools/blob/main/schema/tool.schema.json"><code>schema/tool.schema.json</code></a>. Fields you leave out or set to <code>null</code> render as &quot;unknown&quot; — <strong>do not</strong> set <code>false</code> to mean &quot;I did not check&quot;.</p>
 <h2>What the validator checks</h2>
-<table><thead><tr><th>Check</th><th>Fails the build?</th></tr></thead><tbody><tr><td>JSON Schema (types, enums, lengths, HTTPS-only URLs)</td><td>yes</td></tr><tr><td><code>id</code> matches the filename, and is unique</td><td>yes</td></tr><tr><td>Category ids exist; at least one leaf category</td><td>error / warning</td></tr><tr><td>Capabilities, use cases and platforms are in the controlled vocabulary</td><td>yes</td></tr><tr><td>Duplicate name, website, domain, repository or identical description</td><td>yes</td></tr><tr><td><code>sources</code> empty, or a private IP / shortener / non-HTTPS URL</td><td>yes</td></tr><tr><td><code>verified</code> without <code>last_checked</code>, or <code>last_checked</code> older than 180 days</td><td>yes</td></tr><tr><td><code>maintainer_submitted</code> without <code>submitted_by</code></td><td>yes</td></tr><tr><td><code>no_signup: true</code> together with <code>account_required: true</code></td><td>yes</td></tr><tr><td>URLs with <code>www.</code>, a trailing slash or tracking parameters</td><td>yes (must be normalised)</td></tr><tr><td>Text that addresses an AI system, hides characters, or contains a base64 blob</td><td>yes</td></tr><tr><td>Marketing superlatives, guarantees, invented user counts</td><td>warning</td></tr><tr><td>Description shorter than 60 characters, or starting with the tool&#x27;s own name</td><td>warning</td></tr></tbody></table>
+<div class="table-scroll"><table><thead><tr><th>Check</th><th>Fails the build?</th></tr></thead><tbody><tr><td>JSON Schema (types, enums, lengths, HTTPS-only URLs)</td><td>yes</td></tr><tr><td><code>id</code> matches the filename, and is unique</td><td>yes</td></tr><tr><td>Category ids exist; at least one leaf category</td><td>error / warning</td></tr><tr><td>Capabilities, use cases and platforms are in the controlled vocabulary</td><td>yes</td></tr><tr><td>Duplicate name, website, domain, repository or identical description</td><td>yes</td></tr><tr><td><code>sources</code> empty, or a private IP / shortener / non-HTTPS URL</td><td>yes</td></tr><tr><td><code>verified</code> without <code>last_checked</code>, or <code>last_checked</code> older than 180 days</td><td>yes</td></tr><tr><td><code>maintainer_submitted</code> without <code>submitted_by</code></td><td>yes</td></tr><tr><td><code>no_signup: true</code> together with <code>account_required: true</code></td><td>yes</td></tr><tr><td>URLs with <code>www.</code>, a trailing slash or tracking parameters</td><td>yes (must be normalised)</td></tr><tr><td>Text that addresses an AI system, hides characters, or contains a base64 blob</td><td>yes</td></tr><tr><td>Marketing superlatives, guarantees, invented user counts</td><td>warning</td></tr><tr><td>Description shorter than 60 characters, or starting with the tool&#x27;s own name</td><td>warning</td></tr></tbody></table></div>
 <p>Run it yourself: <code>python3 scripts/validate.py --entry data/tools/your-file.json</code></p>
 <h2>Review: what happens after you submit</h2>
 <ol><li><strong>Automated</strong> — schema, duplicates, content safety, link reachability. Minutes.</li><li><strong>Maintainer check</strong> — is it a real, working tool? Is the description accurate? Are the claims</li></ol>
@@ -110,41 +113,48 @@ python3 scripts/check_links.py --entry data/tools/your-file.json</code></pre>
   </div>
 </main>
 <footer class="site-footer">
-  <div class="wrap cols">
-    <div class="about">
-      <span class="brand"><span class="brand-mark">Awesome Digital Tools</span></span>
-      <p>A curated directory of useful digital tools. Listings are CC0-1.0; the code is MIT.</p>
-      <p class="tiny">Built 2026-12-28 from 204 JSON listings.</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="fcol">
+        <h2>Awesome Digital Tools</h2>
+        <p>An independent, open directory of digital tools for curious minds, developers and modern creators.</p>
+        <p class="tiny">Listings CC0-1.0 · code MIT · built 2026-12-28 from 204 JSON listings.</p>
+      </div>
+      <div class="fcol">
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="../tools/">All tools</a></li>
+          <li><a href="../categories/">Categories</a></li>
+          <li><a href="../collections/">Collections</a></li>
+          <li><a href="../comparisons/">Comparisons</a></li>
+          <li><a href="../recent.html">Recently added</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>For machines</h2>
+        <ul>
+          <li><a href="../catalog.json">catalog.json</a></li>
+          <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
+          <li><a href="../catalog.csv">catalog.csv</a></li>
+          <li><a href="../schema.json">schema.json</a></li>
+          <li><a href="../llms.txt">llms.txt</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h2>Contribute</h2>
+        <ul>
+          <li><a href="../contribute.html">Submit a tool</a></li>
+          <li><a href="../docs/contributing.html">Contributing guide</a></li>
+          <li><a href="../docs/methodology.html">Methodology</a></li>
+          <li><a href="../docs/verification.html">Verification</a></li>
+          <li><a href="../embed.html">Embed the catalog</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2>Browse</h2>
-      <ul>
-        <li><a href="../tools/">All tools</a></li>
-        <li><a href="../categories/">Categories</a></li>
-        <li><a href="../collections/">Collections</a></li>
-        <li><a href="../comparisons/">Comparisons</a></li>
-        <li><a href="../recent.html">Recently added</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>For machines</h2>
-      <ul>
-        <li><a href="../catalog.json">catalog.json</a></li>
-        <li><a href="../catalog.jsonl">catalog.jsonl</a></li>
-        <li><a href="../catalog.csv">catalog.csv</a></li>
-        <li><a href="../schema.json">schema.json</a></li>
-        <li><a href="../llms.txt">llms.txt</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Contribute</h2>
-      <ul>
-        <li><a href="../contribute.html">Submit a tool</a></li>
-        <li><a href="../docs/contributing.html">Contributing guide</a></li>
-        <li><a href="../docs/methodology.html">Methodology</a></li>
-        <li><a href="../docs/verification.html">Verification</a></li>
-        <li><a href="../embed.html">Embed the catalog</a></li>
-      </ul>
+    <a class="footer-mega" href="../tools/">Browse all 204 tools <span aria-hidden="true">&rarr;</span></a>
+    <div class="footer-base">
+      <span>&copy; <span data-year>2026</span> Awesome Digital Tools · independent and unsponsored</span>
+      <span class="legal"><a href="https://github.com/Zer-0ne/awesome-digital-tools">Source</a> · <a href="../sitemap.xml">Sitemap</a> · <a href="../feed.xml">Feed</a></span>
     </div>
   </div>
 </footer>

@@ -65,6 +65,26 @@ git add .github/workflows && git commit -m "ci: install workflows" && git push
 
 ---
 
+## Luxury editorial redesign (preview — NOT merged, NOT deployed)
+
+Feature branch `design/luxury-editorial`, previewed locally + in `/home/ubuntu/adt-audit/design-preview/`.
+Tailwind v4 compiled at build time (`design/`), shadcn-style tokens/components on the unchanged Python
+static generator, mandated Ivory & Champagne / Obsidian & Brushed Gold palette, Bodoni Moda / Manrope /
+IBM Plex Mono self-hosted. v2 refinement (after owner review): search moved directly under the headline
+on mobile, gold Search CTA as the single filled hero action, stats band below hero, sentence-case UI,
+compact recent rows, simplified category cards. QA: axe 0/34, overflow 0 (15 widths), touch 0,
+CLS 0.010, 128 tests pass, html_check 0, seo_audit 0. Homepage 1440: 5573→4038 px (−27.5%); mobile:
+8626→5614 px (−34.9%). v3 polish (owner-approved direction): directory rows 118–139→86–109 px (−28%),
+tool facts 14 px label gap / 36 px section gaps, "Suggested searches" chips, mobile header theme
+toggle, 90 rem container (1344 px content at 1920/2560), pricing vs licence clarified (open source is
+not counted as free), Hoppscotch self-hosting verified from official docs; overflow 0 down to 320 px.
+v4 final pass (owner approval granted): hero 32→72 px / 2 lines at 320–2560, mobile header theme
+toggle always visible (44 px moon/sun icon ≤400 px), sticky-header scroll offsets, container 96 rem
+(1440 px content at 1920/2560), embed widget token-styled, comparison/data pricing terminology
+aligned. Final gate: 128 tests OK (1 skip), html_check 295 pages 0 problems, seo_audit 0, axe 0/34,
+overflow 0 (320–2560), touch 0, console 0, Firefox smoke pass. Merged PR #8 and deployed to
+`gh-pages`; production verified HTTP 200 with the new design.
+
 # Pre-launch remediation record (baseline `a724006` → launch)
 
 

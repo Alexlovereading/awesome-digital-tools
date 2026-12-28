@@ -91,3 +91,16 @@ review pass should go.
 
 Anyone can report an incorrect listing. A correction that cites a source is applied within the review
 target (7 days) and the listing keeps its history in the commit that changed it.
+
+
+## Pricing model vs licence (clarified 2026-12-28)
+
+`pricing.model` and `license` are different facts and are never substituted for each other:
+
+- **`license`** (SPDX id or `proprietary`) describes the software licence.
+- **`pricing.model = open_source`** records that a product is open-source licensed. It does **not**
+  assert that the hosted service or paid tiers are free of charge. The listing shows "Open source
+  licence — price not recorded" unless a price is verified.
+- **`pricing.model = free`** means the vendor states the core product costs nothing. Only this value
+  drives the "free" filter, the `find_free_tools` MCP filter and `isAccessibleForFree` in JSON-LD.
+- **`unknown`/`null`** stays unknown; no price or licence is inferred from another field.

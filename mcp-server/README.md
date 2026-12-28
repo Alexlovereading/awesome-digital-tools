@@ -51,7 +51,7 @@ printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocol
 | `get_tool` | `id` | the full record |
 | `list_categories` | optional `parent_only` | taxonomy with counts |
 | `search_by_capability` | `capability`, optional `query`, `limit`, `offset` | tools declaring that capability |
-| `find_free_tools` | optional `query`, `limit`, `offset` | `pricing.model` is `free` or `open_source` |
+| `find_free_tools` | optional `query`, `limit`, `offset` | `pricing.model` is `free` (open-source licence is `find_open_source_tools`, not a price statement) |
 | `find_open_source_tools` | same | `open_source: true` |
 | `find_self_hosted_tools` | same | `self_hosted: true` |
 | `find_no_signup_tools` | same | `no_signup: true` |
