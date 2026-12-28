@@ -4,7 +4,7 @@
 Each size gets a throwaway ADT_ROOT with real schema/taxonomy plus N generated listings
 (ids and URLs are synthetic; descriptions are recycled from real entries). Nothing is
 written into the repository's own data directory. Results go to reports/benchmark.json
-and a Markdown table that docs/PERFORMANCE.md embeds.
+and a Markdown table in reports/benchmark.md.
 
 Usage:  python3 scripts/benchmark.py [--sizes 1000,10000] [--skip-site]
 """

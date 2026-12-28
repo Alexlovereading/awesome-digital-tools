@@ -10,3 +10,8 @@ reports/
 research/raw/
 assets/screenshots/
 design/node_modules/
+
+# local research / measurement outputs (not part of the public directory)
+analytics/
+research/
+docs/digests/

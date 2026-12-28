@@ -123,8 +123,6 @@ that `scripts/validate.py` rejects listings that try to address an AI system.
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | contributor behaviour |
 | [ROADMAP.md](ROADMAP.md) | what comes next |
 | [CHANGELOG.md](CHANGELOG.md) | release notes |
-| [research/](research/) | competitor research with real numbers, dated |
-| [analytics/](analytics/) | measurement baseline and method |
 
 ## Licence
 

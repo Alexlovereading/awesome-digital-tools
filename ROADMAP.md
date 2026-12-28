@@ -1,6 +1,6 @@
 # Roadmap
 
-Dates are targets, not promises. See `analytics/VISIBILITY_REPORT.md` for what was actually measured.
+Dates are targets, not promises.
 
 ## Now — private bootstrap (done)
 
@@ -37,7 +37,7 @@ Dates are targets, not promises. See `analytics/VISIBILITY_REPORT.md` for what w
 ## Days 61–90
 
 - [ ] 800 reviewed listings; 50 external contributors
-- [ ] A published growth report with actuals against the targets in `analytics/`
+- [ ] A published, dated growth report
 - [ ] Reduce maintainer time per submission (better bot feedback, fewer manual edits)
 - [ ] Decide whether a hosted search index is worth it — only if the static search is demonstrably
       insufficient

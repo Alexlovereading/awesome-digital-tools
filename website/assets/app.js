@@ -28,8 +28,12 @@
   function prefersReduced() {
     return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   }
-  /* Circular wipe from the button: an overlay in the outgoing background colour shrinks
-     (clip-path) to reveal the incoming theme — works both directions and every browser. */
+  /* Directional theme wipe from the button:
+     - to light  => WIPE IN : old dark plate stays, a hole grows from the button and reveals
+                    the light page outward (centre -> edges).
+     - to dark   => WIPE OUT: old light plate shrinks as a circle around the button and
+                    disappears (edges -> centre), revealing the dark page.
+     Both run 600 ms and are skipped under prefers-reduced-motion. */
   function applyThemeWithWipe(next, source) {
     if (prefersReduced() || !document.body || !window.requestAnimationFrame) {
       root.setAttribute("data-theme", next);
@@ -44,18 +48,29 @@
     overlay.className = "theme-wipe";
     overlay.setAttribute("aria-hidden", "true");
     overlay.style.background = oldBg;
-    overlay.style.clipPath = "circle(" + far + "px at " + cx + "px " + cy + "px)";
+    var done = function () { if (overlay.parentNode) overlay.parentNode.removeChild(overlay); };
+    var wipeIn = next === "light";
+    if (wipeIn) {
+      overlay.classList.add("wipe-in");
+      overlay.style.setProperty("--wipe-x", cx + "px");
+      overlay.style.setProperty("--wipe-y", cy + "px");
+      overlay.style.setProperty("--wipe-r", "0px");
+    } else {
+      overlay.style.clipPath = "circle(" + far + "px at " + cx + "px " + cy + "px)";
+    }
     document.body.appendChild(overlay);
     root.setAttribute("data-theme", next);
-    var done = function () { if (overlay.parentNode) overlay.parentNode.removeChild(overlay); };
     try {
-      var anim = overlay.animate([
-        { clipPath: "circle(" + far + "px at " + cx + "px " + cy + "px)" },
-        { clipPath: "circle(0px at " + cx + "px " + cy + "px)" }
-      ], { duration: 600, easing: "cubic-bezier(0.4, 0, 0.2, 1)" });
+      var frames = wipeIn
+        ? [{ "--wipe-r": "0px" }, { "--wipe-r": far + "px" }]
+        : [{ clipPath: "circle(" + far + "px at " + cx + "px " + cy + "px)" },
+           { clipPath: "circle(0px at " + cx + "px " + cy + "px)" }];
+      var anim = overlay.animate(frames, { duration: 600, easing: "cubic-bezier(0.4, 0, 0.2, 1)" });
       anim.onfinish = done;
       anim.oncancel = done;
-    } catch (e) { done(); }
+    } catch (e) {
+      done();
+    }
     setTimeout(done, 1000);
   }
   try {

@@ -8,11 +8,11 @@ maintainer to them.
 | Decision | Who | How it is recorded |
 |---|---|---|
 | Add or remove a listing | any maintainer, one approval | the merge commit and the linked issue |
-| Change the schema, taxonomy or workflow | owner (`@Zer-0ne`), after a public issue | the issue and the `DECISIONS.md` entry |
+| Change the schema, taxonomy or workflow | owner (`@Zer-0ne`), after a public issue | the issue and the merged pull request |
 | Add a maintainer | owner | `GOVERNANCE.md` + `.github/CODEOWNERS` in the same PR |
 | Licence change | owner, with a note in `CHANGELOG.md` | the commit |
-| Take the repository public | owner only, explicitly | `DECISIONS.md` |
-| Publish the dataset/MCP server elsewhere | owner only, explicitly | `DECISIONS.md` |
+| Take the repository public | owner only, explicitly | the merged pull request |
+| Publish the dataset/MCP server elsewhere | owner only, explicitly | the merged pull request |
 
 Until there is a second maintainer, `@Zer-0ne` is the reviewer of record and the appeal reviewer. That is
 a conflict of interest when the listing is one of their own products; it is handled by disclosure, not
@@ -48,7 +48,7 @@ by pretending otherwise — see below.
 
 - Every listing's sources and check date are public in the data.
 - Every removal is in git history and in `CHANGELOG.md`.
-- Metrics targets are in `analytics/` and marked as targets, not results.
+- Metrics targets are goals, not results.
 - Research method and its limits are in `docs/METHODOLOGY.md`.
 
 ## Licence of contributions
