@@ -20,7 +20,7 @@ python3 -m unittest discover -s tests              -> Ran 128 tests, OK (skipped
 
 `COVERAGE_FILE=$PWD/.coverage COVERAGE_PROCESS_START=$PWD/.coveragerc .venv/bin/python -m coverage run --parallel-mode -m unittest discover -s tests && coverage combine && coverage report --include="$PWD/scripts/*,$PWD/mcp-server/*"`
 
-**Total: 81%** (2,288 statements, 443 missed) — up from 19% in the audit, because `.coveragerc`
+**Total: 81%** (2,292 statements, 443 missed) — up from 19% in the audit, because `.coveragerc`
 (`parallel = true`, no relative `source`) plus `COVERAGE_PROCESS_START` now trace the scripts and the
 MCP server that tests launch as subprocesses.
 
