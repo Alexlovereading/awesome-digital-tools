@@ -133,7 +133,10 @@ def main() -> int:
     tools = [public_view(t) for t in adt.published_tools()]
     tools.sort(key=lambda t: t["name"].lower())
     adt.EXPORTS.mkdir(parents=True, exist_ok=True)
-    generated = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    # Deterministic timestamp: the latest data date, not "now" — otherwise every CI run would
+    # rewrite tools.json and trip the generated-files drift check.
+    stamps = [t.get("updated_at") or "" for t in adt.load_tools()]
+    generated = (max(stamps) if stamps and max(stamps) else datetime.now(timezone.utc).strftime("%Y-%m-%d")) + "T00:00:00Z"
 
     envelope = {
         "name": "Awesome Digital Tools",

@@ -293,6 +293,12 @@ def data_fingerprint() -> str:
 
 
 def write_stamp(fingerprint: str, exports_sha: str | None = None) -> None:
+    """Record a validated state. A plain validate run must not wipe the export hash written by
+    export.py for the same fingerprint, otherwise the MCP server would refuse to start."""
+    if exports_sha is None:
+        prev = read_stamp()
+        if prev.get("fingerprint") == fingerprint and prev.get("exports_tools_sha256"):
+            exports_sha = prev["exports_tools_sha256"]
     adt.EXPORTS.mkdir(parents=True, exist_ok=True)
     # Deterministic on purpose: a timestamp here would make every CI run rewrite the stamp and
     # trip the generated-files drift check.
