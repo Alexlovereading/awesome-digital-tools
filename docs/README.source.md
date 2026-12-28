@@ -50,6 +50,10 @@ python3 -m http.server 8000 --directory website
 # http://localhost:8000
 ```
 
+The six GitHub Actions workflows are in [`ci/workflows/`](ci/workflows/) with an installer in
+[`ci/README.md`](ci/README.md): the token used for the first push had no `workflow` scope, and GitHub
+refuses changes under `.github/workflows/**` without it. One `cp` puts them in place.
+
 ## Browse
 
 - **Categories** — `categories/` in the repo, `website/categories/` on the site. Pages are only
@@ -123,7 +127,7 @@ that `scripts/validate.py` rejects listings that try to address an AI system.
 
 ## Licence
 
-- **Code** (scripts, site generator, MCP server): [MIT](LICENSE).
+- **Code** (scripts, site generator, MCP server, workflows): [MIT](LICENSE).
 - **Catalogue data** (`data/`, `exports/`, `categories/`, `collections/`): [CC0 1.0](DATA_LICENSE).
   Reuse it without attribution — a link is welcome, not required.
 - Tool names and trademarks belong to their owners. We do not host logos.
