@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "mintlify",
+  "name": "Mintlify",
+  "description": "Hosted documentation platform that generates API references from OpenAPI and MDX content.",
+  "website": "https://mintlify.com",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "documentation",
+    "saas"
+  ],
+  "tags": [],
+  "capabilities": [
+    "static-site-generation"
+  ],
+  "use_cases": [
+    "documentation"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Free tier requires a public documentation site with Mintlify branding."
+    ]
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": false,
+    "account_required": true,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Free tier requires a public documentation site with Mintlify branding."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://mintlify.com"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "resend",
+  "name": "Resend",
+  "description": "Transactional email API for developers with React-based templates and delivery logs.",
+  "website": "https://resend.com",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "developer-tools",
+    "saas"
+  ],
+  "tags": [],
+  "capabilities": [
+    "webhook-delivery"
+  ],
+  "use_cases": [
+    "email"
+  ],
+  "supported_platforms": [
+    "api",
+    "web"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The free tier is limited to a small monthly volume and one custom domain."
+    ]
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The free tier is limited to a small monthly volume and one custom domain."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://resend.com"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

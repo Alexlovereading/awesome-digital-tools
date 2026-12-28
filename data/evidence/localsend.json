@@ -1,0 +1,39 @@
+{
+  "id": "localsend",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://localsend.org",
+    "status": 200,
+    "final_url": "https://localsend.org",
+    "title": "LocalSend: Share files to nearby devices",
+    "error": "",
+    "elapsed_ms": 62
+  },
+  "github": {
+    "full_name": "localsend/localsend",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 106804,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "dart",
+      "file-sharing",
+      "flutter",
+      "flutter-apps"
+    ],
+    "homepage": "https://localsend.org",
+    "description": "An open-source cross-platform alternative to AirDrop",
+    "is_template": false,
+    "language": "Dart"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup",
+    "offline_support",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

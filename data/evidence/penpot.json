@@ -1,0 +1,40 @@
+{
+  "id": "penpot",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://penpot.app",
+    "status": 200,
+    "final_url": "https://penpot.app",
+    "title": "Penpot: The open-source design platform for teams.",
+    "error": "",
+    "elapsed_ms": 741
+  },
+  "github": {
+    "full_name": "penpot/penpot",
+    "license": "MPL-2.0",
+    "license_raw": "Mozilla Public License 2.0",
+    "archived": false,
+    "stars": 63852,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "clojure",
+      "clojurescript",
+      "design",
+      "prototyping",
+      "ui",
+      "ux-design",
+      "ux-experience"
+    ],
+    "homepage": "https://penpot.app",
+    "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+    "is_template": false,
+    "language": "Clojure"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bun",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://bun.sh",
+    "status": 200,
+    "final_url": "https://bun.sh",
+    "title": "Bun — A fast all-in-one JavaScript runtime",
+    "error": "",
+    "elapsed_ms": 83
+  },
+  "github": {
+    "full_name": "oven-sh/bun",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 97603,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "bun",
+      "bundler",
+      "javascript",
+      "javascriptcore",
+      "jsx",
+      "nodejs",
+      "npm",
+      "react",
+      "rust",
+      "rust-lang",
+      "transpiler",
+      "typescript"
+    ],
+    "homepage": "https://bun.com",
+    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

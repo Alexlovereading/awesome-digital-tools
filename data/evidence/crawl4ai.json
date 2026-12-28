@@ -1,0 +1,51 @@
+{
+  "id": "crawl4ai",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://crawl4ai.com",
+    "status": 200,
+    "final_url": "https://crawl4ai.com",
+    "title": "Crawl4AI Cloud: the Data Toolkit for AI Agents, 184 Tools, One API",
+    "error": "",
+    "elapsed_ms": 681
+  },
+  "github": {
+    "full_name": "unclecode/crawl4ai",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 89513,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "crawl4ai-cloud",
+      "crawler",
+      "data-extraction",
+      "llm",
+      "markdown",
+      "mcp",
+      "open-source",
+      "playwright",
+      "python",
+      "rag",
+      "scraper",
+      "web-crawler",
+      "web-crawling",
+      "web-scraping"
+    ],
+    "homepage": "https://crawl4ai.com/signin/?ref=github-about",
+    "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api"
+  ],
+  "claims_unsupported": [
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

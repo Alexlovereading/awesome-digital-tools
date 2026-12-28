@@ -1,0 +1,43 @@
+{
+  "id": "comfyui",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.comfy.org",
+    "status": 200,
+    "final_url": "https://comfy.org/",
+    "title": "Comfy - Professional Control of Visual AI",
+    "error": "",
+    "elapsed_ms": 480
+  },
+  "github": {
+    "full_name": "Comfy-Org/ComfyUI",
+    "license": "GPL-3.0",
+    "license_raw": "GNU General Public License v3.0",
+    "archived": false,
+    "stars": 153494,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "ai",
+      "comfy",
+      "comfyui",
+      "python",
+      "pytorch",
+      "stable-diffusion"
+    ],
+    "homepage": "https://www.comfy.org/",
+    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup",
+    "offline_support"
+  ],
+  "verification_status": "maintainer_submitted"
+}

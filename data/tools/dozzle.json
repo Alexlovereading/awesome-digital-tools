@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "dozzle",
+  "name": "Dozzle",
+  "description": "Lightweight web viewer for Docker container logs with live streaming and search.",
+  "website": "https://dozzle.dev",
+  "repository": "https://github.com/amir20/dozzle",
+  "documentation": null,
+  "categories": [
+    "logging",
+    "containers"
+  ],
+  "tags": [],
+  "capabilities": [
+    "logging",
+    "container-management"
+  ],
+  "use_cases": [
+    "debugging",
+    "monitoring"
+  ],
+  "supported_platforms": [
+    "docker",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://dozzle.dev",
+      "https://github.com/amir20/dozzle"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 15244 stars, last push 2026-12-28; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

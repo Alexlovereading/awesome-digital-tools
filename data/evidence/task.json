@@ -1,0 +1,43 @@
+{
+  "id": "task",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://taskfile.dev",
+    "status": 200,
+    "final_url": "https://taskfile.dev",
+    "title": "Task: The Modern Task Runner",
+    "error": "",
+    "elapsed_ms": 393
+  },
+  "github": {
+    "full_name": "go-task/task",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 16512,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "build-tool",
+      "devops",
+      "go",
+      "make",
+      "makefile",
+      "task",
+      "task-runner",
+      "taskfile"
+    ],
+    "homepage": "https://taskfile.dev",
+    "description": "A fast, cross-platform build tool inspired by Make, designed for modern workflows.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

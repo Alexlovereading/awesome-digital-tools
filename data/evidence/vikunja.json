@@ -1,0 +1,43 @@
+{
+  "id": "vikunja",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://vikunja.io",
+    "status": 200,
+    "final_url": "https://vikunja.io",
+    "title": "Vikunja: The task manager you actually own",
+    "error": "",
+    "elapsed_ms": 68
+  },
+  "github": {
+    "full_name": "go-vikunja/vikunja",
+    "license": "AGPL-3.0",
+    "license_raw": "GNU Affero General Public License v3.0",
+    "archived": false,
+    "stars": 6496,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "api",
+      "golang",
+      "project-management",
+      "self-hosted",
+      "todo",
+      "todoapp",
+      "todolist",
+      "vuejs"
+    ],
+    "homepage": "https://vikunja.io",
+    "description": "The task manager you actually own.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted"
+  ],
+  "claims_unsupported": [
+    "integrations.api"
+  ],
+  "verification_status": "maintainer_submitted"
+}

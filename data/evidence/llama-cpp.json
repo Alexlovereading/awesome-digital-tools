@@ -1,0 +1,39 @@
+{
+  "id": "llama-cpp",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "status": 200,
+    "final_url": "https://github.com/ggml-org/llama.cpp",
+    "title": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub",
+    "error": "",
+    "elapsed_ms": 801
+  },
+  "github": {
+    "full_name": "ggml-org/llama.cpp",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 141008,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "ggml"
+    ],
+    "homepage": "https://llama.app",
+    "description": "LLM inference in C/C++",
+    "is_template": false,
+    "language": "C++"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api",
+    "integrations.cli",
+    "no_signup",
+    "offline_support",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

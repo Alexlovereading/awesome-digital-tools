@@ -1,0 +1,40 @@
+{
+  "id": "git",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://git-scm.com",
+    "status": 200,
+    "final_url": "https://git-scm.com",
+    "title": "Git",
+    "error": "",
+    "elapsed_ms": 95
+  },
+  "github": {
+    "full_name": "git/git",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 64996,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "c",
+      "hacktoberfest",
+      "shell"
+    ],
+    "homepage": "",
+    "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+    "is_template": false,
+    "language": "C",
+    "license_file": "GPL-3.0",
+    "license_file_marker": "COPYING: GNU GENERAL PUBLIC LICENSE"
+  },
+  "license_source": "license-file",
+  "claims_supported": [
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

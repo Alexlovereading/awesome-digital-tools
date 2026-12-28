@@ -1,0 +1,41 @@
+{
+  "id": "starlight",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://starlight.astro.build",
+    "status": 200,
+    "final_url": "https://starlight.astro.build",
+    "title": "Starlight 🌟 Build documentation sites with Astro",
+    "error": "",
+    "elapsed_ms": 1224
+  },
+  "github": {
+    "full_name": "withastro/starlight",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 9800,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "astro",
+      "docs-generator",
+      "documentation",
+      "starlight",
+      "static-site-generator"
+    ],
+    "homepage": "https://starlight.astro.build",
+    "description": "🌟 Build beautiful, accessible, high-performance documentation websites with Astro",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "integrations.cli",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

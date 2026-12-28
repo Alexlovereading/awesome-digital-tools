@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "llama-cpp",
+  "name": "llama.cpp",
+  "description": "C/C++ inference library for running quantised LLMs on CPUs, GPUs and Apple silicon, with a server mode and CLI.",
+  "website": "https://github.com/ggml-org/llama.cpp",
+  "repository": "https://github.com/ggml-org/llama.cpp",
+  "documentation": null,
+  "categories": [
+    "local-ai",
+    "llm-infrastructure"
+  ],
+  "tags": [],
+  "capabilities": [
+    "chat",
+    "local-processing",
+    "offline-use"
+  ],
+  "use_cases": [
+    "agent-orchestration"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://github.com/ggml-org/llama.cpp",
+      "https://github.com/ggml-org/llama.cpp"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence MIT from GitHub API; 141008 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

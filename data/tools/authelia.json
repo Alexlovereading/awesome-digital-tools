@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "authelia",
+  "name": "Authelia",
+  "description": "Companion authentication and authorisation server that puts SSO and two-factor login in front of self-hosted services.",
+  "website": "https://authelia.com",
+  "repository": "https://github.com/authelia/authelia",
+  "documentation": null,
+  "categories": [
+    "authentication",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "authentication",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "self-hosting"
+  ],
+  "supported_platforms": [
+    "docker",
+    "self-hosted",
+    "linux"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://authelia.com",
+      "https://github.com/authelia/authelia"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 30033 stars, last push 2026-12-28; unconfirmed: self_hosted"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

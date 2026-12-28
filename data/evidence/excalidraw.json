@@ -1,0 +1,43 @@
+{
+  "id": "excalidraw",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://excalidraw.com",
+    "status": 200,
+    "final_url": "https://excalidraw.com",
+    "title": "Excalidraw Whiteboard",
+    "error": "",
+    "elapsed_ms": 26
+  },
+  "github": {
+    "full_name": "excalidraw/excalidraw",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 138222,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "canvas",
+      "collaboration",
+      "diagrams",
+      "drawing",
+      "hacktoberfest",
+      "productivity",
+      "whiteboard"
+    ],
+    "homepage": "https://excalidraw.com",
+    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

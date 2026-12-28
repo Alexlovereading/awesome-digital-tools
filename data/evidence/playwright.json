@@ -1,0 +1,50 @@
+{
+  "id": "playwright",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://playwright.dev",
+    "status": 200,
+    "final_url": "https://playwright.dev",
+    "title": "Fast and reliable end-to-end testing for modern web apps | Playwright",
+    "error": "",
+    "elapsed_ms": 55
+  },
+  "github": {
+    "full_name": "microsoft/playwright",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 103669,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "automation",
+      "chrome",
+      "chromium",
+      "e2e-testing",
+      "electron",
+      "end-to-end-testing",
+      "firefox",
+      "javascript",
+      "playwright",
+      "test",
+      "test-automation",
+      "testing",
+      "testing-tools",
+      "web",
+      "webkit"
+    ],
+    "homepage": "https://playwright.dev",
+    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

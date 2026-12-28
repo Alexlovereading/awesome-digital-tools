@@ -1,0 +1,54 @@
+{
+  "id": "localai",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://localai.io",
+    "status": 200,
+    "final_url": "https://localai.io",
+    "title": "LocalAI: your own AI, on your own hardware",
+    "error": "",
+    "elapsed_ms": 333
+  },
+  "github": {
+    "full_name": "mudler/LocalAI",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 51189,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "agents",
+      "ai",
+      "api",
+      "audio-generation",
+      "decentralized",
+      "distributed",
+      "image-generation",
+      "libp2p",
+      "llama",
+      "llm",
+      "mcp",
+      "musicgen",
+      "object-detection",
+      "rerank",
+      "stable-diffusion",
+      "text-generation",
+      "tts"
+    ],
+    "homepage": "https://localai.io",
+    "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

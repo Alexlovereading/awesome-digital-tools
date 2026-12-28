@@ -1,0 +1,55 @@
+{
+  "id": "beekeeper-studio",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.beekeeperstudio.io",
+    "status": 200,
+    "final_url": "https://www.beekeeperstudio.io",
+    "title": "Edit your database like a spreadsheet | Beekeeper Studio",
+    "error": "",
+    "elapsed_ms": 45
+  },
+  "github": {
+    "full_name": "beekeeper-studio/beekeeper-studio",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 24015,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "cockroachdb",
+      "database-client",
+      "database-gui",
+      "database-management",
+      "datagrip-alternative",
+      "dbeaver-alternative",
+      "electron",
+      "firebird",
+      "linux-app",
+      "mac-app",
+      "mariadb",
+      "mssql",
+      "mysql",
+      "postgres",
+      "postgresql",
+      "sql",
+      "sql-editor",
+      "sql-server",
+      "sqlite",
+      "windows-app"
+    ],
+    "homepage": "https://www.beekeeperstudio.io",
+    "description": "Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.",
+    "is_template": false,
+    "language": "TypeScript",
+    "license_file": "GPL-3.0",
+    "license_file_marker": "LICENSE.md: GNU GENERAL PUBLIC LICENSE"
+  },
+  "license_source": "license-file",
+  "claims_supported": [],
+  "claims_unsupported": [
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

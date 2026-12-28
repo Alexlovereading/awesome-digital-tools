@@ -1,0 +1,40 @@
+{
+  "id": "vscodium",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://vscodium.com",
+    "status": 200,
+    "final_url": "https://vscodium.com",
+    "title": "VSCodium - Open Source Binaries of VSCode",
+    "error": "",
+    "elapsed_ms": 492
+  },
+  "github": {
+    "full_name": "VSCodium/vscodium",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 34637,
+    "pushed_at": "2026-12-17",
+    "topics": [
+      "editor",
+      "floss",
+      "ide",
+      "open-source-licensing",
+      "vscode"
+    ],
+    "homepage": "https://vscodium.com",
+    "description": "binary releases of VS Code without MS branding/telemetry/licensing",
+    "is_template": false,
+    "language": "Shell"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

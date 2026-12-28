@@ -1,0 +1,33 @@
+{
+  "id": "pdfjs",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://mozilla.github.io/pdf.js/",
+    "status": 200,
+    "final_url": "https://mozilla.github.io/pdf.js/",
+    "title": "PDF.js - Home",
+    "error": "",
+    "elapsed_ms": 13
+  },
+  "github": {
+    "full_name": "mozilla/pdf.js",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 54329,
+    "pushed_at": "2026-12-27",
+    "topics": [],
+    "homepage": "https://mozilla.github.io/pdf.js/",
+    "description": "PDF Reader in JavaScript",
+    "is_template": false,
+    "language": "JavaScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

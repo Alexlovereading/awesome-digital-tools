@@ -1,0 +1,72 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "context7",
+  "name": "Context7",
+  "description": "MCP server and hosted service that injects up-to-date library documentation into prompts.",
+  "website": "https://context7.com",
+  "repository": "https://github.com/upstash/context7",
+  "documentation": null,
+  "categories": [
+    "mcp-servers",
+    "documentation"
+  ],
+  "tags": [],
+  "capabilities": [
+    "mcp-server",
+    "search"
+  ],
+  "use_cases": [
+    "documentation",
+    "learning"
+  ],
+  "supported_platforms": [
+    "web",
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": true,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "web search"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://context7.com",
+      "https://github.com/upstash/context7"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 67051 stars, last push 2026-12-25; unconfirmed: integrations.mcp"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

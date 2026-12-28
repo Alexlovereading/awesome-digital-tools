@@ -1,0 +1,43 @@
+{
+  "id": "ntfy",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://ntfy.sh",
+    "status": 200,
+    "final_url": "https://ntfy.sh",
+    "title": "ntfy.sh | Send push notifications to your phone via PUT/POST",
+    "error": "",
+    "elapsed_ms": 1469
+  },
+  "github": {
+    "full_name": "binwiederhier/ntfy",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 36379,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "curl",
+      "notifications",
+      "ntfy",
+      "ntfysh",
+      "pubsub",
+      "push-notifications",
+      "rest-api"
+    ],
+    "homepage": "https://ntfy.sh",
+    "description": "Send push notifications to your phone or desktop using PUT/POST",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

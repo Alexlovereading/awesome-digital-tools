@@ -1,0 +1,46 @@
+{
+  "id": "ripgrep",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/BurntSushi/ripgrep",
+    "status": 200,
+    "final_url": "https://github.com/BurntSushi/ripgrep",
+    "title": "GitHub - BurntSushi/ripgrep: ripgrep recursively searches directories for a regex pattern while respecting your gitignore · GitHub",
+    "error": "",
+    "elapsed_ms": 825
+  },
+  "github": {
+    "full_name": "BurntSushi/ripgrep",
+    "license": "Unlicense",
+    "license_raw": "The Unlicense",
+    "archived": false,
+    "stars": 71325,
+    "pushed_at": "2026-12-23",
+    "topics": [
+      "cli",
+      "command-line",
+      "command-line-tool",
+      "gitignore",
+      "grep",
+      "recursively-search",
+      "regex",
+      "ripgrep",
+      "rust",
+      "search"
+    ],
+    "homepage": "",
+    "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

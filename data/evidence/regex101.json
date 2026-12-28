@@ -1,0 +1,20 @@
+{
+  "id": "regex101",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://regex101.com",
+    "status": 200,
+    "final_url": "https://regex101.com",
+    "title": "regex101: Online Regex Tester, Builder, Converter &amp; Debugger",
+    "error": "",
+    "elapsed_ms": 614
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [],
+  "claims_unsupported": [
+    "no_signup",
+    "pricing.model"
+  ],
+  "verification_status": "maintainer_submitted"
+}

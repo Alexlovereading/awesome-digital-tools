@@ -1,0 +1,42 @@
+{
+  "id": "pairdrop",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://pairdrop.net",
+    "status": 200,
+    "final_url": "https://pairdrop.net",
+    "title": "PairDrop | Transfer Files Cross-Platform. No Setup, No Signup.",
+    "error": "",
+    "elapsed_ms": 775
+  },
+  "github": {
+    "full_name": "schlagmichdoch/PairDrop",
+    "license": "GPL-3.0",
+    "license_raw": "GNU General Public License v3.0",
+    "archived": false,
+    "stars": 12125,
+    "pushed_at": "2026-12-21",
+    "topics": [
+      "file-sharing",
+      "indexeddb",
+      "nodejs",
+      "pwa",
+      "webrtc",
+      "websockets"
+    ],
+    "homepage": "https://pairdrop.net",
+    "description": "PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.",
+    "is_template": false,
+    "language": "JavaScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tldraw",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.tldraw.com",
+    "status": 200,
+    "final_url": "https://www.tldraw.com",
+    "title": "tldraw • very good free whiteboard",
+    "error": "",
+    "elapsed_ms": 340
+  },
+  "github": {
+    "full_name": "tldraw/tldraw",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 51975,
+    "pushed_at": "2026-12-23",
+    "topics": [
+      "canvas",
+      "collaboration",
+      "design",
+      "diagram",
+      "drawing",
+      "infinite",
+      "multiplayer",
+      "react",
+      "sdk",
+      "sketch",
+      "sync",
+      "whiteboard"
+    ],
+    "homepage": "https://tldraw.dev",
+    "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "unknown",
+  "claims_supported": [],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "fzf",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/junegunn/fzf",
+    "status": 200,
+    "final_url": "https://github.com/junegunn/fzf",
+    "title": "GitHub - junegunn/fzf: :cherry_blossom: A command-line fuzzy finder · GitHub",
+    "error": "",
+    "elapsed_ms": 860
+  },
+  "github": {
+    "full_name": "junegunn/fzf",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 85080,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "bash",
+      "cli",
+      "fish",
+      "fzf",
+      "go",
+      "neovim",
+      "tmux",
+      "unix",
+      "vim",
+      "zsh"
+    ],
+    "homepage": "https://junegunn.github.io/fzf/",
+    "description": ":cherry_blossom: A command-line fuzzy finder",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

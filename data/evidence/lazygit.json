@@ -1,0 +1,39 @@
+{
+  "id": "lazygit",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/jesseduffield/lazygit",
+    "status": 200,
+    "final_url": "https://github.com/jesseduffield/lazygit",
+    "title": "GitHub - jesseduffield/lazygit: simple terminal UI for git commands · GitHub",
+    "error": "",
+    "elapsed_ms": 1004
+  },
+  "github": {
+    "full_name": "jesseduffield/lazygit",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 84760,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "cli",
+      "git",
+      "terminal"
+    ],
+    "homepage": "",
+    "description": "simple terminal UI for git commands",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

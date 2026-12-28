@@ -1,0 +1,75 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "ollama",
+  "name": "Ollama",
+  "description": "Runs open-weight language models locally with one command, a local API and a model library.",
+  "website": "https://ollama.com",
+  "repository": "https://github.com/ollama/ollama",
+  "documentation": null,
+  "categories": [
+    "local-ai",
+    "llm-infrastructure"
+  ],
+  "tags": [],
+  "capabilities": [
+    "chat",
+    "local-processing",
+    "offline-use",
+    "cli-access"
+  ],
+  "use_cases": [
+    "agent-orchestration",
+    "self-hosting"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "docker",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "openai api"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://ollama.com",
+      "https://github.com/ollama/ollama"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 191668 stars, last push 2026-12-28; unconfirmed: self_hosted, integrations.cli"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

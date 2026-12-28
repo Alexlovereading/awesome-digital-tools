@@ -1,0 +1,40 @@
+{
+  "id": "loki",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://grafana.com/oss/loki/",
+    "status": 200,
+    "final_url": "https://grafana.com/oss/loki/",
+    "title": "",
+    "error": "",
+    "elapsed_ms": 340
+  },
+  "github": {
+    "full_name": "grafana/loki",
+    "license": "AGPL-3.0",
+    "license_raw": "GNU Affero General Public License v3.0",
+    "archived": false,
+    "stars": 29694,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "cloudnative",
+      "grafana",
+      "hacktoberfest",
+      "logging",
+      "loki",
+      "prometheus"
+    ],
+    "homepage": "https://grafana.com/oss/loki",
+    "description": "Like Prometheus, but for logs.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "self_hosted"
+  ],
+  "verification_status": "maintainer_submitted"
+}

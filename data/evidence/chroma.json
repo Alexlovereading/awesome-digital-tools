@@ -1,0 +1,41 @@
+{
+  "id": "chroma",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.trychroma.com",
+    "status": 200,
+    "final_url": "https://www.trychroma.com",
+    "title": "Chroma - open-source search infrastructure for AI",
+    "error": "",
+    "elapsed_ms": 164
+  },
+  "github": {
+    "full_name": "chroma-core/chroma",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 29966,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "database",
+      "rust",
+      "rust-lang"
+    ],
+    "homepage": "https://www.trychroma.com/",
+    "description": "Search infrastructure for AI",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api"
+  ],
+  "claims_unsupported": [
+    "self_hosted"
+  ],
+  "verification_status": "maintainer_submitted"
+}

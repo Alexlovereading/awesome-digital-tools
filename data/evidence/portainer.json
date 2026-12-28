@@ -1,0 +1,46 @@
+{
+  "id": "portainer",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.portainer.io",
+    "status": 200,
+    "final_url": "https://www.portainer.io",
+    "title": "Portainer — One platform, not twelve tools — Portainer",
+    "error": "",
+    "elapsed_ms": 102
+  },
+  "github": {
+    "full_name": "portainer/portainer",
+    "license": "Zlib",
+    "license_raw": "zlib License",
+    "archived": false,
+    "stars": 39083,
+    "pushed_at": "2026-12-23",
+    "topics": [
+      "docker",
+      "docker-compose",
+      "docker-container",
+      "docker-deployment",
+      "docker-image",
+      "docker-swarm",
+      "docker-ui",
+      "dockerfile",
+      "hacktoberfest",
+      "kubernetes",
+      "moby",
+      "portainer",
+      "ui"
+    ],
+    "homepage": "https://www.portainer.io",
+    "description": "Making Docker and Kubernetes management easy.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

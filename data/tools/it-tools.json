@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "it-tools",
+  "name": "IT-Tools",
+  "description": "Collection of browser utilities for developers and IT work: hashing, encoding, converters, generators and more.",
+  "website": "https://it-tools.tech",
+  "repository": "https://github.com/CorentinTh/it-tools",
+  "documentation": null,
+  "categories": [
+    "browser-utilities",
+    "developer-productivity"
+  ],
+  "tags": [],
+  "capabilities": [
+    "file-conversion",
+    "compression",
+    "local-processing",
+    "cli-access"
+  ],
+  "use_cases": [
+    "automation"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "GPL-3.0",
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://it-tools.tech",
+      "https://github.com/CorentinTh/it-tools"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence GPL-3.0 from GitHub API; 41613 stars, last push 2026-12-19; unconfirmed: self_hosted, no_signup, privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

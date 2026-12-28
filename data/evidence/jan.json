@@ -1,0 +1,43 @@
+{
+  "id": "jan",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://jan.ai",
+    "status": 200,
+    "final_url": "https://www.jan.ai/",
+    "title": "Jan - Open-Source ChatGPT Replacement",
+    "error": "",
+    "elapsed_ms": 181
+  },
+  "github": {
+    "full_name": "janhq/jan",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 46929,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "chatgpt",
+      "gpt",
+      "llamacpp",
+      "llm",
+      "localai",
+      "open-source",
+      "self-hosted",
+      "tauri"
+    ],
+    "homepage": "https://jan.ai/",
+    "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup",
+    "offline_support"
+  ],
+  "verification_status": "maintainer_submitted"
+}

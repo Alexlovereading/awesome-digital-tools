@@ -1,0 +1,21 @@
+{
+  "id": "hugging-face",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://huggingface.co",
+    "status": 200,
+    "final_url": "https://huggingface.co",
+    "title": "Hugging Face – The AI community building the future.",
+    "error": "",
+    "elapsed_ms": 208
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [
+    "integrations.api",
+    "integrations.cli",
+    "pricing.model"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "maintainer_submitted"
+}

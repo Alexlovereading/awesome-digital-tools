@@ -1,0 +1,74 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "syncthing",
+  "name": "Syncthing",
+  "description": "Continuous peer-to-peer folder synchronisation between devices with no central server.",
+  "website": "https://syncthing.net",
+  "repository": "https://github.com/syncthing/syncthing",
+  "documentation": null,
+  "categories": [
+    "file-management",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "file-sharing",
+    "self-hosting",
+    "offline-use"
+  ],
+  "use_cases": [
+    "backup",
+    "file-sharing"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "docker",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MPL-2.0",
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "dropbox"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://syncthing.net",
+      "https://github.com/syncthing/syncthing"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MPL-2.0 from GitHub API; 92254 stars, last push 2026-12-28; unconfirmed: self_hosted, integrations.api, integrations.cli"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

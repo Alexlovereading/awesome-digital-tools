@@ -1,0 +1,53 @@
+{
+  "id": "dbeaver",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://dbeaver.io",
+    "status": 200,
+    "final_url": "https://dbeaver.io",
+    "title": "DBeaver Community &#124; Free Open-Source Database Management Tool",
+    "error": "",
+    "elapsed_ms": 933
+  },
+  "github": {
+    "full_name": "dbeaver/dbeaver",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 52828,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "ai",
+      "database",
+      "databricks",
+      "db2",
+      "dbeaver",
+      "erd",
+      "gui",
+      "java",
+      "jdbc",
+      "mysql",
+      "nosql",
+      "oracle",
+      "postgresql",
+      "redshift",
+      "snowflake",
+      "sql",
+      "sqlite",
+      "sqlserver"
+    ],
+    "homepage": "https://dbeaver.io",
+    "description": "Free universal database tool and SQL client",
+    "is_template": false,
+    "language": "Java"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

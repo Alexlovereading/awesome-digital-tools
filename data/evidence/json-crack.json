@@ -1,0 +1,26 @@
+{
+  "id": "json-crack",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://jsoncrack.com",
+    "status": 200,
+    "final_url": "https://jsoncrack.com",
+    "title": "JSON Crack | Online JSON Viewer - Transform your data into interactive graphs",
+    "error": "",
+    "elapsed_ms": 55
+  },
+  "github": {
+    "full_name": "AykutSarac/jsoncrack",
+    "_error": "not found"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "repository",
+    "self_hosted",
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

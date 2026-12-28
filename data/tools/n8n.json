@@ -1,0 +1,79 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "n8n",
+  "name": "n8n",
+  "description": "Node-based workflow automation that connects APIs and can call models, runnable self-hosted or as a hosted service.",
+  "website": "https://n8n.io",
+  "repository": "https://github.com/n8n-io/n8n",
+  "documentation": null,
+  "categories": [
+    "automation",
+    "ai-automation",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "workflow-automation",
+    "self-hosting",
+    "webhook-delivery"
+  ],
+  "use_cases": [
+    "automation"
+  ],
+  "supported_platforms": [
+    "docker",
+    "self-hosted",
+    "web"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Distributed under the Sustainable Use License: free for internal use, but not an OSI-approved open-source licence.",
+      "Source-available licence that is not OSI-approved; commercial use has separate terms. Licence: Sustainable Use License."
+    ]
+  },
+  "open_source": false,
+  "license": "Sustainable Use License",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "zapier",
+    "make"
+  ],
+  "limitations": [
+    "Distributed under the Sustainable Use License: free for internal use, but not an OSI-approved open-source licence.",
+    "Source-available licence that is not OSI-approved; commercial use has separate terms. Licence: Sustainable Use License."
+  ],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://n8n.io",
+      "https://github.com/n8n-io/n8n"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence Sustainable Use License from the vendor page; 215790 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

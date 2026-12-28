@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "privatebin",
+  "name": "PrivateBin",
+  "description": "Pastebin that encrypts text in the browser and stores only the ciphertext on the server.",
+  "website": "https://privatebin.info",
+  "repository": "https://github.com/PrivateBin/PrivateBin",
+  "documentation": null,
+  "categories": [
+    "privacy-utilities",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "encryption",
+    "local-processing"
+  ],
+  "use_cases": [
+    "privacy-protection"
+  ],
+  "supported_platforms": [
+    "web",
+    "self-hosted",
+    "docker"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "pastebin"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://privatebin.info",
+      "https://github.com/PrivateBin/PrivateBin"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 read from the repository LICENSE file; 8820 stars, last push 2026-12-26; unconfirmed: self_hosted, no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

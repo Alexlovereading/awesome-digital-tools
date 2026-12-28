@@ -1,0 +1,47 @@
+{
+  "id": "bitwarden",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://bitwarden.com",
+    "status": 200,
+    "final_url": "https://bitwarden.com",
+    "title": "Best Password Manager for Business, Enterprise & Personal | Bitwarden | Bitwarden",
+    "error": "",
+    "elapsed_ms": 29
+  },
+  "github": {
+    "full_name": "bitwarden/clients",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 14552,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "angular",
+      "bitwarden",
+      "browser-extension",
+      "chrome",
+      "cli",
+      "desktop",
+      "electron",
+      "firefox",
+      "javascript",
+      "nodejs",
+      "safari",
+      "typescript",
+      "webextension"
+    ],
+    "homepage": "https://bitwarden.com",
+    "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "integrations.cli"
+  ],
+  "claims_unsupported": [
+    "integrations.api"
+  ],
+  "verification_status": "maintainer_submitted"
+}

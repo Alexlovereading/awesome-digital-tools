@@ -1,0 +1,72 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "sqlite",
+  "name": "SQLite",
+  "description": "Embedded single-file SQL database used by browsers, phones and desktop applications.",
+  "website": "https://sqlite.org",
+  "repository": "https://github.com/sqlite/sqlite",
+  "documentation": null,
+  "categories": [
+    "databases"
+  ],
+  "tags": [],
+  "capabilities": [
+    "database-query",
+    "local-processing",
+    "offline-use"
+  ],
+  "use_cases": [
+    "data-analysis"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Single-writer locking makes it unsuitable for high-concurrency multi-client servers."
+    ]
+  },
+  "open_source": true,
+  "license": "Public Domain",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Single-writer locking makes it unsuitable for high-concurrency multi-client servers."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://sqlite.org",
+      "https://github.com/sqlite/sqlite"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Public Domain from the vendor page; 11476 stars, last push 2026-12-27; unconfirmed: privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

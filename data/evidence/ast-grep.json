@@ -1,0 +1,51 @@
+{
+  "id": "ast-grep",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://ast-grep.github.io",
+    "status": 200,
+    "final_url": "https://ast-grep.github.io",
+    "title": "ast-grep | structural search/rewrite tool for many languages",
+    "error": "",
+    "elapsed_ms": 13
+  },
+  "github": {
+    "full_name": "ast-grep/ast-grep",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 17249,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "ast",
+      "babel",
+      "codemod",
+      "codereview",
+      "command-line",
+      "command-line-tool",
+      "grep",
+      "linter",
+      "refactoring",
+      "rust",
+      "search",
+      "static-analysis",
+      "structural-search",
+      "tree-sitter",
+      "typescript"
+    ],
+    "homepage": "https://ast-grep.github.io/",
+    "description": "⚡A CLI tool for code structural search, lint and rewriting. Written in Rust",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

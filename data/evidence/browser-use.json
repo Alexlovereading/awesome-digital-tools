@@ -1,0 +1,54 @@
+{
+  "id": "browser-use",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://browser-use.com",
+    "status": 200,
+    "final_url": "https://browser-use.com",
+    "title": "Browser Use: Stealth Browser Infrastructure for AI Agents",
+    "error": "",
+    "elapsed_ms": 120
+  },
+  "github": {
+    "full_name": "browser-use/browser-use",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 124540,
+    "pushed_at": "2026-12-26",
+    "topics": [
+      "ai-agents",
+      "ai-tools",
+      "browser-agent",
+      "browser-automation",
+      "browser-infrastructure",
+      "browser-use",
+      "cdp",
+      "cloud-browser",
+      "computer-use",
+      "headless-browser",
+      "llm",
+      "mcp",
+      "playwright",
+      "python",
+      "remote-browser",
+      "stealth-browser",
+      "web-automation",
+      "web-scraping"
+    ],
+    "homepage": "https://browser-use.com",
+    "description": "Stealth browser infrastructure for AI agents.",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

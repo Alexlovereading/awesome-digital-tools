@@ -1,0 +1,38 @@
+{
+  "id": "qpdf",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://qpdf.sourceforge.io/",
+    "status": 200,
+    "final_url": "https://qpdf.sourceforge.io/",
+    "title": "QPDF: A Content-Preserving PDF Transformation System",
+    "error": "",
+    "elapsed_ms": 2784
+  },
+  "github": {
+    "full_name": "qpdf/qpdf",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 5716,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "pdf",
+      "pdf-document-processor"
+    ],
+    "homepage": "https://qpdf.sourceforge.io/",
+    "description": "qpdf: A content-preserving PDF document transformer",
+    "is_template": false,
+    "language": "C++"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

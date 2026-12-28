@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "exiftool",
+  "name": "ExifTool",
+  "description": "Perl library and command-line tool for reading and writing metadata in image, audio, video and PDF files.",
+  "website": "https://exiftool.org",
+  "repository": "https://github.com/exiftool/exiftool",
+  "documentation": null,
+  "categories": [
+    "metadata-tools",
+    "metadata-removal"
+  ],
+  "tags": [],
+  "capabilities": [
+    "metadata-removal",
+    "cli-access"
+  ],
+  "use_cases": [
+    "privacy-protection"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "GPL-3.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://exiftool.org",
+      "https://github.com/exiftool/exiftool"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence GPL-3.0 from GitHub API; 5492 stars, last push 2026-12-24"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

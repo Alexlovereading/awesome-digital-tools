@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "matomo",
+  "name": "Matomo",
+  "description": "Full-featured web analytics platform that runs on your own server, so the raw visit data stays with you.",
+  "website": "https://matomo.org",
+  "repository": "https://github.com/matomo-org/matomo",
+  "documentation": null,
+  "categories": [
+    "analytics",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "monitoring",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "analytics"
+  ],
+  "supported_platforms": [
+    "docker",
+    "self-hosted",
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "GPL-3.0",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "google analytics"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://matomo.org",
+      "https://github.com/matomo-org/matomo"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence GPL-3.0 from GitHub API; 22134 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

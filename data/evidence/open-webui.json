@@ -1,0 +1,51 @@
+{
+  "id": "open-webui",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://openwebui.com",
+    "status": 200,
+    "final_url": "https://openwebui.com",
+    "title": "Open WebUI: Self-Hosted AI Platform",
+    "error": "",
+    "elapsed_ms": 402
+  },
+  "github": {
+    "full_name": "open-webui/open-webui",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 162297,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "ai",
+      "llm",
+      "llm-ui",
+      "llm-webui",
+      "llms",
+      "mcp",
+      "ollama",
+      "ollama-webui",
+      "open-webui",
+      "openai",
+      "openapi",
+      "rag",
+      "self-hosted",
+      "ui",
+      "webui"
+    ],
+    "homepage": "https://openwebui.com",
+    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+    "is_template": false,
+    "language": "Svelte",
+    "license_file": "BSD-3-Clause",
+    "license_file_marker": "LICENSE: Redistribution and use in source and binary forms"
+  },
+  "license_source": "license-file",
+  "claims_supported": [
+    "self_hosted"
+  ],
+  "claims_unsupported": [
+    "integrations.api"
+  ],
+  "verification_status": "maintainer_submitted"
+}

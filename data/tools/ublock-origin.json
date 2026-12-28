@@ -1,0 +1,66 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "ublock-origin",
+  "name": "uBlock Origin",
+  "description": "Wide-spectrum content blocker for browsers that blocks ads, trackers and malware domains using filter lists.",
+  "website": "https://ublockorigin.com",
+  "repository": "https://github.com/gorhill/uBlock",
+  "documentation": null,
+  "categories": [
+    "privacy-utilities",
+    "browser-extensions"
+  ],
+  "tags": [],
+  "capabilities": [
+    "local-processing"
+  ],
+  "use_cases": [
+    "privacy-protection"
+  ],
+  "supported_platforms": [
+    "browser-extension",
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "GPL-3.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://ublockorigin.com",
+      "https://github.com/gorhill/uBlock"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence GPL-3.0 from GitHub API; 70615 stars, last push 2026-12-27; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "libreoffice",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.libreoffice.org",
+    "status": 200,
+    "final_url": "https://www.libreoffice.org",
+    "title": "Free and private office suite, no forced AI — LibreOffice",
+    "error": "",
+    "elapsed_ms": 602
+  },
+  "github": {},
+  "license_source": "seed-override",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup",
+    "offline_support"
+  ],
+  "verification_status": "maintainer_submitted"
+}

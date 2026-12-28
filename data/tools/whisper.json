@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "whisper",
+  "name": "Whisper",
+  "description": "Speech recognition model and Python package that transcribes and translates audio locally.",
+  "website": "https://github.com/openai/whisper",
+  "repository": "https://github.com/openai/whisper",
+  "documentation": null,
+  "categories": [
+    "ai-audio",
+    "local-ai"
+  ],
+  "tags": [],
+  "capabilities": [
+    "speech-to-text",
+    "local-processing"
+  ],
+  "use_cases": [
+    "audio-editing",
+    "research"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://github.com/openai/whisper",
+      "https://github.com/openai/whisper"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 116538 stars, last push 2026-08-31; unconfirmed: privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

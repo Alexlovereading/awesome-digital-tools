@@ -1,0 +1,43 @@
+{
+  "id": "tesseract-ocr",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://tesseract-ocr.github.io",
+    "status": 200,
+    "final_url": "https://tesseract-ocr.github.io",
+    "title": "Tesseract documentation | Tesseract OCR",
+    "error": "",
+    "elapsed_ms": 11
+  },
+  "github": {
+    "full_name": "tesseract-ocr/tesseract",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 78134,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "hacktoberfest",
+      "lstm",
+      "machine-learning",
+      "ocr",
+      "ocr-engine",
+      "tesseract",
+      "tesseract-ocr"
+    ],
+    "homepage": "https://tesseract-ocr.github.io/",
+    "description": "Tesseract Open Source OCR Engine (main repository)",
+    "is_template": false,
+    "language": "C++"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "integrations.cli",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

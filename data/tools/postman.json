@@ -1,0 +1,74 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "postman",
+  "name": "Postman",
+  "description": "API platform with collections, environments, mock servers and monitoring, used as the reference point in API tool comparisons.",
+  "website": "https://postman.com",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "api-testing",
+    "api-development"
+  ],
+  "tags": [],
+  "capabilities": [
+    "api-testing",
+    "api-mocking",
+    "monitoring"
+  ],
+  "use_cases": [
+    "api-testing",
+    "api-development"
+  ],
+  "supported_platforms": [
+    "web",
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Collection runs, mocking and team features are limited on the free tier."
+    ]
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": false,
+    "account_required": true,
+    "data_collection": "telemetry"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Collection runs, mocking and team features are limited on the free tier."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://postman.com"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

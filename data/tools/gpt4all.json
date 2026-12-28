@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "gpt4all",
+  "name": "GPT4All",
+  "description": "Desktop app and Python SDK for running quantised models locally, with a built-in local document chat.",
+  "website": "https://nomic.ai/gpt4all",
+  "repository": "https://github.com/nomic-ai/gpt4all",
+  "documentation": null,
+  "categories": [
+    "local-ai",
+    "desktop-apps"
+  ],
+  "tags": [],
+  "capabilities": [
+    "chat",
+    "local-processing"
+  ],
+  "use_cases": [
+    "agent-orchestration"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://nomic.ai/gpt4all",
+      "https://github.com/nomic-ai/gpt4all"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 77338 stars, last push 2025-05-27; unconfirmed: integrations.cli"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

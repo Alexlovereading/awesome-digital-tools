@@ -1,0 +1,67 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "beekeeper-studio",
+  "name": "Beekeeper Studio",
+  "description": "SQL client and table editor with a clean interface and a free community edition.",
+  "website": "https://beekeeperstudio.io",
+  "repository": "https://github.com/beekeeper-studio/beekeeper-studio",
+  "documentation": null,
+  "categories": [
+    "databases",
+    "desktop-apps"
+  ],
+  "tags": [],
+  "capabilities": [
+    "database-query"
+  ],
+  "use_cases": [
+    "data-analysis"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "GPL-3.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://beekeeperstudio.io",
+      "https://github.com/beekeeper-studio/beekeeper-studio"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence GPL-3.0 read from the repository LICENSE file; 24015 stars, last push 2026-12-27; unconfirmed: no_signup, privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

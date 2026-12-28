@@ -1,0 +1,52 @@
+{
+  "id": "dokploy",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://dokploy.com",
+    "status": 200,
+    "final_url": "https://dokploy.com",
+    "title": "Dokploy - Deploy your applications with ease",
+    "error": "",
+    "elapsed_ms": 1094
+  },
+  "github": {
+    "full_name": "Dokploy/dokploy",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 39244,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "agents",
+      "ai",
+      "backend",
+      "backups",
+      "databases",
+      "deployment",
+      "deployments",
+      "devops",
+      "docker",
+      "frontend",
+      "mariadb",
+      "mongodb",
+      "mysql",
+      "nextjs",
+      "postgresql",
+      "railway",
+      "self-hosted",
+      "vps"
+    ],
+    "homepage": "https://dokploy.com/",
+    "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "self_hosted",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

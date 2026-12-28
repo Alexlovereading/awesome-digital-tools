@@ -1,0 +1,52 @@
+{
+  "id": "stable-diffusion-webui",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "status": 200,
+    "final_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "title": "GitHub - AUTOMATIC1111/stable-diffusion-webui: Stable Diffusion web UI · GitHub",
+    "error": "",
+    "elapsed_ms": 980
+  },
+  "github": {
+    "full_name": "AUTOMATIC1111/stable-diffusion-webui",
+    "license": "AGPL-3.0",
+    "license_raw": "GNU Affero General Public License v3.0",
+    "archived": false,
+    "stars": 165537,
+    "pushed_at": "2026-03-02",
+    "topics": [
+      "ai",
+      "ai-art",
+      "deep-learning",
+      "diffusion",
+      "gradio",
+      "image-generation",
+      "image2image",
+      "img2img",
+      "pytorch",
+      "stable-diffusion",
+      "text2image",
+      "torch",
+      "txt2img",
+      "unstable",
+      "upscaling",
+      "web"
+    ],
+    "homepage": "",
+    "description": "Stable Diffusion web UI",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "integrations.api",
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

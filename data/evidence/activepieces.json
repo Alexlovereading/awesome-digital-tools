@@ -1,0 +1,48 @@
+{
+  "id": "activepieces",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.activepieces.com",
+    "status": 200,
+    "final_url": "https://www.activepieces.com",
+    "title": "Activepieces: unify your team&#x27;s AI",
+    "error": "",
+    "elapsed_ms": 40
+  },
+  "github": {
+    "full_name": "activepieces/activepieces",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 26342,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "ai-agent",
+      "ai-agent-tools",
+      "ai-agents",
+      "ai-agents-framework",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "mcps",
+      "n8n-alternative",
+      "no-code-automation",
+      "workflow",
+      "workflow-automation",
+      "workflows"
+    ],
+    "homepage": "https://www.activepieces.com",
+    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+    "is_template": false,
+    "language": "TypeScript",
+    "license_file": "MIT",
+    "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
+  },
+  "license_source": "license-file",
+  "claims_supported": [
+    "self_hosted",
+    "integrations.api"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

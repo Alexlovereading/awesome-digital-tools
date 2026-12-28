@@ -1,0 +1,20 @@
+{
+  "id": "tableplus",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://tableplus.com",
+    "status": 200,
+    "final_url": "https://tableplus.com",
+    "title": "TablePlus | Modern, Native Tool for Database Management",
+    "error": "",
+    "elapsed_ms": 552
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [
+    "privacy.local_processing",
+    "pricing.model"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "maintainer_submitted"
+}

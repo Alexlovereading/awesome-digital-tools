@@ -1,0 +1,66 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "json-crack",
+  "name": "JSON Crack",
+  "description": "Turns JSON, YAML, CSV and XML into an interactive graph you can explore in the browser.",
+  "website": "https://jsoncrack.com",
+  "repository": "https://github.com/AykutSarac/jsoncrack",
+  "documentation": null,
+  "categories": [
+    "browser-utilities",
+    "data-processing"
+  ],
+  "tags": [],
+  "capabilities": [
+    "file-conversion",
+    "local-processing"
+  ],
+  "use_cases": [
+    "prototyping"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://jsoncrack.com",
+      "https://github.com/AykutSarac/jsoncrack"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; unconfirmed: repository, self_hosted, no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

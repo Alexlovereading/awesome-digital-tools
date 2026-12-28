@@ -1,0 +1,41 @@
+{
+  "id": "shellcheck",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.shellcheck.net",
+    "status": 200,
+    "final_url": "https://www.shellcheck.net",
+    "title": "ShellCheck &ndash; shell script analysis tool",
+    "error": "",
+    "elapsed_ms": 744
+  },
+  "github": {
+    "full_name": "koalaman/shellcheck",
+    "license": "GPL-3.0",
+    "license_raw": "GNU General Public License v3.0",
+    "archived": false,
+    "stars": 40617,
+    "pushed_at": "2026-12-09",
+    "topics": [
+      "bash",
+      "developer-tools",
+      "haskell",
+      "linter",
+      "shell",
+      "static-analysis"
+    ],
+    "homepage": "https://www.shellcheck.net",
+    "description": "ShellCheck, a static analysis tool for shell scripts",
+    "is_template": false,
+    "language": "Haskell"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

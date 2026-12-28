@@ -1,0 +1,48 @@
+{
+  "id": "appflowy",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://appflowy.io",
+    "status": 200,
+    "final_url": "https://appflowy.com/",
+    "title": "Self-Hosted AI Workspace for Enterprise Teams | AppFlowy",
+    "error": "",
+    "elapsed_ms": 738
+  },
+  "github": {
+    "full_name": "AppFlowy-IO/AppFlowy",
+    "license": "AGPL-3.0",
+    "license_raw": "GNU Affero General Public License v3.0",
+    "archived": false,
+    "stars": 81008,
+    "pushed_at": "2026-12-23",
+    "topics": [
+      "blog",
+      "confluence-alternative",
+      "content-management",
+      "content-services",
+      "documentation",
+      "flutter",
+      "note-taking",
+      "notion-alternative",
+      "project-management",
+      "task-management",
+      "team-collaboration",
+      "wiki"
+    ],
+    "homepage": "https://appflowy.com",
+    "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+    "is_template": false,
+    "language": "Dart"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup",
+    "offline_support"
+  ],
+  "verification_status": "maintainer_submitted"
+}

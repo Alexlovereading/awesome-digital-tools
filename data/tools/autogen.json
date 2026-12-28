@@ -1,0 +1,71 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "autogen",
+  "name": "AutoGen",
+  "description": "Microsoft's framework for multi-agent conversations and event-driven agent systems.",
+  "website": "https://microsoft.github.io/autogen",
+  "repository": "https://github.com/microsoft/autogen",
+  "documentation": null,
+  "categories": [
+    "agent-frameworks",
+    "agent-orchestration"
+  ],
+  "tags": [],
+  "capabilities": [
+    "workflow-automation"
+  ],
+  "use_cases": [
+    "agent-orchestration"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The repository is archived, so the project no longer accepts changes."
+    ]
+  },
+  "open_source": true,
+  "license": "CC-BY-4.0",
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The repository is archived, so the project no longer accepts changes."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://microsoft.github.io/autogen",
+      "https://github.com/microsoft/autogen"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence CC-BY-4.0 from GitHub API; 62048 stars, last push 2026-11-12; repo archived; unconfirmed: privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "unmaintained"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "docusaurus",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://docusaurus.io",
+    "status": 200,
+    "final_url": "https://docusaurus.io",
+    "title": "Build optimized websites quickly, focus on your content | Docusaurus",
+    "error": "",
+    "elapsed_ms": 409
+  },
+  "github": {
+    "full_name": "meta/docusaurus",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 67015,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "documentation",
+      "hacktoberfest",
+      "javascript",
+      "open-source",
+      "react",
+      "website"
+    ],
+    "homepage": "https://docusaurus.io",
+    "description": "Easy to maintain open source documentation websites.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

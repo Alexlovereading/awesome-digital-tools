@@ -1,0 +1,45 @@
+{
+  "id": "czkawka",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/qarmin/czkawka",
+    "status": 200,
+    "final_url": "https://github.com/qarmin/czkawka",
+    "title": "GitHub - qarmin/czkawka: Multi functional app to find duplicates, empty folders, similar images etc. · GitHub",
+    "error": "",
+    "elapsed_ms": 828
+  },
+  "github": {
+    "full_name": "qarmin/czkawka",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 36745,
+    "pushed_at": "2026-12-26",
+    "topics": [
+      "cleaner",
+      "duplicates",
+      "multiplatform",
+      "optimization",
+      "optimizer",
+      "rust",
+      "similar-images",
+      "similar-music",
+      "similar-videos"
+    ],
+    "homepage": "",
+    "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "integrations.cli",
+    "no_signup",
+    "offline_support"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

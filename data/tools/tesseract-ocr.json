@@ -1,0 +1,74 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "tesseract-ocr",
+  "name": "Tesseract OCR",
+  "description": "Open-source OCR engine with command-line and library interfaces; ships trained data for more than 100 languages.",
+  "website": "https://tesseract-ocr.github.io",
+  "repository": "https://github.com/tesseract-ocr/tesseract",
+  "documentation": null,
+  "categories": [
+    "ocr",
+    "ai-image"
+  ],
+  "tags": [],
+  "capabilities": [
+    "ocr",
+    "text-to-speech",
+    "cli-access"
+  ],
+  "use_cases": [
+    "learning",
+    "research"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Accuracy falls on rotated, low-resolution or handwritten scans."
+    ]
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Accuracy falls on rotated, low-resolution or handwritten scans."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://tesseract-ocr.github.io",
+      "https://github.com/tesseract-ocr/tesseract"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 78134 stars, last push 2026-12-25; unconfirmed: integrations.cli, privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

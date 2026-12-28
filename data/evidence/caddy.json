@@ -1,0 +1,50 @@
+{
+  "id": "caddy",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://caddyserver.com",
+    "status": 200,
+    "final_url": "https://caddyserver.com",
+    "title": "Caddy - The Ultimate Server with Automatic HTTPS",
+    "error": "",
+    "elapsed_ms": 1280
+  },
+  "github": {
+    "full_name": "caddyserver/caddy",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 80546,
+    "pushed_at": "2026-12-24",
+    "topics": [
+      "acme",
+      "automatic-https",
+      "caddy",
+      "caddyfile",
+      "go",
+      "golang",
+      "http",
+      "http-server",
+      "http3",
+      "https",
+      "privacy",
+      "reverse-proxy",
+      "security",
+      "tls",
+      "web-server"
+    ],
+    "homepage": "https://caddyserver.com",
+    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli"
+  ],
+  "claims_unsupported": [
+    "self_hosted"
+  ],
+  "verification_status": "maintainer_submitted"
+}

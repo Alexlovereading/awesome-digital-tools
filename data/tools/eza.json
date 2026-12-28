@@ -1,0 +1,67 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "eza",
+  "name": "eza",
+  "description": "Modern replacement for ls with file icons, git status, extended attributes and a tree view.",
+  "website": "https://eza.rocks",
+  "repository": "https://github.com/eza-community/eza",
+  "documentation": null,
+  "categories": [
+    "cli-tools",
+    "developer-productivity"
+  ],
+  "tags": [],
+  "capabilities": [
+    "cli-access"
+  ],
+  "use_cases": [
+    "debugging"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "EUPL-1.2",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://eza.rocks",
+      "https://github.com/eza-community/eza"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence EUPL-1.2 from GitHub API; 24480 stars, last push 2026-08-06; unconfirmed: privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

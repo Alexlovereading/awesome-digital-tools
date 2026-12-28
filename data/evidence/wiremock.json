@@ -1,0 +1,46 @@
+{
+  "id": "wiremock",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://wiremock.org",
+    "status": 200,
+    "final_url": "https://www.wiremock.io/?utm_source=wiremock.org&utm_medium=referral&utm_campaign=hp-redirect",
+    "title": "WireMock: Environment Simulation Infrastructure and API Mocking",
+    "error": "",
+    "elapsed_ms": 719
+  },
+  "github": {
+    "full_name": "wiremock/wiremock",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 7486,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "apis",
+      "hacktoberfest",
+      "http",
+      "java",
+      "json",
+      "mock-server",
+      "mocking",
+      "rest",
+      "stubbing",
+      "wiremock",
+      "xml"
+    ],
+    "homepage": "https://wiremock.org/",
+    "description": "A tool for mocking HTTP services",
+    "is_template": false,
+    "language": "Java"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

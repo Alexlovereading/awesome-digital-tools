@@ -1,0 +1,56 @@
+{
+  "id": "gitea",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://about.gitea.com",
+    "status": 200,
+    "final_url": "https://about.gitea.com",
+    "title": "Gitea Official Website",
+    "error": "",
+    "elapsed_ms": 219
+  },
+  "github": {
+    "full_name": "go-gitea/gitea",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 59892,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "bitbucket",
+      "cicd",
+      "devops",
+      "docker-registry-v2",
+      "git",
+      "git-gui",
+      "git-lfs",
+      "git-server",
+      "gitea",
+      "github",
+      "github-actions",
+      "gitlab",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "maven-server",
+      "npm-registry",
+      "self-hosted",
+      "typescript",
+      "vue"
+    ],
+    "homepage": "https://gitea.com",
+    "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mise",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://mise.jdx.dev",
+    "status": 200,
+    "final_url": "https://mise.jdx.dev",
+    "title": "Dev tools, env vars, and tasks in one CLI | mise-en-place",
+    "error": "",
+    "elapsed_ms": 343
+  },
+  "github": {
+    "full_name": "jdx/mise",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 37503,
+    "pushed_at": "2026-12-28",
+    "topics": [],
+    "homepage": "https://mise.jdx.dev",
+    "description": "dev tools, env vars, task runner",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,71 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "valkey",
+  "name": "Valkey",
+  "description": "In-memory key-value store forked from Redis after its 2024 licence change, maintained under a Linux Foundation project.",
+  "website": "https://valkey.io",
+  "repository": "https://github.com/valkey-io/valkey",
+  "documentation": null,
+  "categories": [
+    "databases",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "database-query",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "self-hosting"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "docker",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "BSD-3-Clause",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "redis"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://valkey.io",
+      "https://github.com/valkey-io/valkey"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence BSD-3-Clause from GitHub API; 28180 stars, last push 2026-12-28; unconfirmed: self_hosted"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

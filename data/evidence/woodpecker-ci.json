@@ -1,0 +1,41 @@
+{
+  "id": "woodpecker-ci",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://woodpecker-ci.org",
+    "status": 200,
+    "final_url": "https://woodpecker-ci.org",
+    "title": "Woodpecker CI",
+    "error": "",
+    "elapsed_ms": 145
+  },
+  "github": {
+    "full_name": "woodpecker-ci/woodpecker",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 8468,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "automation",
+      "ci",
+      "cicd",
+      "devops",
+      "docker",
+      "kubernetes",
+      "woodpeckerci"
+    ],
+    "homepage": "https://woodpecker-ci.org",
+    "description": "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

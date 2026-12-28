@@ -1,0 +1,54 @@
+{
+  "id": "qdrant",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://qdrant.tech",
+    "status": 200,
+    "final_url": "https://qdrant.tech",
+    "title": "Qdrant - Vector Search Engine",
+    "error": "",
+    "elapsed_ms": 626
+  },
+  "github": {
+    "full_name": "qdrant/qdrant",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 36207,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "ai-search",
+      "ai-search-engine",
+      "embeddings-similarity",
+      "hnsw",
+      "hybrid-search",
+      "image-search",
+      "knn-algorithm",
+      "machine-learning",
+      "mlops",
+      "nearest-neighbor-search",
+      "neural-network",
+      "neural-search",
+      "recommender-system",
+      "search",
+      "search-engine",
+      "search-engines",
+      "similarity-search",
+      "vector-database",
+      "vector-search",
+      "vector-search-engine"
+    ],
+    "homepage": "https://qdrant.tech",
+    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

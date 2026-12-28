@@ -1,0 +1,39 @@
+{
+  "id": "vitest",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://vitest.dev",
+    "status": 200,
+    "final_url": "https://vitest.dev",
+    "title": "Vitest | Next Generation testing framework",
+    "error": "",
+    "elapsed_ms": 1069
+  },
+  "github": {
+    "full_name": "vitest-dev/vitest",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 17701,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "test",
+      "testing-tools",
+      "vite"
+    ],
+    "homepage": "https://vitest.dev",
+    "description": "Next generation testing framework powered by Vite.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "integrations.cli",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

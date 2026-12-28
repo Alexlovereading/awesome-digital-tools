@@ -1,0 +1,43 @@
+{
+  "id": "casaos",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://casaos.io",
+    "status": 200,
+    "final_url": "https://casaos.zimaspace.com/",
+    "title": "CasaOS - A simple, easy-to-use, elegant open-source personal cloud system",
+    "error": "",
+    "elapsed_ms": 1792
+  },
+  "github": {
+    "full_name": "IceWhaleTech/CasaOS",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 37934,
+    "pushed_at": "2026-11-17",
+    "topics": [
+      "casaos",
+      "docker",
+      "golang",
+      "home-automation",
+      "home-cloud",
+      "home-server",
+      "iot",
+      "raspberry",
+      "self-hosted",
+      "vuejs"
+    ],
+    "homepage": "https://casaos.zimaspace.com",
+    "description": "CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "playwright-mcp",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "status": 200,
+    "final_url": "https://github.com/microsoft/playwright-mcp",
+    "title": "GitHub - microsoft/playwright-mcp: Playwright MCP server · GitHub",
+    "error": "",
+    "elapsed_ms": 809
+  },
+  "github": {
+    "full_name": "microsoft/playwright-mcp",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 41566,
+    "pushed_at": "2026-12-26",
+    "topics": [
+      "mcp",
+      "playwright"
+    ],
+    "homepage": "https://www.npmjs.com/package/@playwright/mcp",
+    "description": "Playwright MCP server",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.mcp"
+  ],
+  "claims_unsupported": [
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

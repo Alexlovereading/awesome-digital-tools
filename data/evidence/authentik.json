@@ -1,0 +1,52 @@
+{
+  "id": "authentik",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://goauthentik.io",
+    "status": 200,
+    "final_url": "https://goauthentik.io",
+    "title": "Welcome | authentik",
+    "error": "",
+    "elapsed_ms": 133
+  },
+  "github": {
+    "full_name": "goauthentik/authentik",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 26800,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "authentication",
+      "authentik",
+      "authorization",
+      "kubernetes",
+      "oauth2",
+      "oauth2-client",
+      "oauth2-server",
+      "oidc",
+      "oidc-client",
+      "oidc-provider",
+      "proxy",
+      "reverse-proxy",
+      "saml",
+      "saml-idp",
+      "saml-sp",
+      "security",
+      "sso"
+    ],
+    "homepage": "https://goauthentik.io",
+    "description": "The authentication glue you need.",
+    "is_template": false,
+    "language": "Python",
+    "license_file": "MIT",
+    "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
+  },
+  "license_source": "license-file",
+  "claims_supported": [
+    "self_hosted",
+    "integrations.api"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

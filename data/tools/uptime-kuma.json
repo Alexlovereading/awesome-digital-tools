@@ -1,0 +1,71 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "description": "Self-hosted uptime monitor with web, TCP and DNS checks, status pages and notification integrations.",
+  "website": "https://uptime.kuma.pet",
+  "repository": "https://github.com/louislam/uptime-kuma",
+  "documentation": null,
+  "categories": [
+    "monitoring",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "monitoring",
+    "alerting",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "monitoring"
+  ],
+  "supported_platforms": [
+    "docker",
+    "self-hosted",
+    "linux"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": false,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "uptime robot"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://uptime.kuma.pet",
+      "https://github.com/louislam/uptime-kuma"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 96003 stars, last push 2026-12-28; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

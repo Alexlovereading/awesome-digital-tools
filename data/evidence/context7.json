@@ -1,0 +1,40 @@
+{
+  "id": "context7",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://context7.com",
+    "status": 200,
+    "final_url": "https://context7.com",
+    "title": "Context7 - Up-to-date docs for AI agents",
+    "error": "",
+    "elapsed_ms": 50
+  },
+  "github": {
+    "full_name": "upstash/context7",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 67051,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "llm",
+      "mcp",
+      "mcp-server",
+      "vibe-coding"
+    ],
+    "homepage": "https://context7.com",
+    "description": "Context7 Platform -- Up-to-date docs for AI agents",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api",
+    "integrations.cli"
+  ],
+  "claims_unsupported": [
+    "integrations.mcp"
+  ],
+  "verification_status": "maintainer_submitted"
+}

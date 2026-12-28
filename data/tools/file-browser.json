@@ -1,0 +1,72 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "file-browser",
+  "name": "File Browser",
+  "description": "Web-based file manager for a server directory, distributed as a single Go binary.",
+  "website": "https://filebrowser.org",
+  "repository": "https://github.com/filebrowser/filebrowser",
+  "documentation": null,
+  "categories": [
+    "file-management",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "self-hosting",
+    "file-sharing"
+  ],
+  "use_cases": [
+    "self-hosting"
+  ],
+  "supported_platforms": [
+    "self-hosted",
+    "docker",
+    "linux"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The repository is archived, so the project no longer accepts changes."
+    ]
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The repository is archived, so the project no longer accepts changes."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://filebrowser.org",
+      "https://github.com/filebrowser/filebrowser"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 35793 stars, last push 2026-07-31; repo archived; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "unmaintained"
+}

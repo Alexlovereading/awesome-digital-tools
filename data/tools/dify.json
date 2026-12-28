@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "dify",
+  "name": "Dify",
+  "description": "Platform for building LLM apps and agents with a visual workflow editor, RAG pipeline and API publishing.",
+  "website": "https://dify.ai",
+  "repository": "https://github.com/langgenius/dify",
+  "documentation": null,
+  "categories": [
+    "ai-automation",
+    "agent-frameworks",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "workflow-automation",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "agent-orchestration"
+  ],
+  "supported_platforms": [
+    "docker",
+    "self-hosted",
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://dify.ai",
+      "https://github.com/langgenius/dify"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; 163851 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

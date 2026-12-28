@@ -1,0 +1,72 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "httpie",
+  "name": "HTTPie",
+  "description": "Terminal client for HTTP requests with JSON-first output, syntax highlighting and a friendlier request syntax than curl.",
+  "website": "https://httpie.io",
+  "repository": "https://github.com/httpie/cli",
+  "documentation": null,
+  "categories": [
+    "api-testing",
+    "cli-tools"
+  ],
+  "tags": [],
+  "capabilities": [
+    "api-testing",
+    "cli-access"
+  ],
+  "use_cases": [
+    "api-testing"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The desktop and web versions are separate paid products; the CLI is open source."
+    ]
+  },
+  "open_source": true,
+  "license": "BSD-3-Clause",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The desktop and web versions are separate paid products; the CLI is open source."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://httpie.io",
+      "https://github.com/httpie/httpie"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence BSD-3-Clause from GitHub API; 38769 stars, last push 2024-12-17; unconfirmed: privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

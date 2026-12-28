@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "hyperfine",
+  "name": "hyperfine",
+  "description": "Command-line benchmarking tool with warmup runs, statistical analysis and export to JSON.",
+  "website": "https://github.com/sharkdp/hyperfine",
+  "repository": "https://github.com/sharkdp/hyperfine",
+  "documentation": null,
+  "categories": [
+    "cli-tools",
+    "testing"
+  ],
+  "tags": [],
+  "capabilities": [
+    "cli-access",
+    "testing"
+  ],
+  "use_cases": [
+    "debugging"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://github.com/sharkdp/hyperfine",
+      "https://github.com/sharkdp/hyperfine"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 29566 stars, last push 2026-11-01; unconfirmed: privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

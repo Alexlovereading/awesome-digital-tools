@@ -1,0 +1,45 @@
+{
+  "id": "scalar",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://scalar.com",
+    "status": 200,
+    "final_url": "https://scalar.com",
+    "title": "Scalar — API Documentation, SDKs &amp; Hosted MCP Servers",
+    "error": "",
+    "elapsed_ms": 152
+  },
+  "github": {
+    "full_name": "scalar/scalar",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 16604,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "api",
+      "api-client",
+      "asyncapi",
+      "docs",
+      "http-client",
+      "openapi",
+      "openapi3",
+      "reference",
+      "rest-api",
+      "swagger",
+      "vue"
+    ],
+    "homepage": "https://scalar.com",
+    "description": "Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

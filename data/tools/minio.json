@@ -1,0 +1,75 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "minio",
+  "name": "MinIO",
+  "description": "S3-compatible object storage server that runs on a single node or as a distributed cluster.",
+  "website": "https://min.io",
+  "repository": "https://github.com/minio/minio",
+  "documentation": null,
+  "categories": [
+    "databases",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "self-hosting",
+    "file-sharing"
+  ],
+  "use_cases": [
+    "self-hosting",
+    "backup"
+  ],
+  "supported_platforms": [
+    "linux",
+    "docker",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The repository is archived, so the project no longer accepts changes."
+    ]
+  },
+  "open_source": true,
+  "license": "AGPL-3.0",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "amazon s3"
+  ],
+  "limitations": [
+    "The repository is archived, so the project no longer accepts changes."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://min.io",
+      "https://github.com/minio/minio"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence AGPL-3.0 from GitHub API; 61290 stars, last push 2026-04-24; repo archived; unconfirmed: self_hosted, integrations.api, integrations.cli"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "unmaintained"
+}

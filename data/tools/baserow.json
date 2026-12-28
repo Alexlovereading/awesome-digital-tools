@@ -1,0 +1,71 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "baserow",
+  "name": "Baserow",
+  "description": "Open-source no-code database and Airtable alternative with a hosted or self-hosted deployment.",
+  "website": "https://baserow.io",
+  "repository": "https://github.com/baserow/baserow",
+  "documentation": null,
+  "categories": [
+    "databases",
+    "saas"
+  ],
+  "tags": [],
+  "capabilities": [
+    "database-query",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "data-analysis",
+    "collaboration"
+  ],
+  "supported_platforms": [
+    "web",
+    "docker",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "airtable"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://baserow.io",
+      "https://github.com/baserow/baserow"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence MIT read from the repository LICENSE file; 6615 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

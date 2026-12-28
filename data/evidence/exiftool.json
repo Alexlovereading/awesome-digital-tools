@@ -1,0 +1,43 @@
+{
+  "id": "exiftool",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://exiftool.org",
+    "status": 200,
+    "final_url": "https://exiftool.org",
+    "title": "ExifTool by Phil Harvey",
+    "error": "",
+    "elapsed_ms": 1711
+  },
+  "github": {
+    "full_name": "exiftool/exiftool",
+    "license": "GPL-3.0",
+    "license_raw": "GNU General Public License v3.0",
+    "archived": false,
+    "stars": 5492,
+    "pushed_at": "2026-12-24",
+    "topics": [
+      "api",
+      "cli",
+      "exif",
+      "image-metadata",
+      "iptc",
+      "metadata",
+      "perl",
+      "xmp"
+    ],
+    "homepage": "https://exiftool.org/",
+    "description": "ExifTool meta information reader/writer",
+    "is_template": false,
+    "language": "Perl"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

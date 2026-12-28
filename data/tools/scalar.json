@@ -1,0 +1,67 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "scalar",
+  "name": "Scalar",
+  "description": "OpenAPI reference generator with an interactive API client and framework integrations.",
+  "website": "https://scalar.com",
+  "repository": "https://github.com/scalar/scalar",
+  "documentation": null,
+  "categories": [
+    "api-development",
+    "documentation"
+  ],
+  "tags": [],
+  "capabilities": [
+    "api-testing",
+    "static-site-generation"
+  ],
+  "use_cases": [
+    "documentation",
+    "api-development"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://scalar.com",
+      "https://github.com/scalar/scalar"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 16604 stars, last push 2026-12-27; unconfirmed: privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

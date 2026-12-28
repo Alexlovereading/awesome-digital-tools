@@ -1,0 +1,36 @@
+{
+  "id": "sqlite",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://sqlite.org",
+    "status": 200,
+    "final_url": "https://sqlite.org",
+    "title": "SQLite Home Page",
+    "error": "",
+    "elapsed_ms": 1244
+  },
+  "github": {
+    "full_name": "sqlite/sqlite",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 11476,
+    "pushed_at": "2026-12-27",
+    "topics": [],
+    "homepage": "",
+    "description": "Official Git mirror of the SQLite source tree",
+    "is_template": false,
+    "language": "C"
+  },
+  "license_source": "seed-override",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "offline_support"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

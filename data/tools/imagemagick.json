@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "imagemagick",
+  "name": "ImageMagick",
+  "description": "Command-line suite for converting, resizing, cropping and compositing images in more than 200 formats.",
+  "website": "https://imagemagick.org",
+  "repository": "https://github.com/ImageMagick/ImageMagick",
+  "documentation": null,
+  "categories": [
+    "image-utilities",
+    "cli-tools"
+  ],
+  "tags": [],
+  "capabilities": [
+    "image-editing",
+    "file-conversion",
+    "cli-access"
+  ],
+  "use_cases": [
+    "image-editing"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://imagemagick.org",
+      "https://github.com/ImageMagick/ImageMagick"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; 18169 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

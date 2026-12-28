@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "vscodium",
+  "name": "VSCodium",
+  "description": "Community-built binaries of VS Code with telemetry disabled and the Microsoft-branded services removed.",
+  "website": "https://vscodium.com",
+  "repository": "https://github.com/VSCodium/vscodium",
+  "documentation": null,
+  "categories": [
+    "code-editors",
+    "privacy-utilities"
+  ],
+  "tags": [],
+  "capabilities": [
+    "code-completion"
+  ],
+  "use_cases": [
+    "debugging"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "visual studio code"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://vscodium.com",
+      "https://github.com/VSCodium/vscodium"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 34637 stars, last push 2026-12-17; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

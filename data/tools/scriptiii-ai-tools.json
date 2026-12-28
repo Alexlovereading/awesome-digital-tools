@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "scriptiii-ai-tools",
+  "name": "Scriptiii AI Tools",
+  "description": "Human-reviewed directory of AI tools organised by category, with pricing comparisons and a submission form for makers.",
+  "website": "https://aitools.scriptiii.com",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "tool-registries",
+    "ai-assistants"
+  ],
+  "tags": [],
+  "capabilities": [
+    "search"
+  ],
+  "use_cases": [
+    "research"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "free",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Maintained by the author of this directory; listings depend on submissions and reviews are not automated."
+    ]
+  },
+  "open_source": false,
+  "license": "Proprietary",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Maintained by the author of this directory; listings depend on submissions and reviews are not automated."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://aitools.scriptiii.com"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Proprietary from the vendor page; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

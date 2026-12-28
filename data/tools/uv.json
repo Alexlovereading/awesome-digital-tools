@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "uv",
+  "name": "uv",
+  "description": "Python package and project manager written in Rust with lockfiles, virtualenvs and managed interpreters.",
+  "website": "https://docs.astral.sh/uv",
+  "repository": "https://github.com/astral-sh/uv",
+  "documentation": null,
+  "categories": [
+    "package-management",
+    "developer-productivity"
+  ],
+  "tags": [],
+  "capabilities": [
+    "cli-access",
+    "ci-cd"
+  ],
+  "use_cases": [
+    "deployment"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "pip"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://docs.astral.sh/uv",
+      "https://github.com/astral-sh/uv"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 93967 stars, last push 2026-12-24; unconfirmed: privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "k6",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://k6.io",
+    "status": 200,
+    "final_url": "https://k6.io",
+    "title": "Load testing for engineering teams | Grafana k6",
+    "error": "",
+    "elapsed_ms": 482
+  },
+  "github": {
+    "full_name": "grafana/k6",
+    "license": "AGPL-3.0",
+    "license_raw": "GNU Affero General Public License v3.0",
+    "archived": false,
+    "stars": 32635,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "es6",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "javascript",
+      "k6",
+      "load-generator",
+      "load-testing",
+      "performance"
+    ],
+    "homepage": "https://grafana.com/oss/k6/",
+    "description": "A modern load testing tool, using Go and JavaScript",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

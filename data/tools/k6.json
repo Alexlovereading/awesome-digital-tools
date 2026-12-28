@@ -1,0 +1,72 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "k6",
+  "name": "k6",
+  "description": "Load-testing tool that runs JavaScript test scripts from the command line and exports metrics to Prometheus or Grafana Cloud.",
+  "website": "https://k6.io",
+  "repository": "https://github.com/grafana/k6",
+  "documentation": null,
+  "categories": [
+    "testing",
+    "monitoring"
+  ],
+  "tags": [],
+  "capabilities": [
+    "monitoring"
+  ],
+  "use_cases": [
+    "testing"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "docker"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The open-source tool is AGPL-licensed; distributed load testing is a commercial add-on."
+    ]
+  },
+  "open_source": true,
+  "license": "AGPL-3.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The open-source tool is AGPL-licensed; distributed load testing is a commercial add-on."
+  ],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://k6.io",
+      "https://github.com/grafana/k6"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence AGPL-3.0 from GitHub API; 32635 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

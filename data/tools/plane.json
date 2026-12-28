@@ -1,0 +1,71 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "plane",
+  "name": "Plane",
+  "description": "Project and issue tracking with cycles, modules and a kanban view, hosted or self-hosted.",
+  "website": "https://plane.so",
+  "repository": "https://github.com/makeplane/plane",
+  "documentation": null,
+  "categories": [
+    "project-management",
+    "saas"
+  ],
+  "tags": [],
+  "capabilities": [
+    "task-management",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "project-management"
+  ],
+  "supported_platforms": [
+    "web",
+    "docker",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "AGPL-3.0",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "jira",
+    "linear"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://plane.so",
+      "https://github.com/makeplane/plane"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence AGPL-3.0 from GitHub API; 64751 stars, last push 2026-12-27"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

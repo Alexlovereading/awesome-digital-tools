@@ -1,0 +1,76 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "bitwarden",
+  "name": "Bitwarden",
+  "description": "Password manager with clients for browsers and phones, end-to-end encrypted sync and a self-hostable server.",
+  "website": "https://bitwarden.com",
+  "repository": "https://github.com/bitwarden/clients",
+  "documentation": null,
+  "categories": [
+    "password-managers",
+    "browser-extensions"
+  ],
+  "tags": [],
+  "capabilities": [
+    "password-storage",
+    "encryption"
+  ],
+  "use_cases": [
+    "password-management"
+  ],
+  "supported_platforms": [
+    "web",
+    "linux",
+    "macos",
+    "windows",
+    "android",
+    "ios",
+    "browser-extension"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Advanced features such as passkey management and emergency access are behind the paid tier."
+    ]
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Advanced features such as passkey management and emergency access are behind the paid tier."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://bitwarden.com",
+      "https://github.com/bitwarden/clients"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; 14552 stars, last push 2026-12-28; unconfirmed: integrations.api"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

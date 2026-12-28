@@ -1,0 +1,56 @@
+{
+  "id": "unstructured",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://unstructured.io",
+    "status": 200,
+    "final_url": "https://unstructured.io",
+    "title": "Convert Documents into Structured, AI-Ready Data | Unstructured",
+    "error": "",
+    "elapsed_ms": 2093
+  },
+  "github": {
+    "full_name": "Unstructured-IO/unstructured",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 16045,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "data-pipelines",
+      "deep-learning",
+      "document-image-analysis",
+      "document-image-processing",
+      "document-parser",
+      "document-parsing",
+      "docx",
+      "donut",
+      "information-retrieval",
+      "langchain",
+      "llm",
+      "machine-learning",
+      "ml",
+      "natural-language-processing",
+      "nlp",
+      "ocr",
+      "pdf",
+      "pdf-to-json",
+      "pdf-to-text",
+      "preprocessing"
+    ],
+    "homepage": "https://www.unstructured.io/",
+    "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
+    "is_template": false,
+    "language": "HTML"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api",
+    "integrations.cli"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

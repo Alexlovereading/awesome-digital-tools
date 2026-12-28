@@ -1,0 +1,49 @@
+{
+  "id": "bruno",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.usebruno.com",
+    "status": 200,
+    "final_url": "https://www.usebruno.com",
+    "title": "Bruno - The Git-Native API Client",
+    "error": "",
+    "elapsed_ms": 2205
+  },
+  "github": {
+    "full_name": "usebruno/bruno",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 49047,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "api-client",
+      "api-testing",
+      "automation",
+      "developer-tools",
+      "git",
+      "graphql-client",
+      "http-client",
+      "javascript",
+      "openapi",
+      "openapi3",
+      "opensource",
+      "rest-api",
+      "testing",
+      "testing-tools"
+    ],
+    "homepage": "https://www.usebruno.com/",
+    "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+    "is_template": false,
+    "language": "JavaScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

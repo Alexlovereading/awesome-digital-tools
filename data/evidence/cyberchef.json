@@ -1,0 +1,43 @@
+{
+  "id": "cyberchef",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://gchq.github.io/CyberChef/",
+    "status": 200,
+    "final_url": "https://gchq.github.io/CyberChef/",
+    "title": "CyberChef",
+    "error": "",
+    "elapsed_ms": 18
+  },
+  "github": {
+    "full_name": "gchq/CyberChef",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 36890,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "compression",
+      "data-analysis",
+      "data-manipulation",
+      "encoding",
+      "encryption",
+      "hashing",
+      "parsing"
+    ],
+    "homepage": "https://gchq.github.io/CyberChef",
+    "description": "The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis",
+    "is_template": false,
+    "language": "JavaScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "offline_support",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

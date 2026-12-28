@@ -1,0 +1,36 @@
+{
+  "id": "whisper",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/openai/whisper",
+    "status": 200,
+    "final_url": "https://github.com/openai/whisper",
+    "title": "GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision · GitHub",
+    "error": "",
+    "elapsed_ms": 889
+  },
+  "github": {
+    "full_name": "openai/whisper",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 116538,
+    "pushed_at": "2026-08-31",
+    "topics": [],
+    "homepage": "",
+    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "offline_support"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

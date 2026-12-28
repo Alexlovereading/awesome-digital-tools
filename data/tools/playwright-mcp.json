@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "playwright-mcp",
+  "name": "Playwright MCP",
+  "description": "MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots.",
+  "website": "https://github.com/microsoft/playwright-mcp",
+  "repository": "https://github.com/microsoft/playwright-mcp",
+  "documentation": null,
+  "categories": [
+    "mcp-servers",
+    "browser-agents"
+  ],
+  "tags": [],
+  "capabilities": [
+    "mcp-server",
+    "browser-automation"
+  ],
+  "use_cases": [
+    "browser-automation",
+    "testing"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": true,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://github.com/microsoft/playwright-mcp",
+      "https://github.com/microsoft/playwright-mcp"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 41566 stars, last push 2026-12-26; unconfirmed: integrations.cli"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

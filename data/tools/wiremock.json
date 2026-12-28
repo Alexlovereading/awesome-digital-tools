@@ -1,0 +1,71 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "wiremock",
+  "name": "WireMock",
+  "description": "Mock server and API simulator for stubbing responses in tests and local development.",
+  "website": "https://wiremock.org",
+  "repository": "https://github.com/wiremock/wiremock",
+  "documentation": null,
+  "categories": [
+    "api-development",
+    "testing"
+  ],
+  "tags": [],
+  "capabilities": [
+    "api-mocking",
+    "testing"
+  ],
+  "use_cases": [
+    "testing",
+    "api-development"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "docker",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://wiremock.org",
+      "https://github.com/wiremock/wiremock"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 7486 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

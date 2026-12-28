@@ -1,0 +1,45 @@
+{
+  "id": "openhands",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.all-hands.dev",
+    "status": 200,
+    "final_url": "https://www.openhands.dev/",
+    "title": "OpenHands | Open Source AI Coding Agent Platform",
+    "error": "",
+    "elapsed_ms": 398
+  },
+  "github": {
+    "full_name": "OpenHands/OpenHands",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 96547,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "agent",
+      "artificial-intelligence",
+      "chatgpt",
+      "claude-ai",
+      "cli",
+      "developer-tools",
+      "gpt",
+      "llm",
+      "openai"
+    ],
+    "homepage": "https://openhands.dev",
+    "description": "🙌 OpenHands: AI-Driven Development",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "letta",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.letta.com",
+    "status": 200,
+    "final_url": "https://www.letta.com",
+    "title": "Letta | Machines that learn",
+    "error": "",
+    "elapsed_ms": 95
+  },
+  "github": {
+    "full_name": "letta-ai/letta",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 25850,
+    "pushed_at": "2026-10-18",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "llm",
+      "llm-agent"
+    ],
+    "homepage": "https://docs.letta.com/",
+    "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+    "is_template": false,
+    "language": null
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api"
+  ],
+  "claims_unsupported": [
+    "self_hosted"
+  ],
+  "verification_status": "maintainer_submitted"
+}

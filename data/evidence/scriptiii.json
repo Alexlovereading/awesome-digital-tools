@@ -1,0 +1,23 @@
+{
+  "id": "scriptiii",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://scriptiii.com",
+    "status": 200,
+    "final_url": "https://scriptiii.com",
+    "title": "Scriptiii: Private, Browser-Based Utility Tools",
+    "error": "",
+    "elapsed_ms": 65
+  },
+  "github": {},
+  "license_source": "seed-override",
+  "claims_supported": [
+    "license",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "pricing.model"
+  ],
+  "verification_status": "maintainer_submitted"
+}

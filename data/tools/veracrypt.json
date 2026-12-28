@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "veracrypt",
+  "name": "VeraCrypt",
+  "description": "Disk and container encryption software derived from TrueCrypt, with hidden-volume support.",
+  "website": "https://veracrypt.fr",
+  "repository": "https://github.com/veracrypt/VeraCrypt",
+  "documentation": null,
+  "categories": [
+    "encryption",
+    "desktop-apps"
+  ],
+  "tags": [],
+  "capabilities": [
+    "encryption",
+    "local-processing"
+  ],
+  "use_cases": [
+    "privacy-protection"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "bitlocker"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://veracrypt.fr",
+      "https://github.com/veracrypt/VeraCrypt"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; 12498 stars, last push 2026-12-14; unconfirmed: no_signup, offline_support, privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

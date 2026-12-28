@@ -1,0 +1,37 @@
+{
+  "id": "zed",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://zed.dev",
+    "status": 200,
+    "final_url": "https://zed.dev",
+    "title": "Zed — Your last next editor",
+    "error": "",
+    "elapsed_ms": 93
+  },
+  "github": {
+    "full_name": "zed-industries/zed",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 97731,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "gpui",
+      "rust-lang",
+      "text-editor",
+      "zed"
+    ],
+    "homepage": "https://zed.dev",
+    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "unknown",
+  "claims_supported": [],
+  "claims_unsupported": [
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

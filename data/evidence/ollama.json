@@ -1,0 +1,53 @@
+{
+  "id": "ollama",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://ollama.com",
+    "status": 200,
+    "final_url": "https://ollama.com",
+    "title": "Ollama · Ready for work",
+    "error": "",
+    "elapsed_ms": 413
+  },
+  "github": {
+    "full_name": "ollama/ollama",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 191668,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "deepseek",
+      "gemma",
+      "glm",
+      "go",
+      "golang",
+      "gpt-oss",
+      "llama",
+      "llm",
+      "llms",
+      "minimax",
+      "mistral",
+      "muse",
+      "ollama",
+      "qwen"
+    ],
+    "homepage": "https://ollama.com",
+    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api",
+    "no_signup",
+    "offline_support",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

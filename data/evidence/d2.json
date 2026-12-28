@@ -1,0 +1,42 @@
+{
+  "id": "d2",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://d2lang.com",
+    "status": 200,
+    "final_url": "https://d2lang.com",
+    "title": "Home | D2 Documentation",
+    "error": "",
+    "elapsed_ms": 111
+  },
+  "github": {
+    "full_name": "d2lang/d2",
+    "license": "MPL-2.0",
+    "license_raw": "Mozilla Public License 2.0",
+    "archived": false,
+    "stars": 26320,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "developer-tools",
+      "diagramming",
+      "diagrams",
+      "go",
+      "golang",
+      "software-architecture",
+      "text-to-diagram"
+    ],
+    "homepage": "https://d2lang.com",
+    "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

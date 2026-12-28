@@ -1,0 +1,53 @@
+{
+  "id": "asdf",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://asdf-vm.com",
+    "status": 200,
+    "final_url": "https://asdf-vm.com",
+    "title": "asdf",
+    "error": "",
+    "elapsed_ms": 20
+  },
+  "github": {
+    "full_name": "asdf-vm/asdf",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 25748,
+    "pushed_at": "2026-12-26",
+    "topics": [
+      "asdf-vm",
+      "bash",
+      "cli",
+      "elixir",
+      "elvish",
+      "erlang",
+      "fish",
+      "golang",
+      "multiple-languages",
+      "node",
+      "nushell",
+      "powershell",
+      "python",
+      "ruby",
+      "shell",
+      "version-manager",
+      "zsh"
+    ],
+    "homepage": "https://asdf-vm.com/",
+    "description": "Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

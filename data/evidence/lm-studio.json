@@ -1,0 +1,23 @@
+{
+  "id": "lm-studio",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://lmstudio.ai",
+    "status": 200,
+    "final_url": "https://lmstudio.ai",
+    "title": "LM Studio Bionic - Agent for Work and Code",
+    "error": "",
+    "elapsed_ms": 603
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [
+    "privacy.local_processing",
+    "pricing.model"
+  ],
+  "claims_unsupported": [
+    "no_signup",
+    "offline_support"
+  ],
+  "verification_status": "maintainer_submitted"
+}

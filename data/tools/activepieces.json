@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "activepieces",
+  "name": "Activepieces",
+  "description": "MIT-licensed workflow automation with pieces for common SaaS tools and an AI step.",
+  "website": "https://activepieces.com",
+  "repository": "https://github.com/activepieces/activepieces",
+  "documentation": null,
+  "categories": [
+    "automation",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "workflow-automation",
+    "webhook-delivery"
+  ],
+  "use_cases": [
+    "automation"
+  ],
+  "supported_platforms": [
+    "docker",
+    "self-hosted",
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "zapier"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://activepieces.com",
+      "https://github.com/activepieces/activepieces"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence MIT read from the repository LICENSE file; 26342 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

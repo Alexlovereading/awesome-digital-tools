@@ -1,0 +1,20 @@
+{
+  "id": "screaming-frog",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.screamingfrog.co.uk/seo-spider/",
+    "status": 403,
+    "final_url": "",
+    "title": "",
+    "error": "http 403",
+    "elapsed_ms": 23
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [],
+  "claims_unsupported": [
+    "privacy.local_processing",
+    "pricing.model"
+  ],
+  "verification_status": "unverified"
+}

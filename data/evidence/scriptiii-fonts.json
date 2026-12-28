@@ -1,0 +1,23 @@
+{
+  "id": "scriptiii-fonts",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://fonts.scriptiii.com",
+    "status": 200,
+    "final_url": "https://fonts.scriptiii.com",
+    "title": "Fancy Text Generator — Scriptiii Fonts Studio",
+    "error": "",
+    "elapsed_ms": 88
+  },
+  "github": {},
+  "license_source": "seed-override",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing",
+    "pricing.model"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

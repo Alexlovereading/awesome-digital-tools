@@ -1,0 +1,56 @@
+{
+  "id": "vllm",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://vllm.ai",
+    "status": 200,
+    "final_url": "https://vllm.ai",
+    "title": "vLLM",
+    "error": "",
+    "elapsed_ms": 59
+  },
+  "github": {
+    "full_name": "vllm-project/vllm",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 99743,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "amd",
+      "blackwell",
+      "cuda",
+      "deepseek",
+      "deepseek-v3",
+      "gpt",
+      "gpt-oss",
+      "inference",
+      "kimi",
+      "llama",
+      "llm",
+      "llm-serving",
+      "model-serving",
+      "moe",
+      "openai",
+      "pytorch",
+      "qwen",
+      "qwen3",
+      "tpu",
+      "transformer"
+    ],
+    "homepage": "https://vllm.ai",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api"
+  ],
+  "claims_unsupported": [
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

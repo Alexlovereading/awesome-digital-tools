@@ -1,0 +1,21 @@
+{
+  "id": "wormhole",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://wormhole.app",
+    "status": 200,
+    "final_url": "https://wormhole.app",
+    "title": "Wormhole - Simple, private file sharing",
+    "error": "",
+    "elapsed_ms": 304
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [],
+  "claims_unsupported": [
+    "no_signup",
+    "privacy.local_processing",
+    "pricing.model"
+  ],
+  "verification_status": "maintainer_submitted"
+}

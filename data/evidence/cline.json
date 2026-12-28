@@ -1,0 +1,32 @@
+{
+  "id": "cline",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://cline.bot",
+    "status": 200,
+    "final_url": "https://cline.bot",
+    "title": "Cline is joining Replit",
+    "error": "",
+    "elapsed_ms": 77
+  },
+  "github": {
+    "full_name": "cline/cline",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 72403,
+    "pushed_at": "2026-12-23",
+    "topics": [],
+    "homepage": "https://cline.bot",
+    "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

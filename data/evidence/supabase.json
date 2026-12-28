@@ -1,0 +1,55 @@
+{
+  "id": "supabase",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://supabase.com",
+    "status": 200,
+    "final_url": "https://supabase.com",
+    "title": "Supabase | The Postgres Development Platform",
+    "error": "",
+    "elapsed_ms": 60
+  },
+  "github": {
+    "full_name": "supabase/supabase",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 116518,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "ai",
+      "alternative",
+      "auth",
+      "database",
+      "deno",
+      "embeddings",
+      "example",
+      "firebase",
+      "nextjs",
+      "oauth2",
+      "pgvector",
+      "postgis",
+      "postgres",
+      "postgresql",
+      "postgrest",
+      "realtime",
+      "supabase",
+      "vectors",
+      "websockets"
+    ],
+    "homepage": "https://supabase.com",
+    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api",
+    "integrations.cli"
+  ],
+  "claims_unsupported": [
+    "self_hosted"
+  ],
+  "verification_status": "maintainer_submitted"
+}

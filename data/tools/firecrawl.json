@@ -1,0 +1,75 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "firecrawl",
+  "name": "Firecrawl",
+  "description": "Crawler and scraper that returns LLM-ready Markdown or structured JSON, available hosted or self-hosted.",
+  "website": "https://firecrawl.dev",
+  "repository": "https://github.com/firecrawl/firecrawl",
+  "documentation": null,
+  "categories": [
+    "ai-automation",
+    "browser-agents",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "web-scraping",
+    "file-conversion"
+  ],
+  "use_cases": [
+    "web-scraping",
+    "research"
+  ],
+  "supported_platforms": [
+    "web",
+    "docker",
+    "self-hosted",
+    "api"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The hosted API has usage-based pricing; self-hosting needs extra services for full feature parity."
+    ]
+  },
+  "open_source": true,
+  "license": "AGPL-3.0",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The hosted API has usage-based pricing; self-hosting needs extra services for full feature parity."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://firecrawl.dev",
+      "https://github.com/firecrawl/firecrawl"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence AGPL-3.0 from GitHub API; 224717 stars, last push 2026-12-28; unconfirmed: self_hosted"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

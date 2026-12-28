@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "lefthook",
+  "name": "Lefthook",
+  "description": "Polyglot Git hooks manager written in Go that runs hooks in parallel.",
+  "website": "https://lefthook.dev",
+  "repository": "https://github.com/evilmartians/lefthook",
+  "documentation": null,
+  "categories": [
+    "git-utilities",
+    "developer-productivity"
+  ],
+  "tags": [],
+  "capabilities": [
+    "linting",
+    "cli-access"
+  ],
+  "use_cases": [
+    "code-review"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://lefthook.dev",
+      "https://github.com/evilmartians/lefthook"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence MIT from GitHub API; 9134 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

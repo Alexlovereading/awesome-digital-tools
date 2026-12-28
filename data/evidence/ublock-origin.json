@@ -1,0 +1,42 @@
+{
+  "id": "ublock-origin",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://ublockorigin.com",
+    "status": 200,
+    "final_url": "https://ublockorigin.com",
+    "title": "uBlock Origin - Free, open-source ad blocker extension | Unofficial website",
+    "error": "",
+    "elapsed_ms": 1184
+  },
+  "github": {
+    "full_name": "gorhill/uBlock",
+    "license": "GPL-3.0",
+    "license_raw": "GNU General Public License v3.0",
+    "archived": false,
+    "stars": 70615,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "blocker",
+      "browser-extension",
+      "chromium",
+      "firefox",
+      "javascript",
+      "ublock",
+      "ublock-origin"
+    ],
+    "homepage": "",
+    "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
+    "is_template": false,
+    "language": "JavaScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

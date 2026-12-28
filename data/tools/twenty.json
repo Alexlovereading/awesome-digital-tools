@@ -1,0 +1,72 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "twenty",
+  "name": "Twenty",
+  "description": "Open-source CRM with a modern UI, custom objects and a GraphQL API.",
+  "website": "https://twenty.com",
+  "repository": "https://github.com/twentyhq/twenty",
+  "documentation": null,
+  "categories": [
+    "crm",
+    "saas",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "database-query",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "collaboration"
+  ],
+  "supported_platforms": [
+    "docker",
+    "self-hosted",
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "AGPL-3.0",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "salesforce",
+    "hubspot"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://twenty.com",
+      "https://github.com/twentyhq/twenty"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence AGPL-3.0 read from the repository LICENSE file; 62852 stars, last push 2026-12-28; unconfirmed: self_hosted"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

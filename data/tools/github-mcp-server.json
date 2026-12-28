@@ -1,0 +1,75 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "github-mcp-server",
+  "name": "GitHub MCP Server",
+  "description": "Official MCP server that exposes GitHub repositories, issues, pull requests and code search to MCP clients.",
+  "website": "https://github.com/github/github-mcp-server",
+  "repository": "https://github.com/github/github-mcp-server",
+  "documentation": null,
+  "categories": [
+    "mcp-servers",
+    "developer-tools"
+  ],
+  "tags": [],
+  "capabilities": [
+    "mcp-server",
+    "search",
+    "diffing"
+  ],
+  "use_cases": [
+    "code-review",
+    "agent-orchestration"
+  ],
+  "supported_platforms": [
+    "docker",
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "A GitHub personal access token is required; tools are exposed according to the token's scopes."
+    ]
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": true,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "A GitHub personal access token is required; tools are exposed according to the token's scopes."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://github.com/github/github-mcp-server",
+      "https://github.com/github/github-mcp-server"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 35604 stars, last push 2026-12-24; unconfirmed: integrations.api"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

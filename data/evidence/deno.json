@@ -1,0 +1,39 @@
+{
+  "id": "deno",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://deno.com",
+    "status": 200,
+    "final_url": "https://deno.com",
+    "title": "Deno, the drop-in JavaScript runtime for Node developers",
+    "error": "",
+    "elapsed_ms": 988
+  },
+  "github": {
+    "full_name": "denoland/deno",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 109114,
+    "pushed_at": "2026-12-23",
+    "topics": [
+      "deno",
+      "javascript",
+      "rust",
+      "typescript"
+    ],
+    "homepage": "https://deno.com",
+    "description": "A modern runtime for JavaScript and TypeScript.",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

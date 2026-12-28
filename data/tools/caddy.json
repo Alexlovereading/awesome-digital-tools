@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "caddy",
+  "name": "Caddy",
+  "description": "Web server and reverse proxy that obtains and renews TLS certificates automatically by default.",
+  "website": "https://caddyserver.com",
+  "repository": "https://github.com/caddyserver/caddy",
+  "documentation": null,
+  "categories": [
+    "networking",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "deployment",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "deployment",
+    "self-hosting"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "docker"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://caddyserver.com",
+      "https://github.com/caddyserver/caddy"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 80546 stars, last push 2026-12-24; unconfirmed: self_hosted"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

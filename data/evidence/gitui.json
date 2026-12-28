@@ -1,0 +1,45 @@
+{
+  "id": "gitui",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/extrawurst/gitui",
+    "status": 200,
+    "final_url": "https://github.com/gitui-org/gitui",
+    "title": "GitHub - gitui-org/gitui: Blazing 💥 fast terminal-ui for git written in rust 🦀 · GitHub",
+    "error": "",
+    "elapsed_ms": 1261
+  },
+  "github": {
+    "full_name": "gitui-org/gitui",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 22769,
+    "pushed_at": "2026-10-06",
+    "topics": [
+      "async",
+      "bash",
+      "command-line-interface",
+      "command-line-tool",
+      "git",
+      "hacktoberfest",
+      "rust",
+      "terminal",
+      "tui"
+    ],
+    "homepage": "",
+    "description": "Blazing 💥 fast terminal-ui for git written in rust 🦀",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

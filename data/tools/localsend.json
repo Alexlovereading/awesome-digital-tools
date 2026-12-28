@@ -1,0 +1,73 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "localsend",
+  "name": "LocalSend",
+  "description": "Cross-platform file sharing over the local network without internet access or an account.",
+  "website": "https://localsend.org",
+  "repository": "https://github.com/localsend/localsend",
+  "documentation": null,
+  "categories": [
+    "file-sharing",
+    "desktop-apps",
+    "mobile-apps"
+  ],
+  "tags": [],
+  "capabilities": [
+    "file-sharing",
+    "offline-use"
+  ],
+  "use_cases": [
+    "file-sharing"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "android",
+    "ios"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "airdrop"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://localsend.org",
+      "https://github.com/localsend/localsend"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 106804 stars, last push 2026-12-25"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "keycloak",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.keycloak.org",
+    "status": 200,
+    "final_url": "https://www.keycloak.org",
+    "title": "Keycloak",
+    "error": "",
+    "elapsed_ms": 415
+  },
+  "github": {
+    "full_name": "keycloak/keycloak",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 38778,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "keycloak",
+      "oidc",
+      "saml"
+    ],
+    "homepage": "https://www.keycloak.org",
+    "description": "Open Source Identity and Access Management For Modern Applications and Services",
+    "is_template": false,
+    "language": "Java"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "integrations.api",
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

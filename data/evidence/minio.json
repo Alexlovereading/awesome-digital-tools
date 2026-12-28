@@ -1,0 +1,48 @@
+{
+  "id": "minio",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://min.io",
+    "status": 200,
+    "final_url": "https://www.min.io/",
+    "title": "Data and Memory Foundation for Enterprise AI | MinIO",
+    "error": "",
+    "elapsed_ms": 450
+  },
+  "github": {
+    "full_name": "minio/minio",
+    "license": "AGPL-3.0",
+    "license_raw": "GNU Affero General Public License v3.0",
+    "archived": true,
+    "stars": 61290,
+    "pushed_at": "2026-04-24",
+    "topics": [
+      "amazon-s3",
+      "cloud",
+      "cloudnative",
+      "cloudstorage",
+      "go",
+      "k8s",
+      "kubernetes",
+      "multi-cloud",
+      "multi-cloud-kubernetes",
+      "objectstorage",
+      "s3",
+      "storage"
+    ],
+    "homepage": "",
+    "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "integrations.api",
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

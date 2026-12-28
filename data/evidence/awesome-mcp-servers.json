@@ -1,0 +1,36 @@
+{
+  "id": "awesome-mcp-servers",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "status": 200,
+    "final_url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "title": "GitHub - punkpeye/awesome-mcp-servers: A collection of MCP servers. · GitHub",
+    "error": "",
+    "elapsed_ms": 776
+  },
+  "github": {
+    "full_name": "punkpeye/awesome-mcp-servers",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 99669,
+    "pushed_at": "2026-12-23",
+    "topics": [
+      "ai",
+      "mcp"
+    ],
+    "homepage": "https://glama.ai/mcp/servers",
+    "description": "A collection of MCP servers.",
+    "is_template": false,
+    "language": null
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

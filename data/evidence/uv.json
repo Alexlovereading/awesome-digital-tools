@@ -1,0 +1,40 @@
+{
+  "id": "uv",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://docs.astral.sh/uv/",
+    "status": 200,
+    "final_url": "https://docs.astral.sh/uv/",
+    "title": "uv",
+    "error": "",
+    "elapsed_ms": 63
+  },
+  "github": {
+    "full_name": "astral-sh/uv",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 93967,
+    "pushed_at": "2026-12-24",
+    "topics": [
+      "packaging",
+      "python",
+      "resolver",
+      "uv"
+    ],
+    "homepage": "https://docs.astral.sh/uv",
+    "description": "An extremely fast Python package and project manager, written in Rust.",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

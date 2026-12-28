@@ -1,0 +1,42 @@
+{
+  "id": "cryptomator",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://cryptomator.org",
+    "status": 200,
+    "final_url": "https://cryptomator.org",
+    "title": "Cryptomator - Free &amp; Open-Source Cloud Storage Encryption",
+    "error": "",
+    "elapsed_ms": 295
+  },
+  "github": {
+    "full_name": "cryptomator/cryptomator",
+    "license": "GPL-3.0",
+    "license_raw": "GNU General Public License v3.0",
+    "archived": false,
+    "stars": 16788,
+    "pushed_at": "2026-12-23",
+    "topics": [
+      "cloud-storage",
+      "crypto",
+      "cryptography",
+      "cryptomator",
+      "encryption",
+      "java",
+      "privacy",
+      "security"
+    ],
+    "homepage": "https://cryptomator.org",
+    "description": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
+    "is_template": false,
+    "language": "Java"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

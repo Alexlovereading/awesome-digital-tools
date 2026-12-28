@@ -1,0 +1,38 @@
+{
+  "id": "dupeguru",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://dupeguru.voltaicideas.net",
+    "status": 200,
+    "final_url": "https://dupeguru.voltaicideas.net",
+    "title": "dupeGuru |&nbsp;finds duplicate files",
+    "error": "",
+    "elapsed_ms": 59
+  },
+  "github": {
+    "full_name": "arsenetar/dupeguru",
+    "license": "GPL-3.0",
+    "license_raw": "GNU General Public License v3.0",
+    "archived": false,
+    "stars": 8043,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "deduplication",
+      "python"
+    ],
+    "homepage": "https://dupeguru.voltaicideas.net",
+    "description": "Find duplicate files",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "no_signup",
+    "offline_support",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

@@ -1,0 +1,71 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "vikunja",
+  "name": "Vikunja",
+  "description": "Self-hosted to-do and project manager with lists, kanban boards, reminders and CalDAV sync.",
+  "website": "https://vikunja.io",
+  "repository": "https://github.com/go-vikunja/vikunja",
+  "documentation": null,
+  "categories": [
+    "project-management",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "task-management",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "project-management"
+  ],
+  "supported_platforms": [
+    "web",
+    "docker",
+    "self-hosted",
+    "linux"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "AGPL-3.0",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "todoist"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://vikunja.io",
+      "https://github.com/go-vikunja/vikunja"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence AGPL-3.0 from GitHub API; 6496 stars, last push 2026-12-28; unconfirmed: integrations.api"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

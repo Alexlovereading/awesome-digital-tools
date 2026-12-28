@@ -1,0 +1,42 @@
+{
+  "id": "lefthook",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://lefthook.dev",
+    "status": 200,
+    "final_url": "https://lefthook.dev",
+    "title": "What is Lefthook? : Lefthook",
+    "error": "",
+    "elapsed_ms": 15
+  },
+  "github": {
+    "full_name": "evilmartians/lefthook",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 9134,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "git",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "hooks",
+      "lefthook",
+      "manager"
+    ],
+    "homepage": "http://lefthook.dev/",
+    "description": "Fast and powerful Git hooks manager for any type of projects.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,67 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "devdocs",
+  "name": "DevDocs",
+  "description": "Searchable documentation browser covering hundreds of APIs, languages and tools, usable offline.",
+  "website": "https://devdocs.io",
+  "repository": "https://github.com/freeCodeCamp/devdocs",
+  "documentation": null,
+  "categories": [
+    "documentation",
+    "browser-utilities"
+  ],
+  "tags": [],
+  "capabilities": [
+    "search",
+    "offline-use"
+  ],
+  "use_cases": [
+    "learning",
+    "documentation"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MPL-2.0",
+  "self_hosted": true,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://devdocs.io",
+      "https://github.com/freeCodeCamp/devdocs"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MPL-2.0 from GitHub API; 39764 stars, last push 2026-12-28; unconfirmed: self_hosted, no_signup, privacy.local_processing"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

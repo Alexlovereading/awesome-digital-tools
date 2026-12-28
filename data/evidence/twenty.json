@@ -1,0 +1,53 @@
+{
+  "id": "twenty",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://twenty.com",
+    "status": 200,
+    "final_url": "https://twenty.com",
+    "title": "Twenty | #1 Open Source CRM",
+    "error": "",
+    "elapsed_ms": 78
+  },
+  "github": {
+    "full_name": "twentyhq/twenty",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 62852,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "crm",
+      "crm-system",
+      "customer",
+      "good-first-issue",
+      "graphql",
+      "hacktoberfest",
+      "javascript",
+      "marketing",
+      "monorepo",
+      "nestjs",
+      "open-source",
+      "postgresql",
+      "react",
+      "reactjs",
+      "sales",
+      "typescript",
+      "web"
+    ],
+    "homepage": "https://twenty.com",
+    "description": "The open alternative to Salesforce, designed for AI.",
+    "is_template": false,
+    "language": "TypeScript",
+    "license_file": "AGPL-3.0",
+    "license_file_marker": "LICENSE: GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  "license_source": "license-file",
+  "claims_supported": [
+    "integrations.api"
+  ],
+  "claims_unsupported": [
+    "self_hosted"
+  ],
+  "verification_status": "maintainer_submitted"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mermaid",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://mermaid.js.org",
+    "status": 200,
+    "final_url": "https://mermaid.js.org",
+    "title": "Mermaid | Diagrams as code",
+    "error": "",
+    "elapsed_ms": 200
+  },
+  "github": {
+    "full_name": "mermaid-js/mermaid",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 91669,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "diagrams",
+      "diagrams-as-code",
+      "documentation",
+      "flowchart",
+      "javascript",
+      "mindmap",
+      "typescript",
+      "uml-diagrams"
+    ],
+    "homepage": "https://mermaid.js.org",
+    "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

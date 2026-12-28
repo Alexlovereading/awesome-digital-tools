@@ -1,0 +1,41 @@
+{
+  "id": "pre-commit",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://pre-commit.com",
+    "status": 200,
+    "final_url": "https://pre-commit.com",
+    "title": "pre-commit",
+    "error": "",
+    "elapsed_ms": 918
+  },
+  "github": {
+    "full_name": "pre-commit/pre-commit",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 15749,
+    "pushed_at": "2026-12-22",
+    "topics": [
+      "git",
+      "linter",
+      "pre-commit",
+      "python",
+      "refactoring"
+    ],
+    "homepage": "https://pre-commit.com",
+    "description": "A framework for managing and maintaining multi-language pre-commit hooks.",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

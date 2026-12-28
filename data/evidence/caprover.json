@@ -1,0 +1,53 @@
+{
+  "id": "caprover",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://caprover.com",
+    "status": 200,
+    "final_url": "https://caprover.com",
+    "title": "CapRover · Lightweight Docker PaaS with Full NGINX &amp; Swarm Control",
+    "error": "",
+    "elapsed_ms": 223
+  },
+  "github": {
+    "full_name": "caprover/caprover",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 15225,
+    "pushed_at": "2026-12-21",
+    "topics": [
+      "aws",
+      "azure",
+      "caprover",
+      "captainduckduck",
+      "containers",
+      "deployment",
+      "digitalocean",
+      "docker",
+      "docker-swarm",
+      "heroku",
+      "nginx",
+      "nginx-docker",
+      "node",
+      "node-js",
+      "nodejs",
+      "paas",
+      "php",
+      "python",
+      "webserver"
+    ],
+    "homepage": "https://CapRover.com",
+    "description": "Scalable PaaS (automated Docker+nginx) - aka Heroku on Steroids",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "self_hosted",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

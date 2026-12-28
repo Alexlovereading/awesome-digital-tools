@@ -1,0 +1,44 @@
+{
+  "id": "bat",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/sharkdp/bat",
+    "status": 200,
+    "final_url": "https://github.com/sharkdp/bat",
+    "title": "GitHub - sharkdp/bat: A cat(1) clone with wings. · GitHub",
+    "error": "",
+    "elapsed_ms": 822
+  },
+  "github": {
+    "full_name": "sharkdp/bat",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 61937,
+    "pushed_at": "2026-12-26",
+    "topics": [
+      "cli",
+      "command-line",
+      "git",
+      "hacktoberfest",
+      "rust",
+      "syntax-highlighting",
+      "terminal",
+      "tool"
+    ],
+    "homepage": "",
+    "description": "A cat(1) clone with wings.",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

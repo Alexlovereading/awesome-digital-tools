@@ -1,0 +1,37 @@
+{
+  "id": "cloudflared",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
+    "status": 200,
+    "final_url": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
+    "title": "Cloudflare Tunnel · Cloudflare One docs",
+    "error": "",
+    "elapsed_ms": 87
+  },
+  "github": {
+    "full_name": "cloudflare/cloudflared",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 17124,
+    "pushed_at": "2026-12-22",
+    "topics": [
+      "cloudflare",
+      "cloudflare-tunnel",
+      "reverse-proxy",
+      "zero-trust-network-access"
+    ],
+    "homepage": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
+    "description": "Cloudflare Tunnel client",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ffmpeg",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://ffmpeg.org",
+    "status": 200,
+    "final_url": "https://ffmpeg.org",
+    "title": "FFmpeg",
+    "error": "",
+    "elapsed_ms": 751
+  },
+  "github": {
+    "full_name": "FFmpeg/FFmpeg",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 70854,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "audio",
+      "c",
+      "ffmpeg",
+      "fft",
+      "hevc",
+      "hls",
+      "matroska",
+      "mp4",
+      "mpeg",
+      "multimedia",
+      "rtmp",
+      "rtsp",
+      "streaming",
+      "video",
+      "webm"
+    ],
+    "homepage": "https://ffmpeg.org/",
+    "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+    "is_template": false,
+    "language": "C"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

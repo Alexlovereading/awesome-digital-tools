@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "awesome-mcp-servers",
+  "name": "awesome-mcp-servers",
+  "description": "Large community list of MCP servers with a legend for programming-language and operating-system support.",
+  "website": "https://github.com/punkpeye/awesome-mcp-servers",
+  "repository": "https://github.com/punkpeye/awesome-mcp-servers",
+  "documentation": null,
+  "categories": [
+    "tool-registries",
+    "mcp-servers"
+  ],
+  "tags": [],
+  "capabilities": [
+    "search"
+  ],
+  "use_cases": [
+    "agent-orchestration"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The list is very large and its pull-request queue is long, so listings can lag behind the ecosystem."
+    ]
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The list is very large and its pull-request queue is long, so listings can lag behind the ecosystem."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://github.com/punkpeye/awesome-mcp-servers",
+      "https://github.com/punkpeye/awesome-mcp-servers"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 99669 stars, last push 2026-12-23; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

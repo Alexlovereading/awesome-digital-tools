@@ -1,0 +1,44 @@
+{
+  "id": "fastmcp",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://gofastmcp.com",
+    "status": 200,
+    "final_url": "https://gofastmcp.com",
+    "title": "FastMCP: The framework for MCP",
+    "error": "",
+    "elapsed_ms": 263
+  },
+  "github": {
+    "full_name": "PrefectHQ/fastmcp",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 29151,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "agents",
+      "fastmcp",
+      "llms",
+      "mcp",
+      "mcp-clients",
+      "mcp-servers",
+      "mcp-tools",
+      "model-context-protocol",
+      "python"
+    ],
+    "homepage": "https://gofastmcp.com",
+    "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.mcp",
+    "integrations.cli",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

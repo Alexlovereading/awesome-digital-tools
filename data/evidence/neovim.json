@@ -1,0 +1,42 @@
+{
+  "id": "neovim",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://neovim.io",
+    "status": 200,
+    "final_url": "https://neovim.io",
+    "title": "Neovim",
+    "error": "",
+    "elapsed_ms": 51
+  },
+  "github": {
+    "full_name": "neovim/neovim",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 104623,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "api",
+      "c",
+      "lua",
+      "neovim",
+      "nvim",
+      "text-editor",
+      "vim"
+    ],
+    "homepage": "https://neovim.io",
+    "description": "Vim-fork focused on extensibility and usability",
+    "is_template": false,
+    "language": "Vim Script"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "integrations.cli",
+    "no_signup",
+    "offline_support",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

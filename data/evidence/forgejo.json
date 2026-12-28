@@ -1,0 +1,22 @@
+{
+  "id": "forgejo",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://forgejo.org",
+    "status": 200,
+    "final_url": "https://forgejo.org",
+    "title": "Forgejo – Beyond coding. We forge.",
+    "error": "",
+    "elapsed_ms": 489
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [
+    "self_hosted"
+  ],
+  "claims_unsupported": [
+    "integrations.api",
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

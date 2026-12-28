@@ -1,0 +1,51 @@
+{
+  "id": "dify",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://dify.ai",
+    "status": 200,
+    "final_url": "https://dify.ai",
+    "title": "Dify - AI Agent Management Platform That Puts You in Control",
+    "error": "",
+    "elapsed_ms": 95
+  },
+  "github": {
+    "full_name": "langgenius/dify",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 163851,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "agentic-framework",
+      "agentic-workflow",
+      "ai",
+      "automation",
+      "claude",
+      "deepseek",
+      "genai",
+      "gpt",
+      "llm",
+      "low-code",
+      "mcp",
+      "no-code",
+      "openai",
+      "python",
+      "skills",
+      "workflow"
+    ],
+    "homepage": "https://dify.ai",
+    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "unknown",
+  "claims_supported": [
+    "self_hosted",
+    "integrations.api"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

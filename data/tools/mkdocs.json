@@ -1,0 +1,67 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "mkdocs",
+  "name": "MkDocs",
+  "description": "Static site generator for project documentation written in Markdown, with themes such as Material.",
+  "website": "https://mkdocs.org",
+  "repository": "https://github.com/mkdocs/mkdocs",
+  "documentation": null,
+  "categories": [
+    "documentation",
+    "developer-productivity"
+  ],
+  "tags": [],
+  "capabilities": [
+    "static-site-generation"
+  ],
+  "use_cases": [
+    "documentation"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "BSD-2-Clause",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://mkdocs.org",
+      "https://github.com/mkdocs/mkdocs"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence BSD-2-Clause from GitHub API; 22618 stars, last push 2025-10-20"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

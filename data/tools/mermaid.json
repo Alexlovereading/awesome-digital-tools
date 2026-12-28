@@ -1,0 +1,67 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "mermaid",
+  "name": "Mermaid",
+  "description": "Text-based diagramming syntax that renders flowcharts, sequence, class and ER diagrams inside Markdown.",
+  "website": "https://mermaid.js.org",
+  "repository": "https://github.com/mermaid-js/mermaid",
+  "documentation": null,
+  "categories": [
+    "documentation",
+    "design-tools"
+  ],
+  "tags": [],
+  "capabilities": [
+    "static-site-generation",
+    "local-processing"
+  ],
+  "use_cases": [
+    "documentation",
+    "design"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://mermaid.js.org",
+      "https://github.com/mermaid-js/mermaid"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT from GitHub API; 91669 stars, last push 2026-12-28; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

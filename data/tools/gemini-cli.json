@@ -1,0 +1,73 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "gemini-cli",
+  "name": "Gemini CLI",
+  "description": "Open-source terminal agent from Google that reads a codebase, runs tools and edits files using Gemini models.",
+  "website": "https://github.com/google-gemini/gemini-cli",
+  "repository": "https://github.com/google-gemini/gemini-cli",
+  "documentation": null,
+  "categories": [
+    "ai-coding",
+    "cli-tools"
+  ],
+  "tags": [],
+  "capabilities": [
+    "code-generation",
+    "cli-access"
+  ],
+  "use_cases": [
+    "code-review",
+    "debugging"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Needs a Google account or a Gemini API key; free tier has per-minute request limits."
+    ]
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Needs a Google account or a Gemini API key; free tier has per-minute request limits."
+  ],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://github.com/google-gemini/gemini-cli",
+      "https://github.com/google-gemini/gemini-cli"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 110329 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

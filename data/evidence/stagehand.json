@@ -1,0 +1,48 @@
+{
+  "id": "stagehand",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.stagehand.dev",
+    "status": 200,
+    "final_url": "https://www.stagehand.dev",
+    "title": "The SDK for browser agents | Stagehand",
+    "error": "",
+    "elapsed_ms": 78
+  },
+  "github": {
+    "full_name": "browserbase/stagehand",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 26433,
+    "pushed_at": "2026-12-24",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "browser-agent",
+      "browser-automation",
+      "cdp",
+      "cloud-browser",
+      "data-extraction",
+      "headless-chrome",
+      "playwright",
+      "python",
+      "typescript",
+      "web-automation",
+      "web-scraping"
+    ],
+    "homepage": "https://stagehand.dev",
+    "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

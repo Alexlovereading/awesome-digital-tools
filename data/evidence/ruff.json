@@ -1,0 +1,47 @@
+{
+  "id": "ruff",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://docs.astral.sh/ruff/",
+    "status": 200,
+    "final_url": "https://docs.astral.sh/ruff/",
+    "title": "Ruff",
+    "error": "",
+    "elapsed_ms": 92
+  },
+  "github": {
+    "full_name": "astral-sh/ruff",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 52264,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "linter",
+      "pep8",
+      "python",
+      "python3",
+      "ruff",
+      "rust",
+      "rustpython",
+      "static-analysis",
+      "static-code-analysis",
+      "style-guide",
+      "styleguide"
+    ],
+    "homepage": "https://docs.astral.sh/ruff",
+    "description": "An extremely fast Python linter and code formatter, written in Rust.",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

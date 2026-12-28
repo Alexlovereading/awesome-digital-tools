@@ -1,0 +1,56 @@
+{
+  "id": "coolify",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://coolify.io",
+    "status": 200,
+    "final_url": "https://coolify.io",
+    "title": "Coolify - Self-hosting with superpowers",
+    "error": "",
+    "elapsed_ms": 1026
+  },
+  "github": {
+    "full_name": "coollabsio/coolify",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 68778,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "coolify",
+      "databases",
+      "deployment",
+      "docker",
+      "docker-compose",
+      "inertiajs",
+      "laravel",
+      "mariadb",
+      "mysql",
+      "nextjs",
+      "nodejs",
+      "php",
+      "postgres",
+      "redis",
+      "self-hosted",
+      "self-hosting",
+      "server",
+      "static-site",
+      "svelte",
+      "svelte5"
+    ],
+    "homepage": "https://coolify.io",
+    "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+    "is_template": false,
+    "language": "PHP"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

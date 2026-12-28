@@ -1,0 +1,36 @@
+{
+  "id": "squoosh",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://squoosh.app",
+    "status": 200,
+    "final_url": "https://squoosh.app",
+    "title": "Squoosh",
+    "error": "",
+    "elapsed_ms": 462
+  },
+  "github": {
+    "full_name": "GoogleChromeLabs/squoosh",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 26344,
+    "pushed_at": "2026-12-15",
+    "topics": [],
+    "homepage": "https://squoosh.app",
+    "description": "Make images smaller using best-in-class codecs, right in the browser.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup",
+    "offline_support",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

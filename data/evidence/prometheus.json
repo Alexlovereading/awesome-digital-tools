@@ -1,0 +1,43 @@
+{
+  "id": "prometheus",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://prometheus.io",
+    "status": 200,
+    "final_url": "https://prometheus.io",
+    "title": "Prometheus - Monitoring system &amp; time series database",
+    "error": "",
+    "elapsed_ms": 114
+  },
+  "github": {
+    "full_name": "prometheus/prometheus",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 68487,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "alerting",
+      "graphing",
+      "hacktoberfest",
+      "metrics",
+      "monitoring",
+      "prometheus",
+      "time-series"
+    ],
+    "homepage": "https://prometheus.io/",
+    "description": "The Prometheus monitoring system and time series database.",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "integrations.api",
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

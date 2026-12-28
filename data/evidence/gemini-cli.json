@@ -1,0 +1,40 @@
+{
+  "id": "gemini-cli",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/google-gemini/gemini-cli",
+    "status": 200,
+    "final_url": "https://github.com/google-gemini/gemini-cli",
+    "title": "GitHub - google-gemini/gemini-cli: An open-source AI agent that brings the power of Gemini directly into your terminal. · GitHub",
+    "error": "",
+    "elapsed_ms": 825
+  },
+  "github": {
+    "full_name": "google-gemini/gemini-cli",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 110329,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "cli",
+      "gemini",
+      "gemini-api",
+      "mcp-client",
+      "mcp-server"
+    ],
+    "homepage": "https://geminicli.com",
+    "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

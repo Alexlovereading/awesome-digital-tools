@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "renovate",
+  "name": "Renovate",
+  "description": "Dependency update bot that opens pull requests for outdated packages across many ecosystems.",
+  "website": "https://docs.renovatebot.com",
+  "repository": "https://github.com/renovatebot/renovate",
+  "documentation": null,
+  "categories": [
+    "developer-productivity",
+    "ci-cd"
+  ],
+  "tags": [],
+  "capabilities": [
+    "dependency-scanning",
+    "ci-cd"
+  ],
+  "use_cases": [
+    "code-review",
+    "deployment"
+  ],
+  "supported_platforms": [
+    "docker",
+    "self-hosted",
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "AGPL-3.0",
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://docs.renovatebot.com",
+      "https://github.com/renovatebot/renovate"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence AGPL-3.0 from GitHub API; 23666 stars, last push 2026-12-28; unconfirmed: integrations.api"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

@@ -1,0 +1,67 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "squoosh",
+  "name": "Squoosh",
+  "description": "Browser image compressor with a before/after preview; images are compressed in the tab, not on a server.",
+  "website": "https://squoosh.app",
+  "repository": "https://github.com/GoogleChromeLabs/squoosh",
+  "documentation": null,
+  "categories": [
+    "image-utilities",
+    "browser-utilities"
+  ],
+  "tags": [],
+  "capabilities": [
+    "compression",
+    "image-editing",
+    "local-processing"
+  ],
+  "use_cases": [
+    "image-editing"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://squoosh.app",
+      "https://github.com/GoogleChromeLabs/squoosh"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 26344 stars, last push 2026-12-15; unconfirmed: integrations.cli"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

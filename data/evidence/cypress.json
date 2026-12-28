@@ -1,0 +1,55 @@
+{
+  "id": "cypress",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.cypress.io",
+    "status": 200,
+    "final_url": "https://www.cypress.io",
+    "title": "Web testing and quality for teams and AI agents | Cypress",
+    "error": "",
+    "elapsed_ms": 91
+  },
+  "github": {
+    "full_name": "cypress-io/cypress",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 51128,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "ai-testing",
+      "automated-testing",
+      "automation",
+      "browser-automation",
+      "component-testing",
+      "cypress",
+      "e2e",
+      "e2e-testing",
+      "end-to-end-testing",
+      "integration-testing",
+      "javascript",
+      "nodejs",
+      "qa",
+      "test-automation",
+      "testing",
+      "testing-framework",
+      "testing-tools",
+      "typescript",
+      "ui-testing",
+      "web-testing"
+    ],
+    "homepage": "https://cypress.io",
+    "description": "Fast, easy and reliable testing for anything that runs in a browser.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

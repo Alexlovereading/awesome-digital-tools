@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "cyberchef",
+  "name": "CyberChef",
+  "description": "Browser 'cyber swiss army knife' for encoding, decoding, hashing, compressing and transforming data without uploading it.",
+  "website": "https://gchq.github.io/CyberChef",
+  "repository": "https://github.com/gchq/CyberChef",
+  "documentation": null,
+  "categories": [
+    "browser-utilities",
+    "privacy-utilities"
+  ],
+  "tags": [],
+  "capabilities": [
+    "file-conversion",
+    "compression",
+    "encryption",
+    "local-processing"
+  ],
+  "use_cases": [
+    "security-audit",
+    "automation"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://gchq.github.io/CyberChef",
+      "https://github.com/gchq/CyberChef"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 36890 stars, last push 2026-12-25; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

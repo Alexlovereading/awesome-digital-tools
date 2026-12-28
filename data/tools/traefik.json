@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "traefik",
+  "name": "Traefik",
+  "description": "Reverse proxy and load balancer that discovers services from Docker, Kubernetes and other providers and issues certificates automatically.",
+  "website": "https://traefik.io",
+  "repository": "https://github.com/traefik/traefik",
+  "documentation": null,
+  "categories": [
+    "networking",
+    "self-hosted",
+    "devops"
+  ],
+  "tags": [],
+  "capabilities": [
+    "deployment",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "deployment",
+    "self-hosting"
+  ],
+  "supported_platforms": [
+    "docker",
+    "linux",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://traefik.io",
+      "https://github.com/traefik/traefik"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence MIT from GitHub API; 66219 stars, last push 2026-12-24"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

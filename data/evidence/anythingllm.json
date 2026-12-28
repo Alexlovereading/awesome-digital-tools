@@ -1,0 +1,51 @@
+{
+  "id": "anythingllm",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://anythingllm.com",
+    "status": 200,
+    "final_url": "https://anythingllm.com",
+    "title": "AnythingLLM — On-device AI for productivity | Local &amp; Private",
+    "error": "",
+    "elapsed_ms": 183
+  },
+  "github": {
+    "full_name": "Mintplex-Labs/anything-llm",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 69710,
+    "pushed_at": "2026-12-24",
+    "topics": [
+      "agent-computer",
+      "agent-harness",
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai-agents",
+      "computer-use",
+      "hermes-agent",
+      "llm",
+      "local-ai",
+      "localai",
+      "multimodal",
+      "rag",
+      "self-hosted-ai",
+      "vector-database"
+    ],
+    "homepage": "https://anythingllm.com",
+    "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
+    "is_template": false,
+    "language": "JavaScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

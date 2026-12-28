@@ -1,0 +1,45 @@
+{
+  "id": "fd",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/sharkdp/fd",
+    "status": 200,
+    "final_url": "https://github.com/sharkdp/fd",
+    "title": "GitHub - sharkdp/fd: A simple, fast and user-friendly alternative to &#39;find&#39; · GitHub",
+    "error": "",
+    "elapsed_ms": 919
+  },
+  "github": {
+    "full_name": "sharkdp/fd",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 45641,
+    "pushed_at": "2026-12-24",
+    "topics": [
+      "cli",
+      "command-line",
+      "filesystem",
+      "hacktoberfest",
+      "regex",
+      "rust",
+      "search",
+      "terminal",
+      "tool"
+    ],
+    "homepage": "",
+    "description": "A simple, fast and user-friendly alternative to 'find'",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

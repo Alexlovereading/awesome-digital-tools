@@ -1,0 +1,38 @@
+{
+  "id": "difftastic",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://difftastic.wilfred.me.uk",
+    "status": 200,
+    "final_url": "https://difftastic.wilfred.me.uk",
+    "title": "Difftastic, a structural diff",
+    "error": "",
+    "elapsed_ms": 147
+  },
+  "github": {
+    "full_name": "Wilfred/difftastic",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 26437,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "diff",
+      "tree-sitter"
+    ],
+    "homepage": "https://difftastic.wilfred.me.uk/",
+    "description": "a structural diff that understands syntax 🟥🟩",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

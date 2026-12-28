@@ -1,0 +1,50 @@
+{
+  "id": "posthog",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://posthog.com",
+    "status": 200,
+    "final_url": "https://posthog.com",
+    "title": "",
+    "error": "",
+    "elapsed_ms": 77
+  },
+  "github": {
+    "full_name": "PostHog/posthog",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 41809,
+    "pushed_at": "2026-12-22",
+    "topics": [
+      "ab-testing",
+      "ai-analytics",
+      "analytics",
+      "cdp",
+      "data-warehouse",
+      "experiments",
+      "feature-flags",
+      "javascript",
+      "product-analytics",
+      "python",
+      "react",
+      "session-replay",
+      "surveys",
+      "typescript",
+      "web-analytics"
+    ],
+    "homepage": "https://posthog.com",
+    "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+    "is_template": false,
+    "language": "Python",
+    "license_file": "MIT",
+    "license_file_marker": "LICENSE: Permission is hereby granted, free of charge"
+  },
+  "license_source": "license-file",
+  "claims_supported": [],
+  "claims_unsupported": [
+    "self_hosted",
+    "integrations.api"
+  ],
+  "verification_status": "maintainer_submitted"
+}

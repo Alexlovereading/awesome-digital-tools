@@ -1,0 +1,47 @@
+{
+  "id": "it-tools",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://it-tools.tech",
+    "status": 200,
+    "final_url": "https://it-tools.tech",
+    "title": "IT Tools - Handy online tools for developers",
+    "error": "",
+    "elapsed_ms": 93
+  },
+  "github": {
+    "full_name": "CorentinTh/it-tools",
+    "license": "GPL-3.0",
+    "license_raw": "GNU General Public License v3.0",
+    "archived": false,
+    "stars": 41613,
+    "pushed_at": "2026-12-19",
+    "topics": [
+      "converter",
+      "developer-productivity",
+      "developer-tools",
+      "frontend",
+      "javascript",
+      "productivity",
+      "tool",
+      "tools",
+      "typescript",
+      "vuejs",
+      "website"
+    ],
+    "homepage": "https://it-tools.tech",
+    "description": "Collection of handy online tools for developers, with great UX. ",
+    "is_template": false,
+    "language": "Vue"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

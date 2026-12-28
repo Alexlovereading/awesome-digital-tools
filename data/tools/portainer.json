@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "portainer",
+  "name": "Portainer CE",
+  "description": "Web UI for managing Docker, Swarm and Kubernetes clusters; the community edition is free for small setups.",
+  "website": "https://portainer.io",
+  "repository": "https://github.com/portainer/portainer",
+  "documentation": null,
+  "categories": [
+    "containers",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "container-management",
+    "self-hosting"
+  ],
+  "use_cases": [
+    "self-hosting",
+    "deployment"
+  ],
+  "supported_platforms": [
+    "self-hosted",
+    "docker",
+    "linux"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Zlib",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "telemetry"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://portainer.io",
+      "https://github.com/portainer/portainer"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence Zlib from GitHub API; 39083 stars, last push 2026-12-23"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

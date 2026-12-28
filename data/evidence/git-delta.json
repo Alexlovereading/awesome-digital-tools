@@ -1,0 +1,44 @@
+{
+  "id": "git-delta",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/dandavison/delta",
+    "status": 200,
+    "final_url": "https://github.com/dandavison/delta",
+    "title": "GitHub - dandavison/delta: An interface for git, diff, blame, grep/ripgrep, and local code review · GitHub",
+    "error": "",
+    "elapsed_ms": 743
+  },
+  "github": {
+    "full_name": "dandavison/delta",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 33181,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "color-themes",
+      "delta",
+      "diff",
+      "git",
+      "git-delta",
+      "pager",
+      "rust",
+      "syntax-highlighter",
+      "tui"
+    ],
+    "homepage": "https://dandavison.github.io/delta/",
+    "description": "An interface for git, diff, blame, grep/ripgrep, and local code review",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

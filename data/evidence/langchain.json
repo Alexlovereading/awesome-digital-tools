@@ -1,0 +1,53 @@
+{
+  "id": "langchain",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.langchain.com",
+    "status": 200,
+    "final_url": "https://www.langchain.com",
+    "title": "LangChain: The open agent platform to own your intelligence",
+    "error": "",
+    "elapsed_ms": 286
+  },
+  "github": {
+    "full_name": "langchain-ai/langchain",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 151274,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai",
+      "langchain",
+      "langgraph",
+      "llm",
+      "multiagent",
+      "open-source",
+      "openai",
+      "pydantic",
+      "python",
+      "rag",
+      "typescript"
+    ],
+    "homepage": "https://docs.langchain.com/langchain/",
+    "description": "The agent engineering platform.",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

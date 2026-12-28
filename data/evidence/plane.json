@@ -1,0 +1,54 @@
+{
+  "id": "plane",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://plane.so",
+    "status": 200,
+    "final_url": "https://plane.so",
+    "title": "AI-native project management | Plane",
+    "error": "",
+    "elapsed_ms": 53
+  },
+  "github": {
+    "full_name": "makeplane/plane",
+    "license": "AGPL-3.0",
+    "license_raw": "GNU Affero General Public License v3.0",
+    "archived": false,
+    "stars": 64751,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "boards",
+      "bug-tracker",
+      "django",
+      "docker",
+      "gantt",
+      "issue-tracker",
+      "jira",
+      "jira-alternative",
+      "kanban",
+      "linear",
+      "postgresql",
+      "product-management",
+      "project-management",
+      "project-planning",
+      "python",
+      "react",
+      "redis",
+      "typescipt",
+      "vite",
+      "work-management"
+    ],
+    "homepage": "http://plane.so",
+    "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "self_hosted",
+    "integrations.api"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

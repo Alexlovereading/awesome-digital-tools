@@ -1,0 +1,43 @@
+{
+  "id": "syncthing",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://syncthing.net",
+    "status": 200,
+    "final_url": "https://syncthing.net",
+    "title": "Syncthing",
+    "error": "",
+    "elapsed_ms": 13
+  },
+  "github": {
+    "full_name": "syncthing/syncthing",
+    "license": "MPL-2.0",
+    "license_raw": "Mozilla Public License 2.0",
+    "archived": false,
+    "stars": 92254,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "go",
+      "p2p",
+      "peer-to-peer",
+      "synchronization"
+    ],
+    "homepage": "https://syncthing.net/",
+    "description": "Open Source Continuous File Synchronization",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "no_signup",
+    "offline_support",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "integrations.api",
+    "integrations.cli"
+  ],
+  "verification_status": "maintainer_submitted"
+}

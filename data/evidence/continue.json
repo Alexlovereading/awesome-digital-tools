@@ -1,0 +1,41 @@
+{
+  "id": "continue",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.continue.dev",
+    "status": 200,
+    "final_url": "https://continue.dev/",
+    "title": "Continue (acquired by Cursor)",
+    "error": "",
+    "elapsed_ms": 29
+  },
+  "github": {
+    "full_name": "continuedev/continue",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 36750,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "agent",
+      "ai",
+      "cli",
+      "developer-tools",
+      "open-source"
+    ],
+    "homepage": "https://continue.dev",
+    "description": "open-source coding agent",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "integrations.api",
+    "integrations.cli",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

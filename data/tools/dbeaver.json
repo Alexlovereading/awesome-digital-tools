@@ -1,0 +1,67 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "dbeaver",
+  "name": "DBeaver CE",
+  "description": "Universal database client for SQL and NoSQL engines, with a free community edition and a paid enterprise edition.",
+  "website": "https://dbeaver.io",
+  "repository": "https://github.com/dbeaver/dbeaver",
+  "documentation": null,
+  "categories": [
+    "databases",
+    "desktop-apps"
+  ],
+  "tags": [],
+  "capabilities": [
+    "database-query"
+  ],
+  "use_cases": [
+    "data-analysis"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "Apache-2.0",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "telemetry"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://dbeaver.io",
+      "https://github.com/dbeaver/dbeaver"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Apache-2.0 from GitHub API; 52828 stars, last push 2026-12-28; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

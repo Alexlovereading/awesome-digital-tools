@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "neovim",
+  "name": "Neovim",
+  "description": "Terminal text editor derived from Vim with Lua configuration, an LSP client and a remote API.",
+  "website": "https://neovim.io",
+  "repository": "https://github.com/neovim/neovim",
+  "documentation": null,
+  "categories": [
+    "code-editors",
+    "cli-tools"
+  ],
+  "tags": [],
+  "capabilities": [
+    "code-completion",
+    "cli-access"
+  ],
+  "use_cases": [
+    "debugging"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "vim"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://neovim.io",
+      "https://github.com/neovim/neovim"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; 104623 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

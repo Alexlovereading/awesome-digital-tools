@@ -1,0 +1,39 @@
+{
+  "id": "handbrake",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://handbrake.fr",
+    "status": 200,
+    "final_url": "https://handbrake.fr",
+    "title": "HandBrake: Open Source Video Transcoder",
+    "error": "",
+    "elapsed_ms": 763
+  },
+  "github": {
+    "full_name": "HandBrake/HandBrake",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 25610,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "gplv2",
+      "multi-platform",
+      "video-transcoding"
+    ],
+    "homepage": "https://handbrake.fr",
+    "description": "HandBrake's development repository ",
+    "is_template": false,
+    "language": "C",
+    "license_file": "GPL-3.0",
+    "license_file_marker": "COPYING: GNU GENERAL PUBLIC LICENSE"
+  },
+  "license_source": "license-file",
+  "claims_supported": [],
+  "claims_unsupported": [
+    "no_signup",
+    "offline_support",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

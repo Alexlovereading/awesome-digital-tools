@@ -1,0 +1,20 @@
+{
+  "id": "google-search-console",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://search.google.com/search-console",
+    "status": 200,
+    "final_url": "https://search.google.com/search-console/about",
+    "title": "Google Search Console",
+    "error": "",
+    "elapsed_ms": 873
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [],
+  "claims_unsupported": [
+    "integrations.api",
+    "pricing.model"
+  ],
+  "verification_status": "maintainer_submitted"
+}

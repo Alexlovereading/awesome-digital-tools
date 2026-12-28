@@ -1,0 +1,46 @@
+{
+  "id": "devdocs",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://devdocs.io",
+    "status": 200,
+    "final_url": "https://devdocs.io",
+    "title": "DevDocs API Documentation",
+    "error": "",
+    "elapsed_ms": 883
+  },
+  "github": {
+    "full_name": "freeCodeCamp/devdocs",
+    "license": "MPL-2.0",
+    "license_raw": "Mozilla Public License 2.0",
+    "archived": false,
+    "stars": 39764,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "api-documentation",
+      "app",
+      "devdocs",
+      "developer-tools",
+      "docs",
+      "documentation",
+      "documentation-tool",
+      "offline",
+      "pwa"
+    ],
+    "homepage": "https://devdocs.io",
+    "description": "API Documentation Browser",
+    "is_template": false,
+    "language": "Ruby"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "offline_support"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

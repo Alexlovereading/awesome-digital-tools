@@ -1,0 +1,68 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "llamaindex",
+  "name": "LlamaIndex",
+  "description": "Data framework for connecting private sources to models, with indexing, retrievers and query engines.",
+  "website": "https://llamaindex.ai",
+  "repository": "https://github.com/run-llama/llama_index",
+  "documentation": null,
+  "categories": [
+    "rag-tools",
+    "agent-frameworks"
+  ],
+  "tags": [],
+  "capabilities": [
+    "vector-search",
+    "chat"
+  ],
+  "use_cases": [
+    "agent-orchestration"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://llamaindex.ai",
+      "https://github.com/run-llama/llama_index"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence MIT from GitHub API; 53415 stars, last push 2026-12-22"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

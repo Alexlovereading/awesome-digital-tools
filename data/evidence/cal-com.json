@@ -1,0 +1,46 @@
+{
+  "id": "cal-com",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://cal.com",
+    "status": 200,
+    "final_url": "https://cal.com",
+    "title": "Cal.com | Scheduling Software for Online Bookings",
+    "error": "",
+    "elapsed_ms": 211
+  },
+  "github": {
+    "full_name": "calcom/cal.diy",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 51151,
+    "pushed_at": "2026-12-25",
+    "topics": [
+      "next-auth",
+      "nextjs",
+      "open-source",
+      "postgresql",
+      "prisma",
+      "t3-stack",
+      "tailwindcss",
+      "trpc",
+      "turborepo",
+      "typescript",
+      "zod"
+    ],
+    "homepage": "https://cal.diy",
+    "description": "Scheduling infrastructure for absolutely everyone.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "self_hosted",
+    "integrations.api"
+  ],
+  "verification_status": "maintainer_submitted"
+}

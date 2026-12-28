@@ -1,0 +1,40 @@
+{
+  "id": "mkdocs",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.mkdocs.org",
+    "status": 200,
+    "final_url": "https://www.mkdocs.org",
+    "title": "MkDocs",
+    "error": "",
+    "elapsed_ms": 226
+  },
+  "github": {
+    "full_name": "mkdocs/mkdocs",
+    "license": "BSD-2-Clause",
+    "license_raw": "BSD 2-Clause \"Simplified\" License",
+    "archived": false,
+    "stars": 22618,
+    "pushed_at": "2025-10-20",
+    "topics": [
+      "documentation",
+      "markdown",
+      "mkdocs",
+      "python",
+      "static-site-generator"
+    ],
+    "homepage": "https://www.mkdocs.org",
+    "description": "Project documentation with Markdown.",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

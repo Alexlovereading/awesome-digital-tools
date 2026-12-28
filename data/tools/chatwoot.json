@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "chatwoot",
+  "name": "Chatwoot",
+  "description": "Customer-support platform with a shared inbox, live chat widget and omnichannel messaging.",
+  "website": "https://chatwoot.com",
+  "repository": "https://github.com/chatwoot/chatwoot",
+  "documentation": null,
+  "categories": [
+    "customer-support",
+    "self-hosted"
+  ],
+  "tags": [],
+  "capabilities": [
+    "self-hosting"
+  ],
+  "use_cases": [
+    "customer-support"
+  ],
+  "supported_platforms": [
+    "web",
+    "docker",
+    "self-hosted"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": true,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "intercom",
+    "zendesk"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://chatwoot.com",
+      "https://github.com/chatwoot/chatwoot"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence MIT read from the repository LICENSE file; 42027 stars, last push 2026-12-25; unconfirmed: self_hosted"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

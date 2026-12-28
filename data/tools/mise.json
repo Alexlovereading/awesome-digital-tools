@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "mise",
+  "name": "mise",
+  "description": "Dev tool version manager and task runner covering language runtimes, environment variables and per-project config.",
+  "website": "https://mise.jdx.dev",
+  "repository": "https://github.com/jdx/mise",
+  "documentation": null,
+  "categories": [
+    "package-management",
+    "developer-productivity"
+  ],
+  "tags": [],
+  "capabilities": [
+    "cli-access",
+    "ci-cd"
+  ],
+  "use_cases": [
+    "deployment"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "asdf"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://mise.jdx.dev",
+      "https://github.com/jdx/mise"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence MIT from GitHub API; 37503 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

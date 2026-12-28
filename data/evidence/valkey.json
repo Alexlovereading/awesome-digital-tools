@@ -1,0 +1,43 @@
+{
+  "id": "valkey",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://valkey.io",
+    "status": 200,
+    "final_url": "https://valkey.io",
+    "title": "Valkey",
+    "error": "",
+    "elapsed_ms": 345
+  },
+  "github": {
+    "full_name": "valkey-io/valkey",
+    "license": "BSD-3-Clause",
+    "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "archived": false,
+    "stars": 28180,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "cache",
+      "database",
+      "key-value",
+      "key-value-store",
+      "nosql",
+      "redis",
+      "valkey",
+      "valkey-client"
+    ],
+    "homepage": "https://valkey.io",
+    "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+    "is_template": false,
+    "language": "C"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli"
+  ],
+  "claims_unsupported": [
+    "self_hosted"
+  ],
+  "verification_status": "maintainer_submitted"
+}

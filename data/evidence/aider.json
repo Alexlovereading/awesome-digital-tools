@@ -1,0 +1,47 @@
+{
+  "id": "aider",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://aider.chat",
+    "status": 200,
+    "final_url": "https://aider.chat",
+    "title": "Aider - AI Pair Programming in Your Terminal",
+    "error": "",
+    "elapsed_ms": 104
+  },
+  "github": {
+    "full_name": "Aider-AI/aider",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 50632,
+    "pushed_at": "2026-05-22",
+    "topics": [
+      "anthropic",
+      "chatgpt",
+      "claude-3",
+      "cli",
+      "command-line",
+      "gemini",
+      "gpt-3",
+      "gpt-35-turbo",
+      "gpt-4",
+      "gpt-4o",
+      "llama",
+      "openai",
+      "sonnet"
+    ],
+    "homepage": "https://aider.chat/",
+    "description": "aider is AI pair programming in your terminal",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "privacy.local_processing"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}

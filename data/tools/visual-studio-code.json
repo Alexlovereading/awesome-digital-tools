@@ -1,0 +1,73 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "visual-studio-code",
+  "name": "Visual Studio Code",
+  "description": "Extensible source-code editor built on Electron; the core source is MIT-licensed, official builds add telemetry and proprietary extensions.",
+  "website": "https://code.visualstudio.com",
+  "repository": "https://github.com/microsoft/vscode",
+  "documentation": null,
+  "categories": [
+    "code-editors",
+    "ides"
+  ],
+  "tags": [],
+  "capabilities": [
+    "code-completion",
+    "code-generation"
+  ],
+  "use_cases": [
+    "debugging",
+    "code-review"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The official build is distributed under a proprietary licence and its marketplace is restricted to Microsoft's terms."
+    ]
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "telemetry"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The official build is distributed under a proprietary licence and its marketplace is restricted to Microsoft's terms."
+  ],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://code.visualstudio.com",
+      "https://github.com/microsoft/vscode"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence MIT from GitHub API; 194787 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

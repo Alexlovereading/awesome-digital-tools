@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "task",
+  "name": "Task",
+  "description": "YAML-based task runner and build tool positioned as a simpler Make alternative.",
+  "website": "https://taskfile.dev",
+  "repository": "https://github.com/go-task/task",
+  "documentation": null,
+  "categories": [
+    "cli-tools",
+    "developer-productivity"
+  ],
+  "tags": [],
+  "capabilities": [
+    "cli-access",
+    "ci-cd"
+  ],
+  "use_cases": [
+    "automation"
+  ],
+  "supported_platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": null,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [
+    "make"
+  ],
+  "limitations": [],
+  "verification": {
+    "status": "verified",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://taskfile.dev",
+      "https://github.com/go-task/task"
+    ],
+    "checked_by": "adt-build-bot",
+    "notes": "site 200; licence MIT from GitHub API; 16512 stars, last push 2026-12-28"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

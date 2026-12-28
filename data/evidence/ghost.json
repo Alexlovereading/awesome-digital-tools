@@ -1,0 +1,43 @@
+{
+  "id": "ghost",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://ghost.org",
+    "status": 200,
+    "final_url": "https://ghost.org",
+    "title": "Ghost: The best open source blog & newsletter platform",
+    "error": "",
+    "elapsed_ms": 368
+  },
+  "github": {
+    "full_name": "TryGhost/Ghost",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 56105,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "blogging",
+      "cms",
+      "ghost",
+      "javascript",
+      "journalism",
+      "nodejs",
+      "publishing",
+      "web-application"
+    ],
+    "homepage": "https://ghost.org",
+    "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
+    "is_template": false,
+    "language": "TypeScript"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.api"
+  ],
+  "claims_unsupported": [
+    "self_hosted"
+  ],
+  "verification_status": "maintainer_submitted"
+}

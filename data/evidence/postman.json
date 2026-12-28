@@ -1,0 +1,21 @@
+{
+  "id": "postman",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://www.postman.com",
+    "status": 200,
+    "final_url": "https://www.postman.com",
+    "title": "API engineering for your agents",
+    "error": "",
+    "elapsed_ms": 937
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [
+    "integrations.api",
+    "integrations.cli",
+    "pricing.model"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "maintainer_submitted"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "jq",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://jqlang.github.io/jq/",
+    "status": 200,
+    "final_url": "https://jqlang.org/",
+    "title": "jq",
+    "error": "",
+    "elapsed_ms": 31
+  },
+  "github": {
+    "full_name": "jqlang/jq",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 36562,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "jq"
+    ],
+    "homepage": "https://jqlang.org",
+    "description": "Command-line JSON processor",
+    "is_template": false,
+    "language": "C",
+    "license_file": "MIT",
+    "license_file_marker": "COPYING: Permission is hereby granted, free of charge"
+  },
+  "license_source": "license-file",
+  "claims_supported": [
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

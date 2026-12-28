@@ -1,0 +1,67 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "hugging-face",
+  "name": "Hugging Face Hub",
+  "description": "Hosted hub for models, datasets and demonstration apps, with an API and CLI for downloading and publishing.",
+  "website": "https://huggingface.co",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "llm-infrastructure",
+    "ai-agents"
+  ],
+  "tags": [],
+  "capabilities": [
+    "search",
+    "deployment"
+  ],
+  "use_cases": [
+    "research",
+    "deployment"
+  ],
+  "supported_platforms": [
+    "web",
+    "api"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": null,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://huggingface.co"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": false,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

@@ -1,0 +1,70 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "scriptiii-fonts",
+  "name": "Scriptiii Fonts Studio",
+  "description": "Browser text-styling tool that previews and copies 248 Unicode font styles, symbols and bio templates without uploading text.",
+  "website": "https://fonts.scriptiii.com",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "browser-utilities",
+    "design-tools"
+  ],
+  "tags": [],
+  "capabilities": [
+    "text-generation",
+    "local-processing"
+  ],
+  "use_cases": [
+    "design",
+    "content-writing"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "free",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Maintained by the author of this directory; pasted symbols render differently depending on the destination font."
+    ]
+  },
+  "open_source": false,
+  "license": "Proprietary",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "none"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Maintained by the author of this directory; pasted symbols render differently depending on the destination font."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://fonts.scriptiii.com"
+    ],
+    "checked_by": "catalogue-bootstrap",
+    "notes": "site 200; licence Proprietary from the vendor page; unconfirmed: no_signup"
+  },
+  "submitted_by": "catalogue-bootstrap",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

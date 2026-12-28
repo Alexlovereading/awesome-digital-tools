@@ -1,0 +1,44 @@
+{
+  "id": "faster-whisper",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/SYSTRAN/faster-whisper",
+    "status": 200,
+    "final_url": "https://github.com/SYSTRAN/faster-whisper",
+    "title": "GitHub - SYSTRAN/faster-whisper: Faster Whisper transcription with CTranslate2 · GitHub",
+    "error": "",
+    "elapsed_ms": 821
+  },
+  "github": {
+    "full_name": "SYSTRAN/faster-whisper",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 27889,
+    "pushed_at": "2026-12-21",
+    "topics": [
+      "deep-learning",
+      "inference",
+      "openai",
+      "quantization",
+      "speech-recognition",
+      "speech-to-text",
+      "transformer",
+      "whisper"
+    ],
+    "homepage": "",
+    "description": "Faster Whisper transcription with CTranslate2",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

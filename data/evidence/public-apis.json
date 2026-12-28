@@ -1,0 +1,47 @@
+{
+  "id": "public-apis",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://public-apis.io",
+    "status": 200,
+    "final_url": "https://public-apis.io",
+    "title": "Public APIs — A Directory of Free Public &amp; Open Rest APIs",
+    "error": "",
+    "elapsed_ms": 511
+  },
+  "github": {
+    "full_name": "public-apis/public-apis",
+    "license": "MIT",
+    "license_raw": "MIT License",
+    "archived": false,
+    "stars": 506749,
+    "pushed_at": "2026-12-27",
+    "topics": [
+      "api",
+      "apis",
+      "dataset",
+      "development",
+      "free",
+      "list",
+      "lists",
+      "open-source",
+      "public",
+      "public-api",
+      "public-apis",
+      "resources",
+      "software"
+    ],
+    "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
+    "description": "A collective list of free APIs",
+    "is_template": false,
+    "language": "Python"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted"
+}

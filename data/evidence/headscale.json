@@ -1,0 +1,38 @@
+{
+  "id": "headscale",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://headscale.net",
+    "status": 200,
+    "final_url": "https://headscale.net",
+    "title": "Redirecting",
+    "error": "",
+    "elapsed_ms": 75
+  },
+  "github": {
+    "full_name": "juanfont/headscale",
+    "license": "BSD-3-Clause",
+    "license_raw": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "archived": false,
+    "stars": 47455,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "tailscale",
+      "tailscale-control-server",
+      "tailscale-server",
+      "wireguard"
+    ],
+    "homepage": "",
+    "description": "An open source, self-hosted implementation of the Tailscale control server",
+    "is_template": false,
+    "language": "Go"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license"
+  ],
+  "claims_unsupported": [
+    "self_hosted"
+  ],
+  "verification_status": "maintainer_submitted"
+}

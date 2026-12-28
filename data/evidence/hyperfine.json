@@ -1,0 +1,42 @@
+{
+  "id": "hyperfine",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://github.com/sharkdp/hyperfine",
+    "status": 200,
+    "final_url": "https://github.com/sharkdp/hyperfine",
+    "title": "GitHub - sharkdp/hyperfine: A command-line benchmarking tool · GitHub",
+    "error": "",
+    "elapsed_ms": 859
+  },
+  "github": {
+    "full_name": "sharkdp/hyperfine",
+    "license": "Apache-2.0",
+    "license_raw": "Apache License 2.0",
+    "archived": false,
+    "stars": 29566,
+    "pushed_at": "2026-11-01",
+    "topics": [
+      "benchmark",
+      "cli",
+      "command-line",
+      "rust",
+      "terminal",
+      "tool"
+    ],
+    "homepage": "",
+    "description": "A command-line benchmarking tool",
+    "is_template": false,
+    "language": "Rust"
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "license",
+    "integrations.cli",
+    "no_signup"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing"
+  ],
+  "verification_status": "maintainer_submitted"
+}

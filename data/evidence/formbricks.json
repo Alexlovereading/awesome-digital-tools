@@ -1,0 +1,52 @@
+{
+  "id": "formbricks",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://formbricks.com",
+    "status": 200,
+    "final_url": "https://formbricks.com",
+    "title": "Formbricks Experience Suite: own your experience data",
+    "error": "",
+    "elapsed_ms": 688
+  },
+  "github": {
+    "full_name": "formbricks/formbricks",
+    "license": null,
+    "license_raw": "Other",
+    "archived": false,
+    "stars": 13458,
+    "pushed_at": "2026-12-28",
+    "topics": [
+      "experience-management",
+      "form",
+      "forms",
+      "nextjs",
+      "open-source",
+      "react",
+      "reactjs",
+      "survey",
+      "survey-analysis",
+      "survey-data",
+      "survey-form",
+      "surveys",
+      "tailwindcss",
+      "turborepo",
+      "typeform",
+      "typescript",
+      "xm"
+    ],
+    "homepage": "https://formbricks.com",
+    "description": "The Open Source Qualtrics Alternative",
+    "is_template": false,
+    "language": "TypeScript",
+    "license_file": "AGPL-3.0",
+    "license_file_marker": "LICENSE: GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  "license_source": "license-file",
+  "claims_supported": [
+    "self_hosted",
+    "integrations.api"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "verified"
+}
